@@ -729,6 +729,24 @@
     return false;
   };
 
+  // 让 Angular DatePipe 等走中文区域设置（en-US 的 "Nov 28, 2026" → "2026年11月28日"）
+  (function () {
+    if (typeof Intl === "undefined" || !Intl.DateTimeFormat) return;
+    var Orig = Intl.DateTimeFormat;
+    function isEnglishLike(loc) {
+      if (loc === undefined || loc === null || loc === "") return true;
+      var s = Array.isArray(loc) ? loc[0] : loc;
+      if (typeof s !== "string") return false;
+      return /^en([-_]|$)/i.test(s);
+    }
+    function Patched(locales, options) {
+      return new Orig(isEnglishLike(locales) ? "zh-CN" : locales, options);
+    }
+    Patched.prototype = Orig.prototype;
+    Patched.supportedLocalesOf = Orig.supportedLocalesOf.bind(Orig);
+    try { Intl.DateTimeFormat = Patched; window.__zhLocalePatch = true; } catch (e) {}
+  })();
+
   var MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
   function localizeDate(s) {
     return s.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2}),\s*(\d{4})/g,
