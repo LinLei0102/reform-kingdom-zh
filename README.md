@@ -3,6 +3,8 @@
 > 网页游戏 [re:Form Kingdom](https://reformkingdom.felfhenor.com/game) 的非官方简体中文汉化层。
 > 已获原作者 Felfhenor 授权发布。
 
+**在线试玩**：https://linlei0102.github.io/reform-kingdom-zh/
+
 ## 功能
 
 | 层 | 内容 | 覆盖率 |
