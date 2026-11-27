@@ -67,6 +67,15 @@ for (const f of fs.readdirSync(DIST).filter((x) => x.endsWith(".css"))) {
   if (c !== before) { fs.writeFileSync(p, c); cssFixed++; }
 }
 
+// 5b2. HTML 内联样式里的绝对路径
+for (const f of fs.readdirSync(DIST).filter((x) => x.endsWith(".html"))) {
+  const p = path.join(DIST, f);
+  let c = fs.readFileSync(p, "utf8");
+  const before = c;
+  c = c.replace(/url\(\/(asset|audio|art|media|fonts|favicon|mapdata)\//g, "url(./$1/");
+  if (c !== before) { fs.writeFileSync(p, c); cssFixed++; }
+}
+
 // 5c. JS/CSS 里其它以 / 开头的静态资源引用
 for (const f of fs.readdirSync(DIST).filter((x) => /\.(js|css)$/.test(x))) {
   const p = path.join(DIST, f);
