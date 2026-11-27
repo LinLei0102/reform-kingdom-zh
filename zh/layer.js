@@ -548,6 +548,13 @@
         stats.hit++;
         return;
       }
+      var s3 = localizeDate(m[2]);
+      if (s3 !== m[2]) {
+        var pure3 = /^[\u4e00-\u9fa5，。！？：；、（）「」·…—\-\s0-9年月日]+$/.test(s3);
+        node.nodeValue = (pure3 ? "" : m[1]) + s3 + (pure3 ? "" : m[3]);
+        stats.hit++;
+        return;
+      }
     }
     if (t == null) noteMiss(m[2]);
     if (t != null && t !== m[2]) {
@@ -721,6 +728,13 @@
     for (var i = 0; i < ens.length; i++) { if (t.indexOf(String(ens[i]).toLowerCase()) >= 0) return true; }
     return false;
   };
+
+  var MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+  function localizeDate(s) {
+    return s.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2}),\s*(\d{4})/g,
+      function (_, mon, day, year) { return year + " 年 " + MONTHS[mon] + " 月 " + day + " 日"; });
+  }
+  window.__zhDateSub = localizeDate;
 
   window.__zhT = function (x) { try { var t = translate(x); return t == null ? x : t; } catch (e) { return x; } };
 
