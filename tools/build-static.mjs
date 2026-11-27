@@ -39,28 +39,24 @@ fs.copyFileSync(idxPath, path.join(DIST, "404.html"));
 
 // 5. 预打补丁：把数据层译文写进 json（静态托管没有服务端 patch）
 const dataZh = JSON.parse(fs.readFileSync(DATA, "utf8"));
-const apply = (obj, kind) => {
-  if (Array.isArray(obj)) return obj.forEach((x) => apply(x, kind));
-  if (!obj || typeof obj !== "object") return;
-  for (const [k, v] of Object.entries(obj)) {
-    if (v && typeof v === "object") { apply(v, kind); continue; }
-    if (typeof v !== "string") continue;
-    const key = kind + "|" + (obj.id || "") + "|" + k;
-    const hit = dataZh[key];
-    if (hit && hit.s === v) obj[k] = hit.t;
+// all.json 顶层是分类名（job/skill/monster…），元素带 id；key 格式为 「分类|id|字段」
+let patchedFields = 0;
+const pAll = path.join(DIST, "json", "all.json");
+if (fs.existsSync(pAll)) {
+  const json = JSON.parse(fs.readFileSync(pAll, "utf8"));
+  for (const [kind, arr] of Object.entries(json)) {
+    if (!Array.isArray(arr)) continue;
+    for (const obj of arr) {
+      if (!obj || typeof obj !== "object" || !obj.id) continue;
+      for (const [field, val] of Object.entries(obj)) {
+        if (typeof val !== "string") continue;
+        const hit = dataZh[kind + "|" + obj.id + "|" + field];
+        if (hit && hit.s === val) { obj[field] = hit.t; patchedFields++; }
+      }
+    }
   }
-};
-let patched = 0;
-for (const file of ["all.json", "all-maps.json"]) {
-  const p = path.join(DIST, "json", file);
-  if (!fs.existsSync(p)) continue;
-  const json = JSON.parse(fs.readFileSync(p, "utf8"));
-  const before = JSON.stringify(json).length;
-  apply(json, file.replace(".json", ""));
-  fs.writeFileSync(p, JSON.stringify(json));
-  patched++;
+  fs.writeFileSync(pAll, JSON.stringify(json));
 }
-
 // 6. 写部署说明
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
 const files = [];
@@ -68,4 +64,4 @@ const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })
 walk(DIST);
 const bytes = files.reduce((s, f) => s + fs.statSync(f).size, 0);
 console.log("dist 生成完成: " + files.length + " 个文件, " + (bytes / 1048576).toFixed(1) + " MB");
-console.log("json 已打补丁: " + patched + " 个文件");
+console.log("数据层补丁: " + patchedFields + " 个字段");
