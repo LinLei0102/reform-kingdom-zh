@@ -48,6 +48,12 @@ patch("ze-rank标签",
   "{name:`${n.name} (${o}/${i(e.maxRank)})`}",
   "{name:(window.__zhT||(x=>x))(`${n.name} (${o}/${i(e.maxRank)})`)}");
 
+// 5) Angular locale 日期格式（MMM d, y → y年M月d日）
+patch("日期格式",
+  (c) => c.includes("`MMM d, y`") || c.includes("`y年M月d日`"),
+  "[`M/d/yy`,`MMM d, y`,`MMMM d, y`,`EEEE, MMMM d, y`]",
+  "[`y/M/d`,`y年M月d日`,`y年M月d日`,`y年M月d日 EEEE`]");
+
 for (const [a, b, c] of report) console.log(a.padEnd(16) + b.padEnd(26) + c);
 const ok = report.filter(r => r[2] === "已注入" || r[2] === "已存在").length;
 console.log("\n成功 " + ok + "/" + report.length);

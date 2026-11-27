@@ -754,6 +754,31 @@
   }
   window.__zhDateSub = localizeDate;
 
+  // 诊断探针：定位某段文本在 DOM 里的真实位置
+  window.__zhProbe = function (kw) {
+    kw = kw || 'Nov';
+    var out = [];
+    var tw = document.createTreeWalker(document.body, NodeFilter.SHOW_ALL, null);
+    var n;
+    while ((n = tw.nextNode())) {
+      var v = n.nodeType === 3 ? n.nodeValue : (n.nodeType === 1 ? n.getAttribute && n.getAttribute('title') : null);
+      if (!v || String(v).indexOf(kw) < 0) continue;
+      var p = n.parentNode;
+      out.push({
+        nodeType: n.nodeType,
+        text: String(v).slice(0, 120),
+        tag: p && p.nodeName,
+        cls: p && p.className,
+        inShadow: !!(p && p.getRootNode && p.getRootNode() instanceof ShadowRoot),
+        translatable: null
+      });
+      if (out.length >= 8) break;
+    }
+    var cv = [], all = document.querySelectorAll('canvas');
+    for (var i = 0; i < all.length; i++) cv.push({ w: all[i].width, h: all[i].height, cls: all[i].className });
+    return { hits: out, canvas: cv, layerVer: (window.__zhT ? 'loaded' : 'missing') };
+  };
+
   window.__zhT = function (x) { try { var t = translate(x); return t == null ? x : t; } catch (e) { return x; } };
 
   // 中英混排时按白名单替换个别术语（整串匹配失败的兜底）
