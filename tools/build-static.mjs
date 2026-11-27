@@ -57,6 +57,25 @@ if (fs.existsSync(pAll)) {
   }
   fs.writeFileSync(pAll, JSON.stringify(json));
 }
+// 5b. CSS 里的绝对路径 /asset/... 在子路径部署会 404，改为相对
+let cssFixed = 0;
+for (const f of fs.readdirSync(DIST).filter((x) => x.endsWith(".css"))) {
+  const p = path.join(DIST, f);
+  let c = fs.readFileSync(p, "utf8");
+  const before = c;
+  c = c.replace(/url\(\/(asset|audio|art|media|fonts|favicon)\//g, "url(./$1/");
+  if (c !== before) { fs.writeFileSync(p, c); cssFixed++; }
+}
+
+// 5c. JS/CSS 里其它以 / 开头的静态资源引用
+for (const f of fs.readdirSync(DIST).filter((x) => /\.(js|css)$/.test(x))) {
+  const p = path.join(DIST, f);
+  let c = fs.readFileSync(p, "utf8");
+  const before = c;
+  c = c.replace(/(["'`(])\/(asset|audio|art|media|mapdata|summary|setup)\//g, "$1./$2/");
+  if (c !== before) { fs.writeFileSync(p, c); cssFixed++; }
+}
+
 // 6. 写部署说明
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
 const files = [];
@@ -65,3 +84,4 @@ walk(DIST);
 const bytes = files.reduce((s, f) => s + fs.statSync(f).size, 0);
 console.log("dist 生成完成: " + files.length + " 个文件, " + (bytes / 1048576).toFixed(1) + " MB");
 console.log("数据层补丁: " + patchedFields + " 个字段");
+console.log("资源路径相对化: " + cssFixed + " 个文件");
