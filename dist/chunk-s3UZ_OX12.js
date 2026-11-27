@@ -1,0 +1,3 @@
+import{D as _t,d as Lr,tt as z,w as Y}from"./chunk-D8cnBYV5.js";function w(t,i){let e=t.toLowerCase();return Y([...i].reverse().filter(n=>e.includes(n)),n=>n.length).at(-1)}function d(t,i,e){Lr(t)?t.forEach(n=>{z(n)&&R(n,i,e)}):z(t)&&R(t,i,e)}function R(t,i,e){Object.keys(t).forEach(n=>{let r=t[n],o=w(n,i);if(!o){d(r,i,e);return}if(n.toLowerCase().includes(`id`)){Lr(r)?t[n]=r.map(f=>e(f,o)):r!==`Any`&&(t[n]=e(r,o));return}if(Lr(r)&&_t(r[0])){t[n]=r.map(f=>e(f,o));return}d(r,i,e)})}function a(t,i){let e=[];return R(structuredClone(t),i,(n,r)=>(e.push({folder:r,name:n}),n)),e}export{a as n,R as t};
+//# debugId=5eb90c5a-9ac4-5f1b-b434-0d6c57d237f8
+//# sourceMappingURL=chunk-s3UZ_OX12.js.map

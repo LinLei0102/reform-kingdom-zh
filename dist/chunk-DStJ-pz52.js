@@ -1,0 +1,3 @@
+import{Xt as Um,wt as QD}from"./chunk-eUAjBGCm.js";import{l as h}from"./main-PJJ6SC4C.js";var p=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=QD({type:n,selectors:[[`app-page-blank`]],decls:1,vars:0,consts:[[`heightProfile`,`full`]],template:function(e,m){e&1&&Um(0,`app-card-page`,0)},dependencies:[h],encapsulation:2})};export{p as t};
+//# debugId=dd60ba8b-ef96-55bd-8624-b0714d6b4fa7
+//# sourceMappingURL=chunk-DStJ-pz52.js.map

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/tooltip-skill-preview/%3Cno source%3E", "src/app/components/tooltip-skill-preview/tooltip-skill-preview.component.scss", "src/app/components/tooltip-skill-preview/tooltip-skill-preview.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n// Headless - this component's own template is only an `ng-template` (never\n// rendered inline), but the host element itself would otherwise still take\n// part in a parent flex/grid layout as an empty item.\n:host {\n  @apply hidden;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply hidden;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvdG9vbHRpcC1za2lsbC1wcmV2aWV3L3Rvb2x0aXAtc2tpbGwtcHJldmlldy5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtBQUtBO0VBQ0UiLCJzb3VyY2VzQ29udGVudCI6WyJAcmVmZXJlbmNlICd0YWlsd2luZGNzcyc7XG5cbi8vIEhlYWRsZXNzIC0gdGhpcyBjb21wb25lbnQncyBvd24gdGVtcGxhdGUgaXMgb25seSBhbiBgbmctdGVtcGxhdGVgIChuZXZlclxuLy8gcmVuZGVyZWQgaW5saW5lKSwgYnV0IHRoZSBob3N0IGVsZW1lbnQgaXRzZWxmIHdvdWxkIG90aGVyd2lzZSBzdGlsbCB0YWtlXG4vLyBwYXJ0IGluIGEgcGFyZW50IGZsZXgvZ3JpZCBsYXlvdXQgYXMgYW4gZW1wdHkgaXRlbS5cbjpob3N0IHtcbiAgQGFwcGx5IGhpZGRlbjtcbn1cbiJdfQ== */"],
+  "mappings": "ACKA,MACE,QAAA,ICHD",
+  "names": []
+}

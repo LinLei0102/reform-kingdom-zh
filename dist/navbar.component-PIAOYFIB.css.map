@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/navbar/navbar.component.scss", "src/app/components/navbar/navbar.component.scss"],
+  "sourcesContent": ["// Fixed, so hiding the buttons in controller mode doesn't collapse it.\n.navbar {\n  height: 40px;\n  min-height: 40px;\n}\n\n.navbar-start,\n.navbar-end {\n  width: auto;\n}\n", ".navbar {\n  height: 40px;\n  min-height: 40px;\n}\n\n.navbar-start,\n.navbar-end {\n  width: auto;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvbmF2YmFyL25hdmJhci5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFDQTtFQUNFO0VBQ0E7OztBQUdGO0FBQUE7RUFFRSIsInNvdXJjZXNDb250ZW50IjpbIi8vIEZpeGVkLCBzbyBoaWRpbmcgdGhlIGJ1dHRvbnMgaW4gY29udHJvbGxlciBtb2RlIGRvZXNuJ3QgY29sbGFwc2UgaXQuXG4ubmF2YmFyIHtcbiAgaGVpZ2h0OiA0MHB4O1xuICBtaW4taGVpZ2h0OiA0MHB4O1xufVxuXG4ubmF2YmFyLXN0YXJ0LFxuLm5hdmJhci1lbmQge1xuICB3aWR0aDogYXV0bztcbn1cbiJdfQ== */"],
+  "mappings": "AACA,CAAA,OACE,OAAA,KACA,WAAA,ICAF,CDGA,CAAA,yBAEE,MAAA,ICAF",
+  "names": []
+}

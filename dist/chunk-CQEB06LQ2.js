@@ -1,0 +1,3 @@
+import{Wn as eb,tt as Km,ui as sj}from"./chunk-DPr5EWiO.js";import{ly as sI}from"./chunk-3Lfynbvi.js";var c=class t{appSfx=sj.required();sfxOffset=sj(0);sfxTrigger=sj([`click`]);click(){this.sfxTrigger().includes(`click`)&&sI(this.appSfx(),1+this.sfxOffset())}mouseenter(){this.sfxTrigger().includes(`hover`)&&sI(`ui-hover`,1+this.sfxOffset())}static ɵfac=function(i){return new(i||t)};static ɵdir=eb({type:t,selectors:[[``,`appSfx`,``]],hostBindings:function(i,s){i&1&&Km(`click`,function(){return s.click()})(`mouseenter`,function(){return s.mouseenter()})},inputs:{appSfx:[1,`appSfx`],sfxOffset:[1,`sfxOffset`],sfxTrigger:[1,`sfxTrigger`]}})};export{c as t};
+//# debugId=656b2dc7-7fac-5f0d-801b-50066c5de553
+//# sourceMappingURL=chunk-CQEB06LQ2.js.map

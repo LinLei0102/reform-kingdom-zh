@@ -1,0 +1,3 @@
+import{$ as Be,Dv as qa,Tl as Vo,Wd as aT,Xx as y_,__ as ne,ln as Dt,pa as LO,ua as L1,ui as Im,x as $t}from"./chunk-3Lfynbvi.js";function c(o){return!!Dt(o)||!!qa(o)}function l(){let o=LO();if(o){let e=Be(o);if(e&&c(e))return e}return Im()}function I(){let o=$t(),e=l();return!!o&&!!e&&o.nodeName===e.nodeName}function p(o){let e=ne()[o];return!e||e.firstVisitedAtTick===void 0?!1:Vo(o)>=2}function O(o){let e=Dt(o);return e?p(e.id):qa(o)?aT(o.nodeName)&&L1(o.nodeName):!1}function W(o){if(!o)return;let e=Be(o);if(!(!e||!c(e)))return o}export{l as i,O as n,W as r,I as t};
+//# debugId=452269d4-c063-5fb8-ba8a-fa72c5aa302f
+//# sourceMappingURL=chunk-Ppup_T02.js.map

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/slot-storage-item/%3Cno source%3E", "src/app/components/slot-storage-item/slot-storage-item.component.scss", "src/app/components/slot-storage-item/slot-storage-item.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc2xvdC1zdG9yYWdlLWl0ZW0vc2xvdC1zdG9yYWdlLWl0ZW0uY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFFQTtFQUNFIiwic291cmNlc0NvbnRlbnQiOlsiQHJlZmVyZW5jZSAndGFpbHdpbmRjc3MnO1xuXG46aG9zdCB7XG4gIEBhcHBseSBibG9jaztcbn1cbiJdfQ== */"],
+  "mappings": "ACEA,MACE,QAAA,KCAD",
+  "names": []
+}

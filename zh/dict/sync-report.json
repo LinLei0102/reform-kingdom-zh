@@ -1,0 +1,20 @@
+{
+ "baseline": {
+  "version": "v0.16.3-3-ga220d245",
+  "at": "2026-11-27T22:36:38.251Z"
+ },
+ "data": {
+  "total": 1436,
+  "translated": 1436,
+  "pending": 0,
+  "stale": 0
+ },
+ "dom": {
+  "total": 4006,
+  "translated": 4006,
+  "pendingUi": 0,
+  "pendingNames": 0,
+  "archived": 680
+ },
+ "staleDetail": []
+}

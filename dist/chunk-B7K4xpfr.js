@@ -1,0 +1,3 @@
+import{v as Mr}from"./chunk-D0aoawqy.js";import{It as DI}from"./chunk-B-3au4Gu.js";import{I as Wi}from"./chunk-C5cKbWK42.js";function c(t,e){return t>=0||e<=0?1:Mr(.9+Math.abs(t)/e*2.5,.9,1.6)}function l(t){let e=new Set(t);DI.update(a=>a.filter(n=>!e.has(n.id)))}function d(t){let e=new Set(t);Wi.update(a=>a.filter(n=>!e.has(n.id)))}export{d as n,l as r,c as t};
+//# debugId=5d74c761-c540-5c64-9870-b4823102fd44
+//# sourceMappingURL=chunk-B7K4xpfr.js.map

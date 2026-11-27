@@ -1,0 +1,3 @@
+import{Dr as mT,Wi as yT,Yr as ph,Zt as WC,hn as ZD,ui as sj}from"./chunk-DPr5EWiO.js";import{b as qt}from"./chunk-8Ol7U0jQ.js";import{n as Fo}from"./chunk-DEYJK72v2.js";var l=class n{value=sj.required();format=sj(`1.0-0`);animate=sj(!0);displayValue=Fo(()=>this.value(),()=>this.animate());static ɵfac=function(e){return new(e||n)};static ɵcmp=ZD({type:n,selectors:[[`app-text-number-tween`]],hostAttrs:[1,`tabular-nums`],inputs:{value:[1,`value`],format:[1,`format`],animate:[1,`animate`]},decls:2,vars:4,template:function(e,a){e&1&&(WC(0),mT(1,`number`)),e&2&&ph(yT(1,1,a.displayValue(),a.format()))},dependencies:[qt],encapsulation:2})};export{l as t};
+//# debugId=f0ca24cd-ed7a-5e7d-9c99-12ac992b0ad9
+//# sourceMappingURL=chunk-BMtCWw-D.js.map

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/status-encounter-combatants/%3Cno source%3E", "src/app/components/status-encounter-combatants/status-encounter-combatants.component.scss", "src/app/components/status-encounter-combatants/status-encounter-combatants.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block pointer-events-none;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block pointer-events-none;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc3RhdHVzLWVuY291bnRlci1jb21iYXRhbnRzL3N0YXR1cy1lbmNvdW50ZXItY29tYmF0YW50cy5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtBQUVBO0VBQ0UiLCJzb3VyY2VzQ29udGVudCI6WyJAcmVmZXJlbmNlICd0YWlsd2luZGNzcyc7XG5cbjpob3N0IHtcbiAgQGFwcGx5IGJsb2NrIHBvaW50ZXItZXZlbnRzLW5vbmU7XG59XG4iXX0= */"],
+  "mappings": "ACEA,MACE,eAAA,KAAA,QAAA,KCAD",
+  "names": []
+}

@@ -1,0 +1,13 @@
+/* 汉化层字体与排版微调：中文优先，关闭英文的字距 */
+:root {
+  --zh-font: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Source Han Sans SC", "Hiragino Sans GB", sans-serif;
+}
+html[lang="zh-CN"] body {
+  --font-text: var(--zh-font);
+  --font-fancy: var(--zh-font);
+  --font-letter-spacing: 0;
+}
+html[lang="zh-CN"] .type-meta,
+html[lang="zh-CN"] .type-section-title {
+  letter-spacing: 0.02em;
+}

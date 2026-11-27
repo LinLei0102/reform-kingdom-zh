@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/atlas-image/atlas-image.component.scss", "src/app/components/atlas-image/atlas-image.component.scss"],
+  "sourcesContent": ["img {\n  object-fit: none;\n  user-select: none;\n}\n", "img {\n  object-fit: none;\n  user-select: none;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvYXRsYXMtaW1hZ2UvYXRsYXMtaW1hZ2UuY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiaW1nIHtcbiAgb2JqZWN0LWZpdDogbm9uZTtcbiAgdXNlci1zZWxlY3Q6IG5vbmU7XG59XG4iXX0= */"],
+  "mappings": "AAAA,IACE,WAAA,KACA,oBAAA,KAAA,YAAA,ICCF",
+  "names": []
+}

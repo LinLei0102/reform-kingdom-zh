@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/card-status-tutorial-unlock/%3Cno source%3E", "src/app/components/card-status-tutorial-unlock/card-status-tutorial-unlock.component.scss", "src/app/components/card-status-tutorial-unlock/card-status-tutorial-unlock.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block pointer-events-auto;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block pointer-events-auto;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvY2FyZC1zdGF0dXMtdHV0b3JpYWwtdW5sb2NrL2NhcmQtc3RhdHVzLXR1dG9yaWFsLXVubG9jay5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtBQUVBO0VBQ0UiLCJzb3VyY2VzQ29udGVudCI6WyJAcmVmZXJlbmNlICd0YWlsd2luZGNzcyc7XG5cbjpob3N0IHtcbiAgQGFwcGx5IGJsb2NrIHBvaW50ZXItZXZlbnRzLWF1dG87XG59XG4iXX0= */"],
+  "mappings": "ACEA,MACE,eAAA,KAAA,QAAA,KCAD",
+  "names": []
+}

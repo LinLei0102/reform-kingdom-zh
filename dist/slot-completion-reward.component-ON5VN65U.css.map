@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/slot-completion-reward/%3Cno source%3E", "src/app/components/slot-completion-reward/slot-completion-reward.component.scss", "src/app/components/slot-completion-reward/slot-completion-reward.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc2xvdC1jb21wbGV0aW9uLXJld2FyZC9zbG90LWNvbXBsZXRpb24tcmV3YXJkLmNvbXBvbmVudC5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0FBRUE7RUFDRSIsInNvdXJjZXNDb250ZW50IjpbIkByZWZlcmVuY2UgJ3RhaWx3aW5kY3NzJztcblxuOmhvc3Qge1xuICBAYXBwbHkgYmxvY2s7XG59XG4iXX0= */"],
+  "mappings": "ACEA,MACE,QAAA,KCAD",
+  "names": []
+}

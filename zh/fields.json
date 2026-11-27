@@ -1,0 +1,26 @@
+{
+ "textFields": [
+  "description",
+  "flavor",
+  "flavorText",
+  "lore",
+  "whisper",
+  "caption",
+  "subtitle",
+  "hint",
+  "tooltip",
+  "text",
+  "body",
+  "combatMessage"
+ ],
+ "domOnlyFields": [
+  "name",
+  "label",
+  "title",
+  "family",
+  "type",
+  "kind",
+  "rarity"
+ ],
+ "skipKinds": []
+}

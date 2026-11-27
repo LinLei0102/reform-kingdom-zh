@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/status-worker-levelup/status-worker-levelup.component.ts", "status-worker-levelup.component.ts"],
+  "sourcesContent": ["\n    :host {\n      display: contents;\n      pointer-events: none;\n    }\n  ", ":host {\n  display: contents;\n  pointer-events: none;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc3RhdHVzLXdvcmtlci1sZXZlbHVwL3N0YXR1cy13b3JrZXItbGV2ZWx1cC5jb21wb25lbnQudHMiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQ0k7RUFDRTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiXG4gICAgOmhvc3Qge1xuICAgICAgZGlzcGxheTogY29udGVudHM7XG4gICAgICBwb2ludGVyLWV2ZW50czogbm9uZTtcbiAgICB9XG4gICJdfQ== */"],
+  "mappings": "AACI,MACE,QAAA,SACA,eAAA,ICAN",
+  "names": []
+}

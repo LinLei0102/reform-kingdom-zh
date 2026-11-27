@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/icon-item-preview/%3Cno source%3E", "src/app/components/icon-item-preview/icon-item-preview.component.scss", "src/app/components/icon-item-preview/icon-item-preview.component.scss"],
+  "sourcesContent": [null, "@reference 'tailwindcss';\n\n// Contents so this component's own box doesn't affect the caller's layout.\n:host {\n  @apply contents;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply contents;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvaWNvbi1pdGVtLXByZXZpZXcvaWNvbi1pdGVtLXByZXZpZXcuY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFHQTtFQUNFIiwic291cmNlc0NvbnRlbnQiOlsiQHJlZmVyZW5jZSAndGFpbHdpbmRjc3MnO1xuXG4vLyBDb250ZW50cyBzbyB0aGlzIGNvbXBvbmVudCdzIG93biBib3ggZG9lc24ndCBhZmZlY3QgdGhlIGNhbGxlcidzIGxheW91dC5cbjpob3N0IHtcbiAgQGFwcGx5IGNvbnRlbnRzO1xufVxuIl19 */"],
+  "mappings": "ACGA,MACE,QAAA,QCDD",
+  "names": []
+}
