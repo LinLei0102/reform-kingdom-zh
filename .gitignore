@@ -1,7 +1,7 @@
 # 上游镜像（可用 tools/mirror.mjs 重新拉取，不入库）
-site/
-site-old/
-site-backup/
+/site/
+/site-old/
+/site-backup/
 
 # 本地缓存与临时产物
 .cache/
@@ -12,7 +12,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 # 逆向与镜像产物（可重新生成，体积大）
-mapdata/
-maps/
-src/
+/mapdata/
+/maps/
+/src/
 ANALYSIS.md
