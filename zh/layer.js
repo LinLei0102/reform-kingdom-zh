@@ -17,6 +17,9 @@
   var UNIT = { XP: "经验", HP: "生命", EP: "能量", EXP: "经验", items: "件物品", recipes: "个配方", discovered: "项已发现", Rewards: "项奖励", monsters: "只怪物", Encounters: "场遭遇", Monsters: "只怪物" };
 
   var RULES = [
+    { re: /^(.+?) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2}), (\d{4})$/i, to: function (m, pre, mon, day, year) { var M = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 }; var k = mon.charAt(0).toUpperCase() + mon.slice(1).toLowerCase(); return pre + " " + year + " \u5e74 " + M[k] + " \u6708 " + day + " \u65e5"; } },
+    { re: /^\u5f00\u59cb\u4e8e (.+)$/, to: function (m, d) { return "开始于 " + (translate(d, 1) || d); } },
+    { re: /^此存档开始于 (.+?)\.?$/, to: function (m, d) { return "此存档开始于 " + (translate(d, 1) || d); } },
     { re: /^(.+?) · (.+)$/, to: function (m, a, b) { var ta = translate(a, 1) || translate("of " + a, 1), tb = translate(b, 1) || translate("of " + b, 1); if (!ta || !tb) return null; return ta + " · " + tb; } },
     { re: /^\u5c01\u5370\u4e8e (.+)$/, to: function (m, rest) { return "封印于 " + (translate(rest, 1) || rest); } },
     { re: /^(.+?) · (.+?) under par$/, to: function (m, a, b) { var ta = translate(a, 1) || a, tb = translate(b, 1) || b; return ta + " · " + tb + "，低于标准"; } },
