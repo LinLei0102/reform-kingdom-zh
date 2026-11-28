@@ -5742,5 +5742,65 @@
  "worker|f45c2c45-979a-4aab-8778-01997dba3326|description": {
   "s": "Darwin is a hard worker.",
   "t": "达尔文是个勤奋的工人。"
+ },
+ "exchangenode|af46ea50-4dff-4ee0-b9a1-c586e250bfb1|emptyText": {
+  "s": "You do not have anything that can be exchanged here.",
+  "t": "你没有任何可以在此兑换的物品。"
+ },
+ "exchangenode|30601436-eef3-47f4-846d-4cc11f8a3e94|emptyText": {
+  "s": "You do not have anything the well can remember.",
+  "t": "你没有任何能被这口井记住的东西。"
+ },
+ "exchangenode|9448f248-0684-4e6b-a621-169d8b624d2d|emptyText": {
+  "s": "You do not have anything that can be purified.",
+  "t": "你没有任何可以净化的物品。"
+ },
+ "exchangenode|e2e9c4c2-9995-46b4-96a9-c7e2e70760ee|emptyText": {
+  "s": "You do not have anything that can be converted.",
+  "t": "你没有任何可以转化的物品。"
+ },
+ "exchangenode|8c69ed5c-4c09-4b57-85a1-72c4856e2603|emptyText": {
+  "s": "The pond reflects nothing more.",
+  "t": "池水不再映出任何东西。"
+ },
+ "shrine|8e7cc8d1-ffce-4ec9-876e-a194713bf08a|legendName": {
+  "s": "Legend of the Founder",
+  "t": "创始者传说"
+ },
+ "shrine|b5a20feb-f212-439d-a333-ceef70b84705|legendName": {
+  "s": "Legend of the Champion",
+  "t": "冠军传说"
+ },
+ "shrine|577ebd9d-0a3e-43d4-b54e-c887d4795bc9|legendName": {
+  "s": "Legend of the Pioneer",
+  "t": "先驱传说"
+ },
+ "shrine|339f5f05-643f-4bfb-a860-fe55154de226|legendName": {
+  "s": "Legend of the Artificer",
+  "t": "法器师传说"
+ },
+ "shrine|71835f9c-3ecc-4da8-a519-d15c24cfccec|legendName": {
+  "s": "Legend of the Grovetender",
+  "t": "林地看守传说"
+ },
+ "worker|6aa84bbe-0d78-4936-8d78-0f1b89269f87|rescueText": {
+  "s": "I was so lost in the tangled maze, I couldn't tell up from down! Thank you!",
+  "t": "我在那盘绕的迷宫里彻底迷了路，连上下都分不清！谢谢你！"
+ },
+ "worker|5d6e1292-0ccc-40f2-a2b4-929074579cf1|rescueText": {
+  "s": "I'm so glad you found me. There were so many slimes...",
+  "t": "太高兴你找到我了。史莱姆实在太多了……"
+ },
+ "worker|a1cfe88b-4380-45fa-b51f-90b2ba456e6b|rescueText": {
+  "s": "I never thought the Mire would get me, too. I'm glad I wasn't a cautionary tale.",
+  "t": "我从没想过泥沼也会困住我。还好没成反面教材。"
+ },
+ "worker|592bfec8-0942-447e-b713-5e581520750b|rescueText": {
+  "s": "I had no idea we had demons in the woodland...",
+  "t": "我完全不知道林地里有恶魔……"
+ },
+ "worker|5786e080-fd9e-4967-bb16-d386b522d6f9|rescueText": {
+  "s": "I can't believe I let those Akroki catch me. I was almost lizard food!",
+  "t": "真不敢相信我竟被那些阿克洛基抓住了，差点成了蜥蜴的口粮！"
  }
 }

@@ -1040,7 +1040,7 @@ panelMapNodeActionsTrainer:
   visitTrainer: 拜访导师
   visit: 拜访
 panelMapNodeBadgesCaravan:
-  traderLv: Trader Lv. {{ level }}
+  traderLv: 商人等级 {{ level }}
   buyable: "{{ buyable }} 可购买"
   sellable: "{{ sellable }} 可出售"
 panelMapNodeBadgesExplore:
@@ -1834,7 +1834,7 @@ astralProjector:
   newAstralProjectorSpell: 新星界投影仪法术已解锁：{{ name }}
   spellUnlocked: 已解锁法术
 founderWhisper:
-  theFounderWhispers: "*The Founder低语：\"{{ text }}\"*"
+  theFounderWhispers: "*The Founder低语：\\\"{{ text }}\\\"*"
 modNewgame:
   yourEnabledModsCould: 已启用的模组无法应用。本轮将在无模组的情况下开始。{{ errors }}
 savefileLoad:
