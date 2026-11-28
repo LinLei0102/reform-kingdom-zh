@@ -8,6 +8,54 @@
   var dict = Object.assign(Object.create(null), ZH_INLINE);
   var reRules = [];
   var enabled = true;
+  // 检测游戏当前语言是否由 MOD 提供：MOD 生效时关闭 DOM 替换，避免双重翻译
+  function detectModLanguage() {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var key = localStorage.key(i);
+        if (!key) continue;
+        var raw = localStorage.getItem(key);
+        if (!raw || raw.length > 60000 || raw.indexOf('"language"') < 0) continue;
+        var obj;
+        try { obj = JSON.parse(raw); } catch (e) { continue; }
+        var lang = obj && (obj.language || (obj.value && obj.value.language) || (obj.state && obj.state.language));
+        if (lang && typeof lang === 'object' && typeof lang.source === 'string') return lang;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  var modLang = null;
+  function syncEnabled() {
+    var lang = detectModLanguage();
+    var modActive = !!(lang && lang.source === 'mod');
+    if (window.__zhForceEnable) modActive = false;
+    if (window.__zhForceDisable) modActive = true;
+    var want = !modActive;
+    if (want === enabled) return;
+    enabled = want;
+    modLang = modActive ? lang : null;
+    if (enabled) {
+      console.log('[zh-layer] MOD 语言已取消，恢复 DOM 翻译');
+      try { scan(); } catch (e) {}
+    } else {
+      console.log('[zh-layer] 检测到 MOD 语言（' + (lang.modId || lang.locale) + '），DOM 翻译已关闭');
+      restoreOriginals();
+    }
+  }
+
+  // 关闭时把已替换的文本还原，交回游戏渲染
+  function restoreOriginals() {
+    var tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var n;
+    while ((n = tw.nextNode())) {
+      if (n.__zhOrig !== undefined && n.__zhOrig !== n.nodeValue) {
+        n.nodeValue = n.__zhOrig;
+        delete n.__zhOrig;
+      }
+    }
+  }
+
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1 };
 
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
@@ -525,18 +573,14 @@
     } catch (e) { return false; }
   }
   function applyText(node) {
-    if (node.nodeValue && node.nodeValue.indexOf("Craft") >= 0) {
-      try {
-        window.__zhSeen = window.__zhSeen || [];
-        if (window.__zhSeen.length < 200) window.__zhSeen.push(node.nodeValue.slice(0, 120) + " || parent=" + (node.parentNode ? node.parentNode.className || node.parentNode.tagName : "?"));
-      } catch (e1) {}
-    }
+    if (!enabled) return;
     if (window.__zhReorder === true && reorderTo(node)) return;
     var raw = node.nodeValue;
     if (!raw) return;
     var m = raw.match(/^(\s*)([\s\S]*?)(\s*)$/);
     if (!m || !m[2]) return;
     var t = translate(m[2]);
+    if (t != null && t !== m[2] && node.__zhOrig === undefined) node.__zhOrig = node.nodeValue;
     if (t == null && /[\u4e00-\u9fa5]/.test(m[2])) {
       var s2 = m[2], ch2 = false;
       for (var wk in WORD_SUB) {
