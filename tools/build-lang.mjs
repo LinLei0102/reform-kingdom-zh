@@ -39,7 +39,9 @@ globalThis.translate = tr;
 globalThis.dict = Object.assign(Object.create(null), DICT);
 RULES = new Function("return (function(){ " + seg + " return RULES; })()")();
 
-const zh = { locale: "zh-CN", languageName: "简体中文" };
+// content / nodes 段：从 mod 的 yml 合成
+const cn = fs.existsSync(".cache/i18n-content.json") ? JSON.parse(fs.readFileSync(".cache/i18n-content.json", "utf8")) : { content: {}, nodes: {} };
+const zh = { locale: "zh-CN", languageName: "简体中文", content: cn.content, nodes: cn.nodes };
 let hit = 0, total = 0;
 const walk = (node) => {
   const out = {};
@@ -53,9 +55,10 @@ const walk = (node) => {
   }
   return out;
 };
+// ui 段逐个翻译；content / nodes 用已合成的译文
 for (const [k, v] of Object.entries(en)) {
-  if (k === "locale") continue;
-  if (k === "languageName") { zh.languageName = "简体中文"; continue; }
+  if (k === "locale" || k === "languageName") continue;
+  if (k === "content" || k === "nodes" || k === "sources" || k === "uiSources") continue;
   zh[k] = (v && typeof v === "object") ? walk(v) : (typeof v === "string" ? tr(v) : v);
 }
 fs.writeFileSync(path.join(OUT, "zh-CN.json"), JSON.stringify(zh));
