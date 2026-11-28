@@ -1,0 +1,756 @@
+Akroki Eye:
+  name: 阿克罗基之眼
+  description: 一只硬化的眼睛，取自一只不再需要它的阿克罗基。
+  _en:
+    name: Akroki Eye
+    description: A hardened eye, taken from an Akroki that doesn't need it anymore.
+Akroki Muscle:
+  name: 阿克罗基力士
+  description: 一块仍在搏动的肌肉，取自一只强壮的阿克罗基。
+  _en:
+    name: Akroki Muscle
+    description: A still-pulsating muscle, gently removed from a strong Akroki.
+Amber:
+  name: 琥珀
+  description: 一块从化石木中取出的小琥珀。
+  _en:
+    name: Amber
+    description: A small chunk of amber removed from a petrifiwood.
+Azurite:
+  name: 蓝铜矿
+  description: 一块从铜中分离出的小块蓝铜矿。
+  _en:
+    name: Azurite
+    description: A small chunk of azurite, separated from copper.
+Bat Wing:
+  name: 蝙蝠之翼
+  description: 一只取自厄登蝙蝠的暗色翅膀。
+  _en:
+    name: Bat Wing
+    description: A dark wing taken from an Erden bat.
+Beholder Eyeball:
+  name: 眼魔眼球
+  description: 一只取自眼魔的眼球。有人会称赞它的美，但多数人只会说它恶心又硬。
+  _en:
+    name: Beholder Eyeball
+    description: An eyeball taken from a beholder. Some might speak of it's beauty, but most would say it's gross and tough.
+Beholder Lens:
+  name: 眼魔晶状体
+  description: 一片取自眼魔眼睛的晶状体。能让使用者略微看到未来。
+  _en:
+    name: Beholder Lens
+    description: An eye lens, taken from the eye of a beholder. It allows the user to see slightly into the future.
+Bloodflower:
+  name: 血花
+  description: 一种有助于止血的花。
+  _en:
+    name: Bloodflower
+    description: A flower that helps prevent bleeding.
+Brightwisp Core:
+  name: 明光精灵之核
+  description: 明光精灵的魔法核心，在其被击败后取得。
+  _en:
+    name: Brightwisp Core
+    description: The magical core of a brightwisp, taken after its defeat.
+Cactspine:
+  name: 仙人掌刺
+  description: 一块仙人掌及其刺，用于魔法强化与精炼。
+  _en:
+    name: Cactspine
+    description: A chunk of cactus and spines, used for magical reinforcement and refining.
+Cimmerian Dust:
+  name: 幽暗粉尘
+  description: 古代幽暗人在举行仪式（如制作物品）时使用的一堆粉尘。
+  _en:
+    name: Cimmerian Dust
+    description: A pile of dust used by ancient Cimmerians when performing rituals, such as crafting items.
+Cimmerian Fire Charm:
+  name: 幽暗火护符
+  description: 古代幽暗人随身携带的小火护符，用以强化战斗能力。
+  _en:
+    name: Cimmerian Fire Charm
+    description: A small fire charm held by ancient Cimmerians to intensify their combat capabilities.
+Cimmerian Holy Charm:
+  name: 幽暗圣护符
+  description: 古代幽暗人随身携带的小十字护符，以备危难之时。
+  _en:
+    name: Cimmerian Holy Charm
+    description: A small cross charm held by ancient Cimmerians to help in case of dire straits.
+Cimmerian Lightning Charm:
+  name: 幽暗闪电护符
+  description: 古代幽暗人随身携带的小闪电护符，用以辅助战斗训练。
+  _en:
+    name: Cimmerian Lightning Charm
+    description: A small lightning charm held by ancient Cimerians to help train for combat.
+Cimmerian Skull Charm:
+  name: 幽暗骷髅护符
+  description: 古代幽暗人随身携带的小颅骨护符，用以驱避病痛。
+  _en:
+    name: Cimmerian Skull Charm
+    description: A small skull charm held by ancient Cimmerians to ward off maladies.
+Cimmerian Water Charm:
+  name: 幽暗水护符
+  description: 古代幽暗人随身携带的小水滴护符，用以映照周遭世界。
+  _en:
+    name: Cimmerian Water Charm
+    description: A small water drop charm held by ancient Cimmerians to reflect the world around them.
+Copper Ingot:
+  name: 铜锭
+  description: 一块用于基础装备制作的铜锭。
+  _en:
+    name: Copper Ingot
+    description: An ingot of copper, used for basic gear crafting.
+Copper Ore:
+  name: 铜矿
+  description: 一种用于基础装备制作的脆弱矿石。
+  _en:
+    name: Copper Ore
+    description: A weak kind of ore used for basic gear crafting.
+Corewood Slivers:
+  name: 芯木碎片
+  description: 精灵芯木的碎片，触手极轻。
+  _en:
+    name: Corewood Slivers
+    description: Splinters of elven corewood that are light to the touch.
+Craggled Mossweed:
+  name: 嶙峋苔草
+  description: 一种能增强免疫系统的苔藓。
+  _en:
+    name: Craggled Mossweed
+    description: A kind of moss that supports the immune system.
+Crimson Ingot:
+  name: 绯红锭
+  description: 一块深绯色的锭，光芒脉动，仿佛自有生命。
+  _en:
+    name: Crimson Ingot
+    description: A deep crimson ingot, glowing and pulsing as if it has a life of its own.
+Crimson Lucre:
+  name: 绯红赃款
+  description: 精灵主要使用的货币。由两种贵重材料混合而成，极其珍贵。
+  _en:
+    name: Crimson Lucre
+    description: A currency used primarily by elves. As a mix of two valuable materials, it's extremely valuable.
+Crimson Ore:
+  name: 绯红矿
+  description: 一块血红的矿石。它含有许多杂质，精炼时必须去除。
+  _en:
+    name: Crimson Ore
+    description: A blood-red chunk of ore. It comes with many impurities that must be removed during the refinement process.
+Crimson Ruby:
+  name: 绯红宝石
+  description: 一颗从绯红矿中提炼出的抗刮红宝石。
+  _en:
+    name: Crimson Ruby
+    description: A scratch-resistant ruby extracted from crimson ore.
+Crimson Ruby Shard:
+  name: 绯红宝石碎片
+  description: 一块未使用的绯红宝石碎片，太小无法精炼，却也没小到毫无用处。
+  _en:
+    name: Crimson Ruby Shard
+    description: An unused shard of a crimson ruby, too small to be refined, but not so small that it's useless.
+Crystalfrost Scales:
+  name: 晶霜鳞片
+  description: 从霜巨像身上剥落的冰鳞。触之即冻。
+  _en:
+    name: Crystalfrost Scales
+    description: Scales of ice flaked off of a frost golem. They instantly freeze anything that touches them.
+Deathchill Cloth:
+  name: 死寒布
+  description: 一片复仇之灵殓衣的碎布。
+  _en:
+    name: Deathchill Cloth
+    description: A scrap of a vengeful spirit's shroud.
+Demon Horn:
+  name: 恶魔角
+  description: 取自恶魔的一只角。至今仍很锋利！
+  _en:
+    name: Demon Horn
+    description: A horn taken from a demon. It's still sharp!
+Demon-slaying Nail:
+  name: 屠魔钉
+  description: 一种配原始吹管武器使用的钉子。对恶魔格外有效。
+  _en:
+    name: Demon-slaying Nail
+    description: A nail used with primitive blowpipe weapons. It's particularly effective against demons.
+Demonic Armor Shard:
+  name: 恶魔护甲碎片
+  description: 一块取自恶魔护甲的金属，散发着强大的恶魔能量。
+  _en:
+    name: Demonic Armor Shard
+    description: A chunk of metal taken from demonic armor. It radiates powerful demonic energy.
+Demonic Crimson Ingot:
+  name: 恶魔绯红锭
+  description: 一块完美的绯红锭，散发着恶魔能量。
+  _en:
+    name: Demonic Crimson Ingot
+    description: A perfect crimson ingot, radiating demonic energy.
+Dewsilk:
+  name: 露丝
+  description: 以厄登露水洒在精灵丝上、经双重净化的布料。精灵爱死了它的蓬松感！
+  _en:
+    name: Dewsilk
+    description: A fabric that's made of erden dew sprinkled on elfsilk, and twice-purified. Elves love how fluffy it is!
+Diamond:
+  name: 钻石
+  description: 存在于冻结费尔岩中的矿物，是世上最难寻得的矿物之一。
+  _en:
+    name: Diamond
+    description: Found in frozen felrock, this mineral is among the hardest to be found in the world.
+Diamond Dust:
+  name: 钻石粉尘
+  description: 磨得比雪还细、比微风还轻的钻石粉。
+  _en:
+    name: Diamond Dust
+    description: Diamond ground finer than snow and lighter than the breeze.
+Duskhall Flux:
+  name: 暮堂涌动
+  description: 一种闪烁的试剂，可解开装备上的魔法附加，使用时又会聚起新的魔法以待束缚。
+  _en:
+    name: Duskhall Flux
+    description: A shimmering reagent that unbinds the magical attachments of equipment, gathering new magic to bind when used.
+Ectopowder:
+  name: 幽粉
+  description: 灵体留下的尘屑，混合了注魔土壤。
+  _en:
+    name: Ectopowder
+    description: Dust droppings from spiritual beings, mixed with magic-infused soil.
+Elfsilk:
+  name: 精灵丝
+  description: 一块以蛛丝织成的布料。
+  _en:
+    name: Elfsilk
+    description: A piece of fabric woven together of spider silk.
+Elven Corewood:
+  name: 精灵芯木
+  description: 一根精细研磨的坚木棒，用于各类精灵工艺与建造。
+  _en:
+    name: Elven Corewood
+    description: A finely-milled rod of firm wood, used for all manner of elven crafting and construction.
+Elven Purity Water:
+  name: 精灵纯净水
+  description: 一小瓶水，精灵用它确保所洒之物的纯净。
+  _en:
+    name: Elven Purity Water
+    description: A vial of water that elves use to ensure the purity of anything they sprinkle it on.
+Elven Wood:
+  name: 精灵木
+  description: 一根取自精灵森林的小木棒。不知为何，它们从树上取下时总是完美的圆杆。
+  _en:
+    name: Elven Wood
+    description: A small rod of wood taken from an elven forest. For some reason, they always come off the trees perfectly milled and round.
+Fel Copper Ingot:
+  name: 费尔铜锭
+  description: 一块以费尔能量精炼的铜锭。
+  _en:
+    name: Fel Copper Ingot
+    description: An ingot of copper refined with fel energies.
+Fel Energy Core:
+  name: 费尔能量核
+  description: 一团凝聚的恶魔能量，透着不祥的色泽。
+  _en:
+    name: Fel Energy Core
+    description: A concentrated mass of demonic energy, bearing a sinister hue.
+Fel Essence:
+  name: 费尔精华
+  description: 一团闪动的能量球，赋予恶魔以力量。
+  _en:
+    name: Fel Essence
+    description: A flittering orb of energy that gives demons their power.
+Fel Fiber:
+  name: 费尔纤维
+  description: 从费尔木上刨下的一缕纤维。
+  _en:
+    name: Fel Fiber
+    description: A fiber of thread shaved off of felwood.
+Fel Flux:
+  name: 费尔涌动
+  description: 恶魔精炼金属时使用的一种暗剂。其本质是三度精炼的费尔精华。
+  _en:
+    name: Fel Flux
+    description: A dark agent used by demons when refining their metals. At it's core, it's triply-refined fel essence.
+Fel Iron Ingot:
+  name: 费尔铁锭
+  description: 由精炼泥沼铁与费尔精华所成，是仍可用于装备制作的最硬材料之一。
+  _en:
+    name: Fel Iron Ingot
+    description: Formed by refining miremetal and fel essence, this material is among the hardest that's still usable for equipment crafting.
+Fel Steel Ingot:
+  name: 费尔钢锭
+  description: 由最坚韧的材料——费尔铁与费尔涌动——所制成，在制作领域无可匹敌。
+  _en:
+    name: Fel Steel Ingot
+    description: A product of some of the toughest materials - fel iron and fel flux - this material is second to none in the crafting realm.
+Fel-infused Scale:
+  name: 注费尔鳞
+  description: 一片灌注强大费尔之力的鳞，能吸收周围空间的原始元素。
+  _en:
+    name: Fel-infused Scale
+    description: A scale infused with powerful fel energies that absorbs the primal elements from the space around it.
+Felfrost:
+  name: 费尔霜
+  description: 在极恶劣环境中形成的结晶霜。用于精炼材料，使其更硬、更强、更耐久。
+  _en:
+    name: Felfrost
+    description: Crystallized frost formed in the harshest possible environment. It's used to refine materials to make them harder, stronger, and more resilient.
+Felrock:
+  name: 费尔岩
+  description: 一种只在恶魔气息浓重之地开采的奇异坚韧岩石。
+  _en:
+    name: Felrock
+    description: A strangely resilient rock mined only in areas of heavy demonic presence.
+Felwood:
+  name: 费尔木
+  description: 一截取自吸饱了费尔能量的树木的木料。
+  _en:
+    name: Felwood
+    description: A log of wood from a tree that's absorbed too much fel energy.
+Felwood Rod:
+  name: 费尔木短棒
+  description: 一根精细研磨的费尔木棒。
+  _en:
+    name: Felwood Rod
+    description: A finely-milled rod of felwood.
+Firmwater:
+  name: 坚水
+  description: 一个取自拉尔西亚绿洲的黏稠水泡。触之坚硬，入口即化。在沙漠里非常方便！
+  _en:
+    name: Firmwater
+    description: A viscious bubble of water taken from a Larsian oasis. It's firm to the touch, but melts in your mouth. Very convenient to have in a desert!
+Flax Flower:
+  name: 亚麻花
+  description: 一朵可制成亚麻线用于制作的小花。
+  _en:
+    name: Flax Flower
+    description: A tiny flower that can be turned into Linen Thread for crafting.
+Frostcore:
+  name: 霜核
+  description: 被摧毁傀儡的冰冷核心，落满了严冬风雪。
+  _en:
+    name: Frostcore
+    description: The chilled core of a destroyed construct, snowed upon by the harsh winter winds.
+Frostneedle:
+  name: 霜针
+  description: 一片被周围冰霜精炼到锋利尖端的树叶。
+  _en:
+    name: Frostneedle
+    description: A tree leaf refined to a sharp point by the frost encompassing it.
+Frostpearl:
+  name: 霜珍珠
+  description: 一颗在费尔霜深处找到的冰珠。
+  _en:
+    name: Frostpearl
+    description: A pearl of ice found deep in the felfrost.
+Frostskin:
+  name: 霜皮
+  description: 霜蟾蜍黏滑的皮肤，被严冬风雪冻得冰凉。
+  _en:
+    name: Frostskin
+    description: The slimy skin of a frost toad, chilled by the harsh winter winds.
+Frostsoul:
+  name: 霜魂
+  description: 被摧毁傀儡的蓬松冰冻灵魂，被严冬风雪攫住。
+  _en:
+    name: Frostsoul
+    description: The fluffy, frozen soul of a destroyed construct, captured by the harsh winter winds.
+Frostwood:
+  name: 霜木
+  description: 一块冻透了心的木料。
+  _en:
+    name: Frostwood
+    description: A piece of wood that's frozen to the core.
+Frozen Felrock:
+  name: 冰冻费尔岩
+  description: 费尔岩冻结所成。在洞穴里放上一年后，这种材料会硬得多。
+  _en:
+    name: Frozen Felrock
+    description: Formed by felrock being frozen, this material is much harder after a year of sitting in a cave.
+Ghost Peridot:
+  name: 幽灵橄榄石
+  description: 一颗以幽灵之力精炼成形的橄榄石。
+  _en:
+    name: Ghost Peridot
+    description: A peridot refined and formed with ghostly energies.
+Ghostcopper Dust:
+  name: 幽铜粉尘
+  description: 灵体血肉与铜矿混合后形成的一种诡异粉尘。
+  _en:
+    name: Ghostcopper Dust
+    description: An eerie dust formed when spirit flesh mixes with copper ore.
+Ghostwood:
+  name: 幽灵木
+  description: 一截混入幽灵之力的泥沼木。有点瘆人。
+  _en:
+    name: Ghostwood
+    description: A piece of mirewood mixed with ghostly energies. It's kinda spooky.
+Goblin Nail:
+  name: 哥布林钉
+  description: 从一只大个哥布林身上取下的粗大锯齿状指甲。
+  _en:
+    name: Goblin Nail
+    description: A large, jagged nail from a large goblin.
+Goblin Teeth:
+  name: 哥布林牙
+  description: 一小套哥布林牙齿。
+  _en:
+    name: Goblin Teeth
+    description: A small set of goblin teeth.
+Gobslime Tongue:
+  name: 哥布史莱姆舌
+  description: 一条黏滑的舌头，能改善食用者的体质。
+  _en:
+    name: Gobslime Tongue
+    description: A slimy tongue that improves the constitution of those that use it.
+Gold Coin:
+  name: 金币
+  description: 最重要的材料！
+  _en:
+    name: Gold Coin
+    description: The most important material of all!
+Gold Ingot:
+  name: 黄金锭
+  description: 一块闪耀的纯金锭。
+  _en:
+    name: Gold Ingot
+    description: A sparkling, radiant ingot of pure gold.
+Gold Ore:
+  name: 黄金矿
+  description: 一块未经精炼的粗金。精炼之前毫无价值。
+  _en:
+    name: Gold Ore
+    description: A raw chunk of unrefined gold. It holds no value until it's properly refined.
+Green Slime Core:
+  name: 绿史莱姆核
+  description: 取自绿色史莱姆的魔法史莱姆核。
+  _en:
+    name: Green Slime Core
+    description: A magical slime core taken from a green slime.
+Green Slime Crystal:
+  name: 绿史莱姆水晶
+  description: 由绿色史莱姆核精炼并与孔雀石融合而成的水晶。
+  _en:
+    name: Green Slime Crystal
+    description: A crystal refined from green slime cores and fused with a malachite.
+Hawk Feather:
+  name: 猎鹰羽毛
+  description: 一根取自厄登猎鹰的羽毛，精灵常用它来行动如风。
+  _en:
+    name: Hawk Feather
+    description: A feather taken from an Erden hawk, often used by elves to move like the wind.
+Hexdust:
+  name: 咒尘
+  description: 一种有助于祛病的粉末。精灵因其出众的体质而格外珍视。
+  _en:
+    name: Hexdust
+    description: A powder that helps keep ailments away. Prized by elves, who are known for their good physical health.
+Knight Belltag:
+  name: 骑士铃牌
+  description: 一对常见发给恶魔骑士的铃铛，以便对他们进行魔法与物理追踪。
+  _en:
+    name: Knight Belltag
+    description: A pair of bells commonly given to demon knights so they can be kept magically and physically tracked.
+Koralin Shadowcard:
+  name: 科拉林影牌
+  description: 一张被科拉林老千使用的闹鬼扑克牌。持有它的人可逃过一切威胁的注视。
+  _en:
+    name: Koralin Shadowcard
+    description: A haunted playing card used by Koralin's cheats. Whoever holds it escapes the purview of any threats.
+Linen Thread:
+  name: 亚麻线
+  description: 一种用于基础装备制作的脆弱布料。
+  _en:
+    name: Linen Thread
+    description: A weak kind of fabric used for basic gear crafting.
+Malachite:
+  name: 孔雀石
+  description: 一种用于制作珠宝的绿色矿物。
+  _en:
+    name: Malachite
+    description: A green mineral used for crafting jewelry.
+Memory Flux:
+  name: 记忆涌流
+  description: 一堆不发光的涌动尘，直接抹在额头上便会闪耀。
+  _en:
+    name: Memory Flux
+    description: An unglimmering pile of flux that sparkles when applied directly to the forehead.
+Merchant's Lucky Coin:
+  name: 商人幸运钱币
+  description: 献给伊兹查克的银质供品，各地的商人都追捧这种幸运符。
+  _en:
+    name: Merchant's Lucky Coin
+    description: A silver tribute to Izchak, merchants everywhere seek these good luck charms.
+Miremetal Ingot:
+  name: 泥沼铁锭
+  description: 一块以泥沼中矿石锻成的锭。即便锻成仍保留黏滑的特性。
+  _en:
+    name: Miremetal Ingot
+    description: An ingot forged from ores found in the mire. It retains it's gooey nature even when forged.
+Miremetal Ore:
+  name: 泥沼铁矿
+  description: 一块发光、黏滑的矿石。
+  _en:
+    name: Miremetal Ore
+    description: A glowing chunk of gooey, slimy ore.
+Mirethread:
+  name: 泥沼线
+  description: 一股用于制作坚韧装备的粗线。
+  _en:
+    name: Mirethread
+    description: A thick thread used to make resilient gear.
+Mireweed:
+  name: 泥沼草
+  description: 一种弱小的杂草，加工后会变得强韧许多，足以织成布料。
+  _en:
+    name: Mireweed
+    description: A weak weed that, when processed, becomes much stronger and more capable of being woven into fabric.
+Mirewood:
+  name: 泥沼木
+  description: 一截木料，被黏稠的黏液包裹着。
+  _en:
+    name: Mirewood
+    description: A cut of wood encased in a gooey mucus.
+Morganite:
+  name: 摩根石
+  description: 一大块摩根石，采自费尔岩。
+  _en:
+    name: Morganite
+    description: A big chunk of morganite, prospected from felrock.
+Mourning Flower:
+  name: 哀悼花
+  description: 一朵苍白的花，只在极寒墓园的坟头开放。它尽力记住逝者。
+  _en:
+    name: Mourning Flower
+    description: A pale flower that only blooms on the graves of the Frigid Graveyard. It remembers the dead as long as it can.
+Oozehide:
+  name: 泥皮
+  description: 一张以黏稠黏液加固的坚韧兽皮。
+  _en:
+    name: Oozehide
+    description: A resilient hide reinforced with oozy mucus.
+Opaque Glass:
+  name: 不透明玻璃
+  description: 一件奇特的造物，由拉尔西亚沙漠的高温自然形成。
+  _en:
+    name: Opaque Glass
+    description: A curious creation, formed naturally by the Larsian desert's heat.
+Orc Bone:
+  name: 兽人骨
+  description: 一根取自兽人尸体的坚硬骨骼。
+  _en:
+    name: Orc Bone
+    description: A rigid bone taken from the corpse of an orc.
+Peridot:
+  name: 橄榄石
+  description: 一颗用于制作珠宝的深绿色宝石。
+  _en:
+    name: Peridot
+    description: A deep green gem used for crafting jewelry.
+Petrifiwood:
+  name: 化石木
+  description: 一块以矿物加固的石化木。说不清它算不算有机物。
+  _en:
+    name: Petrifiwood
+    description: A piece of petrified wood, reinforced with minerals. It's unclear if it's organic or not.
+Pixie Claw:
+  name: 小妖精爪
+  description: 一只扭曲的小妖精爪，不断外溢魔法能量。
+  _en:
+    name: Pixie Claw
+    description: A twisted pixie claw, effusively emitting magical energies.
+Pixie Dust:
+  name: 小妖精粉尘
+  description: 小妖精飞过之处留下的一堆粉尘。据说它比彩虹下的坩埚还稀罕。
+  _en:
+    name: Pixie Dust
+    description: A pile of dust left behind wherever pixies fly. It's said this is rarer than a cauldron underneath a rainbow.
+Preserved Bloodmoth:
+  name: 保存血蛾
+  description: 一只刚死不久就被捕获并保存的血蛾，以留住它那股恼怒的本性。
+  _en:
+    name: Preserved Bloodmoth
+    description: A deceased bloodmoth, quickly captured and preserved to retain it's angering nature.
+Pumpkin Gem:
+  name: 南瓜宝石
+  description: 一颗小小的南瓜宝石。
+  _en:
+    name: Pumpkin Gem
+    description: A tiny pumpkin gem.
+Purple Slime Core:
+  name: 紫史莱姆核
+  description: 取自紫色史莱姆的魔法史莱姆核。
+  _en:
+    name: Purple Slime Core
+    description: A magical slime core taken from a purple slime.
+Purple Slime Crystal:
+  name: 紫史莱姆水晶
+  description: 由紫色史莱姆核精炼并与孔雀石融合而成的水晶。
+  _en:
+    name: Purple Slime Crystal
+    description: A crystal refined from purple slime cores and fused with a malachite.
+Recipe Backdrop:
+  name: 配方背景
+  description: 用于配方图标的背景图。
+  _en:
+    name: Recipe Backdrop
+    description: A backdrop used for the recipe icons
+Red Slime Core:
+  name: 红史莱姆核
+  description: 取自红色史莱姆的魔法史莱姆核。
+  _en:
+    name: Red Slime Core
+    description: A magical slime core taken from a red slime.
+Red Slime Crystal:
+  name: 红史莱姆水晶
+  description: 由红色史莱姆核精炼并与孔雀石融合而成的水晶。
+  _en:
+    name: Red Slime Crystal
+    description: A crystal refined from red slime cores and fused with a malachite.
+Refined Frostcore:
+  name: 精炼霜核
+  description: 数枚霜核熔合而成。比普通的霜巨像核更为精巧。
+  _en:
+    name: Refined Frostcore
+    description: Several frostcores fused together. It's more sophisticated than a typical frost golem core.
+Rumor:
+  name: 传闻
+  description: 商队出售传闻时使用的一个图标。
+  _en:
+    name: Rumor
+    description: An icon used for rumors sold by caravans
+Silk Spool:
+  name: 丝线轴
+  description: 一卷丝线。
+  _en:
+    name: Silk Spool
+    description: A spool of silk
+Small Asura Tendon:
+  name: 小型阿修罗肌腱
+  description: 一根完整肌腱，取自哥布林阿修罗的尸体。
+  _en:
+    name: Small Asura Tendon
+    description: An intact tendon taken from a goblin asura corpse.
+Small Goblin Bone:
+  name: 小型哥布林骨
+  description: 一根取自哥布林尸体的脆弱骨骼。
+  _en:
+    name: Small Goblin Bone
+    description: A weak kind of bone taken from the corpse of a goblin.
+Spellthread:
+  name: 咒线
+  description: 以费尔精华与霜针制成的注法丝线。极为强韧，又不失柔韧。
+  _en:
+    name: Spellthread
+    description: A magically-infused thread created with fel essence and frostneedles. It's very strong, yet flexible.
+Spirit Flesh:
+  name: 灵魂肉
+  description: 一撮有实体的灵质肉，取自一个正在消散的幽灵。
+  _en:
+    name: Spirit Flesh
+    description: A tuft of tangible ectoplasmic flesh, taken from a fading ghost.
+Spirit Gear:
+  name: 灵魂齿轮
+  description: 一枚神秘的齿轮，能增强周围空间的精神流动。
+  _en:
+    name: Spirit Gear
+    description: A mystical gear that increases the spiritual flow of the space around it.
+Star Fragment:
+  name: 星碎片
+  description: 一块陨落星辰的碎片，幽暗人用它增强疗愈能量的流动。
+  _en:
+    name: Star Fragment
+    description: A fragment of a fallen star, used by Cimmerians to increase the flow of restorative energies.
+Steelthread:
+  name: 钢线
+  description: 以费尔钢与霜针制成的强韧丝线。极细且挺括。
+  _en:
+    name: Steelthread
+    description: A powerful thread created with fel steel and frostneedles. It's very thin and rigid.
+Steelwood Core:
+  name: 钢木核
+  description: 寒木树心，冻结太久，已坚如钢铁。
+  _en:
+    name: Steelwood Core
+    description: The heart of a chillwood tree, frozen so long it's as strong as steel.
+Strong Spider Silk:
+  name: 强韧蜘蛛丝
+  description: 取自厄登蜘蛛的一股致密丝线，抗拉强度极高！
+  _en:
+    name: Strong Spider Silk
+    description: A dense thread of silk taken from an Erden spider. It has an immense amount of tensile strength!
+Strongreed:
+  name: 壮芦
+  description: 一根取自拉尔西亚绿洲的芦苇，以坚韧与用途广泛著称。
+  _en:
+    name: Strongreed
+    description: A reed taken from a Larsian oasis, known for its resilience and wide-reaching utility.
+Sunfire Onyx:
+  name: 日火缟玛瑙
+  description: 一种人造宝石，幽暗人常用它辨别昼夜。
+  _en:
+    name: Sunfire Onyx
+    description: An artificial gem often used by the Cimmerians to navigate the day and night alike.
+Tattered Hide:
+  name: 褴褛兽皮
+  description: 一种用于基础装备制作的脆弱兽皮。
+  _en:
+    name: Tattered Hide
+    description: A weak kind of hide used for basic gear crafting.
+Timberfuzz:
+  name: 木绒
+  description: 一块取自毛茸树木的木片。
+  _en:
+    name: Timberfuzz
+    description: A splinter of wood taken from a fuzzy tree.
+Toadstring:
+  name: 蟾筋
+  description: 从霜蟾蜍舌头上抽出的一根筋。
+  _en:
+    name: Toadstring
+    description: A sinewy cord pulled from a frost toad's tongue.
+Trader Scrip:
+  name: 商人票据
+  description: 通过完成商队委托获得。所有商人都收，并愿意用他们最珍视的东西来换。
+  _en:
+    name: Trader Scrip
+    description: Earned by fulfilling caravan commissions. Traders will universally take these and exchange some of their most prized possessions.
+Trislime Core:
+  name: 三色史莱姆核
+  description: 由红、绿、紫三种史莱姆核合成的史莱姆核。
+  _en:
+    name: Trislime Core
+    description: A slime core made of the combined red, green, and purple slime cores.
+Weak Spider Silk:
+  name: 虚弱蜘蛛丝
+  description: 一股取自卡琳娜蜘蛛的丝线。
+  _en:
+    name: Weak Spider Silk
+    description: A thread of silk taken from a Carrina spider.
+Wergen Stick:
+  name: 韦尔根枝条
+  description: 一根用于基础装备制作的脆弱枝条。
+  _en:
+    name: Wergen Stick
+    description: A fragile stick used for basic gear crafting.
+Wergen Wood:
+  name: 韦尔根木
+  description: 一种用于基础装备制作的脆弱木材。
+  _en:
+    name: Wergen Wood
+    description: A weak kind of wood used for basic gear crafting.
+Wolf Pelt:
+  name: 狼毛皮
+  description: 一张取自厄登狼的狼皮。既有弹性又坚韧。
+  _en:
+    name: Wolf Pelt
+    description: A wolf pelt taken from an Erden wolf. It's as stretchy as it is resilient.
+Wooden Scales:
+  name: 木制鳞片
+  description: 一套厄登林地昆虫的木制鳞片。
+  _en:
+    name: Wooden Scales
+    description: A set of wooden scales from Erden Woodlands insects.
+Woodwolf Teeth:
+  name: 木狼牙
+  description: 一套木狼的牙齿。尤其擅长撕开木头。
+  _en:
+    name: Woodwolf Teeth
+    description: A set of teeth from woodwolves. They're especially good at ripping through wood.

@@ -1,0 +1,54 @@
+Bairan Faust:
+  name: 拜兰·浮士德
+  description: 一位中级导师，常在绿洲旁训练。
+  _en:
+    name: Bairan Faust
+    description: An intermediate-level trainer that's often found training by an oasis.
+Elfen Ledi:
+  name: 精灵蕾迪
+  description: 一位以极度严苛著称的精灵导师。为持续进步，她不遗余力。
+  _en:
+    name: Elfen Ledi
+    description: An elfen trainer that's known for being extremely intense and strict. She spares no effort to be on the track of continuous improvement.
+Fio Kaipo:
+  name: 菲奥·凯波
+  description: 骨子里的探险家。这位导师会探遍每一处可能的地方，常陷入难以预料又难受的处境。
+  _en:
+    name: Fio Kaipo
+    description: An explorer at heart. This trainer explores every nook and cranny everywhere possible, often getting into unpredictable and uncomfortable situations.
+Gaius Reinhardt:
+  name: 盖乌斯·莱因哈特
+  description: 一位居于卡琳娜山中的神秘魔法僧侣。
+  _en:
+    name: Gaius Reinhardt
+    description: A mysterious and magical monk that resides in the Carrina mountains.
+Gorm:
+  name: 戈姆
+  description: 一位比寻常恶魔更有智慧的恶魔魔法师。有人称他「小戈姆」，如今没人这么叫了。
+  _en:
+    name: Gorm
+    description: A demon magician more sagely than the average demon. To some, he was called Gorm the Lesser, but they don't say that anymore.
+Lucky Leaper:
+  name: 幸运跃者
+  description: 一位藏在明处的隐秘导师。他会让找到他的人更幸运。
+  _en:
+    name: Lucky Leaper
+    description: A secretive trainer who hides in plain sight. He trains those that find him to be more lucky.
+Maxim Tasnica:
+  name: 马克西姆塔斯尼卡
+  description: 一位热忱的寻宝者与法器追寻者。他可用稀有法器换取神秘的训练益处，助人抵抗病痛。
+  _en:
+    name: Maxim Tasnica
+    description: A fervent treasure hunter and artifact seeker. He can give mysterious training benefits that help ailment resistance in exchange for rare artifacts.
+Reyn Astra:
+  name: 雷恩星芒
+  description: 卡琳娜训练学院的新近毕业生，他有可教的知识，但不太多。
+  _en:
+    name: Reyn Astra
+    description: A recent graduate of the Carrina Trainer's Academy, he has knowledge to teach, but not a lot of it.
+Stona Lowe:
+  name: 石娜洛
+  description: 一位泛学型导师，对一切都知道一点。常能在草地上看到她训练。
+  _en:
+    name: Stona Lowe
+    description: A generalist trainer that knows a little bit about everything. She can often be found training in the meadows.

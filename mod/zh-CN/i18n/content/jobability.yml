@@ -1,0 +1,96 @@
+Ambush:
+  name: 伏击
+  description: 每位游侠都有几率在战斗开始时打敌人一个措手不及，为全队争取一回合。游侠越多机会越多，但每场战斗只能伏击一次。
+  _en:
+    name: Ambush
+    description: Each Ranger has a chance to catch enemies unaware at the start of combat, giving the whole party a free round of combat. More Rangers mean more chances, but there is only one ambush per fight.
+Astral Resonance:
+  name: 星界共鸣
+  description: 该魔法师在队伍中时，星界投影仪法术持续时间更长。
+  _en:
+    name: Astral Resonance
+    description: While this Magician is in the party, Astral Projector spells last longer.
+Cover:
+  name: 掩护
+  description: 每位战士会替重伤盟友承受单体攻击。
+  _en:
+    name: Cover
+    description: Each Warrior steps in to take single-target attacks aimed at badly wounded allies.
+Follow-up:
+  name: 追击
+  description: 每位战士都有几率以刚用过的技能再攻击一次。
+  _en:
+    name: Follow-up
+    description: Each Warrior has a chance to strike again with the skill they just used.
+Fortunate Finds:
+  name: 幸运发现
+  description: 队伍中的探险家有一定几率（依其幸运）使每次采集产量翻倍。
+  _en:
+    name: Fortunate Finds
+    description: Explorers in the party have a chance, based on their Luck, to double each gathering haul.
+Healing Aura:
+  name: 治疗光环
+  description: 该治疗者在队伍中时，会依其 CON 在战斗外治疗队伍。
+  _en:
+    name: Healing Aura
+    description: While this Healer is in the party, they heal their party outside of combat based on their CON.
+Intimidation:
+  name: 威吓
+  description: 该战士在队伍中时，过于弱小的怪物会投降而非战斗。每 15 秒只能发生一次。
+  _en:
+    name: Intimidation
+    description: While this Warrior is in the party, monsters that are too weak will surrender instead of fighting. Can only happen once every 15 seconds.
+Loot Goblin:
+  name: 战利品哥布林
+  description: 探险家从战斗中获取装备的几率更高。
+  _en:
+    name: Loot Goblin
+    description: Explorers have a higher chance of getting equipment from combat.
+Monster Research:
+  name: 怪物研究
+  description: 每位探险家的减益更容易生效且持续更久。
+  _en:
+    name: Monster Research
+    description: Each Explorer's debuffs land more often and last longer.
+Mystical Insight:
+  name: 神秘洞察
+  description: 该魔法师在队伍中时，神秘地点重置更快。
+  _en:
+    name: Mystical Insight
+    description: While this Magician is in the party, Mystical locations reset faster.
+Pathfinder:
+  name: 寻路者
+  description: 该游侠在队伍中时，非路径移动更快。
+  _en:
+    name: Pathfinder
+    description: While this Ranger is in the party, off-path travel is faster.
+Sanctified Incantations:
+  name: 圣化咒文
+  description: 该治疗者在队伍中时，神龛增益持续更久。
+  _en:
+    name: Sanctified Incantations
+    description: While this Healer is in the party, shrine buffs last longer.
+Scavenger:
+  name: 拾荒者
+  description: 游侠从战斗中获取物品的几率更高。
+  _en:
+    name: Scavenger
+    description: Rangers have a higher chance of getting items from combat.
+Spiritual Energy:
+  name: 灵性能量
+  description: 该魔法师在队伍中时，会依其 SPR 在战斗外为队伍充能。
+  _en:
+    name: Spiritual Energy
+    description: While this Magician is in the party, they energize their party outside of combat based on their SPR.
+Town Favor:
+  name: 城镇人情
+  description: 该治疗者在队伍中时，城镇委托给予更多声望。
+  _en:
+    name: Town Favor
+    description: While this Healer is in the party, town commissions give more reputation.
+Trailbreaker:
+  name: 开路者
+  description: 该战士在队伍中时，路径移动更快。
+  _en:
+    name: Trailbreaker
+    description: While this Warrior is in the party, on-path travel is faster.

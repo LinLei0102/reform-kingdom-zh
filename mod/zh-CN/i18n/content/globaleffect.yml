@@ -1,0 +1,252 @@
+Auto Mode:
+  name: 自动模式
+  description: 队伍正在执行常备指令。
+  _en:
+    name: Auto Mode
+    description: The party is following standing orders.
+Champion's Harvest I:
+  name: 勇者丰收 I
+  _en:
+    name: Champion's Harvest I
+Champion's Harvest II:
+  name: 勇者丰收 II
+  _en:
+    name: Champion's Harvest II
+Champion's Harvest III:
+  name: 勇者丰收 III
+  _en:
+    name: Champion's Harvest III
+Champion's Harvest IV:
+  name: 勇者丰收 IV
+  _en:
+    name: Champion's Harvest IV
+Champion's Harvest V:
+  name: 勇者丰收 V
+  _en:
+    name: Champion's Harvest V
+Deaths Door:
+  name: 死亡之门
+  description: 倒下的队伍已濒临死亡之门。
+  _en:
+    name: Deaths Door
+    description: The fallen party lies at Deaths Door.
+Elven Influence:
+  name: 精灵影响
+  description: 精灵乡的力量——森林中的王国。
+  _en:
+    name: Elven Influence
+    description: The power of Elfheim, the kingdom in the forest.
+Encumbered:
+  name: 负重
+  description: 军械库接近容量上限。卖掉一些物品腾出空间。
+  _en:
+    name: Encumbered
+    description: The armory is nearing capacity. Sell some items to make space for others.
+Fortitude of the Warden I:
+  name: 守望者之坚毅 I
+  _en:
+    name: Fortitude of the Warden I
+Fortitude of the Warden II:
+  name: 守望者之坚毅 II
+  _en:
+    name: Fortitude of the Warden II
+Fortitude of the Warden III:
+  name: 守望者之坚毅 III
+  _en:
+    name: Fortitude of the Warden III
+Grovetender's Bounty I:
+  name: 林守者悬赏 I
+  _en:
+    name: Grovetender's Bounty I
+Grovetender's Bounty II:
+  name: 林守者悬赏 II
+  _en:
+    name: Grovetender's Bounty II
+Grovetender's Bounty III:
+  name: 林守者悬赏 III
+  _en:
+    name: Grovetender's Bounty III
+Grovetender's Bounty IV:
+  name: 林守者悬赏 IV
+  _en:
+    name: Grovetender's Bounty IV
+Grovetender's Bounty V:
+  name: 林守者悬赏 V
+  _en:
+    name: Grovetender's Bounty V
+Healing:
+  name: 治疗
+  description: 队伍正从一场苦战中恢复。
+  _en:
+    name: Healing
+    description: The party is recovering from a difficult battle.
+Idle:
+  name: 闲置
+  description: 英雄们闲置休息，缓慢恢复生命与能量。
+  _en:
+    name: Idle
+    description: The heroes are idle and resting, slowly recovering HP and EP.
+Ingenuity of the Artificer I:
+  name: 法器师之巧思 I
+  _en:
+    name: Ingenuity of the Artificer I
+Ingenuity of the Artificer II:
+  name: 法器师之巧思 II
+  _en:
+    name: Ingenuity of the Artificer II
+Ingenuity of the Artificer III:
+  name: 法器师之巧思 III
+  _en:
+    name: Ingenuity of the Artificer III
+Ingenuity of the Artificer IV:
+  name: 法器师之巧思 IV
+  _en:
+    name: Ingenuity of the Artificer IV
+Ingenuity of the Artificer V:
+  name: 法器师之巧思 V
+  _en:
+    name: Ingenuity of the Artificer V
+Invigoration of the Zelks I:
+  name: 泽尔克人之鼓舞 I
+  _en:
+    name: Invigoration of the Zelks I
+Invigoration of the Zelks II:
+  name: 泽尔克人之鼓舞 II
+  _en:
+    name: Invigoration of the Zelks II
+Invigoration of the Zelks III:
+  name: 泽尔克人之鼓舞 III
+  _en:
+    name: Invigoration of the Zelks III
+Larsian Influence:
+  name: 拉尔西安影响
+  description: 拉尔西亚的力量——沙漠中的王国。
+  _en:
+    name: Larsian Influence
+    description: The power of Larsia, the kingdom in the desert.
+Luck of the Elvish I:
+  name: 精灵之幸运 I
+  _en:
+    name: Luck of the Elvish I
+Luck of the Elvish II:
+  name: 精灵之幸运 II
+  _en:
+    name: Luck of the Elvish II
+Luck of the Elvish III:
+  name: 精灵之幸运 III
+  _en:
+    name: Luck of the Elvish III
+Magic of the Cimmerians I:
+  name: 幽暗人之魔法 I
+  _en:
+    name: Magic of the Cimmerians I
+Magic of the Cimmerians II:
+  name: 幽暗人之魔法 II
+  _en:
+    name: Magic of the Cimmerians II
+Magic of the Cimmerians III:
+  name: 幽暗人之魔法 III
+  _en:
+    name: Magic of the Cimmerians III
+Mobility of the Pioneer I:
+  name: 拓荒之机动 I
+  _en:
+    name: Mobility of the Pioneer I
+Mobility of the Pioneer II:
+  name: 拓荒之机动 II
+  _en:
+    name: Mobility of the Pioneer II
+Mobility of the Pioneer III:
+  name: 拓荒之机动 III
+  _en:
+    name: Mobility of the Pioneer III
+Mobility of the Pioneer IV:
+  name: 拓荒之机动 IV
+  _en:
+    name: Mobility of the Pioneer IV
+Mobility of the Pioneer V:
+  name: 拓荒之机动 V
+  _en:
+    name: Mobility of the Pioneer V
+Over Capacity:
+  name: 超载
+  description: 你的军械库已超容量，无法再接收新物品。
+  _en:
+    name: Over Capacity
+    description: Your armory is beyond capacity and can no longer accept new items.
+Overburdened:
+  name: 超重
+  description: 军械库已满，但仍可加入部分随机怪物掉落。
+  _en:
+    name: Overburdened
+    description: The armory is full, but some random monster drops can still be added.
+Raid Defense Requested:
+  name: 突袭防御请求的
+  description: 部分城镇正请求协助抵御突袭。若未能清剿来袭者，城镇将损失声望与资源。前往王国查看他们还能撑多久。
+  _en:
+    name: Raid Defense Requested
+    description: Some towns are requesting help defending against a raid. Failure to clear their raiders will result in a loss of reputation and resources for the towns. Check your Kingdom to see how long they have.
+Regional Outpost:
+  name: 区域前哨
+  description: 本区域的前哨能帮助队伍在区域内往来。
+  _en:
+    name: Regional Outpost
+    description: The outpost of this region helps the party travel throughout the region.
+Strength of the Duchy I:
+  name: 公爵领之力量 I
+  _en:
+    name: Strength of the Duchy I
+Strength of the Duchy II:
+  name: 公爵领之力量 II
+  _en:
+    name: Strength of the Duchy II
+Strength of the Duchy III:
+  name: 公爵领之力量 III
+  _en:
+    name: Strength of the Duchy III
+Trepidation:
+  name: 惶恐
+  description: 队伍无法在神龛祈祷。
+  _en:
+    name: Trepidation
+    description: The party cannot pray at shrines.
+Triumph of the Magnate I:
+  name: 巨头之凯旋 I
+  _en:
+    name: Triumph of the Magnate I
+Triumph of the Magnate II:
+  name: 巨头之凯旋 II
+  _en:
+    name: Triumph of the Magnate II
+Triumph of the Magnate III:
+  name: 巨头之凯旋 III
+  _en:
+    name: Triumph of the Magnate III
+Triumph of the Magnate IV:
+  name: 巨头之凯旋 IV
+  _en:
+    name: Triumph of the Magnate IV
+Triumph of the Magnate V:
+  name: 巨头之凯旋 V
+  _en:
+    name: Triumph of the Magnate V
+Wisdom of the Founder I:
+  name: 创始者之智慧 I
+  _en:
+    name: Wisdom of the Founder I
+Wisdom of the Founder II:
+  name: 创始者之智慧 II
+  _en:
+    name: Wisdom of the Founder II
+Wisdom of the Founder III:
+  name: 创始者之智慧 III
+  _en:
+    name: Wisdom of the Founder III
+Wisdom of the Founder IV:
+  name: 创始者之智慧 IV
+  _en:
+    name: Wisdom of the Founder IV
+Wisdom of the Founder V:
+  name: 创始者之智慧 V
+  _en:
+    name: Wisdom of the Founder V

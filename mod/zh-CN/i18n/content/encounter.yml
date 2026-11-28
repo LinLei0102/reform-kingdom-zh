@@ -1,0 +1,322 @@
+Arbor Oblitus:
+  name: 遗忘之树
+  description: 一片被遗忘的森林，藉费尔对林地的记忆重建。在这里，树木忘了被砍倒，也忘了生长。不久，费尔还想让它们忘了发芽。
+  fights.0.postFightWhisper: Now, the forest will grow again. The elves will be thrilled.
+  _en:
+    name: Arbor Oblitus
+    description: A forgotten forest, rebuilt through Fel's memory of the woodland. Here, the trees forget being cut down. They forget growing. Soon, Fel will try to make them forget sprouting, too.
+    fights.0.postFightWhisper: Now, the forest will grow again. The elves will be thrilled.
+Chillswept Snowfield:
+  name: 寒风雪原
+  description: 一片美丽的广袤之地，闪闪发亮直至目力所及。雪看起来温顺，恐怖却藏在下面。
+  _en:
+    name: Chillswept Snowfield
+    description: A beautiful expanse, twinkling as far as the eye can see. The snow looks tame, but the horrors are hidden beneath.
+Chiuni:
+  name: 丘尼
+  description: 一座看似荒废的城镇，满是试图造出有价值魔法物品的恶魔与巫师。
+  _en:
+    name: Chiuni
+    description: A seemingly-desolate town full of demons and wizards trying to create magical items of value.
+Cimmerian Temple:
+  name: 幽暗神殿
+  description: 一座隐于沙漠山脉中的神殿。这里曾住着一支向未知神明祈祷的游牧部族。
+  _en:
+    name: Cimmerian Temple
+    description: A temple sequestered away in the desert mountain range. It was home to a nomadic tribe that prayed to an unknown deity.
+Collapsed Temple:
+  name: 坍塌的神殿
+  description: 一座深藏洞窟中的坍塌神殿。各类精魂与将精华导入世间者在此盘桓。
+  _en:
+    name: Collapsed Temple
+    description: A collapsed temple deep within a cave. It's haunted by all manner of spirits and those who channel their essence into the world.
+Copperorc Retreat:
+  name: 铜兽人营地
+  description: 山中的一处洞窟，居住着一支兽人与哥布林部族，他们用铜打造工具，好挖到更多铜。
+  _en:
+    name: Copperorc Retreat
+    description: A cave in the mountains, home to a tribe of orcs and goblins that use copper to make tools to gather more copper.
+Copperpan Cave:
+  name: 铜锅洞窟
+  description: 一处满是哥布林的洞窟，他们寻找铜用来以物易物。
+  _en:
+    name: Copperpan Cave
+    description: A cave filled with goblins who seek copper to barter.
+Craggleorc Bluff:
+  name: 嶙峋兽人崖
+  description: 一处俯瞰沼泽的洞窟，居住着一支泥沼兽人部族。
+  _en:
+    name: Craggleorc Bluff
+    description: A cave overlooking a swamp where a tribe of mire orcs lives.
+Deadwoods:
+  name: 枯木林
+  description: 一片干燥如周遭沙漠的森林。化石木闪闪发亮，向日葵与死寂的景观形成鲜明对比。
+  _en:
+    name: Deadwoods
+    description: A forest dry as the desert surrounding it. The petrifiwood sparkles brightly, and the sunflowers provide a stark contrast to the dead landscape.
+Demon Foray:
+  name: 恶魔突袭
+  description: 一处前沿侦察基地，由恶魔设立，用以监视精灵与冒险者。
+  _en:
+    name: Demon Foray
+    description: A forward scouting base, set up by demons to spy on elves and adventurers.
+Demon's Den:
+  name: 恶魔巢穴
+  description: 一处扭曲的黑暗之地，这座洞窟主要居住着恶魔以及被他们腐化的精灵。
+  _en:
+    name: Demon's Den
+    description: A twisted place of darkness, this cave is primarily inhabited by demons and the elves they corrupted.
+Demonelf Hideaway:
+  name: 恶魔精灵藏身处
+  description: 一处小藏身处，精灵与恶魔在此共居，寻求彼此和谐。
+  _en:
+    name: Demonelf Hideaway
+    description: A small hideout for elves and demons that cohabitate and seek harmony with each other.
+Diurtar:
+  name: 迪乌尔塔
+  description: 一座恶魔木匠之城，在他们的巨型工坊里制造各类设施与武器部件。
+  _en:
+    name: Diurtar
+    description: A town of demonic woodworkers, creating all manner of infrastructure and weaponry components in their large workshops.
+Elven River Camp:
+  name: 精灵河营地
+  description: 卡琳娜河畔的精灵营地。他们对靠近的非精灵并不友善。
+  _en:
+    name: Elven River Camp
+    description: A camp by the Carrina river, inhabited by elves. They don't take kindly to non-elves approaching.
+Elven Training Grounds:
+  name: 精灵训练场地
+  description: 一处隐秘的训练场，精灵在此变得更强。这里总有精灵在训练。
+  _en:
+    name: Elven Training Grounds
+    description: A hidden training ground where elves grow into stronger versions of themselves. There are always elves training here.
+Fallen Elven Outpost:
+  name: 陨落精灵前哨
+  description: 林中一座古老的精灵前哨。在被摧毁之前，它曾是他们在卡琳娜地区的行动基地。
+  _en:
+    name: Fallen Elven Outpost
+    description: An old elven outpost in the middle of the woods. It used to be their base of operations in the Carrina region before it was destroyed.
+Felway Gate:
+  name: 费尔路大门
+  description: 一处通往费尔路的驿站，那是通往费尔的道路。这里盘踞着恶魔及其爪牙。
+  _en:
+    name: Felway Gate
+    description: A waystation that leads to the Felway, the path towards Fel. It's infested with demons and their minions.
+Field Ruins:
+  name: 野外遗迹
+  description: 原野边缘一处崩塌的遗迹，被哥布林翻拣一空。
+  _en:
+    name: Field Ruins
+    description: A crumbling ruin at the edge of the fields, picked over by goblins.
+Forest Ruins:
+  name: 森林遗迹
+  description: 林中一处破败遗迹，住着一小支哥布林部族。
+  _en:
+    name: Forest Ruins
+    description: A dilapidated ruin in the forest, home to a small goblin tribe.
+Forgetter's Fane:
+  name: 遗忘者神殿
+  description: 一座献给遗忘者的神殿。在这里，他让自己被一切他试图遗忘之物包围。这既是他最大的弱点，也是他最强的力量。
+  fights.0.postFightWhisper: He's losing part of himself to try to slow you down. Good. That means he's afraid.
+  fights.1.postFightWhisper: That was the face he shows the world. What comes next is the one he hides. Steady now.
+  fights.2.postFightWhisper: It's done. The demons will disappear without him. The Stone is still cracked, but we can work around that. Back to work.
+  _en:
+    name: Forgetter's Fane
+    description: A temple dedicated to the Forgetter. Here, he surrounds himself with all he tries to forget. It's both his greatest weakness and his strongest power.
+    fights.0.postFightWhisper: He's losing part of himself to try to slow you down. Good. That means he's afraid.
+    fights.1.postFightWhisper: That was the face he shows the world. What comes next is the one he hides. Steady now.
+    fights.2.postFightWhisper: It's done. The demons will disappear without him. The Stone is still cracked, but we can work around that. Back to work.
+Forgotten Bridge:
+  name: 被遗忘的桥
+  description: 一座被时光遗忘的桥。这里住着一个因被遗忘而愤怒的巨魔。
+  _en:
+    name: Forgotten Bridge
+    description: A bridge, lost to time. It's the home of a troll who's angry that he was forgotten.
+Forgotten Demonopolis:
+  name: 被遗忘的恶魔之城
+  description: 一处属于费尔、或曾属于费尔的地方。前线不再需要时，他们便被送到这里安歇。
+  _en:
+    name: Forgotten Demonopolis
+    description: A place of the Fel, or what was the Fel. When the front lines were no longer needed, they were sent here to rest.
+Forgotten Grotto:
+  name: 被遗忘的洞窟
+  description: 一处布满浅坟的洞窟。在这里，死者渴望生命。
+  _en:
+    name: Forgotten Grotto
+    description: A cave filled with shallow graves. Here, the dead yearn for life.
+Forgotten Grove:
+  name: 被遗忘的林地
+  description: 一片诡异的小树林，居住着林地的守护者。他们极其守护自己的家园。
+  _en:
+    name: Forgotten Grove
+    description: An eerie grove, inhabited by the protectors of the Woodlands. They're very protective of their home.
+Forgotten Monastery:
+  name: 被遗忘的修道院
+  description: 一座时代错乱的修道院。它静得诡异，光是外观就足以让最镇定的英雄心生不安。
+  _en:
+    name: Forgotten Monastery
+    description: An anachronistic monastery. It feels eerie, still, and the very look of it unsettles even the steadiest of hero.
+Forgotten Townstead:
+  name: 被遗忘的镇子
+  description: 一座古老冰封的城镇。在广袤的冰原中几乎难以辨认。
+  _en:
+    name: Forgotten Townstead
+    description: An ancient, frozen town. It's nearly indistinguishable in the vast frozen landscape.
+Frigid Graveyard:
+  name: 严寒墓园
+  description: 一处恶魔收割灵魂的墓园。霜核进入此地便会诡异地失效，仿佛有强大魔法守护。
+  _en:
+    name: Frigid Graveyard
+    description: A graveyard where demons harvest souls. Frostcores mysteriously fail when entering this area, as if it's protected by powerful magic.
+Frostcore Refinery:
+  name: 霜核精炼坊
+  description: 一处恒温洞窟，恶魔在此将采集的材料精炼为霜核。随后他们将其造成巨像，派出去采集更多材料，循环往复，永无止境。
+  _en:
+    name: Frostcore Refinery
+    description: A temperature-controlled cave where demons refine the materials they collect into frostcores. From there, they turn them into golems and send them out to gather more materials in a never-ending cycle.
+Frostsoul Forest:
+  name: 霜魂森林
+  description: 一片诡异森林，满是精魂，以及收割它们的恶魔。冷意不止一种。
+  _en:
+    name: Frostsoul Forest
+    description: An eerie forest full of spirits and demons who harvest them. It's chilling in more ways than one.
+Ghostmirage Wreck:
+  name: 幽灵蜃景残骸
+  description: 一处荒废已久的残骸。它同时被幽灵作祟、被蜥蜴人占据，还是当地沙漠湖泊诸多甲壳生物的栖身之所。
+  _en:
+    name: Ghostmirage Wreck
+    description: A long-abandoned wreck. It's simultaneously haunted by ghosts, inhabited by lizardmen, and home to many crustaceans from the local desert lake.
+Ghostyard:
+  name: 幽灵墓园
+  description: 一片巨大的墓园，因泥沼过于湿软，墓碑朝向各异。空气里萦绕着挥之不去的寒意。
+  _en:
+    name: Ghostyard
+    description: A massive graveyard with tombstones in every orientation, due to the mire being excessively marshy. A haunting chill lingers in the air.
+Glacis Oblitus:
+  name: 斜堤遗忘
+  description: 一片被遗忘的雪原，藉费尔对山顶的记忆重建。在这里，一块费尔碎片将试图连刺骨寒风也一并遗忘。
+  fights.0.postFightWhisper: No one can truly forget the harsh winds. Not even Fel.
+  _en:
+    name: Glacis Oblitus
+    description: A forgotten snowscape, rebuilt through Fel's memory of the summit. Here, a fragment of Fel will try to forget even the cold, biting winds.
+    fights.0.postFightWhisper: No one can truly forget the harsh winds. Not even Fel.
+Gobsilk Forest:
+  name: 哥布绸森林
+  description: 一片森林，居住着一支与蜘蛛交好、并学会用蛛丝制衣的哥布林部族。
+  _en:
+    name: Gobsilk Forest
+    description: A forest inhabited by a tribe of goblins that befriended spiders and learned to use their silk to make clothing.
+Jelly Fields:
+  name: 果冻原野
+  description: 一片壮美的原野，史莱姆自由自在地和谐游荡。
+  _en:
+    name: Jelly Fields
+    description: A majestic field where slimes run free in peaceful harmony.
+Koralin:
+  name: 科拉林
+  description: 一座坐落于烈风边缘、由附近山脉庇护的城镇。恶魔在此为其各类霜之造物处理行政事务。
+  _en:
+    name: Koralin
+    description: A town on the edge of the harsh winds, protected by the nearby mountain range. Here, demons do adminstrative work for their various frost creations.
+Lutum Oblitus:
+  name: 泥遗忘
+  description: 一片被遗忘的沼泽，藉费尔对泥沼的记忆重建。在这里，费尔将试图遗忘那可怕的气味及其中所含的一切。
+  fights.0.postFightWhisper: Maybe now the bog will be lush again. Or maybe the orcs want it how it is.
+  _en:
+    name: Lutum Oblitus
+    description: A forgotten bog, rebuilt through Fel's memory of the mire. Here, Fel will try to forget the terrible stench and all contained by it.
+    fights.0.postFightWhisper: Maybe now the bog will be lush again. Or maybe the orcs want it how it is.
+Mired Ruins:
+  name: 泥陷遗迹
+  description: 一支远强于同族的哥布林部族，把这处沉没的遗迹当作了巢穴。
+  _en:
+    name: Mired Ruins
+    description: A goblin tribe far stronger than its kin has made this sunken ruin its den.
+Mirefrog Marsh:
+  name: 泥沼蛙沼泽
+  description: 一片小沼泽，住着许多许多泥沼蛙。气味如同死亡，空气凝实可感。可附近的哥布林却骑着沼泽生物，像寻常出游一般。
+  _en:
+    name: Mirefrog Marsh
+    description: A small marsh, home to many, many mire frogs. It smells like death, and the air is palpable. And yet, goblins around ride the marsh creatures as if it was a casual day out.
+Mons Oblitus:
+  name: 山遗忘
+  description: 一座被遗忘的山，藉费尔对山谷的记忆重建。这里存在一块费尔的碎片，与他同类交织在一起。他们也会随时间被遗忘。
+  fights.0.postFightWhisper: Maybe now the valley will remember...
+  _en:
+    name: Mons Oblitus
+    description: A forgotten mountain, rebuilt through Fel's memory of the valley. Here exists a fragment of Fel, enmeshed with his own kind. They, too, may be forgotten with time.
+    fights.0.postFightWhisper: Maybe now the valley will remember...
+Pulvis Oblitus:
+  name: 遗忘之尘
+  description: 一片被遗忘的沙漠，藉费尔对沙的记忆重建。这片土地忘了如何生长植物，假以时日，它也许会忘记自己。
+  fights.0.postFightWhisper: I'm sure the sands will now remember how to be soil, and soon Medina's flowers will return.
+  _en:
+    name: Pulvis Oblitus
+    description: A forgotten desert, rebuilt through Fel's memory of the sands. The land forgot how to grow plantlife, and in time, it may forget itself.
+    fights.0.postFightWhisper: I'm sure the sands will now remember how to be soil, and soon Medina's flowers will return.
+Qualan:
+  name: 夸兰
+  description: 恶魔世界中最顶尖的匠人之城。他们终日劳作，将魔法注入宝石，并不断寻求更善用其作品之法。
+  _en:
+    name: Qualan
+    description: A town of the finest crafters in the demonic world. They spend their time toiling away to infuse their jewels with magic and finding ways to better utilize their work.
+Rolling Sands:
+  name: 起伏沙地
+  description: 沙漠中央一处奇异之地。四面望去，尽是沙、沙、更多的沙。此处风不吹动，沙却仍在移动。
+  _en:
+    name: Rolling Sands
+    description: A strange place in the middle of the desert. In every direction is sand, sand, and more sand. Here the winds lie still, yet the sand still moves.
+S.S. Antigonus:
+  name: 安提柯号
+  description: 一艘沉没的帆船，被一支敌对的哥布林部族占据。
+  _en:
+    name: S.S. Antigonus
+    description: A sailboat sunken and taken over by a hostile tribe of goblins.
+Sandslime Mound:
+  name: 沙史莱姆土丘
+  description: 干旱沙漠史莱姆的居所。它们在沙中翻滚，核心因而愈发坚实，也因此引来疯狂的猎捕。
+  _en:
+    name: Sandslime Mound
+    description: A home for arid, desert slimes. They roll around in the sand and their cores become more solid, leading to them being hunted aggressively by those who seek them.
+Sharitsa:
+  name: 沙里察
+  description: 一座和谐的恶魔城镇，他们为自己的裁缝手艺深感自豪。
+  _en:
+    name: Sharitsa
+    description: A harmonious town of demons who take great pride in their tailoring work.
+Slimed Waystation:
+  name: 黏液驿站
+  description: 森林中一处废弃的驿站，守着通往更阴森之塔的路。这地方全靠黏液与胶质撑着。
+  _en:
+    name: Slimed Waystation
+    description: A ruined waystation in the forest, guarding the way to a more sinister tower. This place is held together entirely by slime and goo.
+Spider Tower:
+  name: 蜘蛛塔
+  description: 一座覆满绿色蛛网的塔。它散发着实实在在的阴森气息。
+  _en:
+    name: Spider Tower
+    description: A tower covered in green spiderwebs. It emits a palpable, sinister aura.
+Spiderwolf Forest:
+  name: 蛛狼森林
+  description: 名字极具误导性——这里是蜘蛛与狼的地盘，却没有什么狼蛛混血。
+  _en:
+    name: Spiderwolf Forest
+    description: Deceptively named, here is a place for spiders and wolves, but not a wolf/spider hybrid.
+Spirit Nexus:
+  name: 灵魂枢纽
+  description: 一处强烈的魔法设施，由存活的兽人与幽灵精魂协力运作。
+  _en:
+    name: Spirit Nexus
+    description: An intense magical facility, staffed by both living orcs and ghostly spirits working in tandem.
+Taulen:
+  name: 陶伦
+  description: 一座喧闹的恶魔城镇，满是努力为费尔锻造的恶魔。
+  _en:
+    name: Taulen
+    description: A bustling demon town full of demons trying to do their best blacksmithing work for the Fel.
+Windwood Training:
+  name: 风木训练
+  description: 一处精灵训练设施。精灵在此学习如何抵御恶魔的影响，并接受针对恶魔最有效的战斗训练。
+  _en:
+    name: Windwood Training
+    description: An elven training facility. Here, elves receive instruction on how to resist demonic influences and combat training most effective against them.

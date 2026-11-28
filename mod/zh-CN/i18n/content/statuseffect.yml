@@ -1,0 +1,280 @@
+Blade Dancing:
+  name: 刃舞步
+  onApply.0.combatMessage: '**{{ combatant.name }}** falls into the rhythm of the blade dance!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** loses the rhythm of the blade dance.'
+  _en:
+    name: Blade Dancing
+    onApply.0.combatMessage: '**{{ combatant.name }}** falls into the rhythm of the blade dance!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** loses the rhythm of the blade dance.'
+Bleeding:
+  name: 流血
+  onApply.0.combatMessage: '**{{ combatant.name }}** is bleeding!'
+  onTick.0.combatMessage: '**{{ combatant.name }}** takes {{ damageText }} from bleeding {{ combatantStatus }}.'
+  _en:
+    name: Bleeding
+    onApply.0.combatMessage: '**{{ combatant.name }}** is bleeding!'
+    onTick.0.combatMessage: '**{{ combatant.name }}** takes {{ damageText }} from bleeding {{ combatantStatus }}.'
+Blind I:
+  name: 致盲 I
+  _en:
+    name: Blind I
+Brittle I:
+  name: 脆化 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been made brittle (-{{ damage }} Health)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has recovered from brittleness (+{{ damage }} Health)!'
+  _en:
+    name: Brittle I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been made brittle (-{{ damage }} Health)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has recovered from brittleness (+{{ damage }} Health)!'
+Brittle II:
+  name: 脆化 II
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been made brittle (-{{ damage }} Health)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has recovered from brittleness (+{{ damage }} Health)!'
+  _en:
+    name: Brittle II
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been made brittle (-{{ damage }} Health)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has recovered from brittleness (+{{ damage }} Health)!'
+Burning:
+  name: 灼烧
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been burned!'
+  onTick.0.combatMessage: '**{{ combatant.name }}** is burning for {{ damageText }} {{ combatantStatus }}.'
+  _en:
+    name: Burning
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been burned!'
+    onTick.0.combatMessage: '**{{ combatant.name }}** is burning for {{ damageText }} {{ combatantStatus }}.'
+Chilled:
+  name: 冰寒
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been slowed (-{{ damage }} Agility)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slow (+{{ damage }} Agility)!'
+  _en:
+    name: Chilled
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been slowed (-{{ damage }} Agility)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slow (+{{ damage }} Agility)!'
+Crystalline:
+  name: 晶化
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been coated in crystals!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer coated in crystals.'
+  _en:
+    name: Crystalline
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been coated in crystals!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer coated in crystals.'
+Dazed I:
+  name: 目眩 I
+  _en:
+    name: Dazed I
+Dazed II:
+  name: 目眩 II
+  _en:
+    name: Dazed II
+Disgusted:
+  name: 厌恶
+  onApply.0.combatMessage: '**{{ combatant.name }}** is disgusted (-{{ damage }} Resistance)!'
+  onApply.1.combatMessage: '**{{ combatant.name }}** is disgusted (-{{ damage }} Vitality)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer disgusted (+{{ damage }} Resistance)!'
+  onUnapply.1.combatMessage: '**{{ combatant.name }}** is no longer disgusted (+{{ damage }} Vitality)!'
+  _en:
+    name: Disgusted
+    onApply.0.combatMessage: '**{{ combatant.name }}** is disgusted (-{{ damage }} Resistance)!'
+    onApply.1.combatMessage: '**{{ combatant.name }}** is disgusted (-{{ damage }} Vitality)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer disgusted (+{{ damage }} Resistance)!'
+    onUnapply.1.combatMessage: '**{{ combatant.name }}** is no longer disgusted (+{{ damage }} Vitality)!'
+Empowered I:
+  name: 强化 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been empowered (+{{ damage }} Strength)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their empowerment (-{{ damage }} Strength)!'
+  _en:
+    name: Empowered I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been empowered (+{{ damage }} Strength)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their empowerment (-{{ damage }} Strength)!'
+Empowered II:
+  name: 强化 II
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been empowered (+{{ damage }} Strength)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their empowerment (-{{ damage }} Strength)!'
+  _en:
+    name: Empowered II
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been empowered (+{{ damage }} Strength)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their empowerment (-{{ damage }} Strength)!'
+Focused:
+  name: 专注
+  onApply.0.combatMessage: '**{{ combatant.name }}** is focused!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their focus.'
+  _en:
+    name: Focused
+    onApply.0.combatMessage: '**{{ combatant.name }}** is focused!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their focus.'
+Gravity:
+  name: 重力
+  onApply.0.combatMessage: '**{{ combatant.name }}** is being pancaked by gravity!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer being crushed by gravity!'
+  _en:
+    name: Gravity
+    onApply.0.combatMessage: '**{{ combatant.name }}** is being pancaked by gravity!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer being crushed by gravity!'
+Hexed I:
+  name: 咒缚 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been hexed, their stats plummeting!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer hexed!'
+  _en:
+    name: Hexed I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been hexed, their stats plummeting!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer hexed!'
+Invigorated:
+  name: 振奋
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been invigorated (+{{ damage }} Vitality)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their vigor (-{{ damage }} Vitality)!'
+  _en:
+    name: Invigorated
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been invigorated (+{{ damage }} Vitality)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their vigor (-{{ damage }} Vitality)!'
+Lucky I:
+  name: 幸运 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been given great luck (+{{ damage }} Luck)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their great luck (-{{ damage }} Luck)!'
+  _en:
+    name: Lucky I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been given great luck (+{{ damage }} Luck)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their great luck (-{{ damage }} Luck)!'
+Lucky II:
+  name: 幸运 II
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been given substantial luck (+{{ damage }} Luck)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their substantial luck (-{{ damage }} Luck)!'
+  _en:
+    name: Lucky II
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been given substantial luck (+{{ damage }} Luck)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their substantial luck (-{{ damage }} Luck)!'
+Lucky III:
+  name: 幸运 III
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been given substantial luck (+{{ damage }} Luck)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their substantial luck (-{{ damage }} Luck)!'
+  _en:
+    name: Lucky III
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been given substantial luck (+{{ damage }} Luck)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their substantial luck (-{{ damage }} Luck)!'
+Phoenix:
+  name: 不死鸟
+  onApply.0.combatMessage: '**{{ combatant.name }}** is cloaked in phoenix flames!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer cloaked in phoenix flames.'
+  _en:
+    name: Phoenix
+    onApply.0.combatMessage: '**{{ combatant.name }}** is cloaked in phoenix flames!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer cloaked in phoenix flames.'
+Redirect:
+  name: 转移
+  onApply.0.combatMessage: '**{{ combatant.name }}** is being redirected by the air!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer being redirected!'
+  _en:
+    name: Redirect
+    onApply.0.combatMessage: '**{{ combatant.name }}** is being redirected by the air!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer being redirected!'
+Regeneration:
+  name: 再生
+  onApply.0.combatMessage: '**{{ combatant.name }}** begins to regenerate their wounds!'
+  onTick.0.combatMessage: '**{{ combatant.name }}** regenerates {{ healing }} health {{ combatantStatus }}.'
+  _en:
+    name: Regeneration
+    onApply.0.combatMessage: '**{{ combatant.name }}** begins to regenerate their wounds!'
+    onTick.0.combatMessage: '**{{ combatant.name }}** regenerates {{ healing }} health {{ combatantStatus }}.'
+Scorched:
+  name: 焦灼
+  _en:
+    name: Scorched
+Slime Skin:
+  name: 史莱姆皮
+  onApply.0.combatMessage: '**{{ combatant.name }}** is covered in protective slime (-{{ damage }} Resistance)!'
+  onApply.1.combatMessage: '**{{ combatant.name }}** is covered in protective slime (-{{ damage }} Vitality)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer covered in protective slime (+{{ damage }} Resistance)!'
+  onUnapply.1.combatMessage: '**{{ combatant.name }}** is no longer covered in protective slime (+{{ damage }} Vitality)!'
+  _en:
+    name: Slime Skin
+    onApply.0.combatMessage: '**{{ combatant.name }}** is covered in protective slime (-{{ damage }} Resistance)!'
+    onApply.1.combatMessage: '**{{ combatant.name }}** is covered in protective slime (-{{ damage }} Vitality)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer covered in protective slime (+{{ damage }} Resistance)!'
+    onUnapply.1.combatMessage: '**{{ combatant.name }}** is no longer covered in protective slime (+{{ damage }} Vitality)!'
+Slimed:
+  name: 黏液
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been slimed (-{{ damage }} Resistance)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slime (+{{ damage }} Resistance)!'
+  _en:
+    name: Slimed
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been slimed (-{{ damage }} Resistance)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slime (+{{ damage }} Resistance)!'
+Slowed:
+  name: 迟缓
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been slowed (-{{ damage }} Agility)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slow (+{{ damage }} Agility)!'
+  _en:
+    name: Slowed
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been slowed (-{{ damage }} Agility)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the slow (+{{ damage }} Agility)!'
+Stopped:
+  name: 定身
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been stopped (-{{ damage }} Agility)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the stop (+{{ damage }} Agility)!'
+  _en:
+    name: Stopped
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been stopped (-{{ damage }} Agility)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has shaken off the stop (+{{ damage }} Agility)!'
+Stunned:
+  name: 眩晕
+  _en:
+    name: Stunned
+Taunting I:
+  name: 嘲讽 I
+  _en:
+    name: Taunting I
+Trembling:
+  name: 颤抖
+  onApply.0.combatMessage: '**{{ combatant.name }}** is trembling!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer trembling!'
+  _en:
+    name: Trembling
+    onApply.0.combatMessage: '**{{ combatant.name }}** is trembling!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** is no longer trembling!'
+Vanished:
+  name: 已消失
+  onApply.0.combatMessage: '**{{ combatant.name }}** vanishes from sight!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** steps back into view.'
+  _en:
+    name: Vanished
+    onApply.0.combatMessage: '**{{ combatant.name }}** vanishes from sight!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** steps back into view.'
+Venom I:
+  name: 中毒 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been inflicted with venom!'
+  onTick.0.combatMessage: '**{{ combatant.name }}** is suffering from venom for {{ damageText }} {{ combatantStatus }}.'
+  _en:
+    name: Venom I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been inflicted with venom!'
+    onTick.0.combatMessage: '**{{ combatant.name }}** is suffering from venom for {{ damageText }} {{ combatantStatus }}.'
+Venom II:
+  name: 中毒 II
+  onApply.0.combatMessage: '**{{ combatant.name }}** has been inflicted with venom!'
+  onTick.0.combatMessage: '**{{ combatant.name }}** is suffering from venom for {{ damageText }} {{ combatantStatus }}.'
+  _en:
+    name: Venom II
+    onApply.0.combatMessage: '**{{ combatant.name }}** has been inflicted with venom!'
+    onTick.0.combatMessage: '**{{ combatant.name }}** is suffering from venom for {{ damageText }} {{ combatantStatus }}.'
+Weakspot:
+  name: 弱点
+  onApply.0.combatMessage: '**{{ combatant.name }}** has their weak spot revealed (-{{ damage }} Vitality)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has concealed their weak spot (+{{ damage }} Vitality)!'
+  _en:
+    name: Weakspot
+    onApply.0.combatMessage: '**{{ combatant.name }}** has their weak spot revealed (-{{ damage }} Vitality)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has concealed their weak spot (+{{ damage }} Vitality)!'
+Zephyr Boost I:
+  name: 和风增幅 I
+  onApply.0.combatMessage: '**{{ combatant.name }}** has gained the speed of the wind (+{{ damage }} Agility)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their speed of the wind (-{{ damage }} Agility)!'
+  _en:
+    name: Zephyr Boost I
+    onApply.0.combatMessage: '**{{ combatant.name }}** has gained the speed of the wind (+{{ damage }} Agility)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their speed of the wind (-{{ damage }} Agility)!'
+Zephyr Boost II:
+  name: 和风增幅 II
+  onApply.0.combatMessage: '**{{ combatant.name }}** has gained the speed of the wind (+{{ damage }} Agility)!'
+  onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their speed of the wind (-{{ damage }} Agility)!'
+  _en:
+    name: Zephyr Boost II
+    onApply.0.combatMessage: '**{{ combatant.name }}** has gained the speed of the wind (+{{ damage }} Agility)!'
+    onUnapply.0.combatMessage: '**{{ combatant.name }}** has lost their speed of the wind (-{{ damage }} Agility)!'

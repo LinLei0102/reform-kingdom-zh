@@ -1,0 +1,30 @@
+Artificing:
+  name: 法器制作
+  description: 制作奥术装置与机械器具。
+  _en:
+    name: Artificing
+    description: Crafts arcane devices and mechanical contraptions.
+Blacksmithing:
+  name: 锻造
+  description: 以原矿锻造武器与护甲。
+  _en:
+    name: Blacksmithing
+    description: Forges weapons and armor from raw ore.
+Jewelcrafting:
+  name: 珠宝加工
+  description: 切割并镶嵌宝石制成精美珠宝。
+  _en:
+    name: Jewelcrafting
+    description: Cuts and sets gems into fine jewelry.
+Tailoring:
+  name: 裁缝
+  description: 将布料与皮革缝制成可穿戴装备。
+  _en:
+    name: Tailoring
+    description: Sews cloth and leather into wearable gear.
+Woodworking:
+  name: 木工
+  description: 将木材加工成工具与配件。
+  _en:
+    name: Woodworking
+    description: Shapes timber into tools and fittings.

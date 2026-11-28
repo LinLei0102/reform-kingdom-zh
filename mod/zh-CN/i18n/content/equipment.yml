@@ -1,0 +1,2010 @@
+Ace of Spades:
+  name: 黑桃 A
+  description: 象征好运的扑克牌。有人说它是从做了记号的牌堆里发出来的。
+  _en:
+    name: Ace of Spades
+    description: A playing card symbolizing luck. Some say it was dealt from a marked deck.
+Aegis of the Founding Stone:
+  name: 奠基石之神盾
+  description: 一面追忆之盾，以创始者对抗遗忘之术重铸。它记得裂开之前的奠基石。
+  _en:
+    name: Aegis of the Founding Stone
+    description: A memoriam shield, reforged by the Founder's technique against the forgetting. It remembers the Founding Stone as it was before it cracked.
+Ancestral Aimer:
+  name: 先祖瞄准器
+  description: 由原初精灵所制的瞄准器，制法高度保密。温度会忽冷忽热。
+  _en:
+    name: Ancestral Aimer
+    description: An aimer made by the original elves, whose production method is highly classified. It fluctuates in temperature.
+Ancestral Crossbow:
+  name: 先祖弩
+  description: 由原初精灵所制的弩，制法高度保密。能锐化持有者的眼力。
+  _en:
+    name: Ancestral Crossbow
+    description: A crossbow made by the original elves, whose production method is highly classified. It sharpens the eyes of the wielder.
+Ancestral Greatshield:
+  name: 先祖巨盾
+  description: 由原初精灵所制的巨盾，制法高度保密。会让持有者生出砸碎一切的冲动。
+  _en:
+    name: Ancestral Greatshield
+    description: A greatshield made by the original elves, whose production method is highly classified. It gives the wielder the urge to smash.
+Ancestral Kukri:
+  name: 先祖弯刀
+  description: 由原初精灵所制的弯刀，制法高度保密。会颤动，仿佛在寻血。
+  _en:
+    name: Ancestral Kukri
+    description: A kukri made by the original elves, whose production method is highly classified. It vibrates as if seeking blood.
+Ancestral Longclub:
+  name: 先祖长棍
+  description: 由原初精灵所制的长棍，制法高度保密。散发着圣洁气息。
+  _en:
+    name: Ancestral Longclub
+    description: A longclub made by the original elves, whose production method is highly classified. It exudes holiness.
+Ancestral Staff:
+  name: 先祖法杖
+  description: 由原初精灵所制的法杖，制法高度保密。触手滚烫。
+  _en:
+    name: Ancestral Staff
+    description: A staff made by the original elves, whose production method is highly classified. It's hot to the touch.
+Ancestral Whip:
+  name: 先祖长鞭
+  description: 由原初精灵所制的长鞭，制法高度保密。握着它，大地都在颤。
+  _en:
+    name: Ancestral Whip
+    description: A whip made by the original elves, whose production method is highly classified. Holding it makes the ground quiver.
+Angelf Bracer:
+  name: 安格尔夫护腕
+  description: 精灵木制成的华美护腕，让佩戴者的采集天赋得以施展。
+  _en:
+    name: Angelf Bracer
+    description: A beautiful bracer made of elven wood. It allows the wearers gathering potential to shine.
+Angelf Buckler:
+  name: 安格尔夫圆盾
+  description: 最上乘精灵木制成的轻盾，嵌一枚红宝石。
+  _en:
+    name: Angelf Buckler
+    description: A lightweight buckler made of the finest elven wood, set with a ruby.
+Angelf Crossbow:
+  name: 安格尔夫弩
+  description: 高度可定制的弩，精灵猎人爱它的灵活。
+  _en:
+    name: Angelf Crossbow
+    description: A highly-customizable crossbow that elven hunters love for its flexibility.
+Angelf Earrings:
+  name: 安格尔夫耳环
+  description: 一对能汲取空气中魔力并为佩戴者凝存起来的耳环。
+  _en:
+    name: Angelf Earrings
+    description: A pair of earrings that absorbs magical energy from the air and condenses it for the wearer's use.
+Angelf Hunting Spear:
+  name: 安格尔夫猎矛
+  description: 精灵猎人偏爱的一种长矛。
+  _en:
+    name: Angelf Hunting Spear
+    description: A spear preferred by elven hunters.
+Angelf Magiclub:
+  name: 安格尔夫魔法棍
+  description: 由绯红与精灵木打造的雅致精灵造物。轻巧，却颇有杀伤力。
+  _en:
+    name: Angelf Magiclub
+    description: An elegant elven construction made of crimson and elven wood. It's lightweight, but packs a punch.
+Angelf Pike:
+  name: 安格尔夫长枪
+  description: 最上乘精灵木制成的长枪，枪尖镶精制绯红。
+  _en:
+    name: Angelf Pike
+    description: A pike made of the finest elven wood, tipped with refined crimson.
+Angelf Spellaimer:
+  name: 安格尔夫法瞄器
+  description: 一件可塑的精灵法器，让使用者能大幅定制自己的魔法。
+  _en:
+    name: Angelf Spellaimer
+    description: A malleable elven artifact that allows the user to heavily customize their magic.
+Angelf Staff:
+  name: 安格尔夫法杖
+  description: 以最上乘精灵木打造的法杖。
+  _en:
+    name: Angelf Staff
+    description: A staff made of the finest elven wood.
+Animalistic Conglomeration:
+  name: 兽性聚合体
+  description: 各种动物部件拼凑成的护符，对各类敌人都有更高的效果。
+  _en:
+    name: Animalistic Conglomeration
+    description: A conglomeration of animal parts, increasing effectiveness against all manner of foes.
+Antigonus Artifact:
+  name: 安提柯法器
+  description: 一件来历古怪的远古神秘法器。没有学者能辨认出它的制作者。
+  _en:
+    name: Antigonus Artifact
+    description: An ancient, mystical artifact with a strange origin. No scholar has managed to identify its maker.
+Arrows of Fiore:
+  name: 菲奥雷之箭
+  description: 追忆之箭，以创始者对抗遗忘之术重铸。它们记得菲奥蕾·贾德——她几乎消失在恶魔的祭坛上。
+  _en:
+    name: Arrows of Fiore
+    description: Memoriam arrows, reforged by the Founder's technique against the forgetting. They remember Fiore Jadd, who nearly vanished on a demon's altar.
+Ascetic's Prayer Beads:
+  name: 苦修者念珠
+  description: 古代幽暗人用来祈求救赎的念珠。
+  _en:
+    name: Ascetic's Prayer Beads
+    description: Beads that ancient Cimmerians used to pray for salvation.
+Baselard of Izchak:
+  name: 伊兹查克短剑
+  description: 一把追忆短剑，以创始者对抗遗忘之术重铸。它记得伊兹查克——王国的第一批道路便是用他的钱币铺成。
+  _en:
+    name: Baselard of Izchak
+    description: A memoriam baselard, reforged by the Founder's technique against the forgetting. It remembers Izchak, whose coin paid for the kingdom's first roads.
+Berserker's Brand:
+  name: 狂战士之烙印
+  description: 所有费尔狂战士都会戴的戒指，用以滋养怒火。提升体力，并让能量流动顺畅。
+  _en:
+    name: Berserker's Brand
+    description: A ring worn by all fel berserkers, to help cultivate their rage. It increases their stamina and makes their energy flow smoothly.
+Bone-Hewn Cloak:
+  name: 骨制斗篷
+  description: 皮革与骨骼制成的斗篷，每走一步都微微作响。
+  _en:
+    name: Bone-Hewn Cloak
+    description: A cloak made of leather and bone, rattling faintly with each step.
+Chillcloth Cap:
+  name: 寒布帽
+  description: 贴合的咒线帽，雪会顺着它滑落。
+  _en:
+    name: Chillcloth Cap
+    description: A snug spellthread cap. Snow slides right off of it.
+Chillcloth Coat:
+  name: 寒布外套
+  description: 缠绕费尔霜的咒线长外套。挡得住寒，也放得进热。
+  _en:
+    name: Chillcloth Coat
+    description: A long coat of spellthread woven around felfrost. It keeps the cold out, but lets the heat in.
+Cimmerian Bangle:
+  name: 幽暗手镯
+  description: 古代幽暗人佩戴的手镯，助佩戴者抵御最黑暗的魔法。
+  _en:
+    name: Cimmerian Bangle
+    description: A bangle worn by the ancient Cimmerians. It helps the wearer resist the darkest of magic.
+Cimmerian Bow:
+  name: 幽暗弓
+  description: 一种古老样式的弓，助佩戴者抵御黑暗魔法。
+  _en:
+    name: Cimmerian Bow
+    description: An ancient style of bow that helps the wearer resist dark magic.
+Cimmerian Bracer:
+  name: 幽暗护腕
+  description: 幽暗样式的护腕，助佩戴者抵御最黑暗的魔法。
+  _en:
+    name: Cimmerian Bracer
+    description: A bracer made in the Cimmerian style. It helps the wearer resist the darkest of magic.
+Cimmerian Cloak:
+  name: 幽暗斗篷
+  description: 一种几乎失传的斗篷样式，如今已属罕见。
+  _en:
+    name: Cimmerian Cloak
+    description: A style of cloak nearly lost to time. It's a rare find in modern society.
+Cimmerian Darkhat:
+  name: 幽暗暗帽
+  description: 一顶几乎失传的帽子，护佩戴者免受最黑暗的魔法。
+  _en:
+    name: Cimmerian Darkhat
+    description: A hat nearly lost to time. It protects the wearer from the darkest of magic.
+Cimmerian Ring:
+  name: 幽暗戒指
+  description: 掺入幽暗粉尘锻成的戒指，光芒强得令人难以抗拒。
+  _en:
+    name: Cimmerian Ring
+    description: A ring forged with cimmerian dust, giving it an irresistibly strong glow.
+Cloak of Adventuring:
+  name: 冒险斗篷
+  description: 新手冒险者常穿的斗篷，补过不止一次，却仍撑得住。
+  _en:
+    name: Cloak of Adventuring
+    description: A cloak that is worn by beginning adventurers, patched more than once but still holding together.
+Copper Bangle:
+  name: 铜手镯
+  description: 一只铜手镯。算不上什么好东西，但很时髦。
+  _en:
+    name: Copper Bangle
+    description: A bangle made of copper. It's not much, but it is fashionable.
+Copper Breastplate:
+  name: 铜胸甲
+  description: 公爵领制式铜胸甲，阅兵时锃亮，真打起来一磕就凹。
+  _en:
+    name: Copper Breastplate
+    description: A Duchy-made breastplate made of copper, gleaming bright on parade but dented easily in a real fight.
+Copper Crossbow:
+  name: 铜弩
+  description: 公爵领制式弩，以铜为主，稍沉但可靠。
+  _en:
+    name: Copper Crossbow
+    description: A Duchy-made crossbow made mostly of copper, reliable if a bit heavy.
+Copper Dagger:
+  name: 铜匕首
+  description: 一柄铜匕首。威力不大，但买得起。
+  _en:
+    name: Copper Dagger
+    description: A dagger made of copper. It is not very powerful, but it is affordable.
+Copper Dirk:
+  name: 铜短剑
+  description: 一柄铜短剑。威力不大，但买得起。
+  _en:
+    name: Copper Dirk
+    description: A dirk made of copper. It is not very powerful, but it is affordable.
+Copper Gear:
+  name: 铜齿轮
+  description: 一枚小铜齿轮，莫名有种摄人的吸引力，取自某台久被遗忘的大机器。
+  _en:
+    name: Copper Gear
+    description: A small copper gear that seems strangely entrancing, plucked from some larger, long-forgotten machine.
+Copper Greatmace:
+  name: 铜巨锤
+  description: 公爵领制式巨锤，以铜为主，为震慑多于精巧而造。
+  _en:
+    name: Copper Greatmace
+    description: A Duchy-made greatmace, composed primarily of copper, built more for intimidation than finesse.
+Copper Helm:
+  name: 铜盔
+  description: 公爵领配发给新兵的铜制头盔。
+  _en:
+    name: Copper Helm
+    description: A duchy-made helm crafted from copper, standard issue for Duchy recruits.
+Copper Mace:
+  name: 铜钉锤
+  description: 铜与韦尔根木制成的魔法钉锤，每次挥动都噼啪作响。
+  _en:
+    name: Copper Mace
+    description: A magical mace made of copper and wergen wood, crackling faintly with each swing.
+Copper Ring:
+  name: 铜戒指
+  description: 一枚铜戒指。算不上什么好东西，但很时髦。
+  _en:
+    name: Copper Ring
+    description: A ring made of copper. It's not much, but it is fashionable.
+Copper Shield:
+  name: 铜盾
+  description: 以铜打造的盾牌，撑不了几下。
+  _en:
+    name: Copper Shield
+    description: A shield made of copper. It won't put up much of a fight.
+Copper Spear:
+  name: 铜矛
+  description: 铜尖长矛。威力不大，但买得起。
+  _en:
+    name: Copper Spear
+    description: A spear tipped with copper. It is not very powerful, but it is affordable.
+Copper Sword:
+  name: 铜剑
+  description: 一柄铜剑。威力不大，但买得起。
+  _en:
+    name: Copper Sword
+    description: A sword made of copper. It is not very powerful, but it is affordable.
+Copper Whip:
+  name: 铜鞭
+  description: 铜与韦尔根木制成的魔法长鞭，命中时迸出魔法火花。
+  _en:
+    name: Copper Whip
+    description: A magical whip made of copper and wergen wood, cracking with a spark of magic on impact.
+Copperbone Mace:
+  name: 铜骨钉锤
+  description: 骨骼注铜制成的钉锤，砸下去沉稳有力。
+  _en:
+    name: Copperbone Mace
+    description: A mace made of bones infused with copper to create a sturdy, powerful thud.
+Coppergob Dagger:
+  name: 铜哥布匕首
+  description: 一把哥布林以原始锻法粗制的匕首，照样好使。
+  _en:
+    name: Coppergob Dagger
+    description: A crudely-made dagger, crafted by goblins using primitive forging techniques, but effective all the same.
+Coppergob Dirk:
+  name: 铜哥布短剑
+  description: 一把哥布林以原始锻法粗制的短剑，照样好使。
+  _en:
+    name: Coppergob Dirk
+    description: A crudely-made dirk, crafted by goblins using primitive forging techniques, but effective all the same.
+Coppersilk Breastplate:
+  name: 铜绸胸甲
+  description: 铜绸打造的胸甲，比看上去更轻。
+  _en:
+    name: Coppersilk Breastplate
+    description: A breastplate made of coppersilk, lighter than it looks.
+Coppersilk Robe:
+  name: 铜绸长袍
+  description: 铜绸长袍，即便在激战中也触手冰凉。
+  _en:
+    name: Coppersilk Robe
+    description: A robe made of coppersilk, cool to the touch even in the heat of battle.
+Copperslime Amulet:
+  name: 铜史莱姆护符
+  description: 铜史莱姆制成的护符，仍嗡嗡回响着残余魔力。
+  _en:
+    name: Copperslime Amulet
+    description: An amulet made of copperslime, humming faintly with leftover magic.
+Copperslime Breastplate:
+  name: 铜史莱姆胸甲
+  description: 铜史莱姆胸甲，摸上去还带着炉温。
+  _en:
+    name: Copperslime Breastplate
+    description: A breastplate made of copperslime, still faintly warm from the forge.
+Copperslime Dagger:
+  name: 铜史莱姆匕首
+  description: 铜史莱姆匕首，轻得足以快速精准地突刺。
+  _en:
+    name: Copperslime Dagger
+    description: A dagger made of copperslime, light enough for a quick, precise strike.
+Copperslime Mace:
+  name: 铜史莱姆钉锤
+  description: 铜史莱姆与韦尔根木制成的魔法钉锤，黏液缓解了大部分后坐力。
+  _en:
+    name: Copperslime Mace
+    description: A magical mace made of copperslime and wergen wood, the slime dampening the worst of the recoil.
+Copperslime Shield:
+  name: 铜史莱姆盾
+  description: 铜史莱姆制成的盾，软得不像一面盾该有的样子。
+  _en:
+    name: Copperslime Shield
+    description: A shield made of copperslime, squishier than a shield has any right to be.
+Copperslime Sword:
+  name: 铜史莱姆剑
+  description: 铜史莱姆制成的剑，刃光始终不灭。
+  _en:
+    name: Copperslime Sword
+    description: A sword made of copperslime, the blade never quite losing its shine.
+Copperslime Whip:
+  name: 铜史莱姆鞭
+  description: 铜史莱姆与韦尔根木制成的魔法长鞭，每次挥击都留下淡淡残迹。
+  _en:
+    name: Copperslime Whip
+    description: A magical whip made of copperslime and wergen wood, leaving a faint residue with every strike.
+Copperspun Chain:
+  name: 铜纺链
+  description: 以肌肉纤维与金属绞成的铜链，触手温热得令人不安。
+  _en:
+    name: Copperspun Chain
+    description: A copper chain spun together from muscle fiber and metal, unnervingly warm to the touch.
+Cowl of Gaius:
+  name: 盖乌斯风帽
+  description: 一顶追忆风帽，以创始者对抗遗忘之术重铸。它记得山僧盖乌斯·莱因哈特，以及那座山上守住的每一个秘密。
+  _en:
+    name: Cowl of Gaius
+    description: A memoriam cowl, reforged by the Founder's technique against the forgetting. It remembers the mountain monk Gaius Reinhardt, and every secret kept on that mountain.
+Crimgold Gauntlets:
+  name: 绯金护手
+  description: 一双有助于调节血流的护手，给佩戴者力量与循环。
+  _en:
+    name: Crimgold Gauntlets
+    description: A pair of gauntlets that help regulate blood flow and give the wearer strength and circulation.
+Crimgold Greatmace:
+  name: 绯金巨锤
+  description: 以绯红打造的超大钉锤。打人很疼！
+  _en:
+    name: Crimgold Greatmace
+    description: An oversized mace made of crimson. It hurts!
+Crimgold Helm:
+  name: 绯金盔
+  description: 以精灵工艺将绯红与黄金熔铸而成的头盔，让佩戴者觉得更健康。
+  _en:
+    name: Crimgold Helm
+    description: A helm made with the elven craftsmanship that fuses crimson and gold. It makes the wearer feel more healthy.
+Crimgold Platemail:
+  name: 绯金板甲
+  description: 一套由绯红与黄金打造的华美板甲。
+  _en:
+    name: Crimgold Platemail
+    description: A beautifully-crafted set of platemail made of crimson and gold.
+Crimgold Whip:
+  name: 绯金鞭
+  description: 绯红纺成并镶金的长鞭。比寻常长鞭更柔韧，抽起来照样疼！
+  _en:
+    name: Crimgold Whip
+    description: A whip made of spun crimson, and set with gold. It's more malleable than the average whip, and it still stings!
+Crimsilk Cap:
+  name: 绯绸帽
+  description: 由绯红与精灵丝制成的注法帽，提升佩戴者的魔力。
+  _en:
+    name: Crimsilk Cap
+    description: A magically-infused cap made of crimson and elfsilk. It increases the magical prowess of the wearer.
+Crimsilk Cloak:
+  name: 绯绸斗篷
+  description: 一件以绯红与精灵丝织成的华丽精灵斗篷，对兵刃与天气都有不错的防护。
+  _en:
+    name: Crimsilk Cloak
+    description: A fancy elven cloak spun with crimson, utilizing their signature elfsilk. It provides decent protection from both weaponry and the elements.
+Crimsilk Hat:
+  name: 绯绸帽
+  description: 由绯红与精灵丝制成的简约雅帽，提升佩戴者的体魄。
+  _en:
+    name: Crimsilk Hat
+    description: A simple but elegant hat made of crimson and elfsilk. It increases the physical prowess of the wearer.
+Crimsilk Shroud:
+  name: 绯绸殓衣
+  description: 以最上乘精灵丝与绯红纺成的殓衣，护佩戴者抵御恶劣环境，提升其生命力。
+  _en:
+    name: Crimsilk Shroud
+    description: A shroud spun of the finest elfsilk and crimson. It protects the wearer from harsh elements, increasing their vitality.
+Crimson Bangle:
+  name: 绯红手镯
+  description: 一只绯红手镯，让佩戴者更加警觉。
+  _en:
+    name: Crimson Bangle
+    description: A bangle made of crimson that ensures the wearer is more alert.
+Crimson Baselard:
+  name: 绯红宽刃短剑
+  description: 以绯红打造的强力匕首。
+  _en:
+    name: Crimson Baselard
+    description: A powerful dagger made of crimson.
+Crimson Bastard Sword:
+  name: 绯红手半剑
+  description: 以绯红打造的强力剑。
+  _en:
+    name: Crimson Bastard Sword
+    description: A powerful sword made of crimson.
+Crimson Bracer:
+  name: 绯红护腕
+  description: 佩戴后更易砍伐木材的护腕。
+  _en:
+    name: Crimson Bracer
+    description: A bracer that, when worn, makes it easier to chop wood.
+Crimson Breastplate:
+  name: 绯红胸甲
+  description: 绯红制成的胸甲。它很擅长把佩戴者的血留在里面！
+  _en:
+    name: Crimson Breastplate
+    description: A breastplate made of crimson. It does a good job of keeping the wearers blood on the inside!
+Crimson Course:
+  name: 绯红之路
+  description: 一对绯红耳环，助佩戴者抵御流血。
+  _en:
+    name: Crimson Course
+    description: A pair of earrings made of crimson that helps the wearer resist external blood flow.
+Crimson Dagger:
+  name: 绯红匕首
+  description: 以绯红打造的简易匕首。
+  _en:
+    name: Crimson Dagger
+    description: A simple dagger made of crimson.
+Crimson Dirk:
+  name: 绯红短剑
+  description: 以绯红打造的简易短剑。
+  _en:
+    name: Crimson Dirk
+    description: A simple dirk made of crimson.
+Crimson Helm:
+  name: 绯红盔
+  description: 以绯红打造的盔，大幅延长佩戴者的寿命。
+  _en:
+    name: Crimson Helm
+    description: A helm crafted from crimson, it massively increases the lifespan of the wearer.
+Crimson Ring:
+  name: 绯红戒指
+  description: 一枚简约百搭的绯红戒指。
+  _en:
+    name: Crimson Ring
+    description: A simple crimson ring with broad appeal.
+Crimson Shank:
+  name: 绯红短刃
+  description: 一把非常规的短剑，给予佩戴者额外的突刺力而非机动性。
+  _en:
+    name: Crimson Shank
+    description: An unconvential dirk that give the wearer extra thrusting power rather than mobility.
+Crimson Shield:
+  name: 绯红盾
+  description: 以绯红打造的简易防护盾。
+  _en:
+    name: Crimson Shield
+    description: A simple protective shield made of crimson.
+Crimson Spellaimer:
+  name: 绯红法瞄器
+  description: 一件现代精灵法器，借绯红的魔力助人瞄准法术。
+  _en:
+    name: Crimson Spellaimer
+    description: A modern elven artifact that helps aim spells using the magical power of crimson.
+Crimson Staff:
+  name: 绯红法杖
+  description: 完全由绯红打造的法杖。
+  _en:
+    name: Crimson Staff
+    description: A staff made purely of crimson.
+Crimson Sword:
+  name: 赤红剑
+  description: 化石木与木绒制成的剑，结实耐用好上手。
+  _en:
+    name: Crimson Sword
+    description: A sword crafted with petrifiwood and timberfuzz, making a sturdy weapon that's also easy to use.
+Crimson Whip:
+  name: 绯红鞭
+  description: 一条绯红纺成的长鞭。既提升使用者的力量，也提升其智力。
+  _en:
+    name: Crimson Whip
+    description: A whip made of spun crimson. It increases the strength of its user as well as their intelligence.
+Crimson-tipped Arrow:
+  name: 绯红尖箭
+  description: 最上乘精灵木制成、绯红为尖的箭。效果太好，几乎感觉不到它的力量与锋利。
+  _en:
+    name: Crimson-tipped Arrow
+    description: An arrow made of the finest elven wood and tipped with crimson. The intensity and sharpness is hardly felt with how effective it is.
+Crimwood Bow:
+  name: 绯木弓
+  description: 以绯红与精灵芯木制成的弓。结构扎实又轻巧，几乎让人忘了它的存在。
+  _en:
+    name: Crimwood Bow
+    description: A bow made of both crimson and elven corewood. The construction is so solid and lightweight it's hard to remember that it's there.
+Crown of the Larsian King:
+  name: 拉尔西安国王之冠
+  description: 一顶追忆之盔，以创始者对抗遗忘之术重铸。它记得那位拉尔西安国王——他的城市只靠贸易便保住了形貌。
+  _en:
+    name: Crown of the Larsian King
+    description: A memoriam helm, reforged by the Founder's technique against the forgetting. It remembers the Larsian king, whose city kept its shape through trade alone.
+Crude Copper Breastplate:
+  name: 粗糙铜胸甲
+  description: 一件铜制胸甲，出自某位哥布林「匠人」的粗手。
+  _en:
+    name: Crude Copper Breastplate
+    description: A breastplate made of copper, crudely by a goblin "artisan".
+Crude Copper Helm:
+  name: 粗糙铜盔
+  description: 哥布林打造的铜盔。铜料极多，非常沉，但防御极佳。
+  _en:
+    name: Crude Copper Helm
+    description: A goblin-made helm crafted from copper. It has a lot of copper and is really heavy, but very defensive.
+Crystalfrost Bulwark:
+  name: 晶霜壁垒
+  description: 覆有晶霜鳞片的费尔钢盾。
+  _en:
+    name: Crystalfrost Bulwark
+    description: A fel steel shield plated with crystalfrost scales.
+Deathchill Bulwark:
+  name: 死寒壁垒
+  description: 一面强力的盾，以死寒布料加固，连最严酷的寒冷也能削弱。
+  _en:
+    name: Deathchill Bulwark
+    description: A powerful shield, reinforced with deathchill cloth to mitigate even the harshest of cold.
+Deathchill Mantle:
+  name: 死寒披风
+  description: 内衬死寒布料的钢线披风。
+  _en:
+    name: Deathchill Mantle
+    description: A steelthread mantle lined with deathchill cloth.
+Demongold Chainscythe:
+  name: 魔金链镰
+  description: 一把散发恶魔与绯红之力的链镰。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Chainscythe
+    description: A chainscythe emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Cleaver:
+  name: 魔金砍刀
+  description: 一把散发恶魔与绯红之力的砍刀。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Cleaver
+    description: A cleaver emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Defender:
+  name: 魔金守护者
+  description: 一面散发恶魔与绯红之力的盾。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Defender
+    description: A shield emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Flyssa:
+  name: 魔金弗利萨刀
+  description: 一把散发恶魔与绯红之力的弗利萨刀。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Flyssa
+    description: A flyssa emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Gauntlets:
+  name: 魔金护手
+  description: 一双散发恶魔与绯红之力的护手。似乎由腐化的绯红制成，大幅提升佩戴者的精细操作灵巧度。
+  _en:
+    name: Demongold Gauntlets
+    description: A pair of gauntlets emitting demonic and crimson energies. It seems to be made of corrupted crimson. It improves the wearer's fine-movement dexterity substantially.
+Demongold Hammer:
+  name: 魔金锤
+  description: 一把散发恶魔与绯红之力的锤。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Hammer
+    description: A hammer emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Orbstaff:
+  name: 魔金球杖
+  description: 一把散发恶魔与绯红之力的球杖。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Orbstaff
+    description: An orbstaff emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Plate:
+  name: 魔金板甲
+  description: 一件散发恶魔与绯红之力的胸甲。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Plate
+    description: A breastplate emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Protector:
+  name: 魔金守护者
+  description: 一顶散发恶魔与绯红之力的头盔。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Protector
+    description: A helmet emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Stiletto:
+  name: 魔金短刺
+  description: 一把散发恶魔与绯红之力的短刺。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Stiletto
+    description: A stiletto emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demongold Trident:
+  name: 魔金三叉戟
+  description: 一把散发恶魔与绯红之力的三叉戟。似乎由腐化的绯红制成。
+  _en:
+    name: Demongold Trident
+    description: A trident emitting demonic and crimson energies. It seems to be made of corrupted crimson.
+Demonic Arrow:
+  name: 恶魔箭
+  description: 精炼费尔铜制成的箭，穿透力无可比拟。
+  _en:
+    name: Demonic Arrow
+    description: An arrow made from refined fel copper. It's piercing capabilities are incomparable.
+Demonic Bow:
+  name: 恶魔弓
+  description: 制式的恶魔弓。
+  _en:
+    name: Demonic Bow
+    description: A standard-issue demon bow.
+Demonic Dagger:
+  name: 恶魔匕首
+  description: 制式的恶魔匕首。
+  _en:
+    name: Demonic Dagger
+    description: A standard-issue demon dagger.
+Demonic Helm:
+  name: 恶魔盔
+  description: 制式恶魔军用盔。它保护身体最关键的部分。
+  _en:
+    name: Demonic Helm
+    description: A standard military-issue demon helm. It protects the most critical part of the body.
+Demonic Mace:
+  name: 恶魔钉锤
+  description: 制式的恶魔钉锤。
+  _en:
+    name: Demonic Mace
+    description: A standard-issue demon mace.
+Demonic Platemail:
+  name: 恶魔板甲
+  description: 制式恶魔板甲。它保护身体的另一处要害。
+  _en:
+    name: Demonic Platemail
+    description: A standard-issue demon platemail. It protects another critical part of the body.
+Demonic Shield:
+  name: 恶魔盾
+  description: 制式的恶魔盾牌。
+  _en:
+    name: Demonic Shield
+    description: A standard-issue demon shield.
+Demonic Spear:
+  name: 恶魔矛
+  description: 制式的恶魔长矛。
+  _en:
+    name: Demonic Spear
+    description: A standard-issue demon spear.
+Demonic Staff:
+  name: 恶魔法杖
+  description: 制式的恶魔法杖。
+  _en:
+    name: Demonic Staff
+    description: A standard-issue demon staff.
+Demonic Stiletto:
+  name: 恶魔短刺
+  description: 制式的恶魔短刺。
+  _en:
+    name: Demonic Stiletto
+    description: A standard-issue demon stiletto.
+Demonic Sword:
+  name: 恶魔剑
+  description: 制式的恶魔剑。
+  _en:
+    name: Demonic Sword
+    description: A standard-issue demon sword.
+Demonic Tophat:
+  name: 恶魔礼帽
+  description: 邪气十足！
+  _en:
+    name: Demonic Tophat
+    description: Devilish!
+Demonic Tunic:
+  name: 恶魔外衣
+  description: 为恶魔士兵常备的束腰外衣。
+  _en:
+    name: Demonic Tunic
+    description: A tunic commonly made for demonic soldiers.
+Demonic Whip:
+  name: 恶魔鞭
+  description: 制式的恶魔长鞭。
+  _en:
+    name: Demonic Whip
+    description: A standard-issue demon whip.
+Desert Bangle:
+  name: 沙漠手镯
+  description: 拉尔西亚人制作的手镯，助佩戴者保持凉爽，抵御沙漠酷热。
+  _en:
+    name: Desert Bangle
+    description: A bangle made by the Larsians to help keep the wearer cool and resist the scorching desert heat.
+Desert Heatcharm:
+  name: 沙漠热护符
+  description: 内含坚水的小护符，助佩戴者在酷热中保持水分。
+  _en:
+    name: Desert Heatcharm
+    description: A small charm containing firmwater that helps the wearer stay hydrated in the scorching heat.
+Desert Ring:
+  name: 沙漠戒指
+  description: 一种在拉尔西亚沙漠流行起来的戒指样式，拉尔西亚人视之为身份象征。
+  _en:
+    name: Desert Ring
+    description: A ring style popularized in the Larsian desert. Larsians treat it as a status symbol.
+Desert Sandals:
+  name: 沙漠凉鞋
+  description: 拉尔西亚人偏爱的凉鞋，让人能在粗粝沙地上平稳行走。
+  _en:
+    name: Desert Sandals
+    description: A pair of sandals favored by the Larsians. They allow for smooth travel in rough desert sands.
+Diamond Band:
+  name: 钻石指环
+  description: 嵌着一颗钻石的素面费尔铁戒指。
+  _en:
+    name: Diamond Band
+    description: A plain fel iron ring set with a single diamond.
+Earrings of Elena:
+  name: 埃琳娜耳环
+  description: 追忆耳环，以创始者对抗遗忘之术重铸。它们记得埃琳娜·贾德——菲奥蕾背离正道时，她仍守着精灵乡之路。
+  _en:
+    name: Earrings of Elena
+    description: Memoriam earrings, reforged by the Founder's technique against the forgetting. They remember Elena Jadd, who kept to Elfheim's path when Fiore left it.
+Elfsilk Hat:
+  name: 精灵丝帽
+  description: 由精灵及其独门精制丝线缝制的雅致帽子。
+  _en:
+    name: Elfsilk Hat
+    description: An elegant hat crafted by elves and their uniquely-refined silk.
+Elfsilk Shirt:
+  name: 精灵丝衬衫
+  description: 精灵裁制的雅致衬衫，以特别精制的丝线缝成。
+  _en:
+    name: Elfsilk Shirt
+    description: An elegant shirt crated by elves and tailored with specially-refined silk.
+Elven Aiming Artifact:
+  name: 精灵瞄准法器
+  description: 一件古老精灵法器，助见习施法者校准法术。
+  _en:
+    name: Elven Aiming Artifact
+    description: An ancient elven artifact that helps apprentice casters aim their spells.
+Elven Shield Copycat:
+  name: 精灵盾模仿
+  description: 一柄精灵木制成的盾，可手艺没他们那么好。笨重的分量会打乱持有者的下盘。
+  _en:
+    name: Elven Shield Copycat
+    description: A shield made of elven wood, but... not quite as well as they would do it. Its clumsy weight throws off the wielder's footing.
+Elvenwood Arrow:
+  name: 精灵木箭
+  description: 精灵木削成的尖木箭，飞行时会轻轻鸣响。
+  _en:
+    name: Elvenwood Arrow
+    description: A sharpened wooden arrow, carved from elven wood. It whistles softly in flight.
+Elvenwood Axe:
+  name: 精灵木斧
+  description: 精灵木雕琢而成的美型手斧，轻得可以投掷，利得无需投掷。
+  _en:
+    name: Elvenwood Axe
+    description: A beautifully carved handaxe made of elven wood, light enough to throw, sharp enough not to need to.
+Elvenwood Azurite Ring:
+  name: 精灵木蓝铜矿戒指
+  description: 精灵木雕成的戒指，镶着月光下会轻轻嗡鸣的蓝铜矿。
+  _en:
+    name: Elvenwood Azurite Ring
+    description: A ring carved out of elven wood, and set with azurite that hums faintly under moonlight.
+Elvenwood Bow:
+  name: 精灵木弓
+  description: 精灵木雕琢而成的美弓，弦以无人能仿的纤维绞成。
+  _en:
+    name: Elvenwood Bow
+    description: A beautifully carved bow made of elven wood, strung with fibers no outsider knows how to replicate.
+Elvenwood Broom:
+  name: 精灵木扫帚
+  description: 精灵木与亚麻纤维制成的扫帚。打扫得出奇干净，还能让使用者身体康健！
+  _en:
+    name: Elvenwood Broom
+    description: A broom made of elven wood and linen fibers. It cleans surprisingly well, keeping its user in good health!
+Elvenwood Dagger:
+  name: 精灵木匕首
+  description: 精灵木雕琢而成的美匕，配重精准到刃口如剃刀——精细得牺牲重量换取速度。
+  _en:
+    name: Elvenwood Dagger
+    description: A beautifully carved dagger made of elven wood, balanced to a razor's edge - so finely honed it sacrifices heft for speed.
+Elvenwood Harpoon:
+  name: 精灵木鱼叉
+  description: 精灵木雕琢而成的美型鱼叉，为捕鱼而非战争而设计。
+  _en:
+    name: Elvenwood Harpoon
+    description: A beautifully carved harpoon made of elven wood, designed with fishing, not war, in mind.
+Elvenwood Mace:
+  name: 精灵木钉锤
+  description: 完全由精雕精灵木制成的钉锤，优雅之物却有出乎意料的重量。
+  _en:
+    name: Elvenwood Mace
+    description: A mace made only of finely-carved elven wood, surprisingly heavy for something so elegant.
+Elvenwood Malachite Ring:
+  name: 精灵木孔雀石戒指
+  description: 精灵木雕成的戒指，镶着经数代精灵匠人打磨光滑的孔雀石。
+  _en:
+    name: Elvenwood Malachite Ring
+    description: A ring carved out of elven wood, and set with malachite polished smooth by generations of elven crafters.
+Elvenwood Spear:
+  name: 精灵木长矛
+  description: 精灵木雕琢而成的美矛，轻得能快两倍地突刺。
+  _en:
+    name: Elvenwood Spear
+    description: A beautifully carved spear made of elven wood, light enough to thrust twice as fast.
+Elvenwood Staff:
+  name: 精灵木法杖
+  description: 精灵木雕琢而成的华美魔法杖，导引魔力几乎毫无阻滞。
+  _en:
+    name: Elvenwood Staff
+    description: A beautifully carved magical staff made of elven wood, channeling magic with almost no resistance.
+Elvenwood Sword:
+  name: 精灵木剑
+  description: 精灵木雕琢而成的美剑，据说永不变钝。
+  _en:
+    name: Elvenwood Sword
+    description: A beautifully carved sword made of elven wood, said to never dull.
+Elvenwood Whip:
+  name: 精灵木鞭
+  description: 精灵木纤维编成的长鞭，柔韧得出奇且威力不小。
+  _en:
+    name: Elvenwood Whip
+    description: A whip made of elven wood fibers. It's strangely flexible and powerful.
+Fel Arrow:
+  name: 费尔箭
+  description: 以费尔材料制成的箭。用途广泛，普通恶魔也能用。
+  _en:
+    name: Fel Arrow
+    description: An arrow made with fel materiel. It's versatile and usable by the average demon.
+Fel Casting Gloves:
+  name: 费尔施法手套
+  description: 恶魔施法者佩戴的手套，提升准头与输出。
+  _en:
+    name: Fel Casting Gloves
+    description: A pair of gloves worn by demon casters to improve their aim and output.
+Fel Earrings:
+  name: 费尔耳环
+  description: 一对能吸取周身魔法气息的耳环。
+  _en:
+    name: Fel Earrings
+    description: A pair of earrings that absorb magic from the air around them.
+Fel Energy Loop:
+  name: 费尔能量环
+  description: 注满回旋费尔之力的戒指，大幅提升佩戴者的能量。
+  _en:
+    name: Fel Energy Loop
+    description: A ring infused with swirling fel energies. It increases the energy levels of the wearer substantially.
+Fel Infantry Sword:
+  name: 费尔步兵剑
+  description: 为简单恶魔所备的简易恶魔剑。
+  _en:
+    name: Fel Infantry Sword
+    description: A simple demonic sword made for simple demons to wield.
+Fel Luckgem:
+  name: 费尔幸运宝石
+  description: 能为持有者带来好运的宝石。
+  _en:
+    name: Fel Luckgem
+    description: A gem that grants great luck to those who hold it.
+Fel Morganite Brooch:
+  name: 费尔摩根石胸针
+  description: 镶费尔摩根石的胸针，提升佩戴者的坚韧。
+  _en:
+    name: Fel Morganite Brooch
+    description: A brooch, set with fel-infused morganite. It increases the resilience of the wearer.
+Fel Puzzle Box:
+  name: 费尔谜题盒
+  description: 一只远古机关盒，灌注费尔之力，会以谜样的方式指引使用者前行。
+  _en:
+    name: Fel Puzzle Box
+    description: An ancient puzzle box, imbued with fel energies. It guides the user forward in an enigmatic fashion.
+Fel Roguish Dirk:
+  name: 费尔盗匪短剑
+  description: 发给恶魔刺客的隐蔽短剑。
+  _en:
+    name: Fel Roguish Dirk
+    description: A stealthy dirk given to demonic assassins.
+Fel Spear:
+  name: 费尔矛
+  description: 恶魔村民常用的简易长矛，用来驱赶或猎捕当地野兽。
+  _en:
+    name: Fel Spear
+    description: A simple spear often utilized by demon villagers to chase off or hunt local wildlife.
+Fel Speedboots:
+  name: 费尔疾行靴
+  description: 恶魔斥候穿的靴子，让他们跑得飞快。
+  _en:
+    name: Fel Speedboots
+    description: A pair of boots worn by demon scouts, which allows them to run extremely fast.
+Fel Taming Chain:
+  name: 费尔驯服链
+  description: 恶魔村民用来驯服当地野兽的锁链。
+  _en:
+    name: Fel Taming Chain
+    description: A chain carried by demon villagers to help tame the local wildlife.
+Fel Villager Armor:
+  name: 费尔村民护甲
+  description: 守卫恶魔村庄者常穿的护甲。
+  _en:
+    name: Fel Villager Armor
+    description: An armor piece commonly worn by those defending demon villages.
+Fel Villager Cloak:
+  name: 费尔村民斗篷
+  description: 为恶魔村民抵御费尔路恶劣气候而制的斗篷。
+  _en:
+    name: Fel Villager Cloak
+    description: A cloak typically made for demon villagers to resist the harsh Felway climate.
+Fel Villager Hat:
+  name: 费尔村民帽
+  description: 为恶魔村民抵御费尔路恶劣气候而制的帽子。
+  _en:
+    name: Fel Villager Hat
+    description: A hat typically made for demon villagers to resist the harsh Felway climate.
+Fel Villager Helm:
+  name: 费尔村民头盔
+  description: 恶魔在击退田间生物时常用的头盔。
+  _en:
+    name: Fel Villager Helm
+    description: A helmet commonly used by demons whilst fighting off creatures from the fields they tend.
+Felforged Armor:
+  name: 费尔锻造护甲
+  description: 一整副经寒锻的费尔铁板甲。恶魔自身暖不起来以抵御严寒——这副甲能帮上忙。
+  _en:
+    name: Felforged Armor
+    description: A full suit of fel iron plate, tempered against the cold. Demons can't stay warm enough on their own to mitigate the chill - this helps.
+Felforged Blocker:
+  name: 费尔锻造格挡者
+  description: 以霜木加固的厚重费尔铁盾。
+  _en:
+    name: Felforged Blocker
+    description: A heavy shield of fel iron, braced with frostwood.
+Felforged Bracers:
+  name: 费尔锻造护腕
+  description: 缠绕咒线的费尔铁护腕。
+  _en:
+    name: Felforged Bracers
+    description: A pair of fel iron bracers wrapped in spellthread.
+Felforged Chain:
+  name: 费尔锻造链
+  description: 一条粗费尔铁链，恶魔用它把金属从山上运下来。
+  _en:
+    name: Felforged Chain
+    description: A thick fel iron chain, used by demons to help haul metals down the mountain.
+Felforged Diamondtip:
+  name: 费尔锻造钻尖
+  description: 钻尖费尔铁匕首。适合雕刻，或别的刀子活。
+  _en:
+    name: Felforged Diamondtip
+    description: A fel iron dagger with a diamond point. Useful for carving or other knifely tasks.
+Felforged Dodger:
+  name: 费尔锻造闪避者
+  description: 霜木柄上嵌着钻石的短剑。
+  _en:
+    name: Felforged Dodger
+    description: A diamond-studded dirk on a frostwood handle.
+Felforged Protector:
+  name: 费尔锻造守护者
+  description: 山顶守望的恶魔所戴的费尔铁盔，上面覆着一层永不消融的霜。
+  _en:
+    name: Felforged Protector
+    description: A fel iron helm worn by the demons who stand watch on the summit. It has a permanet layer of frost on it.
+Felforged Slicer:
+  name: 费尔锻造切割者
+  description: 配霜木握柄的费尔铁刃。
+  _en:
+    name: Felforged Slicer
+    description: A fel iron blade with a frostwood grip.
+Felforged Smasher:
+  name: 费尔锻造重锤
+  description: 霜木柄费尔铁钉锤。恶魔用它轻松砸开费尔霜。
+  _en:
+    name: Felforged Smasher
+    description: A fel iron mace on a frostwood haft. Demons use it to crack felfrost with ease.
+Felforged Snow Boots:
+  name: 费尔锻造雪靴
+  description: 费尔铁底的靴子，用于穿越深雪。
+  _en:
+    name: Felforged Snow Boots
+    description: A pair of fel iron-soled boots for crossing deep snow.
+Felforged Spellglove:
+  name: 费尔锻造施法手套
+  description: 镶钻并内衬咒线的费尔铁护手。
+  _en:
+    name: Felforged Spellglove
+    description: A fel iron gauntlet set with diamonds and lined with spellthread.
+Felshaped Animal Doll:
+  name: 费尔之形动物人偶
+  description: 一只熟悉动物造型的绒布玩偶。握着它，会涌来一阵敏锐的洞察与知识。
+  _en:
+    name: Felshaped Animal Doll
+    description: A plush doll of a familiar animal. Holding it gives a rush of keen insight and knowledge.
+Felshaped Bracers:
+  name: 费尔之形护腕
+  description: 一对无情汲取所有元素的护腕，前线恶魔常戴。
+  _en:
+    name: Felshaped Bracers
+    description: A pair of bracers that absorb all elements mercilessly, and is commonly worn by frontline demons.
+Felshaped Crown:
+  name: 费尔之形王冠
+  description: 一顶会自动固定于佩戴者的王冠，赋予其强大的再生能力。
+  _en:
+    name: Felshaped Crown
+    description: A crown that fixes itself to the wearer, granting them powerful regenerative capabilities.
+Felshaped Gatherer's Gloves:
+  name: 费尔之形采集者手套
+  description: 一双能让采集更高效的手套。
+  _en:
+    name: Felshaped Gatherer's Gloves
+    description: A pair of gloves that allows for more effective gathering.
+Felshaped Morganite Band:
+  name: 费尔之形摩根石指环
+  description: 嵌着一颗切工完美的摩根石的戒指，散发着强大能量。
+  _en:
+    name: Felshaped Morganite Band
+    description: A ring set with a perfectly-cut morganite. It emanates a powerful energy.
+Forgetter's Amulet:
+  name: 遗忘者护符
+  description: 罗德尼会为你骄傲的。
+  _en:
+    name: Forgetter's Amulet
+    description: Rodney would be so proud.
+Frigid Bolt:
+  name: 寒冽弩矢
+  description: 一根费尔钢尖的箭，箭杆上缚着霜魂。换种语言，该叫它「寻魂者」。
+  _en:
+    name: Frigid Bolt
+    description: A fel steel-tipped arrow with a frostsoul bound to its shaft. In another language, it would be called a soul seeker.
+Frigid Energizer:
+  name: 严寒充能器
+  description: 杖头困住两缕霜魂的霜木法杖，随两极之力震颤。
+  _en:
+    name: Frigid Energizer
+    description: A frostwood staff with two frostsouls caught in its head. It vibrates with antipodal power.
+Frigid Whip:
+  name: 严寒鞭
+  description: 鞭身上织入霜魂的钢线长鞭。
+  _en:
+    name: Frigid Whip
+    description: A steelthread whip with frostsouls woven into its lash.
+Frostbitten Bolt:
+  name: 寒霜弩矢
+  description: 霜针为尖、封于费尔霜中的箭。寒上加寒。
+  _en:
+    name: Frostbitten Bolt
+    description: An arrow tipped with a frostneedle and sealed in felfrost. It's chill layered upon cold.
+Frostbitten Longbow:
+  name: 寒霜长弓
+  description: 高身霜木弓，咒线为弦。射出的箭带着山间的寒意。
+  _en:
+    name: Frostbitten Longbow
+    description: A tall frostwood bow strung with spellthread. Fired arrows carry the chill of the mountain.
+Frostbitten Multifocus:
+  name: 寒霜多焦
+  description: 顶端嵌钻的霜木法杖。费尔霜沿杖身聚拢，磨砺持有者的水系魔法。
+  _en:
+    name: Frostbitten Multifocus
+    description: A frostwood staff crowned with a diamond. Felfrost gathers along the staff, honing its wielder's water magic.
+Frostbitten Trident:
+  name: 寒霜三叉戟
+  description: 霜木三叉戟，顶端包费尔铁，覆以费尔霜。
+  _en:
+    name: Frostbitten Trident
+    description: A frostwood trident capped with fel iron and coated in felfrost.
+Frostbitten Whip:
+  name: 寒霜鞭
+  description: 缀满霜针的咒线长鞭。
+  _en:
+    name: Frostbitten Whip
+    description: A spellthread lash studded with frostneedles.
+Frostpearl Band:
+  name: 霜珍珠指环
+  description: 嵌有霜珍珠与钻石的费尔钢戒指。
+  _en:
+    name: Frostpearl Band
+    description: A fel steel band set with a frostpearl and a diamond.
+Frostskin Legwings:
+  name: 霜皮腿翼
+  description: 绑在腿上的霜皮绑片，带来古怪而轻快的速度。
+  _en:
+    name: Frostskin Legwings
+    description: Frostskin flaps that strap to the legs, granting a strange, whimsical speed.
+Frostsoul Earrings:
+  name: 霜魂耳环
+  description: 一对费尔钢耳环，各含一缕霜魂。它们低语着刺骨的寒冷。
+  _en:
+    name: Frostsoul Earrings
+    description: A pair of fel steel earrings, each holding a frostsoul. They whisper of the bitter cold.
+Frostsoul Pendant:
+  name: 霜魂吊坠
+  description: 丝线链上的一枚钻石吊坠，托着一缕霜魂。那霜魂将为新生而坚持。
+  _en:
+    name: Frostsoul Pendant
+    description: A diamond pendant on a thread chain, cradling a frostsoul. The frostsoul will hold on for new life.
+Frostsoul Ring:
+  name: 霜魂戒指
+  description: 镶钻的费尔钢戒指，石中旋着一缕霜魂。
+  _en:
+    name: Frostsoul Ring
+    description: A fel steel band set with a diamond, a frostsoul swirling inside the stone.
+Froststeel Club:
+  name: 霜钢短棍
+  description: 钉满冰刺的费尔钢棍。
+  _en:
+    name: Froststeel Club
+    description: A fel steel club studded with frozen spikes.
+Froststeel Cutter:
+  name: 霜钢裁剪者
+  description: 以霜魂淬火的宽大费尔钢刃。
+  _en:
+    name: Froststeel Cutter
+    description: A broad fel steel blade, quenched with frostsouls.
+Froststeel Diamondtip:
+  name: 霜钢钻尖
+  description: 钻尖费尔钢匕首，快得能连击两次。
+  _en:
+    name: Froststeel Diamondtip
+    description: A fel steel dagger with a diamond point. It's quick enough to strike twice.
+Froststeel Dodger:
+  name: 霜钢闪避者
+  description: 嵌钻的费尔钢短剑。
+  _en:
+    name: Froststeel Dodger
+    description: A diamond-studded fel steel dirk.
+Froststeel Helm:
+  name: 霜钢盔
+  description: 围绕傀儡冰核打造的费尔钢盔。
+  _en:
+    name: Froststeel Helm
+    description: A fel steel helm built around the frozen core of a construct.
+Froststeel Plate:
+  name: 霜钢板甲
+  description: 装在两块霜核之上的费尔钢板甲。
+  _en:
+    name: Froststeel Plate
+    description: A fel steel plate fitted over a pair of frostcores.
+Froststeel Recurve:
+  name: 霜钢反曲
+  description: 以钢线为弦的霜木反曲弓。
+  _en:
+    name: Froststeel Recurve
+    description: A frostwood recurve strung with steelthread.
+Froststeel Tip:
+  name: 霜钢箭头
+  description: 霜木长矛，费尔钢矛尖，裹满费尔霜。
+  _en:
+    name: Froststeel Tip
+    description: A long frostwood spear with a fel steel point, packed in felfrost.
+Froststeel Tomb:
+  name: 霜钢陵墓
+  description: 一整块封在霜皮中的费尔钢板，用来支撑虚弱的队友。
+  _en:
+    name: Froststeel Tomb
+    description: A towering slab of fel steel sealed in frostskin. It helps support weakened party members.
+Froststrung Bolt:
+  name: 霜弦弩矢
+  description: 霜皮为羽、蟾蜍筋捆扎的霜木弩矢。触手发黏。
+  _en:
+    name: Froststrung Bolt
+    description: A frostwood bolt fletched with frostskin and bound with toadstring. It's sticky to the touch.
+Frostwalker Boots:
+  name: 霜行者靴
+  description: 霜皮底的靴子，专为穿越寒风雪原而不惊醒地下之物而制。
+  _en:
+    name: Frostwalker Boots
+    description: Boots with frostskin soles, made for walking across the Chillswept Snowfield without waking what's beneath it.
+Frostweave Cap:
+  name: 霜织便帽
+  description: 内衬霜皮的钢线帽。
+  _en:
+    name: Frostweave Cap
+    description: A steelthread cap lined with frostskin.
+Frostweave Coat:
+  name: 霜织外套
+  description: 内衬霜皮的厚重钢线外套。
+  _en:
+    name: Frostweave Coat
+    description: A heavy coat of steelthread lined with frostskin.
+Ghostcopper Chain:
+  name: 幽铜链
+  description: 一条改造过的铜纺链，掺入幽铜粉尘成为适合法师的魔法器物。不稳定的粉尘会汲取佩戴者的生命力。
+  _en:
+    name: Ghostcopper Chain
+    description: An adapted copperspun chain, mixed with ghostcopper dust to make a magical artifact suitable for magicians. The unstable dust saps the wearer's vitality.
+Ghostcopper Dirk:
+  name: 幽铜短剑
+  description: 以幽铜矿强化的铜短剑，极善于抵御灵体攻击。
+  _en:
+    name: Ghostcopper Dirk
+    description: A copper dirk enhanced with ghostcopper ore. It's excellent at resisting spiritual attacks.
+Ghostcopper Gear:
+  name: 幽铜齿轮
+  description: 以幽铜粉尘强化的铜质齿轮。
+  _en:
+    name: Ghostcopper Gear
+    description: A copper gear, enhanced with ghostcopper dust.
+Ghostcopper Spear:
+  name: 幽铜矛
+  description: 由普普通通的铜矛加上幽铜粉尘制成的灵质长矛。
+  _en:
+    name: Ghostcopper Spear
+    description: An ethereal spear made from a simple copper spear, as well as ghostcopper dust.
+Ghostly Scroll:
+  name: 幽灵卷轴
+  description: 未沾墨的空白卷轴，萦绕着幽灵之力。
+  _en:
+    name: Ghostly Scroll
+    description: An uninked blank scroll, haunted by ghostly energies.
+Ghostwood Arrow:
+  name: 幽灵木箭
+  description: 泥沼木制成的箭，滴着幽灵黏液。
+  _en:
+    name: Ghostwood Arrow
+    description: An arrow made from mirewood, dripping with ghostly ooze.
+Ghostwood Bow:
+  name: 幽灵木弓
+  description: 精制幽灵木制成的灵质弓，据说会随亡者的低语嗡鸣。
+  _en:
+    name: Ghostwood Bow
+    description: An ethereal bow made of finely-crafted ghostwood, said to hum with the whispers of the departed.
+Ghostwood Dagger:
+  name: 幽灵木匕首
+  description: 幽灵木雕成、以泥沼铁加固的匕首，散发着诡异能量。
+  _en:
+    name: Ghostwood Dagger
+    description: A dagger carved out of ghostwood and made with miremetal. It emits strange energies.
+Ghostwood Shield:
+  name: 幽灵木盾
+  description: 全由幽灵木制成的盾，尺寸虽大却轻得出奇。
+  _en:
+    name: Ghostwood Shield
+    description: A shield made solely of ghostwood, strangely light for its size.
+Gloves of Maxim:
+  name: 马克西姆之手套
+  description: 追忆手套，以创始者对抗遗忘之术重铸。它们记得马克西姆·塔斯尼卡——他为每一件失落的法器翻遍了泥沼。
+  _en:
+    name: Gloves of Maxim
+    description: Memoriam gloves, reforged by the Founder's technique against the forgetting. They remember Maxim Tasnica, who dug through the mire for every lost artifact.
+Goblin Skull:
+  name: 哥布林颅骨
+  description: 哥布林战士的骇人颅骨，据说空洞的眼窝仍在注视。
+  _en:
+    name: Goblin Skull
+    description: A fearsome skull from a goblin warrior, its hollow eyes said to still watch.
+Gobskull Charm:
+  name: 哥布颅骨护符
+  description: 以简易链环与小哥布林颅骨制成的护符，作为成年礼佩戴。
+  _en:
+    name: Gobskull Charm
+    description: A charm crafted with simple chain links and a baby goblin skull, worn as a rite of passage.
+Gold-tipped Arrow:
+  name: 金尖箭
+  description: 最上乘精灵木制成、镶金尖的箭。极易随使用者心意弯转。
+  _en:
+    name: Gold-tipped Arrow
+    description: An arrow made of the finest elven wood and tipped with gold. It's extremely malleable to the whims of the user.
+Golden Miremetal Ghost Peridot Ring:
+  name: 黄金泥沼铁幽灵橄榄石戒指
+  description: 泥沼铁锻成并经炼金转为金色的戒指，镶着象征魔力的幽灵橄榄石。
+  _en:
+    name: Golden Miremetal Ghost Peridot Ring
+    description: A ring forged from miremetal, and alchemized to be golden. Set with a ghost peridot that represents magical prowess.
+Golden Miremetal Peridot Ring:
+  name: 黄金泥沼铁橄榄石戒指
+  description: 泥沼铁锻成并经炼金转为金色的戒指，镶着象征体魄的橄榄石。
+  _en:
+    name: Golden Miremetal Peridot Ring
+    description: A ring forged from miremetal, and alchemized to be golden. Set with a peridot that represents physical power.
+Golden Miremetal Pristine Ring:
+  name: 黄金泥沼铁无瑕戒指
+  description: 泥沼铁锻成并经炼金转为金色的戒指，镶着一串橄榄石。
+  _en:
+    name: Golden Miremetal Pristine Ring
+    description: A ring forged from miremetal, and alchemized to be golden. Set with a litany of peridots.
+Gravekeeper's Boon:
+  name: 守墓人恩惠
+  description: 在极寒墓园守墓人之间流传的戒指。佩戴者不会久卧不起。
+  _en:
+    name: Gravekeeper's Boon
+    description: A ring passed between the keepers of the Frigid Graveyard. Its wearers don't stay down for long.
+Greatbow of Sefirah:
+  name: 塞菲拉长弓
+  description: 一把追忆巨弓，以创始者对抗遗忘之术重铸。它记得塞菲拉·霍纳西斯——那位被「悲惨泥沼」整个吞没的探险家。
+  _en:
+    name: Greatbow of Sefirah
+    description: A memoriam greatbow, reforged by the Founder's technique against the forgetting. It remembers Sefirah Hornacis, the explorer the Miserable Mire swallowed whole.
+Green Copperslime Ring:
+  name: 绿铜史莱姆戒指
+  description: 铜戒指，裹着一层黏稠的绿黏液，隐约有苔藓味。
+  _en:
+    name: Green Copperslime Ring
+    description: A ring made of copper, coated in viscous green slime that smells faintly of moss.
+Hat of Adventuring:
+  name: 冒险之帽
+  description: 新手冒险者常戴的帽子，被太多个晒伤人的午后晒褪了色。
+  _en:
+    name: Hat of Adventuring
+    description: A hat that is worn by beginning adventurers, faded from one too many sunburnt afternoons.
+Hauberk of Dekar:
+  name: 德卡尔之锁子甲
+  description: 一件追忆锁子甲，以创始者对抗遗忘之术重铸。它记得德卡尔·安腾——他在哥布史莱姆神殿中失陷，直到有人前来寻他。
+  _en:
+    name: Hauberk of Dekar
+    description: A memoriam hauberk, reforged by the Founder's technique against the forgetting. It remembers Dekar Anten, who was lost in the Gobslime Shrine until someone came looking.
+Hawk Charm:
+  name: 猎鹰护符
+  description: 与精灵结盟的猎鹰所携的护符，是猎手与猛禽之间信任的凭证。
+  _en:
+    name: Hawk Charm
+    description: A charm carried by hawks that have allied themselves with elves, a mark of trust between hunter and bird.
+Jelly Dirk:
+  name: 果冻短剑
+  description: 魔法果冻制成的短剑，晃晃悠悠却仍保有锋刃。
+  _en:
+    name: Jelly Dirk
+    description: A dirk made of magical jelly, somehow holding an edge despite its wobble.
+Larsian Arrow:
+  name: 拉尔西安箭
+  description: 木绒制、仙人掌刺为尖的箭。飞快，而且很疼。
+  _en:
+    name: Larsian Arrow
+    description: An arrow made from timberfuzz with a cactspine tip. These fly fast and hurt a lot.
+Larsian Boots:
+  name: 拉尔西安长靴
+  description: 镶琥珀的拉尔西安靴。宽得能套在另一双靴子外，又贴合得不妨行动。
+  _en:
+    name: Larsian Boots
+    description: A pair of Larsian boots set with amber. They're large enough to fit over another pair of boots, yet tight enough to be mobile.
+Larsian Bow:
+  name: 拉尔西安弓
+  description: 以拉尔西安奇材制成的弓。能用，但总觉不够高效。
+  _en:
+    name: Larsian Bow
+    description: A bow made of strange Larsian materials. It works, but feels inefficient.
+Larsian Breastplate:
+  name: 拉尔西安胸甲
+  description: 化石木制成的胸甲。它在沙漠中护住水源，也让它们保持凉爽。
+  _en:
+    name: Larsian Breastplate
+    description: A breastplate made of petrifiwood. It protects the water well, and keeps them cool in the desert.
+Larsian Cloak:
+  name: 拉尔西安斗篷
+  description: 一种在拉尔西亚流行起来的斗篷样式，让佩戴者保持凉爽且行动自如。
+  _en:
+    name: Larsian Cloak
+    description: A cloak style popularized in Larsia. It keeps the wearer cool and allows the wearer to be very mobile.
+Larsian Dagger:
+  name: 拉尔西安匕首
+  description: 拉尔西亚样式的匕首。握感扎实，刃口锋利。
+  _en:
+    name: Larsian Dagger
+    description: A dagger made in the Larsian style. The grip feels solid and the blade feels sharp.
+Larsian Dirk:
+  name: 拉尔西安短剑
+  description: 拉尔西亚样式的短剑，战斗中的机动性极佳。
+  _en:
+    name: Larsian Dirk
+    description: A dirk made in the Larsian style. It allows for excellent maneuverability in combat.
+Larsian Greatmace:
+  name: 拉尔西安巨锤
+  description: 以化石木制成的钉锤，砸下去咚的一声。
+  _en:
+    name: Larsian Greatmace
+    description: A mace made of petrifiwood. It makes a big thud when it strikes.
+Larsian Helm:
+  name: 拉尔西安头盔
+  description: 以化石木打造的盔，护主可靠。
+  _en:
+    name: Larsian Helm
+    description: A helm crafted from petrifiwood, it protects the wearer well.
+Larsian Ring:
+  name: 拉尔西安戒指
+  description: 仅在拉尔西亚生产的特制戒指。佩戴者常感到一种迷人的俏皮感。
+  _en:
+    name: Larsian Ring
+    description: A specialty ring produced only in Larsia. Wearers often feel a sense of charm and whimsy.
+Larsian Spear:
+  name: 拉尔西安矛
+  description: 化石木与木绒制成的长矛——结实耐用的组合。
+  _en:
+    name: Larsian Spear
+    description: A spear made of petrifiwood and timberfuzz - a sturdy combination.
+Larsian Staff:
+  name: 拉尔西安法杖
+  description: 以魔法仙人掌刺打造的法杖。
+  _en:
+    name: Larsian Staff
+    description: A staff made of magical cactspine.
+Larsian Sunhat:
+  name: 拉尔西安遮阳帽
+  description: 拉尔西亚特产制成的帽子，让佩戴者的头始终保持凉爽。
+  _en:
+    name: Larsian Sunhat
+    description: A hat made of Larsian specialty goods. It keeps the wearers head cool at all times.
+Larsian Sword:
+  name: 拉尔西安剑
+  description: 化石木与木绒制成的剑，结实耐用好上手。
+  _en:
+    name: Larsian Sword
+    description: A sword crafted with petrifiwood and timberfuzz, making a sturdy weapon that's also easy to use.
+Larsian Tower Shield:
+  name: 拉尔西安塔盾
+  description: 化石木高盾，嵌着一大块琥珀。
+  _en:
+    name: Larsian Tower Shield
+    description: A tall shield made of petrifiwood, set with a massive amber chunk.
+Larsian Whip:
+  name: 拉尔西安鞭
+  description: 魔法仙人掌刺与壮芦编成的长鞭，抽上就疼！
+  _en:
+    name: Larsian Whip
+    description: A whip made of magical cactspine and strongreed. It stings on contact!
+Leaf Charm:
+  name: 叶护符
+  description: 由铜史莱姆与自然之物制成的护符，据说能让佩戴者得森林眷顾。
+  _en:
+    name: Leaf Charm
+    description: A charm fashioned out of copperslime and nature, said to keep the wearer in the forest's good graces.
+Leather Bag:
+  name: 皮革袋
+  description: 一只时髦的皮袋，容量足以多装点战利品。
+  _en:
+    name: Leather Bag
+    description: A fashionable leather bag, roomy enough for a bit of extra loot.
+Legwings of Selan Rose:
+  name: 赛兰萝丝之腿翼
+  description: 追忆腿翼，以创始者对抗遗忘之术重铸。它们记得赛兰·萝丝——一位从不匆忙的不知疲倦的旅人。
+  _en:
+    name: Legwings of Selan Rose
+    description: Memoriam legwings, reforged by the Founder's technique against the forgetting. They remember Selan Rose, a tireless traveler who never once hurried.
+Linen Hat:
+  name: 亚麻帽
+  description: 亚麻制成的帽子。防护不多，但轻盈舒适。
+  _en:
+    name: Linen Hat
+    description: A hat crafted from linen. It is not very protective, but it is light and comfortable.
+Linen Shirt:
+  name: 亚麻衬衫
+  description: 亚麻制成的简易衬衫。防护不多，但轻盈舒适。
+  _en:
+    name: Linen Shirt
+    description: A simple shirt made of linen. It is not very protective, but it is light and comfortable.
+Mace of Medina:
+  name: 梅迪娜之钉锤
+  description: 一柄追忆钉锤，以创始者对抗遗忘之术重铸。它记得梅迪娜——她将沙漠之沙化作了土壤。
+  _en:
+    name: Mace of Medina
+    description: A memoriam mace, reforged by the Founder's technique against the forgetting. It remembers Medina, who turned the desert's sand into soil.
+Miremetal Amulet:
+  name: 泥沼铁护符
+  description: 镶橄榄石的护符，强化使用者的魔力，据说危险临近时会嗡鸣。
+  _en:
+    name: Miremetal Amulet
+    description: An amulet set with a peridot that enhances the user's magical capabilities, said to hum when danger draws near.
+Miremetal Bracer:
+  name: 泥沼铁护腕
+  description: 泥沼铁护腕。嶙峋泥沼的居民常把它当作吉祥物。
+  _en:
+    name: Miremetal Bracer
+    description: A bracer made of miremetal. It's often seen as a good luck charm by those who live in the Craggled Mire.
+Miremetal Breastplate:
+  name: 泥沼铁胸甲
+  description: 泥沼铁胸甲，为抵御泥沼的腐蚀湿气而锻。
+  _en:
+    name: Miremetal Breastplate
+    description: A breastplate made of miremetal, forged to withstand the mire's corrosive damp.
+Miremetal Brooch:
+  name: 泥沼铁胸针
+  description: 镶橄榄石的胸针，强化使用者的体魄，受泥沼民兵青睐。
+  _en:
+    name: Miremetal Brooch
+    description: A brooch set with a peridot that enhances the user's physical capabilities, favored by mire militia.
+Miremetal Crown:
+  name: 泥沼铁王冠
+  description: 泥沼铁铸成、镶三颗宝石的王冠，早在公爵领到来之前便由泥沼酋长佩戴。
+  _en:
+    name: Miremetal Crown
+    description: A crown made of miremetal and set with 3 gems, worn by mire chieftains long before the Duchy arrived.
+Miremetal Cutlass:
+  name: 泥沼铁弯刀
+  description: 泥沼铁锻成的弯剑，弧度为快速斩击而生。
+  _en:
+    name: Miremetal Cutlass
+    description: A sword forged from miremetal, curved for quick, slashing strikes.
+Miremetal Dagger:
+  name: 泥沼铁匕首
+  description: 泥沼铁匕首，因出鞘无声而受泥沼斥候青睐。
+  _en:
+    name: Miremetal Dagger
+    description: A dagger made of miremetal, favored by mire scouts for its silent draw.
+Miremetal Dirk:
+  name: 泥沼铁短剑
+  description: 泥沼铁短剑，格挡与招架俱佳。
+  _en:
+    name: Miremetal Dirk
+    description: A dirk made of miremetal. It's excellent for blocking and parrying.
+Miremetal Earrings:
+  name: 泥沼铁耳环
+  description: 一对泥沼铁耳环。有股味道，但很潮。
+  _en:
+    name: Miremetal Earrings
+    description: A pair of earrings made of miremetal. It smells, but it's trendy.
+Miremetal Helm:
+  name: 泥沼铁盔
+  description: 泥沼铁盔，满是泥沼混战留下的凹陷。
+  _en:
+    name: Miremetal Helm
+    description: A helm crafted from miremetal, dented from countless skirmishes in the mire.
+Miremetal Mace:
+  name: 泥沼铁钉锤
+  description: 泥沼铁钉锤，每一击都当啷作响。
+  _en:
+    name: Miremetal Mace
+    description: A mace made of miremetal, each swing landing with a satisfying clang.
+Miremetal Shield:
+  name: 泥沼铁盾
+  description: 泥沼铁盾，饰有公爵领纹章。
+  _en:
+    name: Miremetal Shield
+    description: A shield made of miremetal, emblazoned with the crest of the Duchy.
+Miremetal Sword:
+  name: 泥沼铁剑
+  description: 泥沼铁锻成的剑，重得足以劈开泥沼厚皮。
+  _en:
+    name: Miremetal Sword
+    description: A sword forged from miremetal, heavy enough to cleave through mire-thick hides.
+Miremetal Whip:
+  name: 泥沼铁鞭
+  description: 一条泥沼铁长鞭，仿佛自有生命。
+  _en:
+    name: Miremetal Whip
+    description: A whip made of miremetal. It seems to have a life of its own.
+Miremirror Shield:
+  name: 泥镜盾
+  description: 高度抛光的泥沼铁盾，亮得可以当镜子用。
+  _en:
+    name: Miremirror Shield
+    description: A shield made of highly-polished miremetal, reflective enough to double as a mirror.
+Miresewn Cloak:
+  name: 泥沼缝制斗篷
+  description: 泥沼线织成的精致斗篷，出自泥沼却有出奇的雅致。
+  _en:
+    name: Miresewn Cloak
+    description: A refined cloak made of mirethread, surprisingly elegant for something spun from the mire.
+Miresewn Gloves:
+  name: 泥沼缝制手套
+  description: 泥沼线制成的手套，出自泥沼泽匠人之手。
+  _en:
+    name: Miresewn Gloves
+    description: A pair of gloves made with mirethread, stitched together by mire-dwelling artisans.
+Miresewn Hat:
+  name: 泥沼缝制帽
+  description: 泥沼线织成的帽子，织得够密，挡得住泥沼的湿寒。
+  _en:
+    name: Miresewn Hat
+    description: A hat made of mirethread, woven tight enough to keep out the mire's damp chill.
+Mireweed Arrow:
+  name: 泥沼草箭
+  description: 泥沼木配泥沼草的臭箭，据说一里之外就能闻到。
+  _en:
+    name: Mireweed Arrow
+    description: A smelly arrow made from mirewood and held together with mireweed. They say it can be smelled a mile away.
+Mirewood Arrow:
+  name: 泥沼木箭
+  description: 泥沼木制成的箭，落到哪里就把泥沼的臭味带到哪里。
+  _en:
+    name: Mirewood Arrow
+    description: An arrow made from mirewood, carrying the mire's stench wherever it lands.
+Mirewood Clogs:
+  name: 泥沼木木屐
+  description: 一双提升佩戴者速度的木屐，但每走一步都嘎吱作响，把佩戴者暴露无遗。
+  _en:
+    name: Mirewood Clogs
+    description: A pair of clogs that boosts the wearer's speed, though they clatter loudly with every step, leaving the wearer exposed.
+Mirewood Crossbow:
+  name: 泥沼木弩
+  description: 泥沼木制成的臭弩，弩矢却飞得又准又直。
+  _en:
+    name: Mirewood Crossbow
+    description: A stinky crossbow made of mirewood, though the bolt still flies true.
+Mirewood Spear:
+  name: 泥沼木矛
+  description: 泥沼木制成的臭长矛，好在长度弥补了气味。
+  _en:
+    name: Mirewood Spear
+    description: A smelly spear made of mirewood, though its reach makes up for the odor.
+Mirewood Staff:
+  name: 泥沼木法杖
+  description: 一根泥沼木制成的臭法杖。效果不错，但实在恶心。
+  _en:
+    name: Mirewood Staff
+    description: A stinky staff made of mirewood. It's effective, but repulsive.
+Mysterious Die:
+  name: 神秘骰子
+  description: 一颗古怪的骰子，能提升持有者的运气，至于它有几个面，众说纷纭。
+  _en:
+    name: Mysterious Die
+    description: A strange die that improves the luck of its holder, though no one agrees on how many sides it has.
+Ooze Parchment:
+  name: 黏液羊皮纸
+  description: 以黏液与泥沼线制成的羊皮纸，因其魔力而受各类法师珍视。
+  _en:
+    name: Ooze Parchment
+    description: A parchment made of ooze and mirethread. Prized by magicians of all kinds for its magical energies.
+Oozemire Hat:
+  name: 泥沼淤泥帽
+  description: 由泥沼线与黏液织成的帽子，触感诡异又黏滑。
+  _en:
+    name: Oozemire Hat
+    description: A hat made of mirethread and ooze. It feels strange and slimy.
+Oozemire Plate:
+  name: 泥沼淤泥板甲
+  description: 泥沼铁与黏液制成的胸甲，恶臭扑鼻却几乎无法击穿。
+  _en:
+    name: Oozemire Plate
+    description: A breastplate made of miremetal and ooze, reeking but nearly impenetrable.
+Oozemire Rod:
+  name: 泥沼淤泥短棒
+  description: 幽灵木与泥沼软肉制成的短棒，以幽灵之力捆在一起。
+  _en:
+    name: Oozemire Rod
+    description: A rod made with ghostwood and mire oozeflesh, tied together with ghostly energy.
+Oozemire Tunic:
+  name: 泥沼淤泥外衣
+  description: 由泥沼线与黏液织成的束腰外衣，居然还撑得住。
+  _en:
+    name: Oozemire Tunic
+    description: A tunic made of mirethread and ooze, somehow holding together.
+Orcish Helm:
+  name: 兽人盔
+  description: 兽人以泥沼铁打造的盔。带有装饰用的角，所以你知道它特别吓人。
+  _en:
+    name: Orcish Helm
+    description: A helm crafted from miremetal by orcs. It has decorative horns, so you know it's extra scary.
+Orcish Mace:
+  name: 兽人钉锤
+  description: 一面带锋利侧刃的钉锤。打造它的兽人显然很在行。
+  _en:
+    name: Orcish Mace
+    description: A mace with a very sharp side. The orc who made this clearly knew what they were doing.
+Orcish Whip:
+  name: 兽人鞭
+  description: 一条泥沼铁「长鞭」。可以投掷，但……鞭子不是这么用的。
+  _en:
+    name: Orcish Whip
+    description: A "whip" made of miremetal. It can be thrown, but... that's not how whips work.
+Ornate Frost Gloves:
+  name: 华丽霜手套
+  description: 一双细密缝制的霜皮手套，护手保暖，足以在严寒中干活。
+  _en:
+    name: Ornate Frost Gloves
+    description: A pair of finely-stitched frostskin gloves. They keep the hands warm enough to work in the bitter cold.
+Pan Board:
+  name: 煎锅板
+  description: 改作淘铜之用的盾牌。
+  _en:
+    name: Pan Board
+    description: A repurposed shield that is used to pan copper.
+Pendant of Bairan:
+  name: 拜兰之吊坠
+  description: 一枚追忆吊坠，以创始者对抗遗忘之术重铸。它记得拜兰·浮士德——他在一处不容任何事物死去的绿洲修行。
+  _en:
+    name: Pendant of Bairan
+    description: A memoriam pendant, reforged by the Founder's technique against the forgetting. It remembers Bairan Faust, who trains at an oasis where nothing is allowed to die.
+Plumes of Harmony:
+  name: 和谐之羽饰
+  description: 和谐之羽——厄登林地守护者「和谐」的羽饰。非常柔软！
+  _en:
+    name: Plumes of Harmony
+    description: A set of plumes from Harmony, defender of the Erden Woodland. They're very soft!
+Purified Baselard:
+  name: 净化宽刃短剑
+  description: 蕴含精灵暗影之力的净化恶魔匕首。
+  _en:
+    name: Purified Baselard
+    description: A purified demon dagger that contains the power of the elven shadows.
+Purified Defender:
+  name: 净化守护者
+  description: 蕴含精灵荆棘之力的净化恶魔盾。
+  _en:
+    name: Purified Defender
+    description: A purified demon shield containing the power of elven thorns.
+Purified Epee:
+  name: 净化刺剑
+  description: 驱邪的净化恶魔剑。
+  _en:
+    name: Purified Epee
+    description: A purified demon sword that resists evil.
+Purified Greatbow:
+  name: 净化巨弓
+  description: 蕴含精灵风之力的净化恶魔弓。
+  _en:
+    name: Purified Greatbow
+    description: A purified demon bow that contains the power of the elven wind.
+Purified Helm:
+  name: 净化盔
+  description: 净化恶魔盔。在这一形态下获得了惊人的魔法力量。
+  _en:
+    name: Purified Helm
+    description: A purified demonic helm. In this form, it's gained tremendous magical power.
+Purified Piercer:
+  name: 净化穿刺者
+  description: 一支净化恶魔箭，屠魔之能惊人。
+  _en:
+    name: Purified Piercer
+    description: A purified demon arrow. It possess incredible demon-slaying capabilities.
+Purified Pike:
+  name: 净化长枪
+  description: 蕴含精灵原始之力的净化恶魔长矛。
+  _en:
+    name: Purified Pike
+    description: A purified demon spear containing the raw power of the elves.
+Purified Platehat:
+  name: 净化板甲帽
+  description: 净化恶魔礼帽。帽檐没了，却换来了强大的精灵魔法。
+  _en:
+    name: Purified Platehat
+    description: A purified demon tophat. It lost it's brim, but gained powerful elven magic.
+Purified Platemail:
+  name: 净化板甲
+  description: 净化恶魔板甲，魔法抗性高得惊人！
+  _en:
+    name: Purified Platemail
+    description: A purified demon platemail. It's incredibly magically resistant!
+Purified Plateshirt:
+  name: 净化板甲衣
+  description: 净化恶魔束腰外衣，拥有惊人的魔法能力。
+  _en:
+    name: Purified Plateshirt
+    description: A purified demon tunic. It possesses incredible magical abilities.
+Purified Slashslicer:
+  name: 净化斩切者
+  description: 净化恶魔长鞭，可急速抽裂自然本身。
+  _en:
+    name: Purified Slashslicer
+    description: A purified demon whip that allows for the rapid slashing of nature itself.
+Purified Smasher:
+  name: 净化重锤
+  description: 蕴含精灵大地之力的净化恶魔钉锤。
+  _en:
+    name: Purified Smasher
+    description: A purified demon mace containing the power of the elven earth.
+Purified Spellfocus:
+  name: 净化法术聚焦器
+  description: 灌注元素之力的净化恶魔法杖。
+  _en:
+    name: Purified Spellfocus
+    description: A purified demon staff containing the power of the elements.
+Purified Stiletto:
+  name: 净化短刺
+  description: 一把净化短刺，让佩戴者的攻击快如疾风。
+  _en:
+    name: Purified Stiletto
+    description: A purified stiletto that makes the wearers attack power like the wind.
+Purple Copperslime Ring:
+  name: 紫铜史莱姆戒指
+  description: 铜戒指，裹着一层黏稠的紫黏液，触手微温。
+  _en:
+    name: Purple Copperslime Ring
+    description: A ring made of copper, coated in viscous purple slime that's faintly warm to the touch.
+Quartermaster's Ledger:
+  name: 军需官账簿
+  description: 科拉林军需官的账簿，至今仍记录着每一份口粮与物资。
+  _en:
+    name: Quartermaster's Ledger
+    description: A Koralin quartermaster's ledger, every ration and resource tracked yet.
+Red Copperslime Ring:
+  name: 红铜史莱姆戒指
+  description: 铜戒指，裹着一层黏稠红黏液，据说能让佩戴者的脉搏加快。
+  _en:
+    name: Red Copperslime Ring
+    description: A ring made of copper, coated in viscous red slime said to quicken the wearer's pulse.
+Refined Copperslime Ring:
+  name: 精炼铜史莱姆戒指
+  description: 以最精纯史莱姆核炼制的铜史莱姆戒指，在史莱姆炼金师间极受珍视。
+  _en:
+    name: Refined Copperslime Ring
+    description: A copperslime ring, refined with the finest slime core, prized among slime alchemists.
+Ring of Renaud:
+  name: 勒诺之戒指
+  description: 一枚追忆戒指，以创始者对抗遗忘之术重铸。它记得勒诺·霍尔——他的家族至今仍在精灵乡人避而不往的地方做生意。
+  _en:
+    name: Ring of Renaud
+    description: A memoriam ring, reforged by the Founder's technique against the forgetting. It remembers Renaud Hall, whose family still trades where Elfheim will not.
+Ruby Ring:
+  name: 红宝石戒指
+  description: 镶血红宝石的绯红戒指，几乎能当武器使。
+  _en:
+    name: Ruby Ring
+    description: A crimson ring set with a blood-red ruby. It could almost be used as a weapon.
+Ruby Ruby Ring:
+  name: 红宝石红宝石戒指
+  description: 红宝石制成的戒指，镶着 3 颗红宝石。这种事只有精灵能轻松做到。
+  _en:
+    name: Ruby Ruby Ring
+    description: A ring made of ruby, set with 3 rubies. A feat that only elves could accomplish easily.
+Scarred Copper Helm:
+  name: 伤痕铜盔
+  description: 哥布林打造的铜盔，身经百战。
+  _en:
+    name: Scarred Copper Helm
+    description: A goblin-made helm crafted from copper. It's seen a lot of combat.
+Shroud of Lalal:
+  name: 拉拉尔之殓衣
+  description: 一件追忆殓衣，以创始者对抗遗忘之术重铸。它记得拉拉尔——那位从霜中失落的高人与发明者。
+  _en:
+    name: Shroud of Lalal
+    description: A memoriam shroud, reforged by the Founder's technique against the forgetting. It remembers Lalal, the creator and inventor lost from the frost.
+Silkslime Gloves:
+  name: 丝史莱姆手套
+  description: 丝史莱姆制成的手套，触手发黏，却出奇耐用。
+  _en:
+    name: Silkslime Gloves
+    description: A pair of gloves made from silkslime, tacky to the touch but surprisingly durable.
+Silkslime Hat:
+  name: 丝史莱姆帽
+  description: 丝史莱姆制成的帽子，怎么洗都微微发黏。
+  _en:
+    name: Silkslime Hat
+    description: A hat crafted from silkslime, faintly sticky no matter how often it's washed.
+Silkslime Shirt:
+  name: 丝史莱姆衬衫
+  description: 丝史莱姆制成的衬衫，贴身得恰到好处。
+  _en:
+    name: Silkslime Shirt
+    description: A shirt made of silkslime, clingy in a way that somehow works in your favor.
+Silkstrong Copper Shield:
+  name: 丝韧铜盾
+  description: 铜与韦尔根木制成的盾，靠强韧的蛛丝固定。
+  _en:
+    name: Silkstrong Copper Shield
+    description: A shield made of copper, wergen wood, and held together by powerful spiders silk.
+Slayer's Arrow:
+  name: 屠戮者箭
+  description: 箭头能刺穿各种护甲、血肉、鳞甲乃至灵体。
+  _en:
+    name: Slayer's Arrow
+    description: An arrow made with a tip that pierces all manner of armor, flesh, scales, and even the ethereal.
+Slimepopper:
+  name: 爆史莱姆
+  description: 卡琳娜居民随身携带的护符，以备与游荡的史莱姆一战。
+  _en:
+    name: Slimepopper
+    description: A charm carried by Carrina residents in case they need to fight a wandering slime.
+Soulshield Talisman:
+  name: 魂盾护身符
+  description: 缚着霜魂森林中所获之灵的护符，能护佑佩戴者。
+  _en:
+    name: Soulshield Talisman
+    description: A talisman holding a spirit that was harvested in the Frostsoul Forest. It helps defend its wearer.
+Spear of Parcilyte:
+  name: 帕西莱特之矛
+  description: 一柄追忆长矛，以创始者对抗遗忘之术重铸。它记得帕西莱特——创始者的将军，如同兽人始终记得他那样。
+  _en:
+    name: Spear of Parcilyte
+    description: A memoriam spear, reforged by the Founder's technique against the forgetting. It remembers Parcilyte, the Founder's general, as the orcs always have.
+Staff of the Cimmerians:
+  name: 幽暗人之法杖
+  description: 一柄追忆法杖，以创始者对抗遗忘之术重铸。它记得幽暗人，以及他们祈祷时所仰望的星辰。
+  _en:
+    name: Staff of the Cimmerians
+    description: A memoriam staff, reforged by the Founder's technique against the forgetting. It remembers the Cimmerians, and the stars they prayed beneath.
+Star Charm:
+  name: 星辰护符
+  description: 泥沼铁打造的护符，始终为佩戴者指引东方。
+  _en:
+    name: Star Charm
+    description: A charm crafted from miremetal. It guides the wearer east at all times.
+Stiletto of Culcula:
+  name: 库尔库拉之短刺
+  description: 一柄追忆短刺，以创始者对抗遗忘之术重铸。它记得库尔库拉——第一个陷入遗忘之人。
+  _en:
+    name: Stiletto of Culcula
+    description: A memoriam stiletto, reforged by the Founder's technique against the forgetting. It remembers Culcula, who was the first to become lost.
+Sword of the Founder:
+  name: 创始者之剑
+  description: 一柄追忆之剑，以创始者对抗遗忘之术重铸。它记得创始者的敕令：不可再失其一。
+  _en:
+    name: Sword of the Founder
+    description: A memoriam sword, reforged by the Founder's technique against the forgetting. It remembers the Founder's decree that nothing more be lost.
+Tailored Ruby Bracelet:
+  name: 定制红宝石手环
+  description: 主要以红宝石经精灵魔法纺成丝线所编的手环。
+  _en:
+    name: Tailored Ruby Bracelet
+    description: A bracelet made primarily of rubies spun into threads via elf magic.
+Talons of Conflict:
+  name: 纷争之利爪
+  description: 纷争之爪——厄登林地守护者之一「纷争」的利爪。非常锋利！
+  _en:
+    name: Talons of Conflict
+    description: Talons from Conflict, one of the defenders of the Erden Woodland. They're very sharp!
+Templar's Ghostbane:
+  name: 圣殿骑士·除灵者
+  description: 圣殿骑士用来驱散亡灵的香炉。
+  _en:
+    name: Templar's Ghostbane
+    description: A censer held by templars to keep the spirits away.
+Tollkeeper's Maul:
+  name: 关卡看守重锤
+  description: 让强盗们重新走上正途的工具。
+  _en:
+    name: Tollkeeper's Maul
+    description: The tool that made sure brigands went back to the straight and narrow.
+Triumvir's Crown:
+  name: 三执政王冠
+  description: 失落于时光的王冠，赋予佩戴者诡异的黑暗魔法。
+  _en:
+    name: Triumvir's Crown
+    description: A crown lost to time. It provides the wearer with strange, dark magic.
+Wergen Bow:
+  name: 韦尔根弓
+  description: 韦尔根木制成的简易弓，多数年轻猎手的第一把武器。
+  _en:
+    name: Wergen Bow
+    description: A simple bow made of wergen wood, the first weapon most young hunters ever draw.
+Wergen Staff:
+  name: 韦尔根法杖
+  description: 韦尔根木制成的魔法杖，由初学戏法的学徒削成。
+  _en:
+    name: Wergen Staff
+    description: A magical staff made of wergen wood, carved by apprentices learning their first cantrips.
+Wergenslime Arrow:
+  name: 韦尔根粘液箭
+  description: 磨尖的木箭，涂着一层黏液，不知怎的让它飞得更直。
+  _en:
+    name: Wergenslime Arrow
+    description: A sharpened wooden arrow, coated in slime that somehow makes it fly straighter.
+Wergenslime Bag:
+  name: 韦尔根粘液袋
+  description: 一只全靠树枝与黏液拼起来的袋子，所有人都知道不该这么做。
+  _en:
+    name: Wergenslime Bag
+    description: A bag held together entirely by sticks and slime, against everyone's better judgment.
+Wergenslime Bow:
+  name: 韦尔根粘液弓
+  description: 以韦尔根粘液木制成的弓，弓弦仍微微发黏。
+  _en:
+    name: Wergenslime Bow
+    description: A bow made of wergenslime wood, the string still faintly tacky.
+Wergenslime Spear:
+  name: 韦尔根粘液矛
+  description: 韦尔根粘液为尖的长矛，所过之处留下淡淡痕迹。
+  _en:
+    name: Wergenslime Spear
+    description: A spear tipped with wergenslime, leaving a faint trail wherever it strikes.
+Wergenslime Staff:
+  name: 韦尔根粘液法杖
+  description: 韦尔根粘液制成的魔法杖，杖芯仍微微跳动着残余魔力。
+  _en:
+    name: Wergenslime Staff
+    description: A magical staff made of wergenslime, its core still faintly pulsing with residual magic.
+Whip of Welch:
+  name: 韦尔奇之鞭
+  description: 一条追忆长鞭，以创始者对抗遗忘之术重铸。它记得织者韦尔奇——抱着满怀丝线失陷于蜘蛛塔。
+  _en:
+    name: Whip of Welch
+    description: A memoriam whip, reforged by the Founder's technique against the forgetting. It remembers Weaver Welch, lost in the Spider Tower with an armful of silk.
+Wooden Arrow:
+  name: 木制箭
+  description: 简易木箭，用作弓的弹药。没什么花哨的，但飞得笔直。
+  _en:
+    name: Wooden Arrow
+    description: A simple wooden arrow, used as ammunition for bows. Nothing fancy, but it flies true.
+Wooden Arrow (Sharp):
+  name: 木制箭（锐利）
+  description: 磨尖的木箭，用作弓的弹药。那点额外的锋刃就是关键。
+  _en:
+    name: Wooden Arrow (Sharp)
+    description: A sharpened wooden arrow, used as ammunition for bows. The extra edge makes all the difference.
+Zelk-bone Circlet:
+  name: 泽尔克骨头环
+  description: 取自泽尔克人陵墓的骨环。它所记得的那些失落之人，至死都很倔强。
+  _en:
+    name: Zelk-bone Circlet
+    description: A circlet of bone taken from the Mausoleum of the Zelks. The lost people it remembers were stubborn to the end.

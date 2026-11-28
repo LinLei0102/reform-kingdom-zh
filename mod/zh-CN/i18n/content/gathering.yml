@@ -1,0 +1,102 @@
+Carrina Copper Mines:
+  name: 卡琳娜铜矿
+  description: 一处小铜矿，最适合采集铜矿。
+  _en:
+    name: Carrina Copper Mines
+    description: A small copper mine, perfect for gathering copper ore.
+Chillwoods:
+  name: 寒木林
+  description: 一片树木冻得坚硬的森林。景致萦绕人心，雪一层叠着一层。
+  _en:
+    name: Chillwoods
+    description: A forest full of trees frozen solid. A hauntingly scenic region where snow piles upon snow.
+Elfheim Royal Mines:
+  name: 精灵乡皇家矿场
+  description: 由精灵乡侯爵统辖的矿场，终年忙于采矿产以供养精灵乡。
+  _en:
+    name: Elfheim Royal Mines
+    description: Ruled by the marquis of Elfheim, these mines are always busy gathering ore to support Elfheim.
+Elven Slash:
+  name: 精灵斩击
+  description: 一片皆伐之地，精灵在此大量采集木材，以支撑其繁重的制作与建造作业。
+  _en:
+    name: Elven Slash
+    description: A clearcutting field where elves gather wood en masse to support their excessive crafting and building operations.
+Elven Woods:
+  name: 精灵森林
+  description: 一片神秘林间空地，因制作材料丰饶而受精灵珍视。在这里，你能感受到采集时的用心。
+  _en:
+    name: Elven Woods
+    description: A mystical glade, prized by elves for the abundance of crafting materials. Here, you can feel the care that goes into gathering resources.
+Felfrost Cellar:
+  name: 费尔霜地窖
+  description: 一处深入山顶的洞窟，恶魔在此促成费尔霜生长，并以零下温度精炼金属。
+  _en:
+    name: Felfrost Cellar
+    description: A cave that goes deep into the summit where demons facilitate the growth of felfrost and refine metals with sub-zero temperatures.
+Felrock Quarry:
+  name: 费尔岩采石场
+  description: 一处被腐化的采石场，恶魔在此开采费尔岩，并将费尔能量注入岩石造出更多费尔岩。
+  _en:
+    name: Felrock Quarry
+    description: A corrupted quarry where demons mine felrock, and infuse their fel energies into rock to create more felrock.
+Fieren Fields:
+  name: 菲伦原野
+  description: 一小片开满亚麻花的田地。
+  _en:
+    name: Fieren Fields
+    description: A tiny field full of flax flowers.
+Ghostlight Mines:
+  name: 鬼火矿场
+  description: 一片干燥森林，最适合从当地野兽身上采集木材与皮革。
+  _en:
+    name: Ghostlight Mines
+    description: A dry forest, perfect for gathering wood and leather from the local wildlife.
+Mescalin Expanse:
+  name: 麦斯卡林旷野
+  description: 一片仙人掌望不到边的沙原。枯树倒伏在地，仙人掌却繁茂。
+  _en:
+    name: Mescalin Expanse
+    description: A sandfield with cacti as far as the eye can see. Dead trees lay on the ground, but cacti thrive.
+Miremetal Mines:
+  name: 泥沼铁矿场
+  description: 一片沼泽平原，最适合寻找各类天然制作资源。
+  _en:
+    name: Miremetal Mines
+    description: A swampy plains, perfect for finding a variety of natural resources to craft.
+Oasis Wellspring:
+  name: 绿洲泉源
+  description: 一片美丽的绿洲，池中满是坚水，粼粼树影为绿洲注入生气。
+  _en:
+    name: Oasis Wellspring
+    description: A beautiful oasis with relaxing pools filled with firmwater, and sparkling trees that bring life to the energy of the oasis.
+Silkleaf Glade:
+  name: 丝叶林间空地
+  description: 一处隐秘林间空地，常有蛛丝留下供精灵采收。
+  _en:
+    name: Silkleaf Glade
+    description: A hidden glade where spider silk is often left behind for elves to collect.
+Swampfields:
+  name: 沼泽原野
+  description: 一片沼泽平原，最适合寻找各类天然制作资源。
+  _en:
+    name: Swampfields
+    description: A swampy plains, perfect for finding a variety of natural resources to craft.
+Tainted Woods:
+  name: 腐化森林
+  description: 一片恶魔林地，萦绕着如夜间鬼火般闪烁的费尔能量。
+  _en:
+    name: Tainted Woods
+    description: A demonic wooded area, haunted by fel energies that glimmer like ghostlights in the night.
+Wergen Woods:
+  name: 韦尔根森林
+  description: 一片干燥森林，最适合从当地野兽身上采集木材与皮革。
+  _en:
+    name: Wergen Woods
+    description: A dry forest, perfect for gathering wood and leather from the local wildlife.
+Wet Dry Forest:
+  name: 湿干森林
+  description: 一片生机勃勃的森林，满是活着的与半死不活的树木。
+  _en:
+    name: Wet Dry Forest
+    description: A lively forest containing zounds of living and not-quite-alive trees.

@@ -1,0 +1,804 @@
+Amalgamation-harming:
+  name: 对聚合体伤害
+  description: 对聚合体敌人造成的伤害提高 10%。
+  _en:
+    name: Amalgamation-harming
+    description: Increases damage dealt to Amalgamation enemies by 10%.
+Amalgamation-slaying:
+  name: 屠戮聚合体
+  description: 对聚合体敌人造成的伤害提高 20%。
+  _en:
+    name: Amalgamation-slaying
+    description: Increases damage dealt to Amalgamation enemies by 20%.
+Beast-harming:
+  name: 对野兽伤害
+  description: 对野兽敌人造成的伤害提高 10%。
+  _en:
+    name: Beast-harming
+    description: Increases damage dealt to Beast enemies by 10%.
+Beast-slaying:
+  name: 屠戮野兽
+  description: 对野兽敌人造成的伤害提高 20%。
+  _en:
+    name: Beast-slaying
+    description: Increases damage dealt to Beast enemies by 20%.
+Blazing:
+  name: 炽焰
+  description: 火伤害提高 20%。
+  _en:
+    name: Blazing
+    description: Increases Fire damage dealt by 20%.
+Charmed:
+  name: 受魅
+  description: 提升幸运。
+  _en:
+    name: Charmed
+    description: Grants a bonus to Luck.
+Chilling:
+  name: 冰寒
+  description: 获得「冰寒之触 I」技能。
+  _en:
+    name: Chilling
+    description: Grants the Chilling Touch I skill.
+Clumsy:
+  name: 笨拙
+  description: 让持有者的脚步变慢。
+  _en:
+    name: Clumsy
+    description: Slows the step of its wielder.
+Crumbling:
+  name: 崩解
+  description: 使持有者受到的土伤害增加 10%。
+  _en:
+    name: Crumbling
+    description: Leaves its wielder 10% weaker to Earth damage.
+Deadeye:
+  name: 神射
+  description: 为「狙击」增加 +50% 敏捷系数。
+  _en:
+    name: Deadeye
+    description: Adds +50% Agility scaling to Snipe.
+Demon-harming:
+  name: 克魔
+  description: 对恶魔敌人造成的伤害提高 10%。
+  _en:
+    name: Demon-harming
+    description: Increases damage dealt to Demon enemies by 10%.
+Demon-slaying:
+  name: 屠魔
+  description: 对恶魔敌人造成的伤害提高 20%。
+  _en:
+    name: Demon-slaying
+    description: Increases damage dealt to Demon enemies by 20%.
+Drenching:
+  name: 浸透
+  description: 水伤害提高 10%。
+  _en:
+    name: Drenching
+    description: Increases Water damage dealt by 10%.
+Dueling:
+  name: 决斗
+  description: 为「双连击」增加 +25% 敏捷系数。
+  _en:
+    name: Dueling
+    description: Adds +25% Agility scaling to Double Strike.
+Dulling:
+  name: 钝化
+  description: 使其持有者心智迟钝。
+  _en:
+    name: Dulling
+    description: Dulls the mind of its wielder.
+Duskforged:
+  name: 暮锻
+  description: 提升所有属性。
+  _en:
+    name: Duskforged
+    description: Improves every attribute.
+Exposing:
+  name: 暴露
+  description: 使持有者易受魔法侵袭。
+  _en:
+    name: Exposing
+    description: Leaves its wielder exposed to magic.
+Fatiguing:
+  name: 疲乏
+  description: 让持有者更快疲惫。
+  _en:
+    name: Fatiguing
+    description: Tires its wielder more quickly.
+Fiery:
+  name: 炽烈
+  description: 获得「火球 I」技能。
+  _en:
+    name: Fiery
+    description: Grants the Fireball I skill.
+Flameproof:
+  name: 防火
+  description: 获得 20% 火伤害抗性。
+  _en:
+    name: Flameproof
+    description: Grants 20% resistance to Fire damage.
+Flameward:
+  name: 抗火结界
+  description: 获得 10% 火伤害抗性。
+  _en:
+    name: Flameward
+    description: Grants 10% resistance to Fire damage.
+Flammable:
+  name: 易燃
+  description: 使持有者受到的火伤害增加 10%。
+  _en:
+    name: Flammable
+    description: Leaves its wielder 10% weaker to Fire damage.
+Frail:
+  name: 脆弱
+  description: 汲取其持有者的体魄。
+  _en:
+    name: Frail
+    description: Saps Vitality from its wielder.
+Galeproof:
+  name: 防风
+  description: 获得 20% 风伤害抗性。
+  _en:
+    name: Galeproof
+    description: Grants 20% resistance to Air damage.
+Galeward:
+  name: 抗风结界
+  description: 获得 10% 风伤害抗性。
+  _en:
+    name: Galeward
+    description: Grants 10% resistance to Air damage.
+Gilded:
+  name: 鎏金
+  description: 商队收购价更高，出售价更低。
+  _en:
+    name: Gilded
+    description: Caravans buy for more and sell for less.
+Gusting:
+  name: 阵风
+  description: 风伤害提高 10%。
+  _en:
+    name: Gusting
+    description: Increases Air damage dealt by 10%.
+Haggling:
+  name: 议价
+  description: 商队购买打折。
+  _en:
+    name: Haggling
+    description: Discounts caravan purchases.
+Hastened:
+  name: 加速
+  description: 战斗中偶尔获得额外一回合。
+  _en:
+    name: Hastened
+    description: Occasionally grants an extra turn in combat.
+Hearty:
+  name: 强健
+  description: 提升生命。
+  _en:
+    name: Hearty
+    description: Grants a bonus to Health.
+Humanoid-harming:
+  name: 对类人伤害
+  description: 对类人敌人造成的伤害提高 10%。
+  _en:
+    name: Humanoid-harming
+    description: Increases damage dealt to Humanoid enemies by 10%.
+Humanoid-slaying:
+  name: 屠戮类人
+  description: 对类人敌人造成的伤害提高 20%。
+  _en:
+    name: Humanoid-slaying
+    description: Increases damage dealt to Humanoid enemies by 20%.
+Insect-harming:
+  name: 杀虫
+  description: 对虫类敌人造成的伤害提高 10%。
+  _en:
+    name: Insect-harming
+    description: Increases damage dealt to Insect enemies by 10%.
+Insect-slaying:
+  name: 屠虫
+  description: 对虫类敌人造成的伤害提高 20%。
+  _en:
+    name: Insect-slaying
+    description: Increases damage dealt to Insect enemies by 20%.
+Keen:
+  name: 敏锐
+  description: 获得命中下降抗性。
+  _en:
+    name: Keen
+    description: Grants resistance to Accuracy Down.
+Mercantile:
+  name: 商贸
+  description: 提升商队出售所得金币。
+  _en:
+    name: Mercantile
+    description: Increases gold earned from caravan sales.
+Nimble:
+  name: 灵巧
+  description: 提升敏捷。
+  _en:
+    name: Nimble
+    description: Grants a bonus to Agility.
+Perceptive:
+  name: 敏锐
+  description: 提升智力。
+  _en:
+    name: Perceptive
+    description: Grants a bonus to Intelligence.
+Prismatic:
+  name: 棱彩
+  description: 提升四大元素的效果。
+  _en:
+    name: Prismatic
+    description: Boosts the efficacy of all four elements.
+Quaking:
+  name: 震颤
+  description: 获得「地动 I」技能。
+  _en:
+    name: Quaking
+    description: Grants the Earthshake I skill.
+Rabbit's:
+  name: 兔之
+  description: 提升多项属性。
+  _en:
+    name: Rabbit's
+    description: Grants a bonus to multiple stats.
+Resilient:
+  name: 强韧
+  description: 获得属性下降抗性。
+  _en:
+    name: Resilient
+    description: Grants resistance to Stat Down.
+Resistant:
+  name: 抗性
+  description: 提升多项属性。
+  _en:
+    name: Resistant
+    description: Grants a bonus to multiple stats.
+Restorative:
+  name: 疗愈
+  description: 提升体质。
+  _en:
+    name: Restorative
+    description: Grants a bonus to Constitution.
+Robust:
+  name: 健壮
+  description: 提升体魄。
+  _en:
+    name: Robust
+    description: Grants a bonus to Vitality.
+Rumbling:
+  name: 轰隆
+  description: 为「地动」增加 +50% 敏捷系数。
+  _en:
+    name: Rumbling
+    description: Adds +50% Agility scaling to Earthshake.
+Sanctified:
+  name: 圣化
+  description: 为「神圣惩戒」增加 +25% 抗性系数。
+  _en:
+    name: Sanctified
+    description: Adds +25% Resistance scaling to Holy Smite.
+Searing:
+  name: 灼热
+  description: 火伤害提高 10%。
+  _en:
+    name: Searing
+    description: Increases Fire damage dealt by 10%.
+Seismic:
+  name: 地震
+  description: 土伤害提高 20%。
+  _en:
+    name: Seismic
+    description: Increases Earth damage dealt by 20%.
+Sickly:
+  name: 病弱
+  description: 削弱持有者的体质。
+  _en:
+    name: Sickly
+    description: Weakens the constitution of its wielder.
+Slayer's:
+  name: 屠戮者
+  description: 提升持有者屠戮各类生物的能力。
+  _en:
+    name: Slayer's
+    description: Improves the wielder's capability to slay all kinds of creatures.
+Smithing:
+  name: 锻造术
+  description: 采集时产出更多锻造材料。
+  _en:
+    name: Smithing
+    description: Yields more Blacksmithing materials when gathering.
+Smiting:
+  name: 惩戒
+  description: 获得「神圣惩戒 I」技能。
+  _en:
+    name: Smiting
+    description: Grants the Holy Smite I skill.
+Spirit-harming:
+  name: 对精魂伤害
+  description: 对精魂敌人造成的伤害提高 10%。
+  _en:
+    name: Spirit-harming
+    description: Increases damage dealt to Spirit enemies by 10%.
+Spirit-slaying:
+  name: 屠戮精魂
+  description: 对精魂敌人造成的伤害提高 20%。
+  _en:
+    name: Spirit-slaying
+    description: Increases damage dealt to Spirit enemies by 20%.
+Spiritual:
+  name: 灵性
+  description: 提升灵魂。
+  _en:
+    name: Spiritual
+    description: Grants a bonus to Spirit.
+Spry:
+  name: 轻捷
+  description: 提升能量。
+  _en:
+    name: Spry
+    description: Grants a bonus to Energy.
+Steadfast:
+  name: 坚定
+  description: 获得眩晕抗性。
+  _en:
+    name: Steadfast
+    description: Grants resistance to Stun.
+Stoneproof:
+  name: 防岩
+  description: 获得 20% 土伤害抗性。
+  _en:
+    name: Stoneproof
+    description: Grants 20% resistance to Earth damage.
+Stoneward:
+  name: 抗岩结界
+  description: 获得 10% 土伤害抗性。
+  _en:
+    name: Stoneward
+    description: Grants 10% resistance to Earth damage.
+Sturdy:
+  name: 结实
+  description: 提升力量。
+  _en:
+    name: Sturdy
+    description: Grants a bonus to Strength.
+Tailored:
+  name: 定制
+  description: 采集时产出更多裁缝材料。
+  _en:
+    name: Tailored
+    description: Yields more Tailoring materials when gathering.
+Tempestuous:
+  name: 暴风
+  description: 风伤害提高 20%。
+  _en:
+    name: Tempestuous
+    description: Increases Air damage dealt by 20%.
+Thundering:
+  name: 雷鸣
+  description: 获得「雷霆 I」技能。
+  _en:
+    name: Thundering
+    description: Grants the Thunderbolt I skill.
+Tidal:
+  name: 潮涌
+  description: 水伤害提高 20%。
+  _en:
+    name: Tidal
+    description: Increases Water damage dealt by 20%.
+Tideproof:
+  name: 防水
+  description: 获得 20% 水伤害抗性。
+  _en:
+    name: Tideproof
+    description: Grants 20% resistance to Water damage.
+Tideward:
+  name: 抗潮结界
+  description: 获得 10% 水伤害抗性。
+  _en:
+    name: Tideward
+    description: Grants 10% resistance to Water damage.
+Tremoring:
+  name: 震栗
+  description: 土伤害提高 10%。
+  _en:
+    name: Tremoring
+    description: Increases Earth damage dealt by 10%.
+Undying:
+  name: 不朽
+  description: 定期使佩戴者免于死亡。
+  _en:
+    name: Undying
+    description: Periodically save the wearer from death.
+Unlucky:
+  name: 不幸
+  description: 为其持有者招来霉运。
+  _en:
+    name: Unlucky
+    description: Invites misfortune upon its wielder.
+Unshakable:
+  name: 不动
+  description: 提升佩戴者抵抗减益的能力。
+  _en:
+    name: Unshakable
+    description: Improve the ability of the wearer to resist debuffs.
+Valuable:
+  name: 珍贵
+  description: 此物品出售时价值更高。
+  _en:
+    name: Valuable
+    description: This item is worth more when sold.
+Warded:
+  name: 庇护
+  description: 提升抗性。
+  _en:
+    name: Warded
+    description: Grants a bonus to Resistance.
+Waterlogged:
+  name: 浸水
+  description: 使持有者受到的水伤害增加 10%。
+  _en:
+    name: Waterlogged
+    description: Leaves its wielder 10% weaker to Water damage.
+Weakening:
+  name: 虚弱
+  description: 汲取其持有者的力量。
+  _en:
+    name: Weakening
+    description: Saps Strength from its wielder.
+Windblown:
+  name: 风蚀
+  description: 使持有者受到的风伤害增加 10%。
+  _en:
+    name: Windblown
+    description: Leaves its wielder 10% weaker to Air damage.
+of Abundance:
+  name: 丰饶之
+  description: 采集时产出更多各类材料。
+  _en:
+    name: of Abundance
+    description: Yields more materials of every kind when gathering.
+of Agility:
+  name: 敏捷之
+  description: 提升敏捷。
+  _en:
+    name: of Agility
+    description: Grants a bonus to Agility.
+of Antidotes:
+  name: 解毒剂之
+  description: 获得中毒抗性。
+  _en:
+    name: of Antidotes
+    description: Grants resistance to Poison.
+of Basic Agility:
+  name: 基础敏捷之
+  description: 提升敏捷。
+  _en:
+    name: of Basic Agility
+    description: Grants a bonus to Agility.
+of Basic Energy:
+  name: 基础能量之
+  description: 提升能量。
+  _en:
+    name: of Basic Energy
+    description: Grants a bonus to Energy.
+of Basic Health:
+  name: 基础生命之
+  description: 提升生命。
+  _en:
+    name: of Basic Health
+    description: Grants a bonus to Health.
+of Basic Intelligence:
+  name: 基础智力之
+  description: 提升智力。
+  _en:
+    name: of Basic Intelligence
+    description: Grants a bonus to Intelligence.
+of Basic Luck:
+  name: 基础幸运之
+  description: 提升幸运。
+  _en:
+    name: of Basic Luck
+    description: Grants a bonus to Luck.
+of Basic Resistance:
+  name: 基础抗性之
+  description: 提升抗性。
+  _en:
+    name: of Basic Resistance
+    description: Grants a bonus to Resistance.
+of Basic Strength:
+  name: 基础力量之
+  description: 提升力量。
+  _en:
+    name: of Basic Strength
+    description: Grants a bonus to Strength.
+of Basic Vitality:
+  name: 基础体魄之
+  description: 提升体魄。
+  _en:
+    name: of Basic Vitality
+    description: Grants a bonus to Vitality.
+of Clotting:
+  name: 凝血之
+  description: 获得流血抗性。
+  _en:
+    name: of Clotting
+    description: Grants resistance to Bleed.
+of Energy:
+  name: 能量之
+  description: 提升能量。
+  _en:
+    name: of Energy
+    description: Grants a bonus to Energy.
+of Flame:
+  name: 火焰之
+  description: 无属性攻击造成火伤害。
+  _en:
+    name: of Flame
+    description: Non-elemental attacks deal Fire damage.
+of Frost:
+  name: 霜之
+  description: 获得灼烧抗性。
+  _en:
+    name: of Frost
+    description: Grants resistance to Burning.
+of Healing:
+  name: 治疗之
+  description: 获得「治疗 I」技能。
+  _en:
+    name: of Healing
+    description: Grants the Cure I skill.
+of Health:
+  name: 生命之
+  description: 提升生命。
+  _en:
+    name: of Health
+    description: Grants a bonus to Health.
+of Intelligence:
+  name: 智力之
+  description: 提升智力。
+  _en:
+    name: of Intelligence
+    description: Grants a bonus to Intelligence.
+of Lamplighting:
+  name: 点灯之
+  description: 照亮最深的夜色。
+  _en:
+    name: of Lamplighting
+    description: Lights the way in the darkest night.
+of Luck:
+  name: 幸运之
+  description: 提升幸运。
+  _en:
+    name: of Luck
+    description: Grants a bonus to Luck.
+of Major Fortunes:
+  name: 上级财源之
+  description: 此物品出售时价值更高。
+  _en:
+    name: of Major Fortunes
+    description: This item is worth more when sold.
+of Minor Agility:
+  name: 次级敏捷之
+  description: 提升敏捷。
+  _en:
+    name: of Minor Agility
+    description: Grants a bonus to Agility.
+of Minor Energy:
+  name: 次级能量之
+  description: 提升能量。
+  _en:
+    name: of Minor Energy
+    description: Grants a bonus to Energy.
+of Minor Fortunes:
+  name: 次级财源之
+  description: 此物品出售时价值更高。
+  _en:
+    name: of Minor Fortunes
+    description: This item is worth more when sold.
+of Minor Health:
+  name: 次级生命之
+  description: 提升生命。
+  _en:
+    name: of Minor Health
+    description: Grants a bonus to Health.
+of Minor Intelligence:
+  name: 次级智力之
+  description: 提升智力。
+  _en:
+    name: of Minor Intelligence
+    description: Grants a bonus to Intelligence.
+of Minor Luck:
+  name: 次级幸运之
+  description: 提升幸运。
+  _en:
+    name: of Minor Luck
+    description: Grants a bonus to Luck.
+of Minor Resistance:
+  name: 次级抗性之
+  description: 提升抗性。
+  _en:
+    name: of Minor Resistance
+    description: Grants a bonus to Resistance.
+of Minor Strength:
+  name: 次级力量之
+  description: 提升力量。
+  _en:
+    name: of Minor Strength
+    description: Grants a bonus to Strength.
+of Minor Vitality:
+  name: 次级体魄之
+  description: 提升体魄。
+  _en:
+    name: of Minor Vitality
+    description: Grants a bonus to Vitality.
+of Resistance:
+  name: 抗性之
+  description: 提升抗性。
+  _en:
+    name: of Resistance
+    description: Grants a bonus to Resistance.
+of Stone:
+  name: 石之
+  description: 无属性攻击造成土伤害。
+  _en:
+    name: of Stone
+    description: Non-elemental attacks deal Earth damage.
+of Strength:
+  name: 力量之
+  description: 提升力量。
+  _en:
+    name: of Strength
+    description: Grants a bonus to Strength.
+of Thorns:
+  name: 荆棘之
+  description: 将部分受到的伤害反弹给攻击者。
+  _en:
+    name: of Thorns
+    description: Reflects a portion of incoming damage back at the attacker.
+of Toxicity:
+  name: 毒性之
+  description: 获得「剧毒吐息」技能。
+  _en:
+    name: of Toxicity
+    description: Grants the Toxic Breath skill.
+of Vitality:
+  name: 体魄之
+  description: 提升体魄。
+  _en:
+    name: of Vitality
+    description: Grants a bonus to Vitality.
+of the Armadillo:
+  name: 犰狳之
+  description: 提升多项属性。
+  _en:
+    name: of the Armadillo
+    description: Grants a bonus to multiple stats.
+of the Artificer:
+  name: 法器师之
+  description: 采集时产出更多法器制作材料。
+  _en:
+    name: of the Artificer
+    description: Yields more Artificing materials when gathering.
+of the Bastion:
+  name: 堡垒之
+  description: 提升佩戴者的伤害反弹能力。
+  _en:
+    name: of the Bastion
+    description: Improves the damage reflection capabilities of the wearer.
+of the Bear:
+  name: 熊之
+  description: 提升多项属性。
+  _en:
+    name: of the Bear
+    description: Grants a bonus to multiple stats.
+of the Bunny:
+  name: 兔之
+  description: 提升多项属性。
+  _en:
+    name: of the Bunny
+    description: Grants a bonus to multiple stats.
+of the Dusk:
+  name: 黄昏之
+  description: 提升持有者的双连击与行动重复几率。
+  _en:
+    name: of the Dusk
+    description: Improves the double strike and repeat action chance of the wielder.
+of the Eclipse:
+  name: 蚀之
+  description: 更有效地抵抗四大元素。
+  _en:
+    name: of the Eclipse
+    description: Resist all four elements more effectively.
+of the Gale:
+  name: 狂风之
+  description: 无属性攻击造成风伤害。
+  _en:
+    name: of the Gale
+    description: Non-elemental attacks deal Air damage.
+of the Gemwright:
+  name: 宝石匠之
+  description: 采集时产出更多珠宝加工与法器制作材料。
+  _en:
+    name: of the Gemwright
+    description: Yields more Jewelcrafting and Artificing materials when gathering.
+of the Goldsmith:
+  name: 金匠之
+  description: 采集时产出更多锻造与珠宝加工材料。
+  _en:
+    name: of the Goldsmith
+    description: Yields more Blacksmithing and Jewelcrafting materials when gathering.
+of the Groundhog:
+  name: 土拨鼠之
+  description: 提升多项属性。
+  _en:
+    name: of the Groundhog
+    description: Grants a bonus to multiple stats.
+of the Infuser:
+  name: 注能师之
+  description: 增加一个注能插槽。
+  _en:
+    name: of the Infuser
+    description: Grants an additional infusion slot.
+of the Jeweler:
+  name: 珠宝匠之
+  description: 采集时产出更多珠宝加工材料。
+  _en:
+    name: of the Jeweler
+    description: Yields more Jewelcrafting materials when gathering.
+of the Loomwright:
+  name: 织机匠之
+  description: 采集时产出更多裁缝与木工材料。
+  _en:
+    name: of the Loomwright
+    description: Yields more Tailoring and Woodworking materials when gathering.
+of the Owl:
+  name: 猫头鹰之
+  description: 提升多项属性。
+  _en:
+    name: of the Owl
+    description: Grants a bonus to multiple stats.
+of the Scientist:
+  name: 学者之
+  description: 增加两个注能插槽。
+  _en:
+    name: of the Scientist
+    description: Grants two additional infusion slots.
+of the Stars:
+  name: 星辰之
+  description: 获得「星辉 I」技能。
+  _en:
+    name: of the Stars
+    description: Grants the Starshine I skill.
+of the Tide:
+  name: 潮汐之
+  description: 无属性攻击造成水伤害。
+  _en:
+    name: of the Tide
+    description: Non-elemental attacks deal Water damage.
+of the Tinker:
+  name: 修补匠之
+  description: 采集时产出更多法器制作与裁缝材料。
+  _en:
+    name: of the Tinker
+    description: Yields more Artificing and Tailoring materials when gathering.
+of the Turtle:
+  name: 龟之
+  description: 提升多项属性。
+  _en:
+    name: of the Turtle
+    description: Grants a bonus to multiple stats.
+of the Wooden:
+  name: 木制之
+  description: 采集时产出更多木工材料。
+  _en:
+    name: of the Wooden
+    description: Yields more Woodworking materials when gathering.
+of the Woodsmith:
+  name: 木匠之
+  description: 采集时产出更多木工与锻造材料。
+  _en:
+    name: of the Woodsmith
+    description: Yields more Woodworking and Blacksmithing materials when gathering.

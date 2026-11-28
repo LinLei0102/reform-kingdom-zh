@@ -1,0 +1,54 @@
+Boosted Glory:
+  name: 增益荣耀
+  description: 英雄经验获取提高 25%。
+  _en:
+    name: Boosted Glory
+    description: Hero XP gain is increased by 25%.
+Empty Bunks:
+  name: 空置铺位
+  description: 工人采集与制作速度提高 50%。
+  _en:
+    name: Empty Bunks
+    description: Workers gather and craft 50% faster.
+Light Caravan:
+  name: 光商队
+  description: 移动速度提高 25%，路上路下都算。
+  _en:
+    name: Light Caravan
+    description: Travel speed is increased by 25%, both on and off paths.
+Lone Wolf:
+  name: 孤身狼
+  description: 英雄属性提高 50%，生命提高 100%。
+  _en:
+    name: Lone Wolf
+    description: Hero stats are increased by 50%, and Health by 100%.
+Shoulder to Shoulder:
+  name: 肩至肩
+  description: 英雄属性提高 20%。
+  _en:
+    name: Shoulder to Shoulder
+    description: Hero stats are increased by 20%.
+Triumphant Glory:
+  name: 凯旋荣耀
+  description: 英雄经验获取提高 50%。
+  _en:
+    name: Triumphant Glory
+    description: Hero XP gain is increased by 50%.
+Unbreakable:
+  name: 不毁
+  description: 除非全灭结束本轮，倒下的英雄会在倒下之处复活，死亡之门与治疗时间缩短 75%。
+  _en:
+    name: Unbreakable
+    description: Unless a wipe ends the run, the fallen hero revives where they fell, and Deaths Door and Healing are 75% shorter.
+Undivided Glory:
+  name: 不分裂荣耀
+  description: 英雄经验获取提高 100%。
+  _en:
+    name: Undivided Glory
+    description: Hero XP gain is increased by 100%.
+Undivided Spoils:
+  name: 不分裂战利品
+  description: 金币获取提高 25%，物品掉落几率提高 25%。
+  _en:
+    name: Undivided Spoils
+    description: Gold gain is increased by 25%, and item drop chance by 25%.

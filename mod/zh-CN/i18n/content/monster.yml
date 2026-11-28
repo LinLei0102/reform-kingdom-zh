@@ -1,0 +1,348 @@
+Akroki Mage:
+  name: 阿克罗基法师
+  description: 专精于活活烧死受害者的蜥蜴法师。
+  _en:
+    name: Akroki Mage
+    description: A lizard magician that specializes in burning its victims alive.
+Akroki Swashbuckler:
+  name: 阿克罗基剑客
+  description: 一名蜥蜴战士，以致命的精准与速度打击敌人。
+  _en:
+    name: Akroki Swashbuckler
+    description: A lizard warrior that strikes its foes with deadly precision and speed.
+Akroki Vanguard:
+  name: 阿克罗基先锋
+  description: 一名蜥蜴战士，专精于牵制受害者，为同伴争取更大的出手窗口。
+  _en:
+    name: Akroki Vanguard
+    description: A lizard warrior that specializes in distracting its victims to allow its allies to have a bigger window of opportunity to strike.
+Ancient Mummy:
+  name: 远古木乃伊
+  description: 一位古老的领地统治者。以亡灵之力治国，也因此付出代价。终局虽相称，他们仍在寻求复仇。
+  _en:
+    name: Ancient Mummy
+    description: An ancient ruler of their domain. They led with the power of the undead, and paid the price for it. Their end was fitting, yet, they seek vengeance.
+Angry Spirit:
+  name: 愤怒之灵
+  description: 一个拒绝离开凡世的愤怒之灵，偏要在自己死去的地方制造混乱。
+  _en:
+    name: Angry Spirit
+    description: An angry spirit that refuses to leave the mortal plane, instead preferring to cause mayhem near where it died.
+Banshee:
+  name: 女妖
+  description: 一位年长的精魂，将尖啸磨练到能让周身大范围陷入恐惧的地步。
+  _en:
+    name: Banshee
+    description: An elder spirit that has refined it's screech to a point of causing terror in a large radius around itself.
+Beholder:
+  name: 眼魔
+  description: 恶魔饲养的魔法宠物，协助处理魔法事务。
+  _en:
+    name: Beholder
+    description: A magical pet kept by demons to help with magical tasks.
+Bloodmoth:
+  name: 血蛾
+  description: 一只沐浴于沙漠战场之血的蛾。它繁复的纹样惹来敌人的怒火。
+  _en:
+    name: Bloodmoth
+    description: A moth bathed in the blood of the desert battlefields. It's intricate patterns attract the ire of its foes.
+Bridge Troll:
+  name: 桥下巨魔
+  description: 公爵领被遗忘的造物之一。他曾负责确保强盗永远不会变成路匪。当他们不再尝试时，他的守护也被遗忘了。
+  _en:
+    name: Bridge Troll
+    description: One of the forgotten creatures of the Duchy. He was charged with ensuring bandits never became highwaymen. When they stopped trying, his protection was forgotten.
+Brightwisp:
+  name: 明光精灵
+  description: 一只能以刺目辉光照亮夜色的魔法光灵。
+  _en:
+    name: Brightwisp
+    description: A magical wisp that lights up the night with it's blinding bright glow.
+Cimmerian Ascetic:
+  name: 幽暗苦修者
+  description: 一位被遗忘的幽暗人。果决而强大的苦修者，舍弃许多，也得到更多。
+  _en:
+    name: Cimmerian Ascetic
+    description: A forgotten Cimmerian. A decisive and powerful ascetic who gave up much and gained much more.
+Conflict:
+  name: 纷争
+  description: 厄登林地的两位守护者之一。林地安全时，他会隐入阴影被人遗忘。需要时他总会现身。
+  _en:
+    name: Conflict
+    description: One of the two protectors of the Erden Woodland. When the Woodland is safe, he can hide in the shadows and be forgotten. He always arrives when he's needed.
+Darkbat:
+  name: 暗蝠
+  description: 一种智力极高的蝙蝠，因生存力与攻击性常被精灵所用。
+  _en:
+    name: Darkbat
+    description: A highly intelligent species of bat often utilized by elves for it's survivability and offensive capabilities.
+Deathchill Akroki Bastion:
+  name: 死寒阿克罗基堡垒
+  description: 原初阿克罗基部落的一员，被记作熬过死寒者。他们支援并保护无法自救的人，是部落中宝贵的一员。
+  _en:
+    name: Deathchill Akroki Bastion
+    description: One of the original Akroki tribe, recalled as one who survives the deathchill. They support and protect those who can't do so themselves, making them a valuable member of the tribe.
+Deathchill Akroki Shaman:
+  name: 死寒阿克罗基萨满
+  description: 原初阿克罗基部落的一员，被记作熬过死寒者。他们操弄周遭自然，使其适于族人居住，在部落中备受敬重。
+  _en:
+    name: Deathchill Akroki Shaman
+    description: One of the original Akroki tribe, recalled as one who survives the deathchill. They manipulate the nature around them to make it habitable for their kind, and are looked highly upon in their tribe.
+Demon Berserker:
+  name: 恶魔狂战士
+  description: 最早被遗忘的恶魔之一。他们无法控制、无法满足、嗜血成性。为了战斗的快感他们无所不为，哪怕要与同类厮杀。
+  _en:
+    name: Demon Berserker
+    description: One of the first demons forgotten. They are uncontrollable, unsatisfiable, and bloodthirsty. They will stop at nothing for the thrill of battle, even if it means fighting their own.
+Demon Knight:
+  name: 恶魔骑士
+  description: 一名装备极强护甲的恶魔，冲锋在前。
+  _en:
+    name: Demon Knight
+    description: A demon equipped with extremely protective armor. They lead the charge.
+Earth Elemental:
+  name: 土元素
+  description: 一具被召唤出的元素，常用于体力劳作。
+  _en:
+    name: Earth Elemental
+    description: A summoned elemental, often used to help with physical labor tasks.
+Elf Archer:
+  name: 精灵弓手
+  description: 极其灵巧、用弓十分危险的精灵。
+  _en:
+    name: Elf Archer
+    description: A very dextrous elf that's very dangerous with bows.
+Elf Captain:
+  name: 精灵队长
+  description: 一位精灵队长，负责训练斥候、游侠与德鲁伊。
+  _en:
+    name: Elf Captain
+    description: An elven captain, in charge of training scouts, rangers, and druids.
+Elf Druid:
+  name: 精灵德鲁伊
+  description: 与自然及其魔法高度契合的精灵。
+  _en:
+    name: Elf Druid
+    description: An elf that is highly in tune with nature and the magic of it.
+Elf Ritualist:
+  name: 精灵祭仪者
+  description: 一名被黑暗恶魔魔法腐化的精灵，已无可救药。
+  _en:
+    name: Elf Ritualist
+    description: An elf that has been corrupted by dark, demonic magic. They're beyond saving.
+Elf Scout:
+  name: 精灵斥候
+  description: 精于伏击的潜行精灵斥候。
+  _en:
+    name: Elf Scout
+    description: A stealthy elven scout that excels in ambushes.
+Fel Demon:
+  name: 费尔恶魔
+  description: 一名强壮的恶魔，常为费尔效力。不干活时，就帮恶魔村民照看宠物，或者搬石头玩玩。
+  _en:
+    name: Fel Demon
+    description: A strong demon, often found serving Fel. When they're not doing that, they're helping demon villagers manage their pets, or moving boulders for fun.
+Fel Fhenor:
+  name: 费尔费诺
+  description: 关于噬时者知之甚少。等你查到他的时候，已经太迟。如果你还没忘了自己，那你一定已经忘了他。
+  _en:
+    name: Fel Fhenor
+    description: Not much is known about the Chronovore. By the time you find out about him, it's too late. If you haven't forgotten yourself, you've certainly forgotten him.
+Fel Villager:
+  name: 费尔村民
+  description: 一名低阶恶魔，靠耕种土地、收成粮食、修筑设施来供养费尔。
+  _en:
+    name: Fel Villager
+    description: A lesser demon that supports the Fel by cultivating land, harvesting food, and building infrastructure.
+Fel, the Forgetter:
+  name: 费尔，那位遗忘者
+  description: 遗忘者本人。他分裂的碎片合而为一，化作遗忘恶魔。一位强大的恶魔，因能统率同类大军而更加强大。
+  _en:
+    name: Fel, the Forgetter
+    description: The Forgetter himself. His separate fragments united to form the Demon of Forgetting. A powerful demon, made more powerful by his ability to lead an army of those like him.
+Forgetter of the Forest:
+  name: 森林之遗忘者
+  description: 费尔的碎片，承载着对精灵森林缓慢的遗忘。
+  _en:
+    name: Forgetter of the Forest
+    description: A fragment of Fel, charged with the slow forgetting of the forest of the elves.
+Forgetter of the Frost:
+  name: 霜之遗忘者
+  description: 费尔的碎片，承载着对泽尔克人古老故土缓慢的遗忘。
+  _en:
+    name: Forgetter of the Frost
+    description: A fragment of Fel, charged with the slow forgetting of the ancient land of the Zelks.
+Forgetter of the Mire:
+  name: 泥沼之遗忘者
+  description: 费尔的碎片，承载着对泥沼及其中兽人缓慢的遗忘。
+  _en:
+    name: Forgetter of the Mire
+    description: A fragment of Fel, charged with the slow forgetting of the bog and the orcs that live within.
+Forgetter of the Peaks:
+  name: 山峰之遗忘者
+  description: 费尔的碎片，承载着对恶魔如今栖居的古老山谷缓慢的遗忘。
+  _en:
+    name: Forgetter of the Peaks
+    description: A fragment of Fel, charged with the slow forgetting of the ancient valley where the demons now reside.
+Forgetter of the Sands:
+  name: 沙地之遗忘者
+  description: 费尔的碎片，承载着对沙漠及那些仍被记得的古代幽暗人缓慢的遗忘。
+  _en:
+    name: Forgetter of the Sands
+    description: A fragment of Fel, charged with the slow forgetting of the desert and the ancient Cimmerians who manage to be remembered still.
+Fragment of Fel:
+  name: 费尔之碎片
+  description: 第六块碎片，联结者。一具本为灵质的实体，沉眠并将力量分予其余碎片。只有击败另外五块碎片，才能寻到它。
+  _en:
+    name: Fragment of Fel
+    description: The sixth fragment, the uniter. An otherwise ethereal entity that sleeps and gives power to the rest. Only by defeating the other five fragments can it be sought out.
+Frost Golem:
+  name: 霜巨像
+  description: 由冰与费尔岩构成、费尔为守护山顶并采集材料而造的傀儡。
+  _en:
+    name: Frost Golem
+    description: A construct of ice and felrock, created by the Fel to guard the summit and gather materials.
+Frost Toad:
+  name: 霜蟾蜍
+  description: 一只潜伏的蟾蜍，把自己埋进雪里，等着咬住任何靠得太近的东西。
+  _en:
+    name: Frost Toad
+    description: A stealthy toad that buries itself in the snow, waiting to chomp anything that wanders too close.
+Goblin:
+  name: 哥布林
+  description: 最常见的怪物。爱恶作剧，喜欢从冒险者身上偷东西。
+  _en:
+    name: Goblin
+    description: The most common monster. It's mischevious and likes to steal things from adventurers.
+Goblin Asura:
+  name: 哥布林阿修罗
+  description: 一名恶魔哥布林。极度倚重物理攻击，常用于协助攻打据点。他们渴战。
+  _en:
+    name: Goblin Asura
+    description: A demonic goblin. They focus heavily on physical attacks and are often used to help raid strongholds. They itch for a fight.
+Goblin Magician:
+  name: 哥布林魔法师
+  description: 一只进阶哥布林，擅长魔法——不过只是些小把戏。
+  _en:
+    name: Goblin Magician
+    description: An improved goblin. It excels at feats of magic. Only small ones, though.
+Goblin Warrior:
+  name: 哥布林战士
+  description: 一只进阶哥布林，擅长蛮力——不过只是些小把戏。
+  _en:
+    name: Goblin Warrior
+    description: An improved goblin. It excels at feats of strength. Only small ones, though.
+Green Slime:
+  name: 绿史莱姆
+  description: 一只偏重魔法的史莱姆，居然能驾驭风暴之力。
+  _en:
+    name: Green Slime
+    description: A magically-inclined slime, somehow capable of harnessing the power of storms.
+Harmony:
+  name: 和谐
+  description: 厄登林地的两位守护者之一。她确保林地安宁，护住自己的子民。
+  _en:
+    name: Harmony
+    description: One of the two protectors of the Erden Woodland. She ensures that the Woodland is peaceful, keeping her charges safe.
+Hawk:
+  name: 猎鹰
+  description: 常伴随其认定的伙伴精灵左右的猎鹰。
+  _en:
+    name: Hawk
+    description: A hawk that's often found near an elf it designated as it's companion.
+Larsian Citizen:
+  name: 拉尔西安市民
+  description: 忠诚的拉尔西亚市民。
+  _en:
+    name: Larsian Citizen
+    description: A faithful citizen of Larsia.
+Larsian Guard:
+  name: 拉尔西安守卫
+  description: 忠诚的拉尔西亚卫兵。
+  _en:
+    name: Larsian Guard
+    description: A faithful guard of Larsia.
+Orc Screamchanter:
+  name: 兽人尖啸咏者
+  description: 一只靠大声嘶吼施展魔法的兽人。
+  _en:
+    name: Orc Screamchanter
+    description: An orc that screams loudly to do magic.
+Orc Smasher:
+  name: 兽人重锤
+  description: 一只非常擅长砸人的兽人。
+  _en:
+    name: Orc Smasher
+    description: A very smashy orc.
+Pixie:
+  name: 小妖精
+  description: 一种常协助恶魔的魔法生物。
+  _en:
+    name: Pixie
+    description: A magical creature that often aids demons with their support.
+Poison Dartfrog:
+  name: 毒镖蛙
+  description: 一只绿色小蛙，其毒液喷吐如飞镖般刺人。
+  _en:
+    name: Poison Dartfrog
+    description: A small green frog known for it's venomous spit that stings like a dart.
+Purple Slime:
+  name: 紫史莱姆
+  description: 一只倾向施加减益的史莱姆，居然真能把你的日子搞砸。
+  _en:
+    name: Purple Slime
+    description: A debuff-inclined slime, somehow capable of ruining your day.
+Red Slime:
+  name: 红史莱姆
+  description: 一只偏重体术的史莱姆，居然能一拳打在你脸上。
+  _en:
+    name: Red Slime
+    description: A physically-inclined slime, somehow capable of punching you in the face.
+Spider:
+  name: 蜘蛛
+  description: 一只成蛛。体型虽小，掠食本能却让它凶悍。
+  _en:
+    name: Spider
+    description: An adult spider. While it is tiny in stature, it's predatory instincts make it vicious.
+Spider Queen:
+  name: 蜘蛛女王
+  description: 蜘蛛女王（至少这片区域是）。凶残可怖的掠食者。
+  _en:
+    name: Spider Queen
+    description: The queen of spiders (at least, in this area). A vicious and fearsome predator.
+Spiderling:
+  name: 幼蛛
+  description: 一只幼蛛。体型虽小，掠食本能却让它凶悍。
+  _en:
+    name: Spiderling
+    description: A baby spider. While it is tiny in stature, it's predatory instincts make it vicious.
+Templar:
+  name: 圣殿骑士
+  description: 一个隐居修行黑暗魔法的通灵者。
+  _en:
+    name: Templar
+    description: A spirit channeler that hides from society to practice dark magic.
+Toxic Toad:
+  name: 剧毒蟾蜍
+  description: 一只巨大的橙色蟾蜍，以极端剧毒的吐息闻名于世。
+  _en:
+    name: Toxic Toad
+    description: A large orange toad, known worldwide for its extremely toxic breath.
+Vengeful Spirit:
+  name: 复仇灵魂
+  description: 一位在山顶迷途的旅人之灵。它憎恨每一个仍走在它失足之处的人。
+  _en:
+    name: Vengeful Spirit
+    description: The spirit of a traveler who lost their way on the summit. It resents everyone who still walks the path it fell on.
+Woodspider:
+  name: 木蜘蛛
+  description: 一只胆大的蜘蛛，常与木狼结伴同行。它们织出大片蛛网，并肩作战时格外危险。
+  _en:
+    name: Woodspider
+    description: An intrepid spider that is usually found hitchhiking with Woodwolves. They cast a wide web and are particularly dangerous when fighting together.
+Woodwolf:
+  name: 木狼
+  description: 与木蜘蛛共生的一对。把猎物逼入角落时格外凶残。
+  _en:
+    name: Woodwolf
+    description: A symbiotic pair with Woodspiders. They're particularly ferocious when they corner their prey.

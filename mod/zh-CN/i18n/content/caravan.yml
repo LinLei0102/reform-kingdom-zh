@@ -1,0 +1,72 @@
+Duchy Trading Caravan - Carrina:
+  name: 公爵领贸易商队 - 卡琳娜
+  description: 公爵领贸易商队在卡琳娜的分支。公爵领自家的商团。
+  shortName: Duchy Trading Caravan
+  _en:
+    name: Duchy Trading Caravan - Carrina
+    description: The Carrina branch of the Duchy Trading Caravan. The Duchy's personal mercantile group.
+    shortName: Duchy Trading Caravan
+Duchy Trading Caravan - Templar's Retreat:
+  name: 公爵领贸易商队 - 圣殿骑士营地
+  description: 公爵领贸易商队在圣殿骑士营地的分支。他们暗中行事，做黑市买卖。
+  shortName: Duchy Trading Caravan
+  _en:
+    name: Duchy Trading Caravan - Templar's Retreat
+    description: The Templar's Retreat branch of the Duchy Trading Caravan. They operate in secret and deal in black market goods.
+    shortName: Duchy Trading Caravan
+Elfheim Merchants - Carrina:
+  name: 精灵乡商人 - 卡琳娜
+  description: 精灵乡商人在卡琳娜的分支。他们很少与外人交易，所以上等货往往只留给自家人。
+  shortName: Elfheim Merchants
+  _en:
+    name: Elfheim Merchants - Carrina
+    description: The Carrina branch of the Elfheim Merchants Caravan. They rarely extend trade with others, so their high quality goods are often kept to themselves.
+    shortName: Elfheim Merchants
+Elfheim Merchants - Erden Woodland:
+  name: 精灵乡商人 - 厄登林地
+  description: 精灵乡商人在厄登林地的分支。他们很少与外人交易，所以上等货往往只留给自家人。
+  shortName: Elfheim Merchants
+  _en:
+    name: Elfheim Merchants - Erden Woodland
+    description: The Erden Woodland branch of the Elfheim Merchants Caravan. They rarely extend trade with others, so their high quality goods are often kept to themselves.
+    shortName: Elfheim Merchants
+Fel Smugglers - Felway:
+  name: 费尔走私者 - 费尔路
+  description: 一群往来于费尔与公爵领之间运货的费尔人。只要给得起他们要的钱，跟谁都做买卖。
+  shortName: Fel Smugglers
+  _en:
+    name: Fel Smugglers - Felway
+    description: A band of Fel who move goods between the Fel and the Duchy. They'll trade with anyone who has the coin they need.
+    shortName: Fel Smugglers
+Founder's Blessed - Astral Observatory:
+  name: 创始者受福者 - 星界观测台
+  description: 一位创始者受福者。他们前往最需要之处，在最需要之时献上所需之物。
+  shortName: Founder's Blessed
+  _en:
+    name: Founder's Blessed - Astral Observatory
+    description: A Blessed of the Founder. They go where they're needed most, and offer what's needed when it's needed most.
+    shortName: Founder's Blessed
+Goblin Group Company - Carrina:
+  name: 哥布林联合商号 - 卡琳娜
+  description: 哥布林联合商号在卡琳娜的分支。一群精明、想要出头的哥布林。
+  shortName: Goblin Group Company
+  _en:
+    name: Goblin Group Company - Carrina
+    description: The Carrina branch of the Goblin Group Company Caravan. They're a crafty group of goblins looking to get ahead.
+    shortName: Goblin Group Company
+Larsian Lizards - Larsia:
+  name: 拉尔西亚蜥蜴帮 - 拉尔西亚
+  description: 一支胆大的阿克罗基队伍，四处兜售货物，也收购他们觉得有用的东西。
+  shortName: Larsian Lizards
+  _en:
+    name: Larsian Lizards - Larsia
+    description: An intrepid group of Akroki that go around peddling wares and buying things they find useful.
+    shortName: Larsian Lizards
+Orcwell Trading Group - Craggled Mire:
+  name: 兽井贸易团 - 嶙峋泥沼
+  description: 兽井贸易团在嶙峋泥沼的分支。
+  shortName: Orcwell Trading Group
+  _en:
+    name: Orcwell Trading Group - Craggled Mire
+    description: The Craggled Mire branch of the Orcwell Trading Group traders.
+    shortName: Orcwell Trading Group

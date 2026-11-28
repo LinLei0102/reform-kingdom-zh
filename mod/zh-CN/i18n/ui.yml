@@ -1,0 +1,4217 @@
+loading:
+  data: 正在加载游戏数据…
+  art: 正在加载游戏美术…
+  uiArt: 正在加载界面美术…
+  backgroundArt: 正在加载背景美术…
+  fonts: 正在加载界面字体…
+  scripts: 正在加载界面脚本…
+  maps: 正在加载地图数据…
+  mapArt: 正在加载地图美术…
+  music: 正在加载音乐…
+  save: 正在加载你的存档…
+  kingdom: 正在准备你的王国…
+  ready: 就绪
+combat:
+  round: _战斗回合 {{ round }}。_
+  ambush: "**{{ ambusher }}** 发动了伏击！"
+  combatantName: "{{ name }} 等级 {{ level }} [{{ index }}]"
+  damage: "{{ amount }} 点伤害"
+  elementalDamage: "{{ amount }} 点{{ elements }}伤害"
+  manualTitle: "{{ location }}（{{ fight }}/{{ fights }}）"
+  sealFirst: 请先封印{{ region }}（击败{{ boss }}）。
+  status: 生命 {{ hp }}/{{ maxHp }}　能量 {{ ep }}/{{ maxEp }}
+  statusShielded: 生命 {{ hp }}/{{ maxHp }}　护盾 {{ shield }}　能量 {{ ep }}/{{ maxEp }}
+  hasBeenDefeated: "**{{ combatant }}** 已被击败！"
+  lostTheirTurn: "**{{ combatant }}** 失去了行动机会！"
+  isStunnedAndLoses: "**{{ combatant }}** 被击晕，失去行动机会！"
+  hasSprungToLife: "**{{ combatant }}** 重新站了起来！"
+  thePartyEscaped: 队伍逃走了！
+  wasBlessedByThe: "**{{ combatant }}** 获得元素祝福，可以再行动一次！"
+  thePartyTriesTo: 队伍试图逃跑！
+  dueToExhaustionDamage: 由于力竭，所有战斗者受到的伤害提高 {{ damageIncreasePercent }}%。
+equipment:
+  affixedName: "{{ prefixes }} {{ base }} {{ suffixes }}"
+recipe:
+  stylizedName: "{{ tradeskill }}配方：{{ name }}"
+options:
+  language:
+    title: 语言
+    hint: 切换语言会保存游戏并重新加载。
+    fromMod: "{{ name }}（来自模组）"
+    missingMod: 所选语言无法加载，游戏已切回英文。{{ reason }}
+mods:
+  useLanguage: 使用该语言
+  languageInUse: 使用中
+  languageOnly: 试玩版仅支持翻译模组。
+  languageNotForRuns: 翻译模组在「选项」中作为语言选择。
+  mods: 模组
+  importZip: 导入 Zip
+  openModsFolder: 打开模组文件夹
+  reReadsEveryMod: 重新读取所有模组并载入当前游戏（R）。
+  reloadMods: 重载模组
+  yourSavefileCanT: 在修复以下问题前，存档无法加载：
+  reloadGame: 重新加载
+  checkedModsAreUsed: 勾选的模组会用于新游戏。模组随存档保存，版本可以更新，但无法在游戏进行中移除。
+  inRun: 本轮启用
+  madeForADifferent: 为不同版本的游戏制作，在当前版本中未必能正常工作。
+  madeForV: 适用于 v{{ gameVersion }}
+  by: 作者：{{ author }}
+  newGames: 新游戏
+  ifCheckedThisMod: 勾选后，此模组将应用于此后所有新游戏。
+  addToCurrentRun: 加入当前游戏
+  remove: 移除
+  noModsInstalledYet: 尚未安装任何模组。
+  addThisModTo: 将此模组加入你的游戏？
+  yourCurrentRunWill: 当前游戏此后将需要此模组。它可以更新，但无法从本轮中移除。
+  yesAddIt: 是，add it
+  noCancel: 否，取消
+  removeThisMod: 移除此模组？
+  anySavefileThatUses: 使用它的任何存档在重新安装该模组前都无法加载。
+  yesRemoveIt: 是，移除
+  couldNotInstallThat: 无法安装该模组。{{ errors }}
+  modInstalled: 模组已安装。
+  couldNotAddThat: 无法添加该模组。{{ failures }}
+  wasAddedToYour: "{{ name }} 已加入当前游戏。"
+  modsFolder: 模组文件夹
+  imported: 已导入
+  installed: 已安装
+  checkTranslation: 检查翻译
+  checkTranslationTip: 选择翻译模组 zip，查看哪些行缺失、仍为英文或英文已变更。
+  couldNotCheckThat: 无法检查该翻译：{{ errors }}
+  notATranslation: "该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。"
+  couldNotReadZip: 无法读取该 zip：{{ error }}
+duration:
+  shortHours: "{{ count }} 小时"
+  shortMinutes: "{{ count }} 分"
+  shortSeconds: "{{ count }} 秒"
+  day:
+    one: "{{ count }} 天"
+    other: "{{ count }} 天"
+  hour:
+    one: "{{ count }} 小时"
+    other: "{{ count }} 小时"
+  minute:
+    one: "{{ count }} 分"
+    other: "{{ count }} 分"
+  second:
+    one: "{{ count }} 秒"
+    other: "{{ count }} 秒"
+skill:
+  firesIn:
+    one: "{{ count }} 回合后触发"
+    other: "{{ count }} 回合后触发"
+  takesEffectAfter:
+    one: "{{ count }} 回合后生效"
+    other: "{{ count }} 回合后生效"
+  cooldown:
+    one: 冷却：{{ count }} 回合
+    other: 冷却：{{ count }} 回合
+  statusFor:
+    one: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
+    other: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
+  turns:
+    one: "{{ count }} 回合"
+    other: "{{ count }} 回合"
+  extraTargets:
+    one: +{{ count }} 个目标
+    other: +{{ count }} 个目标
+  debuffPotency:
+    one: +{{ chance }}% 减益几率，+{{ count }} 回合
+    other: +{{ chance }}% 减益几率，+{{ count }} 回合
+  target:
+    self: 自身
+    all: 所有战斗者
+    allAllies: 所有盟友
+    allies:
+      one: "{{ count }} 名盟友"
+      other: "{{ count }} 名盟友"
+    enemies:
+      one: "{{ count }} 名敌人"
+      other: "{{ count }} 名敌人"
+  skillPointsGained:
+    one: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
+    other: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
+statusEffect:
+  turnsRemaining:
+    one: 剩余 turn
+    other: 剩余 turns
+  dataLabel:
+    isFrozen: 冰冻（无法行动）
+armory:
+  sellItems:
+    one: 出售 {{ count }} 件物品
+    other: 出售 {{ count }} 件物品
+  equippedItems:
+    one: 已装备 {{ count }} 件物品。
+    other: 已装备 {{ count }} 件物品。
+  piecesOfEquipment:
+    one: "{{ count }} 件装备"
+    other: "{{ count }} 件装备"
+kingdomHome:
+  materialsStored:
+    one: 已存 {{ count }} 份材料
+    other: 已存 {{ count }} 份材料
+  spellsLearned:
+    one: 已学 {{ count }} 个法术
+    other: 已学 {{ count }} 个法术
+  workersReady:
+    one: "{{ count }} 名工人可升级"
+    other: "{{ count }} 名工人可升级"
+  queueItems:
+    one: "{{ count }} 件物品"
+    other: "{{ count }} 件物品"
+workshop:
+  affixes:
+    one: "{{ count }} 条词缀"
+    other: "{{ count }} 条词缀"
+legacy:
+  edicts:
+    one: "{{ count }} 条敕令"
+    other: "{{ count }} 条敕令"
+  legacy: 传承
+  noEdicts: 无敕令
+  modded: 已装模组
+  noRunsInYour: 你的传承中还没有任何一轮。
+  couldNotSaveThis: 无法将本轮保存到 Legacy，因此未结束。
+  runComplete: 本轮完成
+  runLost: 本轮失败
+  runAbandoned: 本轮已放弃
+  award:
+    mostDamage: 伤害最高
+    mostHealing: 治疗最高
+    mostDamageTaken: 承受伤害最高
+    mostDeaths: 死亡最多
+    biggestHit: 最大伤害
+    mostCrits: 暴击最多
+  heroStat:
+    kills: 击杀
+    damageDealt: 造成伤害
+    damageTaken: 承受伤害
+    healing: 治疗
+    damageBlocked: 格挡伤害
+    crits: 暴击
+    statusEffectsApplied: 已施加的状态效果
+    deaths: 死亡
+    fights: 战斗
+skillTree:
+  oath: 誓约
+  pendingDiscarded:
+    one: 你未确认的 {{ count }} 项改动将被丢弃。
+    other: 你未确认的 {{ count }} 项改动将被丢弃。
+  unconfirmedChanges:
+    one: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
+    other: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
+colosseum:
+  lostNodes:
+    one: "{{ hero }} 的 {{ count }} 个技能树节点"
+    other: "{{ hero }} 的 {{ count }} 个技能树节点"
+log:
+  itemDrop:
+    one: "{{ count }}x {{ item }}"
+    other: "{{ count }}x {{ item }}"
+autoMode:
+  gathering: 采集中：{{ item }}（库存 {{ current }}/{{ target }}）…
+  farmingFor: 刷取 {{ node }} 换取 {{ reward }}（{{ current }}/{{ target }}）…
+  seekingAreas: 正在寻找未完成区域…
+  levelingUp: 升级中（{{ risk }}风险）…
+  returningHome: 正在返回据点…
+  defending: 防守 {{ town }}…
+  seekingTown: 正在寻找可防守的城镇…
+  farming: 刷取 {{ node }}…
+  healing: 下一步行动前先治疗…
+  energizing: 下一步行动前先回复能量…
+  idle: 闲置
+element:
+  charges: "{{ count }} 点{{ element }}"
+  resistLabel:
+    Fire: 火抗
+    Water: 水抗
+    Earth: 土抗
+    Air: 风抗
+  boonLabel:
+    Fire: 火之恩惠
+    Water: 水之恩惠
+    Earth: 土之恩惠
+    Air: 风之恩惠
+  costsCharge: 消耗 1 点{{ element }}充能
+  generatesCharge: 产生 1 点{{ element }}充能
+presence:
+  paused: 已暂停 · {{ text }}
+  MainMenu: 在主菜单
+  NewGame: 正在开始新游戏…
+  NewAdventure: 开始一场宏大的冒险
+  FinishedAdventure: 结束一场宏大的冒险
+  Exploring: 探索 {{ name }}
+  TravelingTo: 前往 {{ name }}
+  Gathering: 在 {{ name }} 采集
+  Visiting: 拜访 {{ name }}
+  Traveling: 行进中
+  Trading: 与 {{ name }} 交易
+  Recovering: 在 {{ name }} 恢复
+  Resting: 在 {{ name }} 休息
+combatOrder:
+  randomSkill: 使用随机技能
+  castOn: 施放{{ family }}（{{ target }}）
+  withCondition: "{{ action }} {{ condition }}"
+  target:
+    Weakest: 生命最低
+    Strongest: 生命最高
+    Random: 随机
+    Self: 自身
+    SpecificHero: 对 {{ hero }}
+    SpecificHeroUnset: 指定英雄
+    MatchingAllies: 匹配盟友
+    MatchingEnemies: 匹配敌人
+    default: 默认
+  condition:
+    selfHealth: 若自身生命 {{ comparator }} {{ value }}%
+    selfEnergy: 若自身能量 {{ comparator }} {{ value }}%
+    alliesAbove: 若盟友生命高于 {{ percent }}% 的人数 {{ comparator }} {{ count }}
+    alliesBelow: 若盟友生命低于 {{ percent }}% 的人数 {{ comparator }} {{ count }}
+    enemiesAbove: 若敌人生命高于 {{ percent }}% 的人数 {{ comparator }} {{ count }}
+    enemiesBelow: 若敌人生命低于 {{ percent }}% 的人数 {{ comparator }} {{ count }}
+    enemyCount: 若敌人数量 {{ comparator }} {{ count }}
+    noSummon: 若我没有召唤物
+    elementCount: 若{{ element }}充能 {{ comparator }} {{ count }}
+    heroHealth: 若 {{ hero }} 的生命 {{ comparator }} {{ value }}%
+  unknownHero: 未知英雄
+decree:
+  gather: 采集 {{ item }}，直至库存 {{ quantity }}
+  gatherFrom: 从 {{ node }} 采集 {{ item }}，直至库存 {{ quantity }}
+  farmUntil: 在 {{ node }} 刷取，直到获得 {{ quantity }}x {{ reward }}
+  finishAreas: 完成未完成区域（{{ risk }}风险）
+  levelUp: 升级队伍（{{ risk }}风险）
+  returnHome: 返回据点
+  defendTown: 抵御 {{ town }} 的突袭（{{ risk }}风险）
+  defendTowns: 抵御城镇突袭（{{ risk }}风险）
+  autoFarm: 在{{ node }}持续刷取
+  someMaterials: 材料
+  someReward: 奖励
+  failuresInARow:
+    one: 连续失败 {{ count }} 次
+    other: 连续失败 {{ count }} 次
+lootFilter:
+  nothingSold: 不会自动出售任何东西。所有获得或制作之物都会进入你的军械库。
+  summary: 来自{{ sources }}的{{ rules }}将被自动出售。
+  summaryExcept:
+    one: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
+    other: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
+  ruleTypes: "{{ types }}物品"
+  ruleBelowLevel: 低于 {{ level }} 级的任何物品
+  ruleRarities: "{{ rarities }}的任何物品"
+globalEffect:
+  GainStats: 英雄{{ stat }}：{{ signed }}
+  GainStatPercent: 英雄{{ stat }}：{{ percent }}
+  EnemyStatPercent: 敌人{{ stat }}：{{ percent }}
+  GlobalXPGainMultiplier: 经验获取：{{ percent100 }}
+  GlobalGoldGainMultiplier: 金币获取：{{ percent100 }}
+  GlobalShopPriceMultiplier: 商店价格：{{ percent100 }}
+  GlobalTraderPriceMultiplier: 商人价格：{{ percent100 }}
+  GlobalShrineBuffsPermanent: 神龛增益永不过期
+  GlobalWipeEndsRun: 死亡即游戏结束
+  GlobalWipeLosesCurrency: 死亡将失去 {{ value }}% 的金币与绯红掠夺品
+  GlobalWipeLosesMaterials: 死亡将失去 {{ materialSelectionPercent }}% 材料堆叠中的各 {{ materialPercent }}%
+  GlobalReviveInPlace: 倒下的队伍在倒下之处复活
+  WorkerCraftSpeedPercent: 工人制作速度：{{ percent }}
+  WorkerGatherSpeedPercent: 工人采集速度：{{ percent }}
+  WorkerXPGainMultiplier: 工人经验获取：{{ percent100 }}
+  GlobalTownShopNoEquipment: 城镇商店不出售装备
+  GlobalFeaturesRevealed: 等级相关功能始终可用
+  GlobalCursedDrops: 战斗掉落的装备受诅咒
+  GlobalDropExtraAffixes: 战斗掉落装备词缀：+{{ value }}
+  GlobalCraftedExtraAffixes: 制作装备词缀：+{{ value }}
+  GlobalTradeskillMaterialBoost: 配方材料：{{ percent100 }}
+  GlobalAstralProjectorMaterialBoost: 星界投影仪材料：{{ percent100 }}
+  GlobalDevelopMaterialBoost: 发展花费：{{ percent100 }}
+  GlobalCraftTimeMultiplier: 制作时间：{{ percent100 }}
+  GlobalReclassDisabled: 英雄无法转职
+  GlobalTradeskillsDisabled: 制作被遗忘
+  GlobalWorkersDisabled: 工人无法被救出
+  GlobalManualCombat: 英雄仅按你的指令行动
+  GlobalRequireSealForDecreeAutomation: 敕令只前往已封印区域
+  GlobalPartySharesClass: 所有英雄共用同一职业
+  GlobalJobAbilitiesStack: 队伍职业能力叠加
+  GlobalShowRunTimer: 显示本轮计时器
+  GlobalSkipRegionIntros: 跳过区域介绍
+  GlobalSkipTutorials: 跳过教程
+  GlobalSkipStoryCrawls: 跳过剧情动画
+  GlobalWorldNodeTypeRemoved: "{{ nodeType }}已消失"
+  GlobalWorldNodeStartingLevel: "{{ nodeType }}从 +{{ value }} 起"
+  GlobalCommissionReputationBoost: 委托声望：{{ percent100 }}
+  GlobalTownCommissionSlotBoost: 城镇委托槽位：{{ signed }}
+  GlobalShrineBuffDuration: 神龛增益时长：{{ percent100 }}
+  GlobalShrineBuffStrength: 神龛增益强度：{{ percent100 }}
+  GlobalAstralSpellDuration: 星界法术时长：{{ percent100 }}
+  GlobalAstralSpellStrength: 星界法术强度：{{ percent100 }}
+  GlobalMonstersDropRegionGathering: 怪物：{{ value }}% 几率掉落本地采集材料
+  GlobalMonstersDropRegionGear: 怪物：{{ value }}% 几率掉落相近等级的本地装备
+  GlobalMonstersDropRegionCraftedMaterials: 怪物：{{ value }}% 几率掉落本地制作材料
+  EnemyExtraSkills: 敌人技能：+{{ value }}
+  GlobalLevelStatMultiplier: 每级属性：{{ percent100 }}
+  GlobalDeathPenaltyMultiplier: 死亡之门与治疗时间：{{ percent100 }}
+  DebuffResistance: 全部减益抗性：+{{ value }}%
+  DebuffResistanceTag: "{{ tag }}：+{{ value }}%"
+  GlobalCombatItemDropRateBoost: 物品掉落几率：{{ percent }}
+  GlobalGatheringItemDropRateBoost: 幸运采集物品几率：{{ percent }}
+  GlobalGatheringItemDropAmountBoost: 幸运采集成功物品数：{{ signed }}
+  GlobalGatheringItemFlatBoost: 保底采集物品：{{ signed }}
+  GlobalArmorySizeBoost: 军械库容量：+{{ value }}
+  GlobalOffPathTravelSpeedBoost: 离路移动速度：{{ percent100 }}
+  GlobalOnPathTravelSpeedBoost: 路径移动速度：{{ percent100 }}
+  GlobalDecreeClauseCapBoost: 敕令条款上限：+{{ value }}
+  GainCombatStat: 英雄{{ combatStat }}：+{{ value }}%
+  GainCombatStatFlat: 英雄{{ combatStat }}：+{{ value }}
+  GlobalSkillPointsPerLevel: 技能点：每级 {{ signed }}
+  GlobalSkillPointsPerLevelSlow: 技能点：每 {{ levels }} 级 {{ signedOne }}
+  GlobalTradeskillQueueSizeBoost: "{{ tradeskill }}队列上限：+{{ value }}"
+  anyStat: 属性
+  unknownTradeskill: 未知生产技能
+enum:
+  rarity:
+    Common: 普通
+    Uncommon: 罕见
+    Rare: 稀有
+    Mystical: 神秘
+    Legendary: 传说
+  element:
+    Fire: 火
+    Water: 水
+    Earth: 土
+    Air: 风
+  elementCombination:
+    Steam: Steam
+    Arid: 干旱
+    Molten: 熔融
+    Mud: 泥
+    Storm: 风暴
+    Sand: 沙
+    Holy: 神圣
+  equipmentType:
+    Accessory: 饰品
+    Arrow: 箭
+    Artifact: 法器
+    Bow: 弓
+    Charm: 护符
+    Cloth Armor: Cloth Armor
+    Dagger: 匕首
+    Dirk: 短剑
+    Hat: 帽
+    Helm: 盔
+    Mace: 钉锤
+    Metal Armor: Metal Armor
+    Ring: 戒指
+    Shield: 盾牌
+    Spear: 矛
+    Staff: 法杖
+    Sword: 剑
+    Trinket: 小饰物
+    Whip: 鞭
+  riskLevel:
+    Low: 低
+    Medium: 中
+    High: 高
+  lootSource:
+    Combat: 战斗
+    Crafting: 制作
+  skillTreeNodeKind:
+    Skill: 技能
+    Burst Skill: Burst Skill
+    Job Ability: Job Ability
+    Skill Modifier: Skill Modifier
+    Specialization: 专精
+    Perk: 天赋
+  skillTreeRow:
+    Abilities: 能力
+    Weapon Arts: Weapon Arts
+    Shield Arts: Shield Arts
+    Swashbuckler: 剑客
+    Bastion: 壁垒
+    Marksmanship: 射击术
+    Nature: 自然
+    Stalker: 潜行者
+    Wayfinder: 寻路者
+    Fieldcraft: 野外技艺
+    Fortune: 幸运
+    Treasure Hunter: Treasure Hunter
+    Dungeon Delver: Dungeon Delver
+    Evocation: 唤起
+    Spellweaving: 织法
+    Arcanist: 奥术师
+    Celestar: 天星
+    Restoration: 恢复
+    Divine Might: Divine Might
+    Lifegiver: 生命赐予者
+    Templar: 圣殿骑士
+  rewardKind:
+    Item: 道具
+    Equipment: 装备
+    Collectible: 收藏品
+    Recipe: 配方
+    Worker: 工人
+  equipmentSlot:
+    Armor: 护甲
+    Helmet: 头盔
+    Weapon: 武器
+    Offhand: 副手
+    Ring: 戒指
+    Accessory: 饰品
+    Artifact: 法器
+    Ammo: 弹药
+badgeSkillPoints:
+  sp: "{{ sp }} 技能点"
+  spAvailable: 可用 {{ sp }} 技能点
+bannerAnalyticsConsent:
+  helpUsImproveThe: 选择加入分析以帮助我们改进游戏。分析不与你的邮箱或任何身份信息绑定。所收集的内容：与游戏进度、发现及游戏内操作相关的事件。
+  optIn: 加入
+buttonAchievements:
+  achievements: 成就
+buttonContentAnalysis:
+  contentAnalysis: 内容分析
+buttonHeroCombatOrders:
+  combatOrders: 战斗指令
+buttonHeroTeachings:
+  teachings: 教导
+buttonIcons:
+  gameIconLibrary: 游戏图标库
+buttonKingdomBack:
+  goBackBackspace: 返回 [退格]
+buttonQuit:
+  quit: 退出
+  quitReFormKingdom: 退出「重塑王国」？
+  booWillMissYou: 布布会想你的！
+  yesQuitGame: 是，退出游戏
+  noCancel: 否，取消
+buttonRunEnd:
+  finishThisRun: 结束本轮
+  endRun: 结束本轮
+  noKeepPlaying: 否，继续游戏
+  finishRun: 结束本轮
+  abandonRun: 放弃本轮
+  finishThisRun2: 结束本轮？
+  abandonThisRun: 放弃本轮？
+  thisRunIsAdded: 本轮将作为已完成记入你的 Legacy，你的存档会被重置以便开始新的一轮。
+  thisRunIsAdded2: 本轮将作为已放弃记入你的传承，存档会被重置。此操作无法撤销。
+  yesFinishRun: 是，结束本轮
+  yesAbandonRun: 是，放弃本轮
+buttonSavefileExport:
+  export: 导出
+buttonSavefileImport:
+  import: 导入
+  couldNotReadThat: 无法读取该文件。
+buttonSavefileImportDemo:
+  importDemoSave: 导入试玩存档
+buttonSettings:
+  settings: 设置
+buttonTownHome:
+  thisLocationIsYour: 这里是你的据点。死亡后你会在此重生；必要时你的敕令也会带你回来疗伤。
+  setAsHome: 设为据点
+  isNowYourHome: "{{ name }} 现已成为你的据点。"
+buttonTravelHere:
+  travelHere: 前往此处
+buttonUpdate:
+  updateAvailable: 有可用更新（{{ meta }}）
+buttonWishlist:
+  wishlistOnSteam: 在 Steam 上加入愿望单
+buttonWorldNodeDevelop:
+  develop: 发展
+  thisIsFullyDeveloped: 该{{ subject }}已完全发展
+  currentlyDeveloping: 正在发展（{{ remaining }}）
+  developFor: 发展花费
+cardAchievement:
+  achievementsUnlocked: 已解锁 {{ count }} 个成就
+cardDemoEnd:
+  theEdgeOfMemory: 记忆边缘
+  youHaveReachedThe: 你已到达试玩版结尾。
+  carrinaAndTheCraggled: 卡琳娜与嶙峋泥沼已被封印，它们的记忆已成定局。
+  theRestOfThe: 公爵领之外那片被遗忘的世界：沙漠、精灵林地，以及费尔本身。这些道路将在游戏正式版中为你开启。
+  youCanKeepPlaying: 你可以继续玩这一轮，多久都行；也可以用不同的敕令开新的一轮。我强烈建议尝试不同的玩法，组合实在太有趣了！如果你还没试过「监工的干预敕令」，那完全是另一种玩法。
+  thankYouForPlaying: 感谢游玩！
+  keepPlaying: 继续游戏
+cardEquipmentItem:
+  currentlyEquipped: 当前已装备
+  thisItem: 此物品
+cardRunLost:
+  theKingdomForgets: 王国遗忘
+  yourPartyHasFallen: 你的队伍已倒下。
+  underTheEdictOf: 依创始者所颁的「铁血敕令」，此去无归途。新的英雄将在你的位置上崛起。
+  endTheRunTo: 结束本轮以将其加入传承。
+cardStatusCombatant:
+  lv: 等级
+cardStatusCrafting:
+  remaining: 剩余
+cardStatusTutorialUnlock:
+  newFeatureUnlocked: 新功能已解锁
+cardStatusWorkerIdle:
+  atTheDuchy: 在公爵领
+  waitingForMaterials: 等待材料
+cardStatusWorkerLevelup:
+  readyToLevelUp: 可升级
+  needGold: 需要 {{ cost }} 金币
+  level: 等级 {{ level }}
+cardVictory:
+  theKingdomRemembers: 王国记得
+  youHaveReachedThe: 你已到达故事结尾。
+  felIsDefeatedAnd: 费尔已被击败，王国重获新生！
+  yourWorkIsnT: 你的工作尚未结束。仍有未了之事要处理，故事结尾之后也许还有惊喜。你可以追求真正的 100%——去王国看看新功能。
+  felIsnTDone: 费尔也没跟你完。想再击败他，随时回到遗忘者神殿。不过这个弹窗不会再出现了！
+  whenYouReReady: 准备好后，结束本轮以将其加入传承。
+  thankYouForPlaying: 感谢游玩！
+  keepPlaying: 继续游戏
+currencyName:
+  owned: 拥有：{{ owned }} / {{ amount }}
+detailBestiaryMonster:
+  statsSkills: 属性与技能
+  analyzeThisFoeIn: 在战斗中分析此敌人，或再击败 {{ analyzeKillsRemaining }} 个，即可了解其属性与技能。
+  statsAtLv: 等级 {{ selectedLevel }} 的属性
+  skillsAtLv: 等级 {{ selectedLevel }} 的技能
+  noSkills: 没有技能。
+  drops: 掉落
+  none: 无
+detailItemPreview:
+  lv: 等级 {{ levelRequirement }} {{ item }}
+  noneOfYourHeroes: 你的英雄都无法装备此物。
+  attacksDeal: 攻击造成
+  damage: "{{ elements }}伤害"
+  teaches: 教授
+detailMaterialSources:
+  foundIn: 出现于：
+  sourceCrafting: 来源：制作
+detailMonsterSummary:
+  killed: "{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}"
+  foundIn: 出现于：{{ nodes }}
+  xp: 经验：{{ xp }}
+  source: 来源：{{ sourceNodeNames }}
+  locationUnknown: 地点未知
+detailSkillPreview:
+  cost: 花费
+  skillOnlyUsableWith: 仅可与{{ requiredWeaponTypes }}搭配使用的技能
+gamePlayDecree:
+  decree: 敕令
+  autoMode: 自动模式
+  enableAutoMode: 启用自动模式
+  autoModeWillExecute: 自动模式会执行你的敕令（见下方）。它能自动化部分玩法。默认只会前往你的王国并为你治疗；为它添加条款即可做更多事。
+  waitForFullHealth: 战斗前等待生命值回满
+  waitForFullEnergy: 战斗前等待能量充满
+  clauseType: 条款类型
+  material: 材料
+  location: 地点
+  reward: 奖励
+  exploreLocation: 探索地点
+  quantity: 数量
+  town: 城镇
+  anyTown: 任意城镇
+  riskTolerance: 风险承受
+  cancel: 取消
+  remove: 移除
+  yourPartyWillExplore: 队伍会探索符合指定难度的地点。失败次数够多后，他们会转去更简单的地点，直到找到仍能提供经验的最简单地点。若没有，则跳过此条款。
+  theDecreeAlreadyHas: 敕令中已有类似条款。
+  pinnedToTheTop: 在队伍离开前固定置顶。
+  returnHomeAndHeal: 返回据点（{{ homeDisplayName }}）并治疗
+  removeThisClause: 移除此条款？
+  yesRemoveIt: 是，移除
+  noKeepIt: 否，保留
+  theDuchy: 公爵领
+  gatherMaterial: 采集材料
+  gatherFromLocation: 从地点采集
+  farmLocation: 刷取地点
+  farmMaterial: 刷取材料
+  finishUnfinishedAreas: 完成未完成区域
+  levelUpParty: 升级队伍
+  defendTowns: 防守城镇
+  low: 低
+  medium: 中
+  high: 高
+  highRiskDescription: 挑战比队伍最弱英雄高 {{ levels }} 级的遭遇——这是自动模式会自行选择的最冒险的战斗。
+  editClause: 编辑条款
+  addClause: 添加条款
+  save: 保存
+  add: 添加
+  lowRiskDescription: 仅以最高等级不高于队伍等级的地点为目标。
+  mediumRiskDescription: 只以等级不低于队伍等级下限的地点为目标。
+gamePlayHeroes:
+  heroes: 英雄
+  optimizeAll: 全部优化
+  optimizingYourEquipmentWill: 优化装备会依各英雄的职业及该职业的属性优先级，自动为其装备最佳装备。
+  noHeroesYet: 还没有英雄。
+  optimizeAllOfYour: 一键优化所有英雄的装备。战斗中无法进行。
+gamePlayTown:
+  lv: 等级 {{ level }} {{ scaleType }}
+gamePlayWorld:
+  loadingMap: 正在加载地图…
+  tileXY: "{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}"
+labelJob:
+  lv: 等级 {{ level }}
+modalAchievements:
+  achievements: 成就
+  unlocked: 解锁于 {{ unlockedAt }}
+  viewRun: 查看本轮
+  hidden: 隐藏
+modalCaravanTrade:
+  thisTraderHasNothing: 该商人目前没有存货。
+  thisMerchantWillBe: 该商人将在 {{ label }} 后离开。
+  youBought: 你购买了 {{ name }}！
+  youBought2: 你购买了 {{ name }}！
+  youSold: 你出售了 {{ name }}！
+  trader: 商人
+  youBoughtQuantity: 你购买了 {{ name }} x{{ quantity }}！
+  youSoldQuantity: 你出售了 {{ name }} x{{ quantity }}！
+modalChangelog:
+  changelog: 更新日志
+  recent: 最近
+  all: 全部
+modalCredits:
+  credits: 制作名单
+modalExchangeNode:
+  gemsInExtraSockets: 额外插槽中的宝石将丢失。
+  accepts: 接受：
+  someOfYourHeroes: 你的部分英雄正穿着可在此兑换的装备。请先卸下。
+  exchange: 兑换
+modalHeroBurstSkills:
+  burstSkill: 爆发技能
+  unset: 未设置
+  burstSkillsSpendElements: 爆发技能会消耗战斗中积累的元素。
+  thisHeroHasnT: 该英雄尚未学会任何爆发技能。
+modalHeroCombatOrders:
+  combatOrders: 战斗指令
+  underTaskmasterSIntervention: 在「监工的干预」下，指令仅在敕令于已封印地图作战时生效。
+  noHeroSelected: 未选择英雄。
+modalHeroTeachings:
+  sTeachings: "{{ name }}'的教导"
+  teachingsApplyNoMatter: 无论该英雄是什么职业，教导都会生效。
+  taughtBy: 由{{ trainerDisplayName }}传授
+  for: ，花费
+  noTrainerTeachesHeroes: 还没有导师教授{{ selectedJob }}英雄。
+modalImprovements:
+  improvements: 改良
+  locationsYouCanStill: 你仍可发展的地点。
+  developing: 发展中（{{ remaining }}）
+  youAreHere: 你在这里
+  thereAreNoUpgrades: 你访问过的地点没有可升级项。
+modalLootFilters:
+  lootFilters: 战利品筛选
+  sourcesToAutoSell: 自动出售来源
+  raritiesToSell: 要出售的稀有度
+  minimumItemLevelTo: 保留物品的最低等级
+  itemTypesToAuto: 要自动出售的物品类型
+  neverAutoSell: 从不自动出售
+  selectDiscoveredEquipment: 选择已发现的装备…
+  add: 添加
+  clickToRemove: 点击移除。
+modalOutpostTeleport:
+  teleport: 传送
+  travelInstantlyBetweenOutposts: 在已发展至 +{{ teleportLevel }} 的前哨之间瞬间传送。
+  youAreHere: 你在这里
+  developToToTeleport: 发展至 +{{ teleportLevel }} 后可从此处传送
+modalPlayKingdomReclass:
+  reclassHeroes: 转职英雄
+  job: 职业
+  lv: "{{ shorthand }}（等级 {{ id }}）"
+  sRegaliaHasUnsaved: "{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动。"
+  everyHeroMustShare: 所有英雄必须共用同一职业。
+  cost: 花费：
+  reclassAll: 全部转职
+  reclassAllChangedHeroes: 全部转职更改的英雄？
+  reclassAllWarning: 已更改职业的英雄将被转职，其装备也会被卸下。此操作将花费 {{ cost }} 金币。
+  reclassAllWarningUnsavedRegalia: 已更改职业的英雄将被转职，其装备也会被卸下。此操作将花费 {{ cost }} 金币。部分英雄有未保存的徽记改动。
+modalRaidDefense:
+  requestedDefenses: 已请求的防御
+  noTownsCurrentlyNeed: 目前没有城镇需要防守。
+  lv: 等级 {{ level }}
+  youAreHere: 你在这里
+modalRemembrance:
+  remembrance: 追忆
+  allThatTheKingdom: 王国尚未记起的一切。
+  overall: 总体
+modalRumors:
+  rumors: 传闻
+  rumorsSoldByCaravans: 商队出售的传闻，以及它们所揭示的地点。
+  leadsTo: 通向
+  in: 于 {{ regionName }}
+  youAreHere: 你在这里
+modalTasks:
+  tasks: 任务
+  completeTasksToEarn: 完成任务以获取奖励。
+  claimed: 已领取
+  claim: 领取
+  locateOnMap: 在地图上定位
+  locate: 定位
+  claimAll: 全部领取
+modalTownMaterialSale:
+  materialSales: "{{ town }} 材料出售"
+  thisTownHasNothing: 这座城镇目前没有可出售的东西。
+  youBought: 你购买了 {{ name }}{{ qtyLabel }}！
+  town: 城镇
+modalTradeQuantity:
+  'yes': 'Yes'
+  cancel: 取消
+  confirm: 确认
+  andTraderScrip: "{{ gold }} 与 {{ scrip }} 商人票据"
+  howManyWouldYou: 你想{{ verb }}几个 {{ name }}？（每个 {{ price }}）
+modalTrainerVisit:
+  train: 训练
+  thisTrainerDoesnT: 这位导师不教授{{ selectedJobName }}英雄。
+  trainer: 导师
+navbar:
+  world1: 世界 [1]
+  world: 世界
+  kingdom2: 王国 [2]
+  kingdom: 王国
+  heroes3: 英雄 [3]
+  heroes: 英雄
+  adventureLog4: 冒险日志 [4]
+  adventureLog: 冒险日志
+  decree: 敕令
+  decree5: 敕令 [5]
+  rightClickToToggle: 右键切换自动模式
+  noActiveClauses: 没有生效中的条款。
+  demo: 试玩
+  enterTown: 进入城镇
+  tradeWithTheCaravan: 与商队交易 [T]
+  trade: 交易
+  visitTheTrainerT: 拜访导师 [T]
+  visitTrainer: 拜访导师
+  recenterOnHeroR: 以英雄为中心 [R]
+  recenter: 重新居中
+  goBackQ: 返回 [Q]
+  openMenuEsc: 打开菜单 [ESC]
+  goBackToMain: 返回主菜单？
+  yesGoBack: 是，返回
+  noStayHere: 否，留在此处
+  gamePaused: 游戏已暂停
+  resume: 继续
+  quitToMainMenu: 退出到主菜单
+  switchView: 切换视图
+  resumeGameSpace: 继续游戏 [空格]
+  pauseGameSpace: 暂停游戏 [空格]
+optionWorldNode:
+  lv: 等级 {{ levelLabel }}
+overlayCombatOrders:
+  resume: 继续
+  close: 关闭
+  flee: 撤离
+  turnsGoInThe: 行动顺序如顶部所示。为当前行动的英雄选择技能，然后点击目标。
+  multiTargetSkillsPick: 多目标技能会随机挑选额外目标，标注（自动）的目标是该技能能触及的所有对象。
+  previouslyUsedSkillsHave: 先前使用过的技能会以独有的高亮色标出。按回车可再次选择它。若原先选定的目标已不存在，将自动另选一个。
+  fleeThisFight: 逃离这场战斗？
+  yourHeroesSkipThe: 你的英雄跳过本轮余下时间，之后试图逃离。若在此之前全部倒下，游戏即告结束。
+  yesFlee: 是，撤离
+  noKeepFighting: 否，继续战斗
+pagePagedGrid:
+  previousPage: 上一页
+  page: 页
+  page2: 第 {{ page }} / {{ totalPages }} 页
+  nextPage: 下一页
+  searchByNameOr: 按名称或描述搜索…
+  noResultsFound: 未找到结果。
+panelCombatScene:
+  round: 第 {{ rounds }} 轮
+  round2: 第 {{ round }} 回合
+  self: 自身
+  ep: "{{ epCost }} 能量"
+  youLostTheFight: 你输掉了这场战斗。
+  pickATargetFor: 为 {{ name }} 的 {{ name2 }} 选择目标。
+  chooseASkillFor: 为 {{ name }} 选择一个技能。
+  victory: 胜利！
+  combatOver: 战斗结束
+  thePartyEscaped: 队伍逃走了。
+  theGameIsPaused: 游戏已暂停。
+panelEquipmentPicker:
+  heroes: 英雄
+  armory: 军械库
+  unequippedGear: 未装备物品
+  thisHeroHasNothing: 这名英雄没有装备任何物品。
+  selectAHeroOr: 选择一名英雄或军械库。
+  armoryItems: 军械库物品
+  equippedItems: 已装备物品
+  noMatchingGear: 军械库中没有可用的装备。
+panelHeroBurstSkills:
+  ep: "{{ skill }} 能量"
+  chosen: 已选择
+  thisHeroHasnT: 该英雄尚未学会任何爆发技能。
+panelHeroCombatOrders:
+  noHeroSelected: 未选择英雄。
+  when: 当
+  condition: 条件
+  comparison: 比较
+  percent: 百分比
+  direction: 方向
+  healthPercent: 生命百分比
+  hp: "% 生命"
+  heroCount: 英雄数量
+  selectAHero: 选择一名英雄…
+  lv: 等级 {{ level }} {{ job }}
+  enemyCount: 敌人数
+  element: 元素
+  count: 计数
+  use: 使用
+  skillFamily: 技能系别
+  target: 目标
+  cancel: 取消
+  remove: 移除
+  orders: 指令
+  removeThisClause: 移除此条款？
+  yesRemoveIt: 是，移除
+  noKeepIt: 否，保留
+  always: 始终
+  myHealth: 我方生命 %
+  myEnergy: 我方能量 %
+  allyCountVsHealth: 盟友数量 vs 生命 %
+  enemyCountVsHealth: 敌人数量 vs 生命 %
+  specificHeroHealth: 特定英雄生命 %
+  iHaveNoSummon: 我没有召唤物
+  elementCharges: 元素充能
+  below: 低于
+  above: 高于
+  skillSDefaultTargeting: 技能默认目标
+  random: 随机
+  strongestHighestHp: 最强（生命最高）
+  weakestLowestHp: 最弱（生命最低）
+  self: 自身
+  specificHero: 特定英雄
+  matchingAllies: 匹配盟友
+  matchingEnemies: 匹配敌人
+  editOrder: 编辑指令
+  addOrder: 添加订单
+  save: 保存
+  add: 添加
+panelHeroEquipment:
+  updateThisRegaliaTo: 更新此徽记以匹配该英雄。
+  update: 更新
+  xp: /{{ maximum }} 经验
+  moveEarlierInThe: 在队伍顺序中前移。
+  moveLaterInThe: 在队伍顺序中后移。
+  optimizingYourEquipmentWill: 优化装备会依该英雄的职业及该职业的属性优先级，自动为其装备最佳装备。
+  optimize: 优化
+  spendSkillPointsOn: 把技能点用于技能、能力与一项专精。
+  skillTree: 技能树
+  burstSkill: 爆发技能
+  viewStoredConfigurationsFor: 查看该英雄已保存的配置。
+  regalias: 徽记
+  updateThisRegalia: 更新这件徽记？
+  itWillBeOverwritten: 它将被该英雄当前的装备、战斗指令与爆发技能覆盖。
+  yesUpdateIt: 是，更新
+  cancel: 取消
+  someOfThisRegalia: 这件徽记的部分装备已不可用。
+  currentRegalia: 当前徽记。
+  promoteAHeroTo: 将一名英雄提升为队伍中更靠前的位置。必须在公爵领进行。
+  demoteAHeroTo: 将一名英雄降为队伍中更靠后的位置。必须在公爵领进行。
+  optimizeThisHerosGear: 优化此英雄的装备。战斗中无法进行。
+  changeTheBurstSkill: 更换该英雄的爆发技能。战斗中无法执行。
+panelHeroEquipmentEquipment:
+  gear: 装备
+  unequip: 卸下
+  noEquippableItemsAvailable: 此栏位没有可装备的道具。
+  selectASlotTo: 选择一个槽位以查看可用装备。
+  unequipThisItemFrom: 从此英雄身上卸下该物品。战斗中无法执行。
+  equipThisItemTo: 将此物品装备给该英雄。战斗中无法执行。
+panelHeroEquipmentSkills:
+  yourHeroSCombat: 你的英雄的战斗指令不允许其使用此技能。
+  burstSkill: 爆发技能
+  ep: "{{ burst }} 能量"
+  chooseABurstSkill: 选择爆发技能
+  skills: 技能
+  ep2: "{{ skill }} 能量"
+  noSkillsLearnedYet: 尚未学习技能。
+  jobAbilities: 职业能力
+panelHeroEquipmentStats:
+  stats: 属性
+  combatStats: 战斗统计
+  resistances: 抗性
+  elemental: 元素
+  attacksDeal: 攻击造成
+  monsterDamage: 怪物伤害
+panelHeroesSkillTreeDetail:
+  t1Sp: 1 技能点
+  rank: 等级 {{ rank }}/{{ maxRank }}
+  ep: "{{ skill }} 能量"
+  learned: 已学
+  effect: 效果
+  perLevel: 每级
+  requires: 需要
+  learn: 学习
+  learn2: 学习（{{ rank }}/{{ maxRank }}）
+  unlearn: 遗忘
+  selectASkillTo: 选择一个技能以查看其效果。
+panelHeroesSkillTreeGrid:
+  lv: 等级 {{ level }}
+panelKingdomNav:
+  kingdomNavigation: 王国导航
+  kingdom: 王国
+  lvItemsCraftingRemaining: "{{ label }} 等级 {{ level }}（制作 {{ units }} 件，剩余 {{ remaining }}）"
+  idleWorkers: "{{ label }}（{{ idle }} 名空闲）"
+panelKingdomWorkersAssignmentCraft:
+  crafting: 制作
+  onReturn: 返回时
+  active: 启用
+  speed: "{{ craftSpeed }} 制作速度"
+  selectARecipe: 选择一个配方…
+  lv: 等级 {{ levelRangeLabel }}
+  stamina: · {{ staminaCost }} 体力
+  owned: 拥有：{{ owned }}
+  noXp: 无经验
+  howMany: 数量
+  howManyTimesTo: 制作次数。留空或填 0 表示无限重复。
+  confirm: 确认
+panelKingdomWorkersAssignmentNode:
+  active: 启用
+  speed: "{{ combatSpeed }} 速度"
+  capacity: "{{ capacity }} 容量"
+  power: "{{ combatPower }} 战力"
+  speed2: "{{ gatherSpeed }} 采集速度"
+  powerLv: 战力 等级 {{ requiredPower }}
+  lv: 等级 {{ levelRangeLabel }}
+  stamina: "{{ staminaCost }} 体力"
+  unreachable: 不可达
+  noXp: 无经验
+  selectAMaterial: 选择一种材料…
+  owned: 拥有：{{ owned }}
+  howMany: 数量
+  confirm: 确认
+  howManyToGather: 采集数量。留空或填 0 表示无限重复。
+  howManyToFight: 战斗场数。留空或填 0 表示无限重复。
+  gathering: 采集
+  combat: 战斗
+  selectAGatherLocation: 选择采集地点…
+  selectACombatLocation: 选择战斗地点…
+panelKingdomWorkshopInfuse:
+  infuse: 注能
+  infuseSlot: 注能槽位 {{ slotIndex }}
+  searchByNameOr: 按名称或加成搜索…
+  noMaterialsMatchYour: 没有符合你搜索条件的材料。
+  noInfusableMaterialsOwned: 没有可注能的材料。
+  thisItemHasNo: 此物品没有注能插槽。
+  infuseThisSlot: 为此插槽注能？
+  yesInfuseIt: 是，注能
+  cancel: 取消
+  thisSlotIsAlready: "{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。"
+  equippedGearCannotBe: 战斗中无法为已装备的物品注能。
+  selectASlotTo: 选择一个插槽以决定为其注能的内容。
+  infuseForCost: 用 {{ material }} 注能（{{ cost }} 金币）？
+  thisMaterial: 该材料
+panelKingdomWorkshopReforge:
+  reforge: 重铸
+  affixes: 词缀
+  noAffixesRolled: 未生成词缀。
+  commonGearCannotBe: 普通装备无法重铸。
+  reforgingMayDestroyGems: 重铸可能摧毁由词缀添加的插槽中的宝石。
+  youCannotAffordThis: 你付不起这次重铸。
+  reforgeThisItem: 重铸此物品？
+  yesReforgeIt: 是，重铸
+  cancel: 取消
+  equippedGearCannotBe: 战斗中无法重铸已装备的物品。
+  rerollDestroysGems: 其词缀将重掷，现有词缀会丢失。由词缀添加的插槽中的宝石可能被摧毁；其他注能保留。
+  rerollKeepsInfusions: 其词缀将被重掷，现有词缀会丢失。注能保留。
+panelMapNode:
+  continuouslyFarmThisLocation: 持续在此地点刷取，直到队伍离开。
+  autoFarm: 自动刷取
+  lv: 等级 {{ levelLabel }}
+  availableInTheFull: 完整版中可用。
+  noTradersAreAvailable: 该时段没有可用商人。请稍后再来。
+  travel: 前往
+  travelS: 前往（{{ travelSeconds }} 秒）
+  visit: 拜访
+  youPrayAtThe: 你在神龛前祈祷！
+  isNowYourHome: "{{ nodeName }} 现已成为你的据点。"
+  noInformationAvailableYet: 暂无信息。
+panelMapNodeActionsCaravan:
+  trade: 交易
+  openTrade: 开始交易
+panelMapNodeActionsExchange:
+  open: 打开
+panelMapNodeActionsExplore:
+  exploreAgain: 再次探索
+panelMapNodeActionsOutpost:
+  whileThisIsYour: 以此为据点时，死亡之门与治疗时间缩短 {{ reduction }}%。
+  eachDevelopmentAfterBuilding: 以此为据点时，每次建设后的发展都会使死亡之门与治疗时间再缩短 {{ reductionPerLevelPercent }}%。当前哨满级后，它将成为通往其他满级前哨的传送枢纽。
+  youCanTeleportFrom: 你可以从这里传送到任意其他 +{{ teleportLevel }} 前哨。
+  teleport: 传送
+  theNextDevelopmentUnlocks: 下一次发展将解锁传送到其他 +{{ teleportLevel }} 前哨。
+  setHome: 设为据点
+  thisOutpostIsYour: 此前哨就是你的据点
+  setAsHome: 设为据点
+  buildToSetHome: 在此建造以设为据点
+panelMapNodeActionsShrine:
+  pray: 祈祷
+  prayFor: 祈求
+  developToPrayHere: 发展后可在此祈祷
+panelMapNodeActionsTown:
+  enterTown: 进入城镇
+panelMapNodeActionsTrainer:
+  visitTrainer: 拜访导师
+  visit: 拜访
+panelMapNodeBadgesCaravan:
+  traderLv: Trader Lv. {{ level }}
+  buyable: "{{ buyable }} 可购买"
+  sellable: "{{ sellable }} 可出售"
+panelMapNodeBadgesExplore:
+  theMemoryOfHas: The memory of {{ sealRegionValue }}已被封印！耗时 {{ sealTicksTime }} to seal it.
+  theFirstTimeThis: 首次清剿此地点时，会封印 {{ sealRegionValue }} 的记忆。封印得越快，本轮结束时的评分越高。
+  encounters: "{{ encounters }} 处遭遇"
+  monsters: "{{ monsterCountValue }} 只怪物"
+  rewards: 奖励 {{ obtained }}/{{ total }}
+  sealed: 已封印
+  seal: 封印
+panelMapNodeBadgesGate:
+  collectibles: 收藏品 {{ obtained }}/{{ total }}
+  andMore: ……还有 {{ hiddenCount }} 项
+  sourceUnknown: 来源未知
+panelMapNodeBadgesGather:
+  gatherTimeS: 采集时间 {{ gatherSeconds }} 秒
+panelMapNodeBadgesTown:
+  raidIn: 突袭倒计时
+panelMapNodeLegendShrine:
+  developThisShrineTo: 发展此神龛以了解它的更多传说。
+panelMapNodeStatusEncounter:
+  encounter: 遭遇 {{ current }}/{{ total }}
+  noMonstersRemainCheck: 怪物已清空。{{ exploreRandomTimerText }} 后再来。
+panelModsModio:
+  signedInToMod: 已登录 mod.io。
+  installSubscribed: 安装已订阅
+  signOut: 登出
+  emailForModIo: 用于登录 mod.io 的邮箱…
+  sendCode: 发送验证码
+  code: 代码…
+  signIn: 登录
+  optionalSigningInKeeps: 可选：登录可保持 mod.io 订阅同步。
+  searchModsByName: 按名称搜索模组…
+  sort: 排序
+  search: 搜索
+  by: 作者：{{ username }}
+  install: 安装
+  update: 更新
+  installed: 已安装
+  noModsFound: 未找到模组。
+  previousPage: 上一页
+  nextPage: 下一页
+  searchModIoTo: 搜索 mod.io 查找模组。
+  checkYourEmailFor: 请查收邮箱中的 mod.io 验证码。
+  couldNotInstall: 无法安装 {{ name }}。{{ errors }}
+  installed2: "{{ name }} 已安装。"
+  allSubscribedModsAre: 所有已订阅模组均已安装。
+  modIo: mod.io 错误：{{ error }}
+  name: 名称
+  popular: 热门
+  downloads: 下载
+  recentlyUpdated: 最近更新
+panelOptions:
+  settings: 设置
+  ui: 界面
+  accessibility: 无障碍
+  savefile: 存档
+  misc: 杂项
+panelOptionsAccessibility:
+  visuals: 画面
+  uiScale: 界面缩放
+  scalesTheWorldScreen: 缩放世界画面浮层与主面板。分辨率超过 1920x1080 时会自动放大。
+  mapZoom: 地图缩放
+  zoomsInOnThe: 仅缩放地图视图。不影响其他界面，那请用「界面缩放」！
+  cleanFont: 清晰字体
+  colorblindFriendly: 色盲友好
+  replacesRedGreenColor: 以在常见色盲类型下仍可分辨的配色替换红/绿成对的颜色（难度、地图清剿标记、成功/失败、收益/损失、战斗日志生命）。有助于红色盲、绿色盲与蓝色盲。
+  motion: 动效
+  reduceMotion: 减少动效
+  removesSlidingBouncingShaking: 移除滑动、弹跳、抖动与循环动画。淡入淡出与高亮保持不变。「跟随系统」将采用操作系统的减少动效设置。
+  reducedMotionOn: 减少动效（开）
+  normalMotionOff: 普通动效（关）
+  followSystemOn: 跟随系统（开）
+  followSystemOff: 跟随系统（关）
+  auto: 自动
+panelOptionsMisc:
+  miscellaneous: 杂项
+  analytics: 分析
+  analyticsAreNotTied: 分析不与你的邮箱或任何身份信息绑定。所收集的内容：与游戏进度、发现及游戏内操作相关的事件。在嵌入环境中游玩时无法启用分析。
+  showMapCoordinates: 显示地图坐标
+  hoveringTheWorldMap: 悬停世界地图会显示光标下的地块，以及鼠标在地图上的 x/y 坐标。这对模组制作者在现有地图上放置物件很有用。
+panelOptionsSavefile:
+  yourSavefileHasNot: 你的存档没有被覆盖。
+  thisCanBeTemporary: 这可能是暂时现象，先试着重新加载游戏。
+  recoverWillRestoreThe: 「恢复」将还原能成功加载的最新备份。
+  exportTheUnloadableSavefile: 若想保留副本或随错误报告提交，请先导出无法读取的存档。
+  recover: 恢复
+  reloadGame: 重新加载
+  exportUnloadableSavefile: 导出无法读取的存档
+  savefileMetadata: 存档元数据
+  youStartedPlayingThis: 此存档开始于 {{ startedAt }}
+  aTotalOfHave: 总计已游玩 {{ elapsedDurationText }}
+  savefileManagement: 存档管理
+  exportAndImportYour: 导出并导入存档可创建备份，或用于分享以协助提交错误报告。
+  endThisRun: 结束本轮
+  addThisRunTo: 将本轮加入你的传承，并重置存档以开始新的一轮。
+  autosave: 自动保存
+  saveEvery: 保存间隔
+  localDirectoriesFiles: 本地目录与文件
+  logsFolder: 日志文件夹
+  openLogsFolder: 打开日志文件夹
+  savefileFolder: 存档文件夹
+  openSavefileFolder: 打开存档文件夹
+  savefileLogs: 存档与日志
+  exportSavefileLogs: 导出存档与日志
+  automaticBackups: 自动备份
+  theLastDistinctVersions: The last {{ maxBackups }} distinct versions of your savefile are backed up automatically before it is loaded, imported, or restored. A backup is also taken every {{ periodicBackupMinutes }} minutes of play, keeping the last {{ maxPeriodicBackups }}.
+  yourSavefileAndIts: 你的存档及其备份也会写入磁盘。
+  someBackupsCouldNot: 部分备份无法从存储读取，因此在重置之前无法生成新备份。
+  resetUnreadableBackups: 重置不可读的备份
+  lookingForBackups: 正在寻找备份…
+  noBackupsYet: 暂无备份。
+  backedUp: 已备份
+  reason: 原因
+  playTime: 游玩时间
+  restore: 还原
+  deleteSavefile: 删除存档？
+  thisCannotBeUndone: 此操作无法撤销。请务必确认你确实要这么做，你将无法找回它！
+  resetUnreadableBackups2: 重置不可读的备份？
+  backupsThatCanT: 无法读取的备份将被永久清除，以便生成新备份；仍可读取的备份会保留。
+  reset: 重置
+  restoreBackup: 恢复备份？
+  yourCurrentSavefileWill: 当前存档会先备份，然后被此备份替换。
+  couldNotOpenThe: 无法打开日志文件夹。
+  couldNotOpenThe2: 无法打开存档文件夹。
+  couldNotExportYour: 无法导出你的存档与日志。
+  beforeLoading: 加载前
+  beforeImporting: 导入前
+  beforeRestoring: 还原前
+  duringPlay: 游戏进行中
+  beforeModChanges: 模组改动前
+panelOptionsUi:
+  gameplay: 玩法
+  runInBackground: 后台运行
+  keepsTheGameRunning: 游戏最小化或在其他标签页时仍保持运行。
+  backdropGrid: 背景网格
+  alwaysExpandPartyView: 始终展开队伍视图
+  alwaysExpandCraftView: 始终展开制作视图
+  skipFeatureTutorials: 跳过功能教程
+  stopsTheOpeningTutorial: 停止开场教学，以及解锁新功能时出现的教学。
+  skipStrugglingReminder: 跳过挣扎提醒
+  stopsTheReminderThat: 停止队伍连续多场战斗失败后出现的提醒。
+  adventureLogOverlay: 冒险日志浮层
+  messages: "{{ kind }}消息"
+  display: 显示
+  displayMode: 显示模式
+  f11OrAltEnter: F11 或 Alt+Enter 也可切换全屏。
+  windowSize: 窗口尺寸
+  sizesTheGameArea: 以屏幕像素设定窗口内游戏区域的尺寸。只列出适合当前显示器的尺寸。要让界面本身变大，请用「界面缩放」。
+  flashTaskbar: 闪烁任务栏
+  flashesTheTaskbarIcon: 游戏在后台且你胜利、失败或军械库满时，闪烁任务栏图标。
+  desktopNotifications: 桌面通知
+  showsASystemNotification: 游戏在后台时显示系统通知。
+  performance: 性能
+  mapFrameRate: 地图帧率
+  howOftenTheWorld: 世界地图重绘的频率。数值越低越省电，不影响游戏速度。
+  backgroundThrottle: 后台节流
+  dropsTheWorldMap: 当游戏窗口未获得焦点（例如在另一台显示器上）时，世界地图降至 10 FPS。
+  audio: 音频
+  masterVolume: 主音量
+  playBackgroundMusic: 播放背景音乐
+  volume: 音量
+  playSoundEffects: 播放音效
+  muteWhenUnfocused: 失焦时静音
+  windowed: 窗口化
+  fullscreen: 全屏
+panelPlayKingdomTradeskill:
+  lv: "{{ tradeskill }} 等级 {{ level }}"
+  hideUncraftable: 隐藏无法制作（{{ uncraftableTotal }}）
+  searchByItemOr: 按物品或材料搜索…
+  youWillNotBe: 除非你获得，否则无法将 {{ tradeskill }} 提升至等级 {{ gateNextLevel }}
+  xp: /{{ maximum }} 经验
+  clickToRemoveFrom: 点击从队列中移除
+  lv2: 等级 {{ minTradeskillLevel }}
+  craftable: 可制作：{{ maxCraftable }}
+  owned: 拥有：{{ ownedQuantity }}
+  thisRecipeDoesNot: 该配方并非 100% 产出物品，但失败时仍可获得经验。
+  successRate: "{{ resultChance }}% 成功率"
+  quantity: 数量
+  max: 最大
+  craft: 制作
+  noRecipesMatchYour: 没有符合条件的配方。
+  allAvailableRecipesAre: 目前所有可用配方都无法制作。
+  noRecipesAvailableYet: 还没有可用配方。
+  removeFromQueue: 从队列中移除？
+  thisWillRemoveThe: 这会将该物品从队列中移除，未使用的材料将退还。
+  yesRemoveIt: 是，移除
+  noKeepIt: 否，保留
+  notConsumed: "{{ name }}（不消耗）"
+  chanceToGainTradeskill: "{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。"
+  youCanTCraft: 在 {{ tradeskill }} 达到等级 {{ minTradeskillLevel }} 前无法制作。
+panelTownCrafting:
+  tradeskillLevels: 生产技能等级
+  lv: 等级 {{ level }}
+  craftingQueue: 制作队列
+  craftingTimeForMatching: "{{ name }}：匹配配方的制作时间 -{{ reduction }}%"
+  craftingTimeForMatchingSpecialty: "{{ name }}（特产）：匹配配方的制作时间 -{{ reduction }}%"
+panelTownQuests:
+  commissions: 委托
+  noCommissionsAreAvailable: 目前还没有可用的委托。
+panelTownRaid:
+  raid: 突袭
+  lv: 等级 {{ level }}
+  thisTownWasRecently: 该城镇近期遭到突袭，将在 {{ debuffRemaining }} 内制作变慢。
+  rewards: 奖励
+  engageRaid: 迎战突袭
+  noRaidIsCurrently: 当前没有突袭威胁此城镇。
+  couldNotMitigateThe: 无法缓解 {{ name }} 的突袭。
+  couldNotEngageThe: 无法迎击 {{ name }} 的突袭。
+panelTownShop:
+  shop: 商店
+  materials: 材料
+  townShopsSellNo: 在「炽热锻炉敕令」下，城镇商店不出售任何装备。
+  thisTownSShop: 这座城镇的商店尚未开门营业。
+  youBought: 你购买了 {{ name }}！
+  unknownItem: 未知物品
+panelTownWorkers:
+  workers: 工人
+  noWorkersHaveBeen: 尚未指派任何工人。
+playAdventurelog:
+  adventureLog: 冒险日志
+  searchByTagOr: 按标签或消息搜索…
+  nothingHasHappenedYet: 目前还没有任何事发生。
+playHeroesRegalia:
+  regalias: 徽记
+  equip: 装备
+  rename: 重命名
+  remove: 移除
+  heroes: 英雄
+  current: 当前
+  missing: 缺 {{ missingCount }} 项
+  createRegalia: 创建徽记
+  saveCurrentLoadout: 保存当前配装
+  noHeroesYet: 还没有英雄。
+  equipment: 装备
+  itemMissing: 缺少物品
+  noEquipmentSaved: 未保存装备。
+  burstSkill: 爆发技能
+  noBurstSkillChosen: 未选择爆发技能。
+  combatOrders: 战斗指令
+  skillTree: 技能树
+  sp: "{{ spent }}/{{ earned }} 技能点"
+  selectARegaliaOr: 选择一件徽记，或用该英雄当前配装创建一件。
+  renameRegalia: 重命名徽记
+  cancel: 取消
+  replaceThisSkillTree: 替换此技能树？
+  equipAnyway: 仍然装备
+  removeThisRegalia: 移除这件徽记？
+  gearTheHeroIs: 英雄已穿戴的装备保持装备状态。仅此徽记使用的存装装备会退回军械库。
+  yesRemoveIt: 是，移除
+  sCurrentSkillTree: "{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。"
+  someOfThisRegalia: 这件徽记的部分装备已不可用。
+  setThisRegaliaAs: 将此徽记设为启用。战斗中无法执行。
+  itemGone: 该物品已不可获得。它可能已被出售或以其他方式销毁。
+  itemUnequippable: 该英雄已无法装备此物品。
+  itemDisplaced: 与这件徽记中的另一件物品冲突。
+playHeroesSkillTree:
+  skillTree: 技能树
+  confirm: 确认
+  discard: 放弃
+  resetTreeFor: 重置技能树：
+  spRemaining: 剩余 {{ sp }} SP
+  eachJobStartsWith: 每个职业自带初始技能与可强化的被动。点击技能可查看效果。
+  pressXOnA: 按 X 将技能标记为待学习（按 Y 取消标记）（以橙色轮廓与箭头标示）。部分技能可多次学习。确认选择需按 R3（确认键）。
+  ifYouDoubleClick: 双击技能即可标记为待学习（以橙色轮廓与箭头标示）。部分技能可多次学习。确认选择需点击「确认」按钮。
+  additionallyYouCanChange: 此外，你之后可用游戏内的一件道具重新更改，尽管尝试吧！
+  noHeroesYet: 还没有英雄。
+  stopWithoutConfirming: 无需确认即停止？
+  saveChanges: 保存更改
+  discardChanges: 放弃更改
+  keepEditing: 继续编辑
+  yesResetIt: 是，重置
+  cancel: 取消
+  resetSSkillTree: 重置 {{ name }} 的 {{ name2 }} 技能树？
+  thereIsNothingTo: 没有可重置的内容。
+playKingdomArmory:
+  armory: 军械库
+  sell: 出售
+  cancel: 取消
+  shiftClickToSelect: 按住 Shift 点击可多选。
+  sellItems: 出售物品？
+  sellMode: 出售模式
+  enterSellMode: 进入出售模式
+  autoSell: 自动出售
+  equipTheMatchingItems: 按顺序给第一个能用上的英雄装备对应物品。
+  equipThese: 装备这些
+  noHeroCouldEquip: 没有英雄能装备这些物品中的任何一件。
+  thisCannotBeDone: 战斗中无法执行此操作。
+playKingdomAstralprojector:
+  astralProjector: 星界投影仪
+  cast: 施放
+  noSpellsHaveBeen: 尚未解锁法术。
+  overwriteActiveSpell: 覆盖当前法术？
+  yesCastIt: 是，施放
+  cancel: 取消
+  youVeCast: 你施放了 {{ spell }}！
+  castingThisWillEnd: 施放此技能将结束 {{ spell }}。继续？
+  theActiveSpell: 当前法术
+playKingdomBestiary:
+  bestiary: 图鉴
+  searchByNameDrop: 按名称、掉落或地点搜索…
+  youAnalyzedThisFoe: 你已分析此敌人！
+  noMonstersFound: 未找到怪物。
+  noMonsterSelected: 未选择怪物。
+playKingdomColosseum:
+  colosseum: 竞技场
+  backToSetup: 返回设置
+  fightAgain: 再战
+  skipToEnd: 跳到结尾
+  stop: 停止
+  theseArenTYour: 这些不是你的真实英雄，也不是真实战斗。竞技场会复制你的队伍，让你试验职业、装备、技能树与战斗指令。
+  heroesUseTheirReal: 英雄在各职业中使用其真实等级。在此更换职业，会让他们获得该职业的技能树、指令与装备。
+  fightLetsYouWatch: 「战斗」让你以自动或回合制观看一轮；「模拟」则瞬间完成多场战斗。
+  flee: 撤离
+  simulating: 模拟 {{ batchEncounterName }}
+  cancel: 取消
+  simulateFightsToSee: 模拟战斗以在此查看结果。
+  lv: 等级 {{ min }}-{{ max }}
+  runs: "{{ runs }} 轮"
+  winRate: "{{ winRate }} 胜率"
+  fight: 战斗 {{ index }}
+  losses: "{{ losses }} 场失败"
+  avgDamage: 平均伤害
+  avgHealing: 平均治疗
+  avgKills: 平均击杀
+  avgDeaths: 平均死亡
+  location: 地点
+  fights:
+    one: "{{ count }} 场战斗"
+    other: "{{ count }} 场战斗"
+  visitALocationTo: 前往地点以在那里战斗。
+  fights2: 战斗
+  allFights: 全部战斗
+  fight2: 战斗 {{ number }}
+  lastSetupRestoredRemoved: 已恢复上次配置。此后移除：{{ removed }}。
+  resetAll: 全部重置
+  edited: 已编辑
+  reset: 重置
+  avgRounds: 平均回合
+  avgHeroDeaths: 平均英雄死亡
+  overview: 概览
+  job: 职业
+  gear: 装备
+  skillTree: 技能树
+  combatOrders: 战斗指令
+  burstSkill: 爆发技能
+  resume: 继续
+  pause: 暂停
+  auto: 自动
+  turnBased: 回合制
+  wins: 胜场
+  stalemates: 平局
+  simulateCount: 模拟 {{ count }}
+playKingdomCommissions:
+  commissions: 委托
+  nextCommissionsIn: 下批委托：{{ resetLabel }}
+  caravans: 商队
+  youHaveNoActive: 你没有进行中的商队委托。
+  towns: 城镇
+playKingdomEdicts:
+  edicts: 敕令
+  fragmentsScore: "{{ fragmentTotal }} 块碎片 · 得分 ×{{ scoreMultiplier }}"
+  fragments: "{{ fragments }}{{ fragments2 }} 块碎片"
+  thisRunHasNo: 本轮没有敕令。
+playKingdomHome:
+  kingdom: 王国
+  reserves: 储备
+  items: "{{ armoryTotal }}/{{ armoryCapValue }} 件物品"
+  collections: 收藏
+  items2: "{{ foundCollectibles }}/{{ total }} 件物品"
+  recipes: "{{ foundRecipes }}/{{ total }} 个配方"
+  discovered: 已发现 {{ discovered }}/{{ total }}
+  remembrance: 追忆
+  remembered: 已记起 {{ percent }}%
+  workforce: 劳力
+  workersBusy: "{{ workerBusyCount }}/{{ workerTotalCount }} 名工人忙碌"
+  crafting: 制作
+  lv: "{{ label }} 等级 {{ level }}"
+  notCurrentlyCrafting: 当前未在制作
+  kingdomActions: 王国行动
+  requestedDefenses: 已请求的防御
+  tasks: 任务
+  rumors: 传闻
+  improvements: 改良
+  reclassHeroes: 转职英雄
+  setHome: 设为据点
+  theDuchyIsYour: 公爵领再次成为你的家了！
+  reclassHeroesThisMust: 转职英雄。必须在公爵领进行。
+  setTheDuchyAs: 将公爵领设为你的据点。必须在公爵领进行。
+playKingdomMuseum:
+  collectibles: 收藏品
+  recipes: 配方
+  materials: 材料
+  equipment: 装备
+  notEnoughTraderScrips: 商人票据不足以解锁此配方。
+  recipeUnlocked: 配方「{{ name }}」已解锁！
+playKingdomStorage:
+  storage: 仓库
+playKingdomWorkers:
+  quartermasterSAnnex: 军需官附属楼
+  busy: "{{ busyCount }}/{{ total }} 忙碌"
+  thisWorkerIsReady: 这名工人可以升级了！
+  lv: 等级 {{ level }}
+  left: · 剩余 {{ left }}
+  noWorkersRescuedYet: 尚未救出任何工人。
+  xp: /{{ maximum }} 经验
+  stamina: "{{ stamina }} 体力"
+  levelUp: 升级
+  cancelThisWorkersCurrent: 取消该工人当前的指令。若正在采集或战斗，他们将返回公爵领；若正在制作，将立即停止。
+  cancelOrder: 取消订单
+  noWorkerSelected: 未选择工人。
+  atTheDuchy: 在公爵领
+  travelingToRemaining: 前往 {{ nodeName }}（剩余 {{ remaining }}）
+  returningToTheDuchy: 返回公爵领（剩余 {{ remaining }}）
+  crafting: 制作中…
+  waitingForMaterials: 等待材料
+  waitingForMaterials2: 等待材料（{{ name }}）
+  gatheringAt: 于 {{ nodeName }}（{{ gathered }}/{{ capacity }} {{ item }}）
+  craftingRemaining: 制作 {{ name }}（剩余 {{ remaining }}）
+playKingdomWorkshop:
+  workshop: 工坊
+  commonGearCannotBe: 普通装备无法重铸
+  noInfusionSlots: 没有注能插槽
+  selectAnItemTo: 选择一件物品以修改。
+  theWorkshopHasNothing: 工坊目前还没有可提供的内容。
+  infuse: 注能
+  reforge: 重铸
+rowCombatOrderClause:
+  thisHeroNoLonger: 该英雄已不再掌握此技能系别。
+  notUsableWithThe: 无法与当前武器搭配使用，或不是所选的爆发技能。
+  dependsOnEquippedGear: 取决于已装备的装备。
+  thisSkillCanNever: 以当前目标设置，此技能永远无法命中有效目标。
+  toggle: 切换
+  edit: 编辑
+  remove: 移除
+rowDecreeClause:
+  youHave: （你有 {{ owned }}）
+  yourPartyWillExplore: 队伍会探索符合指定难度的地点。失败次数够多后，他们会转去更简单的地点，直到找到仍能提供经验的最简单地点。若没有，则跳过此条款。
+  toggle: 切换
+  edit: 编辑
+  remove: 移除
+  removeThisClause: 移除此条款？
+  yesRemoveIt: 是，移除
+  noKeepIt: 否，保留
+rowEquipmentSellValue:
+  sellValue: 出售价值：
+rowGatherYieldBonuses:
+  materialGatherYield: "{{ tradeskillName }}材料采集产量 +{{ value }}"
+rowInfusedMaterials:
+  emptyInfusionSlot: 空置注能插槽
+rowSkillTechnique:
+  to: 对 {{ targeting }}
+  chanceToHit: （{{ accuracy }}% 命中率）
+  chance: （{{ chance }}% 几率）
+rowTrainerTeaching:
+  learned: 已学
+  lv: 等级 {{ requiredLevel }}
+  learn: 学习 {{ skill }}
+  requires: 需要：
+screenTitleCrawl:
+  holdToSkip: 按住跳过
+  holdSpaceToSkip: 按住空格跳过
+  holdToSkip2: 按住跳过
+slotCaravanTokenTrade:
+  thisTraderSUnique: 该商人的独有货品。
+  unique: 唯一
+slotCaravanTrade:
+  buyingThisRevealsWhere: 购买后将揭示传闻指向何处。
+  owned: 拥有：{{ ownedQuantity }}
+  soldOut: 已售罄
+  caravanSelling: 该商队正在将此物品卖给你。
+  caravanBuying: 该商队正在从你处收购此物品。
+  townSelling: 该城镇正在向你出售此物品。
+  townBuying: 该城镇正在从你处收购此物品。
+  buy: 购买
+  sell: 出售
+  stock: 库存
+  requested: 需求
+slotCommission:
+  activeCommission: 进行中的委托
+  for: 用于：{{ title }}
+  dailyCommissionFulfilledCheck: 每日委托已完成！重置后再来看看下一份。
+  reputation: +{{ reputationReward }} 声望
+  turnIn: 提交
+  turnInCommission: 提交委托
+slotCompletionReward:
+  quantity: 数量：{{ qty }}
+  aRewardYetTo: 奖励尚未被发现。
+  undiscoveredRecipe: 尚未发现的{{ tradeskill }}配方，可在等级 {{ level }} 制作。
+slotEquipment:
+  occupies: 占据：{{ slots }}
+  rightClickToUnequip: 右键卸下。
+slotGatherMaterial:
+  quantity: 数量：{{ qty }}
+  aMaterialYetTo: 材料尚未被发现。
+slotMuseumCollectible:
+  found: 已发现：{{ displayQuantity }}
+  source: 来源：{{ label }}
+  sourceUnknown: 来源未知
+  thisDoesNotCount: 这不会计入追忆。
+slotMuseumEquipment:
+  source: 来源：{{ sourceNodeNames }}
+  sourceUnknown: 来源未知
+slotMuseumItem:
+  source: 来源：{{ sourceNodeNames }}
+  sourceUnknown: 来源未知
+slotMuseumRecipe:
+  source: 来源：{{ sourceNodeNames }}
+  unlockFor: 解锁花费
+  clickToUnlock: 点击解锁。
+slotRequirement:
+  owned: 拥有：{{ owned }} / {{ quantity }}
+slotStorageItem:
+  quantity: 数量：{{ quantity }}
+statusEdicts:
+  edicts: 敕令
+statusRunTimer:
+  noSplitsYet: 暂无分段记录。
+  personalBest: 个人最佳
+statusTaskList:
+  tasks: 任务
+tooltipEdict:
+  canTBePicked: 你当前的敕令下无法选择。
+  completed: 已完成
+  incomplete: 未完成
+tooltipJobAbility:
+  lv: 等级 {{ level }}：{{ value }}
+tooltipMonsterPreview:
+  analyzeThisFoeTo: 分析此敌人以了解其长处与短处。
+  attacks: 攻击
+  none: 无。
+tooltipRecipePreview:
+  foundIn: 出现于：{{ sources }}
+tooltipSkillPreview:
+  burst: 爆发
+tooltipStatuseffect:
+  takes: 承受
+  damagePerTurn: 每回合伤害
+  total: （共 {{ turns }} 回合）
+  heals: 治疗
+  hpPerTurn: 每回合生命
+  perTurn: 每回合
+  resistedBy: 抗性来源：
+tutorialOverlay:
+  stepOf: 第 {{ stepIndex }} 步 / 共 {{ totalSteps }} 步
+  ignore: 忽略
+  ignoreThis: 忽略此项
+  skip: 跳过
+numberPopup:
+  done: 完成
+gamePlay:
+  paused: 已暂停
+gameSetupWorld:
+  createYourHeroParty: 创建你的英雄队伍
+  randomize: 随机
+  heroName: 英雄名字
+  job: 职业
+  emptySeat: 空位
+  yourEdictsRequireEvery: 你的敕令要求所有英雄共用同一职业。
+  itLooksLikeThis: 看起来这是你第一次游玩「重塑王国」。建议先体验核心玩法，再选择敕令！
+  chooseYourEdicts: 选择你的敕令
+  noEdictsAreAvailable: 目前还没有可用敕令。
+  yourEdicts: 你的敕令
+  noEdictsPickedThis: 未选择敕令。这是标准体验。
+  fragments: "{{ fragmentTotal }} 块碎片"
+  scoreX: 得分 x{{ scoreMultiplier }}
+  startGame: 开始游戏
+home:
+  reFormKingdom: 重塑王国
+  demo: 试玩
+  itHasNotBeen: 它没有被覆盖。
+  noSavefileIsActive: 当前没有启用的存档，但存在更早存档的备份。
+  foundADemoSavefile: 找到一份试玩存档。要从中继续吗？
+  noThanks: 不用了
+  youAreOnA: 你的设备分辨率低于游玩「重塑王国」的推荐值。建议使用分辨率至少 1280x720 的设备。
+  recoverSavefile: 恢复存档
+  restoreABackup: 还原备份
+  resumeGame: 继续游戏
+  newGame: 新游戏
+  legacy: 传承
+  mods: 模组
+  version: 版本 {{ meta }}
+  analyticsOn: 分析：开
+  analyticsOff: 分析：关
+  resetYourGame: 重置你的游戏？
+  yesResetGame: 是，重置游戏
+  noCancel: 否，取消
+  replaceYourSavefile: 替换你的存档？
+  yourExistingSavefileCouldn: 现有存档无法加载。开始新游戏会覆盖它——请先试试「恢复存档」。
+  yesStartANew: 是，开始新游戏
+icons:
+  iconCatalog: 图标目录
+  combatStats: 战斗统计
+  monsterTypes: 怪物类型
+  stats: 属性
+  resistances: 抗性
+  elements: 元素
+runSummary:
+  modded: 已装模组
+  finalTime: 最终用时
+  personalBest: 个人最佳
+  vsPreviousBest: "{{ delta }}（对比历史最佳）"
+  party: 队伍
+  lv: 等级 {{ level }} {{ job }}
+  biggestHit: 最大伤害
+  mostUsedSkill: 最常用技能
+  none: 无
+  combatStatsWerenT: 本轮未记录战斗统计。
+  jobs: 职业
+  journey: 旅程
+  goldFightsAndCrafting: 本轮未记录金币、战斗与制作。
+  thisRunBeganBefore: 本轮开始于统计记录功能上线之前，因此金币、战斗与制作仅统计最近
+  ofPlay: 游玩。
+  felDefeatedAt: 击败费尔于
+  notTrackedForThis: 本轮不追踪
+  remembrance: 追忆
+  edicts: 敕令
+  fragmentsScoreX: "{{ fragments }} 块碎片 · 得分 x{{ multiplier }}"
+  unknownEdict: 未知敕令
+  noEdicts: 没有敕令。
+  score: 得分
+  sealsWerenTTracked: 本轮未记录封印。
+  thisRunBeganBefore2: 本轮开始于封印记录功能上线之前，因此仅统计最近
+  ofPlayCount: 次游玩。
+  sealedAt: 封印于
+  par: "{{ over }} 超出标准"
+  notSealed: 未封印
+  killedFel: 击败费尔
+  baseScore: 基础得分
+  edictMultiplier: 敕令倍率
+  finalScore: 最终得分
+  achievementsEarned: 已获成就
+  thisRunIsnT: 本轮不在你的传承中。
+  mainMenu: 主菜单
+  legacy: 传承
+  startANewRun: 开始新的一轮
+  unknownJob: 未知职业
+  monstersDefeated: 已击败怪物
+  monsterTypesDefeated: 已击败怪物类型
+  mapsReached: 已抵达地图
+  townsVisited: 已访问城镇
+  goldEarned: 获得金币
+  fightsWon: 胜利场次
+  fightsLost: 失败场次
+  itemsCrafted: 已制作物品
+achievementAnnounce:
+  achievementUnlocked: 成就解锁：{{ icon }}**{{ achievement }}**
+  achievementUnlocked2: 成就解锁
+  youHaveEarned: 你已获得：{{ name }}
+  achievements: 成就
+colosseumRun:
+  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  thePartyEscaped: 队伍逃走了！
+  theHeroesHaveFallen: 英雄们倒下了。
+  heroesWereNotAble: 英雄们没能打完这场战斗。
+combatAnalyze:
+  learnedTheStrengthsAnd: "**{{ caster }}** 洞悉了 **{{ target }}** 的强弱！"
+combatDamage:
+  dodgesS: "**{{ target }}** 闪避了 **{{ combatant }}** 的 **{{ name }}**！"
+  tookDamageInRetaliation: "**{{ combatant }}** 在反击中受到 {{ damage }} 点伤害 {{ combatant2 }}！"
+  hasBeenDefeated: "**{{ target }}** 已被击败！"
+combatEnd:
+  thePartyGainedXp: 队伍获得了 {{ xp }} 点经验！
+  gainedXp: "**{{ hero }}** 获得了 {{ xp }} 点经验！"
+  thePartyHasFought: 队伍已与**{{ name }}**交战足够次数，掌握了它的强弱！
+  heroesHaveWonThe: 英雄们赢得了战斗！
+  yourHeroesLoseAll: 你的英雄会失去所有金币！
+  crowsPickThroughYour: 乌鸦在翻你的东西！
+  heroesHaveLostThe: 英雄们输掉了战斗！
+  theRaidersStillThreaten: 掠夺者仍在威胁 {{ locationName }}——在时间耗尽前重整并防守！
+  combatIsOver: 战斗结束。
+  theMemoryOfIs: "{{ name }}的记忆已被铭刻。"
+  regionSealed: 区域已封印
+combatManual:
+  allEnemies: 所有敌人
+  notEnoughEp: EP 不足
+  coolingDown: 冷却中
+  unavailable: 不可用
+  noValidTargets: 没有有效目标
+  theirSkill: 其技能
+  self: 自身
+  pickedWhenItFires: 触发时选取
+  taunting: "{{ name }}（嘲讽中）"
+  auto: "{{ name }}（自动）"
+  party: 队伍
+  everyone: 所有人
+  charging: 充能中
+  losesTurnNoOrders: "**{{ combatant }}** 没有指令，失去行动机会！"
+  losesTurnCouldntUse: "**{{ combatant }}** 无法使用 **{{ name }}**，失去行动机会！"
+combatRewards:
+  yourArmoryIsFull: 军械库已满，一件掉落物品已丢失。
+  youAutomaticallySoldFor: 你自动出售了 {{ icon }}{{ content }}，获得 {{ goldEarned }}。
+  thePartyFound: 队伍找到了{{ icon }}{{ content }}！
+  thePartyFound2: 队伍找到了{{ icon }}{{ collectible }}！
+  thePartyFound3: 队伍找到了{{ icon }}{{ recipe }}！
+  thePartyRescued: 队伍救出了{{ icon }}{{ name }}！
+  thePartyFound4: 队伍找到了{{ icon }}{{ quantity }}！
+  rescueSpeech: "**{{ name }}**：*「{{ text }}」*"
+combatSkillElements:
+  beginsCharging: "{{ name }} 开始蓄力 **{{ name2 }}**！"
+  beginsChargingConsuming: "{{ name }} 开始蓄力 **{{ name2 }}**，消耗 {{ spent }}！"
+  channels: "{{ name }} 引导 {{ spent }}！"
+combatSkillUse:
+  covers: "**{{ cover }}** 掩护了 **{{ intendedTarget }}**！"
+  sMisses: "**{{ combatant }}** 的 **{{ chosenSkill }}** 未命中 **{{ target }}**！"
+  strikesAgain: "**{{ appliedSkill }}** 再次发动！"
+  unleashes: "**{{ combatant }}** 释放了 **{{ skill }}**！"
+combatStatuseffectsTechnique:
+  isResistedBy: "**{{ target }}** 抵抗了 **{{ name }}**！"
+combatStatuseffects:
+  isShruggedOffBy: "**{{ combatant }}** 摆脱了 **{{ name }}**！"
+  takesDamage: 受到伤害
+  heals: 治疗
+  basedOn: 基于{{ parts }}
+  statUp: "{{ stat }} 提升"
+  statDown: "{{ stat }} 下降"
+  percentOfTargetStat: 目标{{ stat }}的 {{ percent }}%
+  percentOfCasterStat: 施法者{{ stat }}的 {{ percent }}%
+commissionTurnIn:
+  youGotFromTurning: 你从交付「{{ offerName }}」中获得了 {{ html }}！
+craftingQueue:
+  failedToCraft: "{{ tradeskill }} 制作失败：{{ name }}"
+  crafted: "{{ tradeskill }} 制作了 {{ icon }}{{ quantity }}！"
+  crafted2: "{{ tradeskill }} 制作了 {{ icon }}{{ collectible }}！"
+  craftedEquipment: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}！"
+  craftedEquipmentAutoSold: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。"
+tradeskill:
+  reachedLevel: "**{{ tradeskill }}** 达到等级 {{ newLevel }}！"
+encounterAutoWin:
+  intimidatedTheEnemiesAt: "**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！"
+encounterRandomCombat:
+  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+encounter:
+  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+discord:
+  discordInviteCopiedPaste: 已复制 Discord 邀请！粘贴到新标签页即可加入。
+  couldnTCopyThe: 无法复制 Discord 邀请。请访问 {{ url }} 加入。
+exchange:
+  became: "{{ action }}：「{{ oldName }}」变为「{{ newName }}」。"
+  xBecameX: "{{ action }}：{{ required }}x {{ inputName }} 变为 {{ quantity }}x {{ outputName }}。"
+  received: "{{ action }}：获得 {{ name }}。"
+  error:
+    missing: 你已不再拥有该兑换所需之物。
+    unaffordable: 你付不起这次兑换。
+    invalid: 该兑换已不再可用。
+characterProgress:
+  reachedLevel: "**{{ name }}** 达到等级 {{ level }}！"
+  levelUp: 升级
+  reachedLevel2: "{{ name }} 达到等级 {{ level }}。"
+globalEffects:
+  thePartyHasBeen: 队伍已被召回。
+  thePartyHasBeen2: 队伍在倒下之处复活。
+  thePartyHasFinished: 队伍已完成治疗。
+travel:
+  thePartyHasArrived: 队伍已抵达{{ destinationNodeName }}。
+  thePartyChangedCourse: 队伍改道前往{{ destinationNodeName }}。
+  thePartyLeftFor: 队伍已前往{{ destinationNodeName }}。
+  awaitsRevival: 倒下的队伍等待复活。
+  awaitsRecall: 倒下的队伍等待被召回。
+  pathingErrorRecalled: 寻路错误：无法从 {{ mapName }}（{{ x }}, {{ y }}）找到通往 {{ destinationNodeName }} 的路线。队伍已被召回王国。
+gathering:
+  thePartyBeginsGathering: 队伍开始在{{ nodeName }}采集。
+  thePartyFound: 队伍找到了{{ descriptions }}！
+  sLuckDoubledThe: "**{{ name }}** 的幸运使收获翻倍！"
+reforge:
+  reforgedInto: 将「{{ oldName }}」重铸为「{{ newName }}」。
+  error:
+    missing: 那件物品已不在你身上。
+    unaffordable: 你付不起重铸该物品。
+    in-combat: Equipped gear cannot be reforged during combat.
+    not-reforgeable: That item cannot be reforged.
+trade:
+  failure:
+    armoryFull: 你的军械库已满。
+    vanished: 那件物品已从商店中消失。
+  bought: 你购买了 {{ goods }}。
+  boughtFor: 你购买了 {{ goods }}，花费 {{ price }}。
+  sold: 你出售了 {{ goods }}。
+  soldFor: 你出售了 {{ goods }}，获得 {{ price }}。
+  unlocked: 你解锁了 {{ goods }}。
+  unlockedFor: 你解锁了 {{ goods }}，花费 {{ price }}。
+  claimed: 你领取了 {{ goods }}。
+  claimedFor: 你领取了 {{ goods }}，花费 {{ price }}。
+  promoted: 你晋升了 {{ goods }}。
+  promotedFor: 你晋升了 {{ goods }}，花费 {{ price }}。
+astralProjector:
+  aNewAstralProjector: 已解锁新的星界投影仪法术：**{{ name }}**。
+  hasFaded: "**{{ name }}** 已消退。"
+  hasFadedOverwrittenBy: "**{{ name }}** 已消退。，overwritten by **{{ name2 }}**."
+  hasBeenCast: "**{{ name }}** 已被施放。"
+  newAstralProjectorSpell: 新星界投影仪法术已解锁：{{ name }}
+  spellUnlocked: 已解锁法术
+founderWhisper:
+  theFounderWhispers: "*The Founder低语：\"{{ text }}\"*"
+modNewgame:
+  yourEnabledModsCould: 已启用的模组无法应用。本轮将在无模组的情况下开始。{{ errors }}
+savefileLoad:
+  itHasNotBeen: "{{ reason }} 它未被覆盖——打开「设置 > 存档」可恢复备份。"
+  couldNotBackUp: 加载前无法备份存档。若持续发生，请在「设置 > 存档」中重置无法读取的备份。
+  couldNotRestoreThe: 无法从 {{ backup }} 恢复备份：{{ failures }}
+  restoredTheBackupFrom: 已从 {{ backup }} 恢复备份。
+  yourSavefileCanBe: 你的存档可以再次读取了——重新加载游戏以直接加载它，而不必恢复备份。
+  recoveredYourSavefileFrom: 已从 {{ backup }} 抢救你的存档。
+  unreadableBackupsCouldNot: 无法清除不可读的备份。
+  clearedUnreadableBackupsNew: 已清除无法读取的备份，可以重新创建备份了。
+  couldNotImportThat: 无法导入该存档：{{ failures }}
+  successfullyImportedSavefile: 存档导入成功！
+  couldNotFindA: 找不到试玩版的存档。
+  anotherSavefileOperationIs: 另一个存档操作仍在进行中。
+  noneOfYourBackups: 所有备份都无法加载。{{ lastFailures }}
+  backupsCouldNotBe: 无法从存储中读取备份。
+  thatFileIsNot: 该文件不是可用的存档：{{ problems }}
+  thatSavefileCanT: 该存档无法加载。{{ missingMods }}
+  failure:
+    storage: 无法从存储中读取你的存档。
+    invalid: 你的存档似乎已损坏。
+    migration: 你的存档无法更新到此版本。
+    mods: 你的存档需要尚未安装或加载失败的模组。
+  legacyWarning:
+    restored:
+      invalid: 存档已恢复，但其中的传承无法读取。
+      unsaved: 存档已恢复，但传承无法保存。请清理存储空间后重试。
+    recovered:
+      invalid: 存档已抢救，但其中的传承无法读取。
+      unsaved: 存档已抢救，但传承无法保存。请清理存储空间后重试。
+    imported:
+      invalid: 存档已导入，但其中的传承无法读取。
+      unsaved: 存档已导入，但传承无法保存。请清理存储空间后重试。
+  noBackupsFound: 没有找到可恢复的备份。
+stateGame:
+  yourSavefileCouldNot: 无法从浏览器存储读取你的存档，因此加载了磁盘上的副本。
+  yourGameCouldNot: 你的游戏无法保存到存储。
+  yourGameCouldNot2: 你的游戏无法保存到磁盘。
+  unknownStorageError: 未知存储错误
+taskComplete:
+  taskComplete: 任务完成：{{ name }}
+  taskComplete2: 任务完成：**{{ name }}**
+  taskComplete3: 任务完成
+townRaidCombat:
+  theRaidOnBegins: "{{ name }} 的突袭开始了！"
+townRaidResolve:
+  lostTheFollowingItems: "{{ townName }} 失去了以下物品：{{ stolenItems }}"
+  lostTheFollowingIn: "{{ townName }} 失去了以下进行中的制作：{{ cancelledCrafts }}"
+  lostTheFollowingResources: "{{ townName }} 失去了以下资源：{{ descriptions }}"
+  sCraftingIsSlowed: 遭到突袭后，{{ townName }} 的制作将在 {{ duration }} 内变慢。
+townRaidTick:
+  wasRaidedWhileUndefended: "**{{ name }}** 在无人防守时遭到突袭！"
+  raidIncoming: 突袭来袭
+  isAboutToBe: "{{ name }} 即将遭到突袭。请在时间耗尽前防守。"
+  wasRaidedWhileUndefended2: "{{ name }} 在无人防守时遭到突袭！"
+  townRaided: 城镇遭袭
+townSpawn:
+  isNowYourHome: "**{{ nodeName }}** 现已成为你的据点。"
+  theDuchyIsYour: "**公爵领**再次成为你的家了。"
+townVisit:
+  youArrivedAtFor: 你首次抵达 **{{ name }}**。
+trainer:
+  learned: "{{ characterName }} 学会了 {{ teaching }}！"
+  learnedFrom: "**{{ characterName }}** 从**{{ trainer }}**处学会了**{{ teaching }}**。"
+workerCrafting:
+  failedToCraft: "{{ name }} 制作失败：{{ name2 }}"
+  crafted: "{{ name }} 制作了 {{ icon }}{{ delivered }}！"
+  wasAssignedToCraft: "{{ workerName }} 被指派制作 {{ recipeName }}。"
+  workerCrafting: 工人制作
+  isWaitingForMaterials: "{{ name }} 正在等待材料以制作 {{ name2 }}"
+  isCrafting: "{{ name }} 正在制作{{ name2 }}"
+  isWaitingForMaterialsLeft: "{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）"
+  isCraftingLeft: "{{ name }} 正在制作{{ name2 }} ({{ left }} left)"
+workerTripKingdom:
+  returnedWith: "{{ name }} 带回了 {{ icon }}{{ quantity }}。"
+  workerResources: 工人资源
+worldNodeCollectibleGate:
+  isNowAccessible: "**{{ nodeName }}** 现已可通行。"
+  isNowAccessible2: "{{ nodeName }} 现已可通行。"
+worldNodeDiscovery:
+  youDiscovered: 你发现了{{ nodeName }}！
+worldNodeOutpost:
+  thePartyTeleportedFrom: 队伍从{{ nodeName }}传送至{{ nodeName2 }}。
+worldNodeShrine:
+  thePartyHasPrayed: 队伍在**{{ name }}**祈祷，获得**{{ name2 }}**。
+worldNodes:
+  youDiscovered: 你发现了**{{ nodeName }}**！
+  unvisitedRegion: 未访问区域
+  somewhereIn: "{{ mapName }}某处"
+gamestateService:
+  yourGameCouldNot: 你的游戏无法保存。再次关闭将不保存直接退出。
+modsService:
+  couldNotUpdateYour: 无法更新本轮游戏的模组。{{ failures }}
+combatStat:
+  label:
+    repeatActionChance: 额外行动几率
+    skillStrikeAgainChance: 技能连击几率
+    redirectionChance: 混乱几率
+    missChance: 未命中率
+    debuffIgnoreChance: 减益抗性几率
+    damageReflectPercent: 伤害反弹
+    healingIgnorePercent: 治疗削减
+    reviveChance: 复活几率
+    stunChance: 自身眩晕几率
+    epCostIncreasePercent: EP 消耗增加
+    agroValue: 仇恨
+    coverThreshold: 掩护阈值
+  info:
+    repeatActionChance: 行动后立即再获得一次行动的几率。
+    skillStrikeAgainChance: 技能每次命中后再次命中同一目标的几率。
+    redirectionChance: 技能各部分改变目标的几率。攻击会打到盟友而非敌人，治疗或增益会给到敌人。
+    missChance: 每次命中直接落空的几率，即便本该命中。必中技能不受影响。
+    debuffIgnoreChance: 完全无视一次减益的几率。
+    damageReflectPercent: 来自可反弹攻击的伤害中，返还给攻击者的部分。
+    healingIgnorePercent: 来自技能的治疗效果降低。
+    reviveChance: 被击败后每回合以满血回归的几率。
+    stunChance: 失去回合计时。
+    epCostIncreasePercent: 技能消耗额外 EP。
+    agroValue: 正仇恨会让目标优先被攻击；负仇恨会让目标最后被攻击。
+    coverThreshold: 当盟友生命百分比低于此值时，代为承受攻击。
+monsterType:
+  damageLabel:
+    Humanoid: 类人伤害
+    Demon: 恶魔伤害
+    Amalgamation: 聚合体伤害
+    Insect: 虫类伤害
+    Beast: 野兽伤害
+    Spirit: 精魂伤害
+    Forgetter: 遗忘者伤害
+statusEffectTag:
+  resistLabel:
+    Stun: 眩晕抗性
+    StatDown: 属性下降抗性
+    Accuracy: 命中下降抗性
+    DamageOverTime: 持续伤害抗性
+    Poison: 毒抗
+    Burn: 灼烧抗性
+    Bleed: 流血抗性
+stat:
+  info:
+    Agility: 敏捷用于决定行动顺序，并为部分技能的伤害系数作贡献。
+    Energy: EP 决定英雄进入遭遇时拥有多少能量点。
+    Health: 生命决定英雄进入遭遇时拥有多少生命点。
+    Intelligence: 智力主要用于提升魔法技能。
+    Strength: 力量主要用于提升物理技能。
+    Luck: 幸运用于减免受到的伤害与减益、提高暴击，并偶尔为部分技能的伤害系数作贡献。
+    Resistance: 抗性用于减免受到的魔法伤害。
+    Vitality: 体魄用于减免受到的物理伤害。
+    Spirit: 灵魂用于在战斗外更快恢复能量。
+    Constitution: 体质用于在战斗外更快恢复生命。
+  label:
+    Intelligence: 智力
+    Strength: 力量
+    Vitality: 体魄
+    Resistance: 抗性
+    Agility: 敏捷
+    Health: 生命
+    Energy: 能量
+    Luck: 幸运
+    Constitution: 体质
+    Spirit: 灵魂
+  short:
+    Agility: 敏捷
+    Energy: 能量
+    Health: 生命
+    Intelligence: 智力
+    Luck: 幸运
+    Resistance: 抗性
+    Strength: 力量
+    Vitality: 体魄
+    Spirit: 灵魂
+    Constitution: 体质
+edict:
+  kindLabel:
+    PartySize: 队伍规模
+    Challenge: 挑战
+    Variant: 变体
+    Boon: 恩惠
+  kindGroupLabel:
+    PartySize: 队伍规模
+    Challenge: 挑战
+    Variant: 变体
+    Boon: 恩惠
+worldNodeType:
+  pluralLabel:
+    Kingdom: 公爵领
+    NonPlayerKingdom: 城镇
+    CaravanNode: 商队
+    ExploreNode: 遭遇
+    ExploreRandomNode: 神秘地点
+    GatherNode: 采集地点
+    Shrine: 神龛
+    Outpost: 前哨
+    Trainer: 导师
+    ExchangeNode: 兑换
+    TeleportNode: 传送
+    CollectibleGate: 之门
+remembrance:
+  developmentName:
+    shrine: 神龛发展
+    outpost: 前哨发展
+    gathering: 采集地点发展
+  overall: 总体
+kingdomNav:
+  storage: 仓库
+  armory: 军械库
+  astralProjector: 星界投影仪
+  museum: 博物馆
+  bestiary: 图鉴
+  workshop: 工坊
+  commissions: 委托
+  edicts: 敕令
+  colosseum: 竞技场
+  quartermastersAnnex: 军需官附属楼
+slotArmoryItem:
+  selectRange: 选择范围
+ffTriggerTabsDirective:
+  switchTab: 切换标签
+gamepad:
+  switchHero: 切换英雄
+  back: 返回
+  close: 关闭
+  dismiss: 关闭
+  move: 移动
+  select: 选择
+  map: 地图
+  resume: 继续
+  menu: 菜单
+  pause: 暂停
+  cancel: 取消
+  unequip: 卸下
+  done: 完成
+  next: 下一页
+  type: 类型
+  drop: 掉落
+  choose: 选择
+  none: 无
+  edit: 编辑
+  adjust: 调整
+  page: 页
+  confirm: 确认
+  inspect: 检视
+  browse: 浏览
+colosseumSetup:
+  noLongerOwned: "{{ name }}（已不再拥有）"
+  notVisited: "{{ location }}（未拜访）"
+  aLocation: 一个地点
+  gear: 装备
+  heroJob: "{{ hero }} 的职业"
+windowAttention:
+  gameOver: 游戏结束
+  armoryFull: 军械库已满
+  craftingFinished: 制作完成
+  hasNothingLeftTo: "{{ tradeskill }} 已无可制作的内容。"
+  workerXpFull: 工人经验已满
+  hasFullXpAnd: "{{ worker }} 经验已满，等待升级。"
+  aWorker: 一名工人
+  victory: 胜利
+  felDefeated: 费尔已被击败。
+  partyFallen: 你的队伍已倒下。
+  armoryFullBody: 在清理军械库之前，新装备无处存放。
+jobAbility:
+  xConPerSecond: 每秒 {{ value }}x 体质
+  xSprPerSecond: 每秒 {{ value }}x 灵魂
+  resetTime: -{{ value }} 重置时间
+  onPathSpeed: +{{ value }} 路径速度
+  offPathSpeed: +{{ value }} 离路速度
+  enemiesSurrenderWhenLevels: 敌人低于 {{ value }} 级以上时投降
+  xLukChance: "{{ value }}x 幸运几率"
+  equipmentDropRate: +{{ value }}% 装备掉落率
+  itemDropRate: +{{ value }}% 物品掉落率
+  skillRepeatChance: +{{ value }}% 技能重复几率
+  coversAlliesBelowHp: 掩护生命低于 {{ value }}% 的盟友
+  stacks: 层。
+  doesNotStack: 不可叠加。
+  durationBonus: +{{ value }} 持续时间
+  reputationBonus: +{{ value }} 声望
+  chance: "{{ value }}% 几率"
+  strengthBonus: +{{ value }} 强度
+  gatherLuckOnMonsters: 队伍中的探险家有一定几率（取决于其幸运）使怪物掉落的采集材料翻倍。
+  shrineBoostToAstral: 当此治疗者位于队伍中时，星界投影仪的法术持续更久。
+  shrineBoostToStrength: 当此治疗者位于队伍中时，神龛增益更强。
+  descriptionWithStacking: "{{ description }} {{ stacking }}"
+skillModifier:
+  alsoCasts: 同时施放
+  epCost: -{{ value }}% 能量消耗
+  chanceToGrant: "{{ chance }}% 几率赋予"
+  chanceToInflict: "{{ chance }}% 几率施加"
+  bonusChanceToGrant: +{{ chance }}% 赋予几率
+  bonusChanceToInflict: +{{ chance }}% 施加几率
+  forTurns: 持续 {{ turns }} 回合
+  forTurnsOnHits: 持续 {{ turns }} 回合，在{{ element }}命中时
+  turnsOf: "{{ turns }} 回合"
+  unknown: 未知
+  scaling: +{{ value }}x {{ stat }}加成
+  accuracy: +{{ value }}% 命中率
+skillPreview:
+  aStatusEffect: 一个状态效果
+  onlyIfItHas: 仅当其具有 {{ effectName }}
+  onlyIfItLacks: 仅当缺少{{ effectName }}时
+  onlyIfNoSummon: 仅当没有召唤物在场
+  onlyIfUnshielded: 仅当无护盾时
+  heroesFirst: 英雄优先
+  unknownEffect: 未知效果
+skillTreeLayout:
+  willForgetEverySkill: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。"
+  theirRegaliaIsReset: 其徽记「{{ name }}」也会被重置；其他徽记保留原有配置。
+  thisUses1Memory: 这将消耗 1 个记忆涌动（你有 {{ fluxOwned }}）。
+  willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
+museum:
+  unmetTrader: 一位尚未遇见的商人
+  craftingSource: 制作（{{ tradeskill }} Lv. {{ level }}）
+  unknownTradeskill: 未知
+  unknownSource: 未知
+rumor:
+  wordOfSomethingHidden: 有传闻说 {{ name }} 中藏着什么。
+  sourceUnknown: 来源未知
+  fromUnmetTrader: 来源：{{ regions }} 中尚未遇见的商人
+  wordOfSomethingHiddenNowhere: 有关某件隐藏之物的传闻。
+savefileMods:
+  missingMod: 缺少模组：{{ ref }}
+  notInstalledOrIt: "{{ id }}：未安装，或存在错误。"
+  demoCannotLoadMods: 试玩版无法加载带模组的存档。
+savefileValidate:
+  theSavefileIsNot: 该存档不是游戏状态文件。
+  partyDataIsCorrupt: 队伍数据已损坏。
+taskClaim:
+  claimedTheRewardFor: 已领取{{ name }}的奖励！
+  claimedTheRewardsFor: 已领取 {{ count }} 个任务的奖励！
+task:
+  youMustBeIn: 你必须身处 {{ mapName }} 才能定位此地点。
+townRaidBuyoff:
+  youPaidTributeTo: 你向 {{ townName }} 缴纳了贡品，使他们得以迅速加强防御。
+  youFortifiedLeadingTo: 你加固了 {{ townName }}，防守取得了压倒性的成功。
+townCommissionFulfill:
+  reputationWith: 与 {{ name }} 的声望 +{{ gained }}
+townWorkerRoster:
+  travelingToRemaining: 前往 {{ nodeName }}（剩余 {{ remaining }}）
+  returningToTownRemaining: 返回城镇（剩余 {{ remaining }}）
+  atTown: 在城镇
+  fightingAt: 在 {{ nodeName }} 战斗
+  gatheringAt: 在 {{ nodeName }} 采集
+  resting: 休息中
+workerDiscovery:
+  youRescued: 你救出了 {{ name }}！
+  workerRescued: 已救出工人
+workerProgression:
+  toLevel: "{{ html }} 升至等级 {{ level }}"
+worldNodeDevelopmentTick:
+  hasBeenBuilt: "{{ name }} 已建成。"
+  hasBeenDevelopedTo: "{{ name }} 已发展至 +{{ level }}。"
+  developmentFinished: 发展完成
+worldNodeDevelopment:
+  thePartyHasBegun: 队伍开始建造**{{ name }}**。
+  thePartyHasBegun2: 队伍已开始将 **{{ name }}** 发展至 +{{ targetLevel }}。
+worldNodeStatus:
+  fullGame: 正式版
+townRaid:
+  buyoffLabel:
+    Tribute: 进贡
+    Fortify: 加固
+tutorial:
+  mainUi:
+    name: 入门
+    world: 世界
+    yourPartyExploresThe: 你的队伍在此探索地图——在各地之间往来、采集材料并迎战遭遇。
+    kingdom: 王国
+    manageYourStorageCrafting: 在此管理你的储物、制作建筑、军械库及其他王国设施。
+    heroes: 英雄
+    reviewYourPartyEquipment: 检视你的队伍装备/技能，装备物品，为英雄下达指令。
+    adventureLog: 冒险日志
+    aRecordOfEverything: 记录你的队伍与王国所做的一切——战斗、旅行、采集与制作。
+  losingStreak:
+    name: 卡住了？
+    youMightBeUnderpowered: 面对眼前的生物，你可能战力不足、等级不够，或两者皆有。先去找制作材料，用王国的生产技能制作物品，把整体实力提上来！
+  workers:
+    name: 工人
+    rescuedWorkersCanBe: 被救出的工人可被派去独立于队伍自动采集材料。他们还能升级，以抵达更远的地点！
+  infusion:
+    name: 注能
+    hereYouCanInfuse: 在此可用旅途中所获材料为装备注能，提升探索与战斗能力！
+  reforge:
+    name: 重铸
+    hereYouCanReforge: 在此可消耗金币与暮堂涌动尘重铸装备，重新随机一件装备的词缀！
+  decree:
+    name: 敕令
+    theDecreeAllowsYou: 敕令让你能指示英雄队伍如何探索世界、采集哪些物品、刷哪些地牢取战利品。你还可指定其他指令——务必去看看！敕令要生效，必须开启自动模式！
+  combatOrders:
+    name: 战斗指令
+    eachHeroHasA: 每位英雄都有一套战斗指令，可用来大致引导其在战斗中的行动。
+  town:
+    name: 城镇
+    townsHaveTheirOwn: 城镇各有商店、委托与制作。随着声望提升，它们会提供更多好处。
+  commissions:
+    name: 委托
+    caravansAreAllOver: 商队遍布世界各地，出售物品并提供委托。完成他们的委托可赚取商人票据——一种可用于解锁更多永久奖励的货币。
+  teachings:
+    name: 教导
+    trainersAroundTheWorld: 世界各地的导师会为你的英雄提供永久强化。每项教导按英雄、按职业学习，并对该英雄已解锁的所有职业生效。
+  burstSkills:
+    name: 爆发技能
+    thisHeroHasLearned: 该英雄已学会一项爆发技能——强力的特殊攻击。每位英雄可按职业在此配置一项爆发技能，战斗中会与常规技能一同使用。
+  skillTrees:
+    name: 技能树
+    thisHeroHasSkill: 该英雄有可用的技能点。英雄升级时获得技能点，可在技能树中用于新技能、能力与一项专精。
+titleCrawl:
+  paragraph1: 从前，有一个王国。
+  paragraph2: 创始者从虚无中缔造了它，在中心立下一块石头。奠基石屹立不倒时，道路、塔楼、河流与森林都留在视野之内。王国就此有了生命。
+  paragraph3: 随后是「断裂」。奠基石裂开，王国缓慢地碎裂了。
+  paragraph4: 大地开始遗忘自己。道路消失，塔楼不见，河流干涸，森林稀疏。离开王国的人再也没能找到归途。
+  paragraph5: 费尔路之外，是费尔——遗忘恶魔。断裂是他所为，他所愿的是一切都被遗忘。
+  paragraph6: 只有卡琳娜公爵领还记得。在那里，碎裂的奠基石旁，创始者仍在统治：看不见，却听得见。
+  paragraph7: 现在，创始者下了一道敕令。你有一支英雄队伍、创始者的权威，以及一大堆文书工作。你必须帮助寻找失落之人，重建破碎之物，重塑这个王国。
+outroCrawl:
+  paragraph1: 费尔，那位遗忘者，已经倒下了。
+  paragraph2: 失去他之后，他的恶魔溃退回苍白之地。星界观测台崩塌，他遗忘的土地开始缓慢地记起自己。
+  paragraph3: 他吞噬的记忆会慢慢归位。拉尔西亚的沙记得其下的土壤，厄登的树木记得如何生长，泥沼、群山与冰封山顶也各自记得自己的形状。
+  paragraph4: 奠基石仍然裂着，也许再也无法复原。但王国从来不只是石头——它是通往某处的道路、做买卖的城镇、四处探索的旅人。伤痕也许永难完全抹平，但你能与创始者一同修补。
+  paragraph5: 在卡琳娜，创始者读完你的最终报告，又下了一道敕令：工作将继续。你们都清楚，这工作永无完结。
+  paragraph6: 仍有失散之人要寻，仍有道路要修，而一如往常，还有大量文书。
+  paragraph7: 从前，有一个王国——辽阔而多样。因为你，它依然存在。
+timeago:
+  justNow: 刚刚
+decreeFarmNode:
+  mysticalLocation: 这是一处神秘地点，只有在激活时才会被访问。
+buttonConnect:
+  discord: Discord
+  blog: 博客
+  email: 邮件
+panelModsTranslationCheck:
+  title: 翻译检查：{{ language }}（{{ locale }}）
+  translated: 已翻译 {{ translated }}/{{ total }} 行
+  upToDate: 所有行均已翻译
+  downloadPatch: 下载补丁
+  downloadPatchTip: 只含缺失与过期行的 zip，保留英文原文及其 _en 参考。每个文件与键名都对应你的 i18n/ 目录；把行合并回去并翻译即可。
+  close: 关闭
+  problems: 问题（{{ count }}）
+  missing: 缺失（{{ count }}）
+  outdated: 英文已变更（{{ count }}）
+  unchanged: 与英文相同（{{ count }}）
+  was: 原为：{{ text }}
+  andMore: ……还有 {{ count }} 项。
+  andMoreInPatch: …and {{ count }} more. Download the patch for the full list.
+_en:
+  loading.data: Loading game data...
+  loading.art: Loading game art...
+  loading.uiArt: Loading UI art...
+  loading.backgroundArt: Loading background art...
+  loading.fonts: Loading UI fonts...
+  loading.scripts: Loading UI scripts...
+  loading.maps: Loading map data...
+  loading.mapArt: Loading map art...
+  loading.music: Loading music...
+  loading.save: Loading your save...
+  loading.kingdom: Preparing your kingdom...
+  loading.ready: Ready
+  combat.round: _Combat round {{ round }}._
+  combat.ambush: '**{{ ambusher }}** sprung an ambush!'
+  combat.combatantName: '{{ name }} Lv. {{ level }} [{{ index }}]'
+  combat.damage: '{{ amount }} damage'
+  combat.elementalDamage: '{{ amount }} {{ elements }} damage'
+  combat.manualTitle: '{{ location }} ({{ fight }}/{{ fights }})'
+  combat.sealFirst: Seal {{ region }} first (clear {{ boss }}).
+  combat.status: '[{{ hp }}/{{ maxHp }} HP] [{{ ep }}/{{ maxEp }} EP]'
+  combat.statusShielded: '[{{ hp }}/{{ maxHp }} HP] [{{ shield }} shield] [{{ ep }}/{{ maxEp }} EP]'
+  combat.hasBeenDefeated: '**{{ combatant }}** has been defeated!'
+  combat.lostTheirTurn: '**{{ combatant }}** lost their turn!'
+  combat.isStunnedAndLoses: '**{{ combatant }}** is stunned and loses their turn!'
+  combat.hasSprungToLife: '**{{ combatant }}** has sprung to life!'
+  combat.thePartyEscaped: The party escaped!
+  combat.wasBlessedByThe: '**{{ combatant }}** was blessed by the elements, and gets to go again!'
+  combat.thePartyTriesTo: The party tries to flee!
+  combat.dueToExhaustionDamage: Due to exhaustion, damage received is increased by {{ damageIncreasePercent }}% for all combatants.
+  equipment.affixedName: '{{ prefixes }} {{ base }} {{ suffixes }}'
+  recipe.stylizedName: '{{ tradeskill }} Recipe: {{ name }}'
+  options.language.title: Language
+  options.language.hint: Changing the language saves your game and reloads.
+  options.language.fromMod: '{{ name }} (from mod)'
+  options.language.missingMod: Your chosen language could not be loaded, so the game is back to English. {{ reason }}
+  mods.useLanguage: Use Language
+  mods.languageInUse: In Use
+  mods.languageOnly: The demo only supports translation mods.
+  mods.languageNotForRuns: Translation mods are picked as a language in Options.
+  mods.mods: Mods
+  mods.importZip: Import Zip
+  mods.openModsFolder: Open Mods Folder
+  mods.reReadsEveryMod: Re-reads every mod and reloads them into your current run (R).
+  mods.reloadMods: Reload Mods
+  mods.yourSavefileCanT: 'Your savefile can''t load until these are fixed:'
+  mods.reloadGame: Reload Game
+  mods.checkedModsAreUsed: Checked mods are used by new games. Mods are stored with the runs and can have their versions updated, but they cannot be removed mid-run.
+  mods.inRun: In Run
+  mods.madeForADifferent: Made for a different version of the game. It may or may not work with this version.
+  mods.madeForV: Made for v{{ gameVersion }}
+  mods.by: by {{ author }}
+  mods.newGames: New Games
+  mods.ifCheckedThisMod: If checked, this mod will be applied to any new games from this point on.
+  mods.addToCurrentRun: Add to Current Run
+  mods.remove: Remove
+  mods.noModsInstalledYet: No mods installed yet.
+  mods.addThisModTo: Add This Mod to Your Run?
+  mods.yourCurrentRunWill: Your current run will need this mod from now on. It can be updated later, but cannot be removed from this run.
+  mods.yesAddIt: Yes, add it
+  mods.noCancel: No, cancel
+  mods.removeThisMod: Remove This Mod?
+  mods.anySavefileThatUses: Any savefile that uses it won't load until it's installed again.
+  mods.yesRemoveIt: Yes, remove it
+  mods.couldNotInstallThat: Could not install that mod. {{ errors }}
+  mods.modInstalled: Mod installed.
+  mods.couldNotAddThat: Could not add that mod. {{ failures }}
+  mods.wasAddedToYour: '{{ name }} was added to your current run.'
+  mods.modsFolder: Mods Folder
+  mods.imported: Imported
+  mods.installed: Installed
+  mods.checkTranslation: Check Translation
+  mods.checkTranslationTip: Pick a translation mod zip to see which lines are missing, unchanged from English, or out of date.
+  mods.couldNotCheckThat: 'Could not check that translation: {{ errors }}'
+  mods.notATranslation: 'That zip is not a translation mod (mod.yml needs kind: i18n).'
+  mods.couldNotReadZip: 'Could not read that zip: {{ error }}'
+  duration.shortHours: '{{ count }}h'
+  duration.shortMinutes: '{{ count }}m'
+  duration.shortSeconds: '{{ count }}s'
+  duration.day.one: '{{ count }} day'
+  duration.day.other: '{{ count }} days'
+  duration.hour.one: '{{ count }} hour'
+  duration.hour.other: '{{ count }} hours'
+  duration.minute.one: '{{ count }} minute'
+  duration.minute.other: '{{ count }} minutes'
+  duration.second.one: '{{ count }} second'
+  duration.second.other: '{{ count }} seconds'
+  skill.firesIn.one: Fires in {{ count }} turn
+  skill.firesIn.other: Fires in {{ count }} turns
+  skill.takesEffectAfter.one: Takes effect after {{ count }} turn
+  skill.takesEffectAfter.other: Takes effect after {{ count }} turns
+  skill.cooldown.one: 'Cooldown: {{ count }} turn'
+  skill.cooldown.other: 'Cooldown: {{ count }} turns'
+  skill.statusFor.one: '{{ verb }} {{ effect }} for {{ count }} turn'
+  skill.statusFor.other: '{{ verb }} {{ effect }} for {{ count }} turns'
+  skill.turns.one: '{{ count }} turn'
+  skill.turns.other: '{{ count }} turns'
+  skill.extraTargets.one: +{{ count }} target
+  skill.extraTargets.other: +{{ count }} targets
+  skill.debuffPotency.one: +{{ chance }}% debuff chance, +{{ count }} turn
+  skill.debuffPotency.other: +{{ chance }}% debuff chance, +{{ count }} turns
+  skill.target.self: self
+  skill.target.all: all combatants
+  skill.target.allAllies: all allies
+  skill.target.allies.one: '{{ count }} ally'
+  skill.target.allies.other: '{{ count }} allies'
+  skill.target.enemies.one: '{{ count }} enemy'
+  skill.target.enemies.other: '{{ count }} enemies'
+  skill.skillPointsGained.one: '**{{ hero }}** gained {{ count }} skill point!'
+  skill.skillPointsGained.other: '**{{ hero }}** gained {{ count }} skill points!'
+  statusEffect.turnsRemaining.one: turn remaining
+  statusEffect.turnsRemaining.other: turns remaining
+  statusEffect.dataLabel.isFrozen: Frozen (cannot act)
+  armory.sellItems.one: Sell {{ count }} item
+  armory.sellItems.other: Sell {{ count }} items
+  armory.equippedItems.one: Equipped {{ count }} item.
+  armory.equippedItems.other: Equipped {{ count }} items.
+  armory.piecesOfEquipment.one: '{{ count }} piece of equipment'
+  armory.piecesOfEquipment.other: '{{ count }} pieces of equipment'
+  kingdomHome.materialsStored.one: '{{ count }} material stored'
+  kingdomHome.materialsStored.other: '{{ count }} materials stored'
+  kingdomHome.spellsLearned.one: '{{ count }} spell learned'
+  kingdomHome.spellsLearned.other: '{{ count }} spells learned'
+  kingdomHome.workersReady.one: '{{ count }} worker ready to level up'
+  kingdomHome.workersReady.other: '{{ count }} workers ready to level up'
+  kingdomHome.queueItems.one: '{{ count }} item'
+  kingdomHome.queueItems.other: '{{ count }} items'
+  workshop.affixes.one: '{{ count }} affix'
+  workshop.affixes.other: '{{ count }} affixes'
+  legacy.edicts.one: '{{ count }} edict'
+  legacy.edicts.other: '{{ count }} edicts'
+  legacy.legacy: Legacy
+  legacy.noEdicts: No edicts
+  legacy.modded: Modded
+  legacy.noRunsInYour: No runs in your Legacy yet.
+  legacy.couldNotSaveThis: Could not save this run to your Legacy, so it was not ended.
+  legacy.runComplete: Run Complete
+  legacy.runLost: Run Lost
+  legacy.runAbandoned: Run Abandoned
+  legacy.award.mostDamage: Most Damage
+  legacy.award.mostHealing: Most Healing
+  legacy.award.mostDamageTaken: Most Damage Taken
+  legacy.award.mostDeaths: Most Deaths
+  legacy.award.biggestHit: Biggest Hit
+  legacy.award.mostCrits: Most Crits
+  legacy.heroStat.kills: Kills
+  legacy.heroStat.damageDealt: Damage Dealt
+  legacy.heroStat.damageTaken: Damage Taken
+  legacy.heroStat.healing: Healing
+  legacy.heroStat.damageBlocked: Damage Blocked
+  legacy.heroStat.crits: Crits
+  legacy.heroStat.statusEffectsApplied: Status Effects Applied
+  legacy.heroStat.deaths: Deaths
+  legacy.heroStat.fights: Fights
+  skillTree.oath: Oath
+  skillTree.pendingDiscarded.one: Your {{ count }} unconfirmed change will be discarded.
+  skillTree.pendingDiscarded.other: Your {{ count }} unconfirmed changes will be discarded.
+  skillTree.unconfirmedChanges.one: '{{ hero }} has {{ count }} skill tree change you haven''t confirmed. If you leave now, it will be discarded.'
+  skillTree.unconfirmedChanges.other: '{{ hero }} has {{ count }} skill tree changes you haven''t confirmed. If you leave now, they''ll be discarded.'
+  colosseum.lostNodes.one: '{{ count }} skill tree node on {{ hero }}'
+  colosseum.lostNodes.other: '{{ count }} skill tree nodes on {{ hero }}'
+  log.itemDrop.one: '{{ count }}x {{ item }}'
+  log.itemDrop.other: '{{ count }}x {{ item }}'
+  autoMode.gathering: Gathering {{ item }} ({{ current }}/{{ target }} in stock)...
+  autoMode.farmingFor: Farming {{ node }} for {{ reward }} ({{ current }}/{{ target }})...
+  autoMode.seekingAreas: Seeking unfinished areas...
+  autoMode.levelingUp: Leveling up ({{ risk }} risk)...
+  autoMode.returningHome: Returning home...
+  autoMode.defending: Defending {{ town }}...
+  autoMode.seekingTown: Seeking a town to defend...
+  autoMode.farming: Farming {{ node }}...
+  autoMode.healing: Healing before the next move...
+  autoMode.energizing: Energizing before the next move...
+  autoMode.idle: Idle
+  element.charges: '{{ count }} {{ element }}'
+  element.resistLabel.Fire: Fire Resist
+  element.resistLabel.Water: Water Resist
+  element.resistLabel.Earth: Earth Resist
+  element.resistLabel.Air: Air Resist
+  element.boonLabel.Fire: Fire Boon
+  element.boonLabel.Water: Water Boon
+  element.boonLabel.Earth: Earth Boon
+  element.boonLabel.Air: Air Boon
+  element.costsCharge: Costs a {{ element }} charge
+  element.generatesCharge: Generates a {{ element }} charge
+  presence.paused: Paused · {{ text }}
+  presence.MainMenu: In Main Menu
+  presence.NewGame: Starting a new game...
+  presence.NewAdventure: Starting a grand adventure
+  presence.FinishedAdventure: Finishing a grand adventure
+  presence.Exploring: Exploring {{ name }}
+  presence.TravelingTo: Traveling to {{ name }}
+  presence.Gathering: Gathering in {{ name }}
+  presence.Visiting: Visiting {{ name }}
+  presence.Traveling: Traveling
+  presence.Trading: Trading with {{ name }}
+  presence.Recovering: Recovering at {{ name }}
+  presence.Resting: Resting at {{ name }}
+  combatOrder.randomSkill: Use a random skill
+  combatOrder.castOn: Cast {{ family }} ({{ target }})
+  combatOrder.withCondition: '{{ action }} {{ condition }}'
+  combatOrder.target.Weakest: on lowest HP
+  combatOrder.target.Strongest: on highest HP
+  combatOrder.target.Random: on random
+  combatOrder.target.Self: on self
+  combatOrder.target.SpecificHero: on {{ hero }}
+  combatOrder.target.SpecificHeroUnset: on specific hero
+  combatOrder.target.MatchingAllies: on matching allies
+  combatOrder.target.MatchingEnemies: on matching enemies
+  combatOrder.target.default: default
+  combatOrder.condition.selfHealth: if my Health {{ comparator }} {{ value }}%
+  combatOrder.condition.selfEnergy: if my Energy {{ comparator }} {{ value }}%
+  combatOrder.condition.alliesAbove: if allies above {{ percent }}% HP {{ comparator }} {{ count }}
+  combatOrder.condition.alliesBelow: if allies below {{ percent }}% HP {{ comparator }} {{ count }}
+  combatOrder.condition.enemiesAbove: if enemies above {{ percent }}% HP {{ comparator }} {{ count }}
+  combatOrder.condition.enemiesBelow: if enemies below {{ percent }}% HP {{ comparator }} {{ count }}
+  combatOrder.condition.enemyCount: if enemy count {{ comparator }} {{ count }}
+  combatOrder.condition.noSummon: if I have no summon
+  combatOrder.condition.elementCount: if {{ element }} charges {{ comparator }} {{ count }}
+  combatOrder.condition.heroHealth: if {{ hero }}'s Health {{ comparator }} {{ value }}%
+  combatOrder.unknownHero: Unknown Hero
+  decree.gather: Gather {{ item }} until {{ quantity }} in storage
+  decree.gatherFrom: Gather {{ item }} from {{ node }} until {{ quantity }} in storage
+  decree.farmUntil: Farm {{ node }} until {{ quantity }}x {{ reward }} obtained
+  decree.finishAreas: Finish unfinished areas ({{ risk }} risk)
+  decree.levelUp: Level up the party ({{ risk }} risk)
+  decree.returnHome: Return home
+  decree.defendTown: Defend {{ town }} from raids ({{ risk }} risk)
+  decree.defendTowns: Defend towns from raids ({{ risk }} risk)
+  decree.autoFarm: Farm {{ node }} until the party leaves
+  decree.someMaterials: materials
+  decree.someReward: reward
+  decree.failuresInARow.one: '{{ count }} failure in a row'
+  decree.failuresInARow.other: '{{ count }} failures in a row'
+  lootFilter.nothingSold: Nothing is automatically sold. Everything found or crafted goes into your armory.
+  lootFilter.summary: From {{ sources }}, {{ rules }} will be automatically sold.
+  lootFilter.summaryExcept.one: From {{ sources }}, {{ rules }} will be automatically sold, except {{ count }} item.
+  lootFilter.summaryExcept.other: From {{ sources }}, {{ rules }} will be automatically sold, except {{ count }} items.
+  lootFilter.ruleTypes: '{{ types }} items'
+  lootFilter.ruleBelowLevel: anything below level {{ level }}
+  lootFilter.ruleRarities: anything {{ rarities }}
+  globalEffect.GainStats: 'Hero {{ stat }}: {{ signed }}'
+  globalEffect.GainStatPercent: 'Hero {{ stat }}: {{ percent }}'
+  globalEffect.EnemyStatPercent: 'Enemy {{ stat }}: {{ percent }}'
+  globalEffect.GlobalXPGainMultiplier: 'XP Gain: {{ percent100 }}'
+  globalEffect.GlobalGoldGainMultiplier: 'Gold Gain: {{ percent100 }}'
+  globalEffect.GlobalShopPriceMultiplier: 'Shop Prices: {{ percent100 }}'
+  globalEffect.GlobalTraderPriceMultiplier: 'Trader Prices: {{ percent100 }}'
+  globalEffect.GlobalShrineBuffsPermanent: Shrine buffs never expire
+  globalEffect.GlobalWipeEndsRun: Dying is game over
+  globalEffect.GlobalWipeLosesCurrency: Dying loses {{ value }}% of Gold Coin and Crimson Lucre
+  globalEffect.GlobalWipeLosesMaterials: Dying loses {{ materialPercent }}% of each of {{ materialSelectionPercent }}% of your material stacks
+  globalEffect.GlobalReviveInPlace: The fallen party revives where it fell
+  globalEffect.WorkerCraftSpeedPercent: 'Worker Craft Speed: {{ percent }}'
+  globalEffect.WorkerGatherSpeedPercent: 'Worker Gather Speed: {{ percent }}'
+  globalEffect.WorkerXPGainMultiplier: 'Worker XP Gain: {{ percent100 }}'
+  globalEffect.GlobalTownShopNoEquipment: Town shops sell no equipment
+  globalEffect.GlobalFeaturesRevealed: Level-based features always available
+  globalEffect.GlobalCursedDrops: Combat-dropped gear is cursed
+  globalEffect.GlobalDropExtraAffixes: 'Combat-dropped Gear Affixes: +{{ value }}'
+  globalEffect.GlobalCraftedExtraAffixes: 'Crafted Gear Affixes: +{{ value }}'
+  globalEffect.GlobalTradeskillMaterialBoost: 'Recipe Materials: {{ percent100 }}'
+  globalEffect.GlobalAstralProjectorMaterialBoost: 'Astral Projector Materials: {{ percent100 }}'
+  globalEffect.GlobalDevelopMaterialBoost: 'Development Costs: {{ percent100 }}'
+  globalEffect.GlobalCraftTimeMultiplier: 'Craft Time: {{ percent100 }}'
+  globalEffect.GlobalReclassDisabled: Heroes cannot reclass
+  globalEffect.GlobalTradeskillsDisabled: Crafting is forgotten
+  globalEffect.GlobalWorkersDisabled: Workers cannot be rescued
+  globalEffect.GlobalManualCombat: Heroes act only on your orders
+  globalEffect.GlobalRequireSealForDecreeAutomation: The Decree only goes to sealed regions
+  globalEffect.GlobalPartySharesClass: Every hero shares one class
+  globalEffect.GlobalJobAbilitiesStack: Party job abilities stack
+  globalEffect.GlobalShowRunTimer: A run timer is shown
+  globalEffect.GlobalSkipRegionIntros: Region introductions are skipped
+  globalEffect.GlobalSkipTutorials: Tutorials are skipped
+  globalEffect.GlobalSkipStoryCrawls: Story crawls are skipped
+  globalEffect.GlobalWorldNodeTypeRemoved: '{{ nodeType }} are gone'
+  globalEffect.GlobalWorldNodeStartingLevel: '{{ nodeType }} start at +{{ value }}'
+  globalEffect.GlobalCommissionReputationBoost: 'Commission Reputation: {{ percent100 }}'
+  globalEffect.GlobalTownCommissionSlotBoost: 'Town Commission Slots: {{ signed }}'
+  globalEffect.GlobalShrineBuffDuration: 'Shrine Buff Duration: {{ percent100 }}'
+  globalEffect.GlobalShrineBuffStrength: 'Shrine Buff Strength: {{ percent100 }}'
+  globalEffect.GlobalAstralSpellDuration: 'Astral Spell Duration: {{ percent100 }}'
+  globalEffect.GlobalAstralSpellStrength: 'Astral Spell Strength: {{ percent100 }}'
+  globalEffect.GlobalMonstersDropRegionGathering: 'Monsters: {{ value }}% chance to drop regional gathering materials'
+  globalEffect.GlobalMonstersDropRegionGear: 'Monsters: {{ value }}% chance to drop regional gear near their level'
+  globalEffect.GlobalMonstersDropRegionCraftedMaterials: 'Monsters: {{ value }}% chance to drop regional crafted materials'
+  globalEffect.EnemyExtraSkills: 'Enemy Skills: +{{ value }}'
+  globalEffect.GlobalLevelStatMultiplier: 'Stats/Lv.: {{ percent100 }}'
+  globalEffect.GlobalDeathPenaltyMultiplier: 'Deaths Door & Healing Time: {{ percent100 }}'
+  globalEffect.DebuffResistance: 'All Debuff Resist: +{{ value }}%'
+  globalEffect.DebuffResistanceTag: '{{ tag }}: +{{ value }}%'
+  globalEffect.GlobalCombatItemDropRateBoost: 'Item Drop Chance: {{ percent }}'
+  globalEffect.GlobalGatheringItemDropRateBoost: 'Lucky Gather Item Chance: {{ percent }}'
+  globalEffect.GlobalGatheringItemDropAmountBoost: 'Lucky Gather Items on Success: {{ signed }}'
+  globalEffect.GlobalGatheringItemFlatBoost: 'Guaranteed Gather Items: {{ signed }}'
+  globalEffect.GlobalArmorySizeBoost: 'Armory Size: +{{ value }}'
+  globalEffect.GlobalOffPathTravelSpeedBoost: 'Off-Path Travel Speed: {{ percent100 }}'
+  globalEffect.GlobalOnPathTravelSpeedBoost: 'On-Path Travel Speed: {{ percent100 }}'
+  globalEffect.GlobalDecreeClauseCapBoost: 'Decree Clause Cap: +{{ value }}'
+  globalEffect.GainCombatStat: 'Hero {{ combatStat }}: +{{ value }}%'
+  globalEffect.GainCombatStatFlat: 'Hero {{ combatStat }}: +{{ value }}'
+  globalEffect.GlobalSkillPointsPerLevel: 'Skill Points: {{ signed }} per level'
+  globalEffect.GlobalSkillPointsPerLevelSlow: 'Skill Points: {{ signedOne }} every {{ levels }} levels'
+  globalEffect.GlobalTradeskillQueueSizeBoost: '{{ tradeskill }} Queue Size: +{{ value }}'
+  globalEffect.anyStat: stats
+  globalEffect.unknownTradeskill: Unknown Tradeskill
+  enum.rarity.Common: Common
+  enum.rarity.Uncommon: Uncommon
+  enum.rarity.Rare: Rare
+  enum.rarity.Mystical: Mystical
+  enum.rarity.Legendary: Legendary
+  enum.element.Fire: Fire
+  enum.element.Water: Water
+  enum.element.Earth: Earth
+  enum.element.Air: Air
+  enum.elementCombination.Steam: Steam
+  enum.elementCombination.Arid: Arid
+  enum.elementCombination.Molten: Molten
+  enum.elementCombination.Mud: Mud
+  enum.elementCombination.Storm: Storm
+  enum.elementCombination.Sand: Sand
+  enum.elementCombination.Holy: Holy
+  enum.equipmentType.Accessory: Accessory
+  enum.equipmentType.Arrow: Arrow
+  enum.equipmentType.Artifact: Artifact
+  enum.equipmentType.Bow: Bow
+  enum.equipmentType.Charm: Charm
+  enum.equipmentType.Cloth Armor: Cloth Armor
+  enum.equipmentType.Dagger: Dagger
+  enum.equipmentType.Dirk: Dirk
+  enum.equipmentType.Hat: Hat
+  enum.equipmentType.Helm: Helm
+  enum.equipmentType.Mace: Mace
+  enum.equipmentType.Metal Armor: Metal Armor
+  enum.equipmentType.Ring: Ring
+  enum.equipmentType.Shield: Shield
+  enum.equipmentType.Spear: Spear
+  enum.equipmentType.Staff: Staff
+  enum.equipmentType.Sword: Sword
+  enum.equipmentType.Trinket: Trinket
+  enum.equipmentType.Whip: Whip
+  enum.riskLevel.Low: Low
+  enum.riskLevel.Medium: Medium
+  enum.riskLevel.High: High
+  enum.lootSource.Combat: Combat
+  enum.lootSource.Crafting: Crafting
+  enum.skillTreeNodeKind.Skill: Skill
+  enum.skillTreeNodeKind.Burst Skill: Burst Skill
+  enum.skillTreeNodeKind.Job Ability: Job Ability
+  enum.skillTreeNodeKind.Skill Modifier: Skill Modifier
+  enum.skillTreeNodeKind.Specialization: Specialization
+  enum.skillTreeNodeKind.Perk: Perk
+  enum.skillTreeRow.Abilities: Abilities
+  enum.skillTreeRow.Weapon Arts: Weapon Arts
+  enum.skillTreeRow.Shield Arts: Shield Arts
+  enum.skillTreeRow.Swashbuckler: Swashbuckler
+  enum.skillTreeRow.Bastion: Bastion
+  enum.skillTreeRow.Marksmanship: Marksmanship
+  enum.skillTreeRow.Nature: Nature
+  enum.skillTreeRow.Stalker: Stalker
+  enum.skillTreeRow.Wayfinder: Wayfinder
+  enum.skillTreeRow.Fieldcraft: Fieldcraft
+  enum.skillTreeRow.Fortune: Fortune
+  enum.skillTreeRow.Treasure Hunter: Treasure Hunter
+  enum.skillTreeRow.Dungeon Delver: Dungeon Delver
+  enum.skillTreeRow.Evocation: Evocation
+  enum.skillTreeRow.Spellweaving: Spellweaving
+  enum.skillTreeRow.Arcanist: Arcanist
+  enum.skillTreeRow.Celestar: Celestar
+  enum.skillTreeRow.Restoration: Restoration
+  enum.skillTreeRow.Divine Might: Divine Might
+  enum.skillTreeRow.Lifegiver: Lifegiver
+  enum.skillTreeRow.Templar: Templar
+  enum.rewardKind.Item: Item
+  enum.rewardKind.Equipment: Equipment
+  enum.rewardKind.Collectible: Collectible
+  enum.rewardKind.Recipe: Recipe
+  enum.rewardKind.Worker: Worker
+  enum.equipmentSlot.Armor: Armor
+  enum.equipmentSlot.Helmet: Helmet
+  enum.equipmentSlot.Weapon: Weapon
+  enum.equipmentSlot.Offhand: Offhand
+  enum.equipmentSlot.Ring: Ring
+  enum.equipmentSlot.Accessory: Accessory
+  enum.equipmentSlot.Artifact: Artifact
+  enum.equipmentSlot.Ammo: Ammo
+  badgeSkillPoints.sp: '{{ sp }} SP'
+  badgeSkillPoints.spAvailable: '{{ sp }} SP available'
+  bannerAnalyticsConsent.helpUsImproveThe: 'Help us improve the game by opting into analytics. Analytics are not tied to your email or any identifying information. What is collected: events related to game progress, discoveries, and in-game actions.'
+  bannerAnalyticsConsent.optIn: Opt In
+  buttonAchievements.achievements: Achievements
+  buttonContentAnalysis.contentAnalysis: Content Analysis
+  buttonHeroCombatOrders.combatOrders: Combat Orders
+  buttonHeroTeachings.teachings: Teachings
+  buttonIcons.gameIconLibrary: Game Icon Library
+  buttonKingdomBack.goBackBackspace: Go Back [BACKSPACE]
+  buttonQuit.quit: Quit
+  buttonQuit.quitReFormKingdom: Quit re:Form Kingdom?
+  buttonQuit.booWillMissYou: Boo will miss you!
+  buttonQuit.yesQuitGame: Yes, quit game
+  buttonQuit.noCancel: No, cancel
+  buttonRunEnd.finishThisRun: Finish This Run
+  buttonRunEnd.endRun: End Run
+  buttonRunEnd.noKeepPlaying: No, keep playing
+  buttonRunEnd.finishRun: Finish Run
+  buttonRunEnd.abandonRun: Abandon Run
+  buttonRunEnd.finishThisRun2: Finish This Run?
+  buttonRunEnd.abandonThisRun: Abandon This Run?
+  buttonRunEnd.thisRunIsAdded: This run is added to your Legacy as completed, and your savefile is reset so you can start a new one.
+  buttonRunEnd.thisRunIsAdded2: This run is added to your Legacy as abandoned, and your savefile is reset. This cannot be undone.
+  buttonRunEnd.yesFinishRun: Yes, finish run
+  buttonRunEnd.yesAbandonRun: Yes, abandon run
+  buttonSavefileExport.export: Export
+  buttonSavefileImport.import: Import
+  buttonSavefileImport.couldNotReadThat: Could not read that file.
+  buttonSavefileImportDemo.importDemoSave: Import Demo Save
+  buttonSettings.settings: Settings
+  buttonTownHome.thisLocationIsYour: This location is your home. You will respawn here after dying, and your Decree will bring you here to heal if necessary.
+  buttonTownHome.setAsHome: Set as Home
+  buttonTownHome.isNowYourHome: '{{ name }} is now your home.'
+  buttonTravelHere.travelHere: Travel Here
+  buttonUpdate.updateAvailable: Update Available ({{ meta }})
+  buttonWishlist.wishlistOnSteam: Wishlist on Steam
+  buttonWorldNodeDevelop.develop: Develop
+  buttonWorldNodeDevelop.thisIsFullyDeveloped: This {{ subject }} is fully developed
+  buttonWorldNodeDevelop.currentlyDeveloping: Currently developing ({{ remaining }})
+  buttonWorldNodeDevelop.developFor: Develop for
+  cardAchievement.achievementsUnlocked: '{{ count }} achievements unlocked'
+  cardDemoEnd.theEdgeOfMemory: The Edge of Memory
+  cardDemoEnd.youHaveReachedThe: You have reached the end of the demo.
+  cardDemoEnd.carrinaAndTheCraggled: Carrina and the Craggled Mire are sealed, and their memories are set in stone.
+  cardDemoEnd.theRestOfThe: 'The rest of the forgotten world that exists beyond the Duchy: desert sands, elven woods, and the Fel themselves. Those roads will open to you in the full release of the game.'
+  cardDemoEnd.youCanKeepPlaying: You can keep playing this run as long as you like, or start a new one with different Edicts. I definitely recommend trying out different ways to play. There are so many fun combinations! If you haven't tried Edict of the Taskmaster's Intervention, it's a completely different playstyle, too.
+  cardDemoEnd.thankYouForPlaying: Thank you for playing!
+  cardDemoEnd.keepPlaying: Keep Playing
+  cardEquipmentItem.currentlyEquipped: Currently Equipped
+  cardEquipmentItem.thisItem: This Item
+  cardRunLost.theKingdomForgets: The Kingdom Forgets
+  cardRunLost.yourPartyHasFallen: Your party has fallen.
+  cardRunLost.underTheEdictOf: Under the Edict of Iron Blood, as decreed by the Founder, there is no returning home. New heroes will rise in your place.
+  cardRunLost.endTheRunTo: End the run to add it to your Legacy.
+  cardStatusCombatant.lv: Lv.
+  cardStatusCrafting.remaining: remaining
+  cardStatusTutorialUnlock.newFeatureUnlocked: New Feature Unlocked
+  cardStatusWorkerIdle.atTheDuchy: At the Duchy
+  cardStatusWorkerIdle.waitingForMaterials: Waiting for Materials
+  cardStatusWorkerLevelup.readyToLevelUp: Ready to Level Up
+  cardStatusWorkerLevelup.needGold: Need {{ cost }} gold
+  cardStatusWorkerLevelup.level: Lv. {{ level }}
+  cardVictory.theKingdomRemembers: The Kingdom Remembers
+  cardVictory.youHaveReachedThe: You have reached the end of the story.
+  cardVictory.felIsDefeatedAnd: Fel is defeated, and the kingdom is re-formed!
+  cardVictory.yourWorkIsnT: Your work isn't over yet. There's still unfinished business to take care of, and there may be a few surprises waiting beyond the story's end. You can aim for a true 100% - check your kingdom for a new feature.
+  cardVictory.felIsnTDone: Fel isn't done with you, either. Return to Forgetter's Fane whenever you'd like to defeat him again. You won't see this popup anymore, though!
+  cardVictory.whenYouReReady: When you're ready, finish this run to add it to your Legacy.
+  cardVictory.thankYouForPlaying: Thank you for playing!
+  cardVictory.keepPlaying: Keep Playing
+  currencyName.owned: 'Owned: {{ owned }} / {{ amount }}'
+  detailBestiaryMonster.statsSkills: Stats & Skills
+  detailBestiaryMonster.analyzeThisFoeIn: Analyze this foe in combat, or defeat {{ analyzeKillsRemaining }} more, to learn its stats and skills.
+  detailBestiaryMonster.statsAtLv: Stats at Lv. {{ selectedLevel }}
+  detailBestiaryMonster.skillsAtLv: Skills at Lv. {{ selectedLevel }}
+  detailBestiaryMonster.noSkills: No skills.
+  detailBestiaryMonster.drops: Drops
+  detailBestiaryMonster.none: None
+  detailItemPreview.lv: Lv. {{ levelRequirement }} {{ item }}
+  detailItemPreview.noneOfYourHeroes: None of your heroes can equip this.
+  detailItemPreview.attacksDeal: Attacks deal
+  detailItemPreview.damage: '{{ elements }} damage'
+  detailItemPreview.teaches: Teaches
+  detailMaterialSources.foundIn: 'Found in:'
+  detailMaterialSources.sourceCrafting: 'Source: Crafting'
+  detailMonsterSummary.killed: '{{ levelLabel }} {{ types }} · {{ kills }} killed'
+  detailMonsterSummary.foundIn: 'Found in: {{ nodes }}'
+  detailMonsterSummary.xp: 'XP: {{ xp }}'
+  detailMonsterSummary.source: 'Source: {{ sourceNodeNames }}'
+  detailMonsterSummary.locationUnknown: Location Unknown
+  detailSkillPreview.cost: Cost
+  detailSkillPreview.skillOnlyUsableWith: Skill only usable with {{ requiredWeaponTypes }}
+  gamePlayDecree.decree: Decree
+  gamePlayDecree.autoMode: Auto Mode
+  gamePlayDecree.enableAutoMode: Enable Auto Mode
+  gamePlayDecree.autoModeWillExecute: Auto mode will execute your Decree (seen below). This lets you automate certain aspects of gameplay. By default, it will only go to your kingdom and heal you. You can make it do more by adding Clauses to your Decree.
+  gamePlayDecree.waitForFullHealth: Wait for Full Health Before Combat
+  gamePlayDecree.waitForFullEnergy: Wait for Full Energy Before Combat
+  gamePlayDecree.clauseType: Clause Type
+  gamePlayDecree.material: Material
+  gamePlayDecree.location: Location
+  gamePlayDecree.reward: Reward
+  gamePlayDecree.exploreLocation: Explore Location
+  gamePlayDecree.quantity: Quantity
+  gamePlayDecree.town: Town
+  gamePlayDecree.anyTown: Any Town
+  gamePlayDecree.riskTolerance: Risk Tolerance
+  gamePlayDecree.cancel: Cancel
+  gamePlayDecree.remove: Remove
+  gamePlayDecree.yourPartyWillExplore: Your party will explore locations that match the specified difficulty. If they fail enough times, they will go to an easier location. They will do this until they get to the easiest location that still gives them XP. If there are none, this clause will be skipped.
+  gamePlayDecree.theDecreeAlreadyHas: The Decree already has a clause like this.
+  gamePlayDecree.pinnedToTheTop: Pinned to the top until the party leaves.
+  gamePlayDecree.returnHomeAndHeal: Return home ({{ homeDisplayName }}) and heal
+  gamePlayDecree.removeThisClause: Remove This Clause?
+  gamePlayDecree.yesRemoveIt: Yes, remove it
+  gamePlayDecree.noKeepIt: No, keep it
+  gamePlayDecree.theDuchy: the Duchy
+  gamePlayDecree.gatherMaterial: Gather Material
+  gamePlayDecree.gatherFromLocation: Gather from Location
+  gamePlayDecree.farmLocation: Farm Location
+  gamePlayDecree.farmMaterial: Farm Material
+  gamePlayDecree.finishUnfinishedAreas: Finish Unfinished Areas
+  gamePlayDecree.levelUpParty: Level Up Party
+  gamePlayDecree.defendTowns: Defend Towns
+  gamePlayDecree.low: Low
+  gamePlayDecree.medium: Medium
+  gamePlayDecree.high: High
+  gamePlayDecree.highRiskDescription: Attempt encounters up to {{ levels }} levels above the party's weakest hero - the riskiest fights Auto Mode will ever pick on its own.
+  gamePlayDecree.editClause: Edit Clause
+  gamePlayDecree.addClause: Add Clause
+  gamePlayDecree.save: Save
+  gamePlayDecree.add: Add
+  gamePlayDecree.lowRiskDescription: Only target locations with a max level at or below the party's level.
+  gamePlayDecree.mediumRiskDescription: Target locations with at least a minimum level of the party's level.
+  gamePlayHeroes.heroes: Heroes
+  gamePlayHeroes.optimizeAll: Optimize All
+  gamePlayHeroes.optimizingYourEquipmentWill: Optimizing your equipment will automatically equip the best equipment for each hero, based on their class and the stat priorities that class has.
+  gamePlayHeroes.noHeroesYet: No heroes yet.
+  gamePlayHeroes.optimizeAllOfYour: Optimize all of your heroes' gear. This cannot be done in combat.
+  gamePlayTown.lv: Lv. {{ level }} {{ scaleType }}
+  gamePlayWorld.loadingMap: Loading map...
+  gamePlayWorld.tileXY: '{{ loadedMapLabel }} · Tile {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}'
+  labelJob.lv: Lv. {{ level }}
+  modalAchievements.achievements: Achievements
+  modalAchievements.unlocked: Unlocked {{ unlockedAt }}
+  modalAchievements.viewRun: View Run
+  modalAchievements.hidden: Hidden
+  modalCaravanTrade.thisTraderHasNothing: This trader has nothing in stock right now.
+  modalCaravanTrade.thisMerchantWillBe: This merchant will be leaving in {{ label }}.
+  modalCaravanTrade.youBought: You bought {{ name }}!
+  modalCaravanTrade.youBought2: You bought {{ name }}!
+  modalCaravanTrade.youSold: You sold {{ name }}!
+  modalCaravanTrade.trader: Trader
+  modalCaravanTrade.youBoughtQuantity: You bought {{ name }} x{{ quantity }}!
+  modalCaravanTrade.youSoldQuantity: You sold {{ name }} x{{ quantity }}!
+  modalChangelog.changelog: Changelog
+  modalChangelog.recent: Recent
+  modalChangelog.all: All
+  modalCredits.credits: Credits
+  modalExchangeNode.gemsInExtraSockets: Gems in extra sockets will be lost.
+  modalExchangeNode.accepts: 'Accepts:'
+  modalExchangeNode.someOfYourHeroes: Some of your heroes are wearing gear that could be exchanged here. Unequip it first.
+  modalExchangeNode.exchange: Exchange
+  modalHeroBurstSkills.burstSkill: Burst Skill
+  modalHeroBurstSkills.unset: Unset
+  modalHeroBurstSkills.burstSkillsSpendElements: Burst skills spend elements built up during combat.
+  modalHeroBurstSkills.thisHeroHasnT: This hero hasn't learned any burst skills.
+  modalHeroCombatOrders.combatOrders: Combat Orders
+  modalHeroCombatOrders.underTaskmasterSIntervention: Under Taskmaster's Intervention, orders only apply when the Decree fights on a sealed map.
+  modalHeroCombatOrders.noHeroSelected: No hero selected.
+  modalHeroTeachings.sTeachings: '{{ name }}''s Teachings'
+  modalHeroTeachings.teachingsApplyNoMatter: Teachings apply no matter which class this hero is.
+  modalHeroTeachings.taughtBy: Taught by {{ trainerDisplayName }}
+  modalHeroTeachings.for: for
+  modalHeroTeachings.noTrainerTeachesHeroes: No trainer teaches {{ selectedJob }} heroes yet.
+  modalImprovements.improvements: Improvements
+  modalImprovements.locationsYouCanStill: Locations you can still develop.
+  modalImprovements.developing: Developing ({{ remaining }})
+  modalImprovements.youAreHere: You Are Here
+  modalImprovements.thereAreNoUpgrades: There are no upgrades for locations you've visited.
+  modalLootFilters.lootFilters: Loot Filters
+  modalLootFilters.sourcesToAutoSell: Sources to Auto-Sell From
+  modalLootFilters.raritiesToSell: Rarities to Sell
+  modalLootFilters.minimumItemLevelTo: Minimum Item Level to Keep
+  modalLootFilters.itemTypesToAuto: Item Types to Auto-Sell
+  modalLootFilters.neverAutoSell: Never Auto-Sell
+  modalLootFilters.selectDiscoveredEquipment: Select discovered equipment...
+  modalLootFilters.add: Add
+  modalLootFilters.clickToRemove: Click to remove.
+  modalOutpostTeleport.teleport: Teleport
+  modalOutpostTeleport.travelInstantlyBetweenOutposts: Travel instantly between outposts developed to +{{ teleportLevel }}.
+  modalOutpostTeleport.youAreHere: You are here
+  modalOutpostTeleport.developToToTeleport: Develop to +{{ teleportLevel }} to teleport here
+  modalPlayKingdomReclass.reclassHeroes: Reclass Heroes
+  modalPlayKingdomReclass.job: Job
+  modalPlayKingdomReclass.lv: '{{ shorthand }} (Lv. {{ id }})'
+  modalPlayKingdomReclass.sRegaliaHasUnsaved: '{{ name }}''s "{{ regaliaName }}" regalia has unsaved changes.'
+  modalPlayKingdomReclass.everyHeroMustShare: Every hero must share one class.
+  modalPlayKingdomReclass.cost: 'Cost:'
+  modalPlayKingdomReclass.reclassAll: Reclass All
+  modalPlayKingdomReclass.reclassAllChangedHeroes: Reclass All Changed Heroes?
+  modalPlayKingdomReclass.reclassAllWarning: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold.
+  modalPlayKingdomReclass.reclassAllWarningUnsavedRegalia: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold. Some heroes have unsaved regalia changes.
+  modalRaidDefense.requestedDefenses: Requested Defenses
+  modalRaidDefense.noTownsCurrentlyNeed: No towns currently need defending.
+  modalRaidDefense.lv: Lv. {{ level }}
+  modalRaidDefense.youAreHere: You Are Here
+  modalRemembrance.remembrance: Remembrance
+  modalRemembrance.allThatTheKingdom: All that the kingdom has yet to remember.
+  modalRemembrance.overall: Overall
+  modalRumors.rumors: Rumors
+  modalRumors.rumorsSoldByCaravans: Rumors sold by caravans, and the places they reveal.
+  modalRumors.leadsTo: Leads to
+  modalRumors.in: in {{ regionName }}
+  modalRumors.youAreHere: You Are Here
+  modalTasks.tasks: Tasks
+  modalTasks.completeTasksToEarn: Complete tasks to earn rewards.
+  modalTasks.claimed: Claimed
+  modalTasks.claim: Claim
+  modalTasks.locateOnMap: Locate on Map
+  modalTasks.locate: Locate
+  modalTasks.claimAll: Claim All
+  modalTownMaterialSale.materialSales: '{{ town }} Material Sales'
+  modalTownMaterialSale.thisTownHasNothing: This town has nothing to sell right now.
+  modalTownMaterialSale.youBought: You bought {{ name }}{{ qtyLabel }}!
+  modalTownMaterialSale.town: Town
+  modalTradeQuantity.yes: 'Yes'
+  modalTradeQuantity.cancel: Cancel
+  modalTradeQuantity.confirm: Confirm
+  modalTradeQuantity.andTraderScrip: '{{ gold }} and {{ scrip }} Trader Scrip'
+  modalTradeQuantity.howManyWouldYou: How many {{ name }} would you like to {{ verb }}? ({{ price }} each)
+  modalTrainerVisit.train: Train
+  modalTrainerVisit.thisTrainerDoesnT: This trainer doesn't teach {{ selectedJobName }} heroes.
+  modalTrainerVisit.trainer: Trainer
+  navbar.world1: World [1]
+  navbar.world: World
+  navbar.kingdom2: Kingdom [2]
+  navbar.kingdom: Kingdom
+  navbar.heroes3: Heroes [3]
+  navbar.heroes: Heroes
+  navbar.adventureLog4: Adventure Log [4]
+  navbar.adventureLog: Adventure Log
+  navbar.decree: Decree
+  navbar.decree5: Decree [5]
+  navbar.rightClickToToggle: Right click to toggle auto-mode
+  navbar.noActiveClauses: No active clauses.
+  navbar.demo: Demo
+  navbar.enterTown: Enter Town
+  navbar.tradeWithTheCaravan: Trade with the Caravan [T]
+  navbar.trade: Trade
+  navbar.visitTheTrainerT: Visit the Trainer [T]
+  navbar.visitTrainer: Visit Trainer
+  navbar.recenterOnHeroR: Recenter on Hero [R]
+  navbar.recenter: Recenter
+  navbar.goBackQ: Go Back [Q]
+  navbar.openMenuEsc: Open Menu [ESC]
+  navbar.goBackToMain: Go Back to Main Menu?
+  navbar.yesGoBack: Yes, go back
+  navbar.noStayHere: No, stay here
+  navbar.gamePaused: Game Paused
+  navbar.resume: Resume
+  navbar.quitToMainMenu: Quit to Main Menu
+  navbar.switchView: Switch View
+  navbar.resumeGameSpace: Resume Game [SPACE]
+  navbar.pauseGameSpace: Pause Game [SPACE]
+  optionWorldNode.lv: Lv. {{ levelLabel }}
+  overlayCombatOrders.resume: Resume
+  overlayCombatOrders.close: Close
+  overlayCombatOrders.flee: Flee
+  overlayCombatOrders.turnsGoInThe: Turns go in the order shown along the top. Pick a skill for the hero whose turn it is, then click its target.
+  overlayCombatOrders.multiTargetSkillsPick: Multi-target skills pick their extra targets at random, and targets marked (auto) are everyone the skill can reach.
+  overlayCombatOrders.previouslyUsedSkillsHave: Previously-used skills have a unique highlight color. Press enter to choose it again. If the previously-selected target doesn't exist, a new one will be chosen automatically.
+  overlayCombatOrders.fleeThisFight: Flee This Fight?
+  overlayCombatOrders.yourHeroesSkipThe: Your heroes skip the rest of this round and try to escape after it. If they all fall before then, it'll be game over.
+  overlayCombatOrders.yesFlee: Yes, flee
+  overlayCombatOrders.noKeepFighting: No, keep fighting
+  pagePagedGrid.previousPage: Previous Page
+  pagePagedGrid.page: Page
+  pagePagedGrid.page2: Page {{ page }} / {{ totalPages }}
+  pagePagedGrid.nextPage: Next Page
+  pagePagedGrid.searchByNameOr: Search by name or description...
+  pagePagedGrid.noResultsFound: No results found.
+  panelCombatScene.round: Round {{ rounds }}
+  panelCombatScene.round2: Round {{ round }}
+  panelCombatScene.self: Self
+  panelCombatScene.ep: '{{ epCost }} EP'
+  panelCombatScene.youLostTheFight: You lost the fight.
+  panelCombatScene.pickATargetFor: Pick a target for {{ name }}'s {{ name2 }}.
+  panelCombatScene.chooseASkillFor: Choose a skill for {{ name }}.
+  panelCombatScene.victory: Victory!
+  panelCombatScene.combatOver: Combat Over
+  panelCombatScene.thePartyEscaped: The party escaped.
+  panelCombatScene.theGameIsPaused: The game is paused.
+  panelEquipmentPicker.heroes: Heroes
+  panelEquipmentPicker.armory: Armory
+  panelEquipmentPicker.unequippedGear: Unequipped Gear
+  panelEquipmentPicker.thisHeroHasNothing: This hero has nothing equipped.
+  panelEquipmentPicker.selectAHeroOr: Select a hero or the armory.
+  panelEquipmentPicker.armoryItems: Armory Items
+  panelEquipmentPicker.equippedItems: Equipped Items
+  panelEquipmentPicker.noMatchingGear: No matching gear in the armory.
+  panelHeroBurstSkills.ep: '{{ skill }} EP'
+  panelHeroBurstSkills.chosen: Chosen
+  panelHeroBurstSkills.thisHeroHasnT: This hero hasn't learned any burst skills.
+  panelHeroCombatOrders.noHeroSelected: No hero selected.
+  panelHeroCombatOrders.when: When
+  panelHeroCombatOrders.condition: Condition
+  panelHeroCombatOrders.comparison: Comparison
+  panelHeroCombatOrders.percent: Percent
+  panelHeroCombatOrders.direction: Direction
+  panelHeroCombatOrders.healthPercent: Health Percent
+  panelHeroCombatOrders.hp: '% HP'
+  panelHeroCombatOrders.heroCount: Hero Count
+  panelHeroCombatOrders.selectAHero: Select a hero...
+  panelHeroCombatOrders.lv: Lv. {{ level }} {{ job }}
+  panelHeroCombatOrders.enemyCount: Enemy Count
+  panelHeroCombatOrders.element: Element
+  panelHeroCombatOrders.count: Count
+  panelHeroCombatOrders.use: Use
+  panelHeroCombatOrders.skillFamily: Skill Family
+  panelHeroCombatOrders.target: Target
+  panelHeroCombatOrders.cancel: Cancel
+  panelHeroCombatOrders.remove: Remove
+  panelHeroCombatOrders.orders: Orders
+  panelHeroCombatOrders.removeThisClause: Remove This Clause?
+  panelHeroCombatOrders.yesRemoveIt: Yes, remove it
+  panelHeroCombatOrders.noKeepIt: No, keep it
+  panelHeroCombatOrders.always: Always
+  panelHeroCombatOrders.myHealth: My Health %
+  panelHeroCombatOrders.myEnergy: My Energy %
+  panelHeroCombatOrders.allyCountVsHealth: Ally Count vs Health %
+  panelHeroCombatOrders.enemyCountVsHealth: Enemy Count vs Health %
+  panelHeroCombatOrders.specificHeroHealth: Specific Hero Health %
+  panelHeroCombatOrders.iHaveNoSummon: I Have No Summon
+  panelHeroCombatOrders.elementCharges: Element Charges
+  panelHeroCombatOrders.below: below
+  panelHeroCombatOrders.above: above
+  panelHeroCombatOrders.skillSDefaultTargeting: Skill's default targeting
+  panelHeroCombatOrders.random: Random
+  panelHeroCombatOrders.strongestHighestHp: Strongest (Highest HP)
+  panelHeroCombatOrders.weakestLowestHp: Weakest (Lowest HP)
+  panelHeroCombatOrders.self: Self
+  panelHeroCombatOrders.specificHero: Specific Hero
+  panelHeroCombatOrders.matchingAllies: Matching Allies
+  panelHeroCombatOrders.matchingEnemies: Matching Enemies
+  panelHeroCombatOrders.editOrder: Edit Order
+  panelHeroCombatOrders.addOrder: Add Order
+  panelHeroCombatOrders.save: Save
+  panelHeroCombatOrders.add: Add
+  panelHeroEquipment.updateThisRegaliaTo: Update this regalia to match this hero.
+  panelHeroEquipment.update: Update
+  panelHeroEquipment.xp: /{{ maximum }} XP
+  panelHeroEquipment.moveEarlierInThe: Move earlier in the party order.
+  panelHeroEquipment.moveLaterInThe: Move later in the party order.
+  panelHeroEquipment.optimizingYourEquipmentWill: Optimizing your equipment will automatically equip the best equipment for this hero, based on their class and the stat priorities that class has.
+  panelHeroEquipment.optimize: Optimize
+  panelHeroEquipment.spendSkillPointsOn: Spend skill points on skills, abilities and a specialization.
+  panelHeroEquipment.skillTree: Skill Tree
+  panelHeroEquipment.burstSkill: Burst Skill
+  panelHeroEquipment.viewStoredConfigurationsFor: View stored configurations for this hero.
+  panelHeroEquipment.regalias: Regalias
+  panelHeroEquipment.updateThisRegalia: Update This Regalia?
+  panelHeroEquipment.itWillBeOverwritten: It will be overwritten with this hero's current gear, combat orders and burst skill.
+  panelHeroEquipment.yesUpdateIt: Yes, update it
+  panelHeroEquipment.cancel: Cancel
+  panelHeroEquipment.someOfThisRegalia: Some of this regalia's gear is unavailable.
+  panelHeroEquipment.currentRegalia: Current regalia.
+  panelHeroEquipment.promoteAHeroTo: Promote a hero to be higher in the party order. This must be done at the Duchy.
+  panelHeroEquipment.demoteAHeroTo: Demote a hero to be lower in the party order. This must be done at the Duchy.
+  panelHeroEquipment.optimizeThisHerosGear: Optimize this hero's gear. This cannot be done in combat.
+  panelHeroEquipment.changeTheBurstSkill: Change the burst skill for this hero. This cannot be done in combat.
+  panelHeroEquipmentEquipment.gear: Gear
+  panelHeroEquipmentEquipment.unequip: Unequip
+  panelHeroEquipmentEquipment.noEquippableItemsAvailable: No equippable items available for this slot.
+  panelHeroEquipmentEquipment.selectASlotTo: Select a slot to see available gear.
+  panelHeroEquipmentEquipment.unequipThisItemFrom: Unequip this item from this hero. This cannot be done in combat.
+  panelHeroEquipmentEquipment.equipThisItemTo: Equip this item to this hero. This cannot be done in combat.
+  panelHeroEquipmentSkills.yourHeroSCombat: Your hero's Combat Orders will not allow them to use this skill.
+  panelHeroEquipmentSkills.burstSkill: Burst Skill
+  panelHeroEquipmentSkills.ep: '{{ burst }} EP'
+  panelHeroEquipmentSkills.chooseABurstSkill: Choose a Burst Skill
+  panelHeroEquipmentSkills.skills: Skills
+  panelHeroEquipmentSkills.ep2: '{{ skill }} EP'
+  panelHeroEquipmentSkills.noSkillsLearnedYet: No skills learned yet.
+  panelHeroEquipmentSkills.jobAbilities: Job Abilities
+  panelHeroEquipmentStats.stats: Stats
+  panelHeroEquipmentStats.combatStats: Combat Stats
+  panelHeroEquipmentStats.resistances: Resistances
+  panelHeroEquipmentStats.elemental: Elemental
+  panelHeroEquipmentStats.attacksDeal: Attacks deal
+  panelHeroEquipmentStats.monsterDamage: Monster Damage
+  panelHeroesSkillTreeDetail.t1Sp: 1 SP
+  panelHeroesSkillTreeDetail.rank: Rank {{ rank }}/{{ maxRank }}
+  panelHeroesSkillTreeDetail.ep: '{{ skill }} EP'
+  panelHeroesSkillTreeDetail.learned: Learned
+  panelHeroesSkillTreeDetail.effect: Effect
+  panelHeroesSkillTreeDetail.perLevel: Per Level
+  panelHeroesSkillTreeDetail.requires: Requires
+  panelHeroesSkillTreeDetail.learn: Learn
+  panelHeroesSkillTreeDetail.learn2: Learn ({{ rank }}/{{ maxRank }})
+  panelHeroesSkillTreeDetail.unlearn: Unlearn
+  panelHeroesSkillTreeDetail.selectASkillTo: Select a skill to see what it does.
+  panelHeroesSkillTreeGrid.lv: Lv. {{ level }}
+  panelKingdomNav.kingdomNavigation: Kingdom Navigation
+  panelKingdomNav.kingdom: Kingdom
+  panelKingdomNav.lvItemsCraftingRemaining: '{{ label }} Lv. {{ level }} ({{ units }} items crafting, {{ remaining }} remaining)'
+  panelKingdomNav.idleWorkers: '{{ label }} ({{ idle }} idle)'
+  panelKingdomWorkersAssignmentCraft.crafting: Crafting
+  panelKingdomWorkersAssignmentCraft.onReturn: On Return
+  panelKingdomWorkersAssignmentCraft.active: Active
+  panelKingdomWorkersAssignmentCraft.speed: '{{ craftSpeed }} speed'
+  panelKingdomWorkersAssignmentCraft.selectARecipe: Select a recipe...
+  panelKingdomWorkersAssignmentCraft.lv: Lv. {{ levelRangeLabel }}
+  panelKingdomWorkersAssignmentCraft.stamina: · {{ staminaCost }} stamina
+  panelKingdomWorkersAssignmentCraft.owned: 'Owned: {{ owned }}'
+  panelKingdomWorkersAssignmentCraft.noXp: No XP
+  panelKingdomWorkersAssignmentCraft.howMany: How Many
+  panelKingdomWorkersAssignmentCraft.howManyTimesTo: How many times to craft. Leave blank or 0 to repeat forever.
+  panelKingdomWorkersAssignmentCraft.confirm: Confirm
+  panelKingdomWorkersAssignmentNode.active: Active
+  panelKingdomWorkersAssignmentNode.speed: '{{ combatSpeed }} speed'
+  panelKingdomWorkersAssignmentNode.capacity: '{{ capacity }} capacity'
+  panelKingdomWorkersAssignmentNode.power: '{{ combatPower }} power'
+  panelKingdomWorkersAssignmentNode.speed2: '{{ gatherSpeed }} speed'
+  panelKingdomWorkersAssignmentNode.powerLv: Power Lv. {{ requiredPower }}
+  panelKingdomWorkersAssignmentNode.lv: Lv. {{ levelRangeLabel }}
+  panelKingdomWorkersAssignmentNode.stamina: '{{ staminaCost }} stamina'
+  panelKingdomWorkersAssignmentNode.unreachable: unreachable
+  panelKingdomWorkersAssignmentNode.noXp: No XP
+  panelKingdomWorkersAssignmentNode.selectAMaterial: Select a material...
+  panelKingdomWorkersAssignmentNode.owned: 'Owned: {{ owned }}'
+  panelKingdomWorkersAssignmentNode.howMany: How Many
+  panelKingdomWorkersAssignmentNode.confirm: Confirm
+  panelKingdomWorkersAssignmentNode.howManyToGather: How many to gather. Leave blank or 0 to repeat forever.
+  panelKingdomWorkersAssignmentNode.howManyToFight: How many to fight for. Leave blank or 0 to repeat forever.
+  panelKingdomWorkersAssignmentNode.gathering: Gathering
+  panelKingdomWorkersAssignmentNode.combat: Combat
+  panelKingdomWorkersAssignmentNode.selectAGatherLocation: Select a gather location...
+  panelKingdomWorkersAssignmentNode.selectACombatLocation: Select a combat location...
+  panelKingdomWorkshopInfuse.infuse: Infuse
+  panelKingdomWorkshopInfuse.infuseSlot: Infuse Slot {{ slotIndex }}
+  panelKingdomWorkshopInfuse.searchByNameOr: Search by name or bonus...
+  panelKingdomWorkshopInfuse.noMaterialsMatchYour: No materials match your search.
+  panelKingdomWorkshopInfuse.noInfusableMaterialsOwned: No infusable materials owned.
+  panelKingdomWorkshopInfuse.thisItemHasNo: This item has no infusion slots.
+  panelKingdomWorkshopInfuse.infuseThisSlot: Infuse This Slot?
+  panelKingdomWorkshopInfuse.yesInfuseIt: Yes, infuse it
+  panelKingdomWorkshopInfuse.cancel: Cancel
+  panelKingdomWorkshopInfuse.thisSlotIsAlready: '{{ base }} This slot is already infused - doing this will replace it, and the existing items will not be refunded.'
+  panelKingdomWorkshopInfuse.equippedGearCannotBe: Equipped gear cannot be infused in combat.
+  panelKingdomWorkshopInfuse.selectASlotTo: Select a slot to choose what to infuse into it.
+  panelKingdomWorkshopInfuse.infuseForCost: Infuse {{ material }} for {{ cost }}g?
+  panelKingdomWorkshopInfuse.thisMaterial: this material
+  panelKingdomWorkshopReforge.reforge: Reforge
+  panelKingdomWorkshopReforge.affixes: Affixes
+  panelKingdomWorkshopReforge.noAffixesRolled: No affixes rolled.
+  panelKingdomWorkshopReforge.commonGearCannotBe: Common gear cannot be reforged.
+  panelKingdomWorkshopReforge.reforgingMayDestroyGems: Reforging may destroy gems in sockets added by affixes.
+  panelKingdomWorkshopReforge.youCannotAffordThis: You cannot afford this reforge.
+  panelKingdomWorkshopReforge.reforgeThisItem: Reforge This Item?
+  panelKingdomWorkshopReforge.yesReforgeIt: Yes, reforge it
+  panelKingdomWorkshopReforge.cancel: Cancel
+  panelKingdomWorkshopReforge.equippedGearCannotBe: Equipped gear cannot be reforged in combat.
+  panelKingdomWorkshopReforge.rerollDestroysGems: Its affixes will be rerolled and the current ones lost. Gems in sockets added by affixes may be destroyed; other infusions are kept.
+  panelKingdomWorkshopReforge.rerollKeepsInfusions: Its affixes will be rerolled and the current ones lost. Infusions are kept.
+  panelMapNode.continuouslyFarmThisLocation: Continuously farm this location until your party leaves.
+  panelMapNode.autoFarm: Auto Farm
+  panelMapNode.lv: Lv. {{ levelLabel }}
+  panelMapNode.availableInTheFull: Available in the full game.
+  panelMapNode.noTradersAreAvailable: No traders are available for this timeframe. Check back later.
+  panelMapNode.travel: Travel
+  panelMapNode.travelS: Travel ({{ travelSeconds }}s)
+  panelMapNode.visit: Visit
+  panelMapNode.youPrayAtThe: You pray at the shrine!
+  panelMapNode.isNowYourHome: '{{ nodeName }} is now your home.'
+  panelMapNode.noInformationAvailableYet: No information available yet.
+  panelMapNodeActionsCaravan.trade: Trade
+  panelMapNodeActionsCaravan.openTrade: Open Trade
+  panelMapNodeActionsExchange.open: Open
+  panelMapNodeActionsExplore.exploreAgain: Explore Again
+  panelMapNodeActionsOutpost.whileThisIsYour: While this is your home, Deaths Door and Healing are {{ reduction }}% shorter.
+  panelMapNodeActionsOutpost.eachDevelopmentAfterBuilding: Each development after building shortens Deaths Door and Healing by {{ reductionPerLevelPercent }}% while this is your home. When this outpost is fully developed, it will also function as a teleport hub to other fully developed outposts.
+  panelMapNodeActionsOutpost.youCanTeleportFrom: You can teleport from here to any other +{{ teleportLevel }} outpost.
+  panelMapNodeActionsOutpost.teleport: Teleport
+  panelMapNodeActionsOutpost.theNextDevelopmentUnlocks: The next development unlocks teleporting to other +{{ teleportLevel }} outposts.
+  panelMapNodeActionsOutpost.setHome: Set Home
+  panelMapNodeActionsOutpost.thisOutpostIsYour: This outpost is your home
+  panelMapNodeActionsOutpost.setAsHome: Set as Home
+  panelMapNodeActionsOutpost.buildToSetHome: Build to set home here
+  panelMapNodeActionsShrine.pray: Pray
+  panelMapNodeActionsShrine.prayFor: Pray for
+  panelMapNodeActionsShrine.developToPrayHere: Develop to Pray Here
+  panelMapNodeActionsTown.enterTown: Enter Town
+  panelMapNodeActionsTrainer.visitTrainer: Visit Trainer
+  panelMapNodeActionsTrainer.visit: Visit
+  panelMapNodeBadgesCaravan.traderLv: Trader Lv. {{ level }}
+  panelMapNodeBadgesCaravan.buyable: '{{ buyable }} Buyable'
+  panelMapNodeBadgesCaravan.sellable: '{{ sellable }} Sellable'
+  panelMapNodeBadgesExplore.theMemoryOfHas: The memory of {{ sealRegionValue }} has been sealed! It took {{ sealTicksTime }} to seal it.
+  panelMapNodeBadgesExplore.theFirstTimeThis: The first time this location is cleared, it seals the memory of {{ sealRegionValue }}. The sooner it's sealed, the more it scores at the end of the run.
+  panelMapNodeBadgesExplore.encounters: '{{ encounters }} Encounters'
+  panelMapNodeBadgesExplore.monsters: '{{ monsterCountValue }} Monsters'
+  panelMapNodeBadgesExplore.rewards: '{{ obtained }}/{{ total }} Rewards'
+  panelMapNodeBadgesExplore.sealed: Sealed
+  panelMapNodeBadgesExplore.seal: Seal
+  panelMapNodeBadgesGate.collectibles: '{{ obtained }}/{{ total }} Collectibles'
+  panelMapNodeBadgesGate.andMore: ...and {{ hiddenCount }} more
+  panelMapNodeBadgesGate.sourceUnknown: Source Unknown
+  panelMapNodeBadgesGather.gatherTimeS: Gather Time {{ gatherSeconds }}s
+  panelMapNodeBadgesTown.raidIn: Raid in
+  panelMapNodeLegendShrine.developThisShrineTo: Develop this shrine to learn more of its legend.
+  panelMapNodeStatusEncounter.encounter: Encounter {{ current }}/{{ total }}
+  panelMapNodeStatusEncounter.noMonstersRemainCheck: No monsters remain. Check back in {{ exploreRandomTimerText }}.
+  panelModsModio.signedInToMod: Signed in to mod.io.
+  panelModsModio.installSubscribed: Install Subscribed
+  panelModsModio.signOut: Sign Out
+  panelModsModio.emailForModIo: Email for mod.io sign in...
+  panelModsModio.sendCode: Send Code
+  panelModsModio.code: Code...
+  panelModsModio.signIn: Sign In
+  panelModsModio.optionalSigningInKeeps: 'Optional: signing in keeps your mod.io subscriptions in sync.'
+  panelModsModio.searchModsByName: Search mods by name...
+  panelModsModio.sort: Sort
+  panelModsModio.search: Search
+  panelModsModio.by: by {{ username }}
+  panelModsModio.install: Install
+  panelModsModio.update: Update
+  panelModsModio.installed: Installed
+  panelModsModio.noModsFound: No mods found.
+  panelModsModio.previousPage: Previous Page
+  panelModsModio.nextPage: Next Page
+  panelModsModio.searchModIoTo: Search mod.io to find mods.
+  panelModsModio.checkYourEmailFor: Check your email for a mod.io code.
+  panelModsModio.couldNotInstall: Could not install {{ name }}. {{ errors }}
+  panelModsModio.installed2: '{{ name }} installed.'
+  panelModsModio.allSubscribedModsAre: All subscribed mods are installed.
+  panelModsModio.modIo: 'mod.io: {{ error }}'
+  panelModsModio.name: Name
+  panelModsModio.popular: Popular
+  panelModsModio.downloads: Downloads
+  panelModsModio.recentlyUpdated: Recently Updated
+  panelOptions.settings: Settings
+  panelOptions.ui: UI
+  panelOptions.accessibility: Accessibility
+  panelOptions.savefile: Savefile
+  panelOptions.misc: Misc
+  panelOptionsAccessibility.visuals: Visuals
+  panelOptionsAccessibility.uiScale: UI Scale
+  panelOptionsAccessibility.scalesTheWorldScreen: Scales the world screen overlays and the main panels. They will automatically grow in size on resolutions beyond 1920x1080.
+  panelOptionsAccessibility.mapZoom: Map Zoom
+  panelOptionsAccessibility.zoomsInOnThe: Zooms in on the map view only. Does not affect the rest of the UI. Use UI Scale for that!
+  panelOptionsAccessibility.cleanFont: Clean Font
+  panelOptionsAccessibility.colorblindFriendly: Colorblind-Friendly
+  panelOptionsAccessibility.replacesRedGreenColor: Replaces red/green color pairs (difficulty, map clear markers, success/failure, gains/losses, combat log health) with a palette chosen to stay distinguishable with common types of color blindness. Helps with protanopia, deuteranopia, and tritanopia.
+  panelOptionsAccessibility.motion: Motion
+  panelOptionsAccessibility.reduceMotion: Reduce Motion
+  panelOptionsAccessibility.removesSlidingBouncingShaking: Removes sliding, bouncing, shaking and looping animations. Fades and highlights stay as-is. Follow System uses the reduce motion setting from your operating system.
+  panelOptionsAccessibility.reducedMotionOn: Reduced Motion (On)
+  panelOptionsAccessibility.normalMotionOff: Normal Motion (Off)
+  panelOptionsAccessibility.followSystemOn: Follow System (On)
+  panelOptionsAccessibility.followSystemOff: Follow System (Off)
+  panelOptionsAccessibility.auto: Auto
+  panelOptionsMisc.miscellaneous: Miscellaneous
+  panelOptionsMisc.analytics: Analytics
+  panelOptionsMisc.analyticsAreNotTied: 'Analytics are not tied to your email or any identifying information. What is collected: events related to game progress, discoveries, and in-game actions. Analytics cannot be enabled when the game is played in an embedded environment.'
+  panelOptionsMisc.showMapCoordinates: Show Map Coordinates
+  panelOptionsMisc.hoveringTheWorldMap: Hovering the world map shows the tile under the cursor and the x/y of the mouse on the map. This is useful for mod makers to place things on the existing maps.
+  panelOptionsSavefile.yourSavefileHasNot: Your savefile has not been overwritten.
+  panelOptionsSavefile.thisCanBeTemporary: This can be temporary, so try reloading the game first.
+  panelOptionsSavefile.recoverWillRestoreThe: Recover will restore the newest backup that loads successfully.
+  panelOptionsSavefile.exportTheUnloadableSavefile: Export the unloadable savefile first if you want to keep a copy or send it in with a bug report.
+  panelOptionsSavefile.recover: Recover
+  panelOptionsSavefile.reloadGame: Reload Game
+  panelOptionsSavefile.exportUnloadableSavefile: Export Unloadable Savefile
+  panelOptionsSavefile.savefileMetadata: Savefile Metadata
+  panelOptionsSavefile.youStartedPlayingThis: You started playing this savefile {{ startedAt }}.
+  panelOptionsSavefile.aTotalOfHave: A total of {{ elapsedDurationText }} have elapsed since you started playing.
+  panelOptionsSavefile.savefileManagement: Savefile Management
+  panelOptionsSavefile.exportAndImportYour: Export and import your savefile to create backups, or share to help establish bug reports.
+  panelOptionsSavefile.endThisRun: End This Run
+  panelOptionsSavefile.addThisRunTo: Add this run to your Legacy and reset your savefile to start a new one.
+  panelOptionsSavefile.autosave: Autosave
+  panelOptionsSavefile.saveEvery: Save Every
+  panelOptionsSavefile.localDirectoriesFiles: Local Directories & Files
+  panelOptionsSavefile.logsFolder: Logs Folder
+  panelOptionsSavefile.openLogsFolder: Open Logs Folder
+  panelOptionsSavefile.savefileFolder: Savefile Folder
+  panelOptionsSavefile.openSavefileFolder: Open Savefile Folder
+  panelOptionsSavefile.savefileLogs: Savefile & Logs
+  panelOptionsSavefile.exportSavefileLogs: Export Savefile & Logs
+  panelOptionsSavefile.automaticBackups: Automatic Backups
+  panelOptionsSavefile.theLastDistinctVersions: The last {{ maxBackups }} distinct versions of your savefile are backed up automatically before it is loaded, imported, or restored. A backup is also taken every {{ periodicBackupMinutes }} minutes of play, keeping the last {{ maxPeriodicBackups }}.
+  panelOptionsSavefile.yourSavefileAndIts: Your savefile and its backups are also written to disk.
+  panelOptionsSavefile.someBackupsCouldNot: Some backups could not be read from storage, so no new backups can be made until they are reset.
+  panelOptionsSavefile.resetUnreadableBackups: Reset Unreadable Backups
+  panelOptionsSavefile.lookingForBackups: Looking for backups...
+  panelOptionsSavefile.noBackupsYet: No backups yet.
+  panelOptionsSavefile.backedUp: Backed Up
+  panelOptionsSavefile.reason: Reason
+  panelOptionsSavefile.playTime: Play Time
+  panelOptionsSavefile.restore: Restore
+  panelOptionsSavefile.deleteSavefile: Delete Savefile?
+  panelOptionsSavefile.thisCannotBeUndone: This cannot be undone. You really want to make sure you want to do this. You will not be able to get this back!
+  panelOptionsSavefile.resetUnreadableBackups2: Reset Unreadable Backups?
+  panelOptionsSavefile.backupsThatCanT: Backups that can't be read will be permanently cleared so new ones can be made. Backups that can still be read are kept.
+  panelOptionsSavefile.reset: Reset
+  panelOptionsSavefile.restoreBackup: Restore Backup?
+  panelOptionsSavefile.yourCurrentSavefileWill: Your current savefile will be backed up first, then replaced with this backup.
+  panelOptionsSavefile.couldNotOpenThe: Could not open the logs folder.
+  panelOptionsSavefile.couldNotOpenThe2: Could not open the savefile folder.
+  panelOptionsSavefile.couldNotExportYour: Could not export your savefile and logs.
+  panelOptionsSavefile.beforeLoading: Before Loading
+  panelOptionsSavefile.beforeImporting: Before Importing
+  panelOptionsSavefile.beforeRestoring: Before Restoring
+  panelOptionsSavefile.duringPlay: During Play
+  panelOptionsSavefile.beforeModChanges: Before Mod Changes
+  panelOptionsUi.gameplay: Gameplay
+  panelOptionsUi.runInBackground: Run in Background
+  panelOptionsUi.keepsTheGameRunning: Keeps the game running while it is minimized or in another tab.
+  panelOptionsUi.backdropGrid: Backdrop Grid
+  panelOptionsUi.alwaysExpandPartyView: Always Expand Party View
+  panelOptionsUi.alwaysExpandCraftView: Always Expand Craft View
+  panelOptionsUi.skipFeatureTutorials: Skip Feature Tutorials
+  panelOptionsUi.stopsTheOpeningTutorial: Stops the opening tutorial and the tutorials that appear when you unlock a new feature.
+  panelOptionsUi.skipStrugglingReminder: Skip Struggling Reminder
+  panelOptionsUi.stopsTheReminderThat: Stops the reminder that appears after your party loses several fights in a row.
+  panelOptionsUi.adventureLogOverlay: Adventure Log Overlay
+  panelOptionsUi.messages: '{{ kind }} Messages'
+  panelOptionsUi.display: Display
+  panelOptionsUi.displayMode: Display Mode
+  panelOptionsUi.f11OrAltEnter: F11 or Alt+Enter also toggles fullscreen.
+  panelOptionsUi.windowSize: Window Size
+  panelOptionsUi.sizesTheGameArea: Sizes the game area of the window in screen pixels. Only sizes that fit your current display are listed. Use UI Scale to make the interface itself bigger.
+  panelOptionsUi.flashTaskbar: Flash Taskbar
+  panelOptionsUi.flashesTheTaskbarIcon: Flashes the taskbar icon while the game is in the background and you win, lose, or the armory fills up.
+  panelOptionsUi.desktopNotifications: Desktop Notifications
+  panelOptionsUi.showsASystemNotification: Shows a system notification while the game is in the background.
+  panelOptionsUi.performance: Performance
+  panelOptionsUi.mapFrameRate: Map Frame Rate
+  panelOptionsUi.howOftenTheWorld: How often the world map redraws. Lower values use less power. Does not affect game speed.
+  panelOptionsUi.backgroundThrottle: Background Throttle
+  panelOptionsUi.dropsTheWorldMap: Drops the world map to 10 FPS while the game window is not focused, such as when it is on another monitor.
+  panelOptionsUi.audio: Audio
+  panelOptionsUi.masterVolume: Master Volume
+  panelOptionsUi.playBackgroundMusic: Play Background Music
+  panelOptionsUi.volume: Volume
+  panelOptionsUi.playSoundEffects: Play Sound Effects
+  panelOptionsUi.muteWhenUnfocused: Mute When Unfocused
+  panelOptionsUi.windowed: Windowed
+  panelOptionsUi.fullscreen: Fullscreen
+  panelPlayKingdomTradeskill.lv: '{{ tradeskill }} Lv. {{ level }}'
+  panelPlayKingdomTradeskill.hideUncraftable: Hide Uncraftable ({{ uncraftableTotal }})
+  panelPlayKingdomTradeskill.searchByItemOr: Search by item or material...
+  panelPlayKingdomTradeskill.youWillNotBe: You will not be able to progress to {{ tradeskill }} Lv. {{ gateNextLevel }} unless you acquire
+  panelPlayKingdomTradeskill.xp: /{{ maximum }} XP
+  panelPlayKingdomTradeskill.clickToRemoveFrom: Click to remove from the queue
+  panelPlayKingdomTradeskill.lv2: Lv. {{ minTradeskillLevel }}
+  panelPlayKingdomTradeskill.craftable: 'Craftable: {{ maxCraftable }}'
+  panelPlayKingdomTradeskill.owned: 'Owned: {{ ownedQuantity }}'
+  panelPlayKingdomTradeskill.thisRecipeDoesNot: This recipe does not have a 100% chance of yielding an item, but it will still yield XP on failure
+  panelPlayKingdomTradeskill.successRate: '{{ resultChance }}% success rate'
+  panelPlayKingdomTradeskill.quantity: Quantity
+  panelPlayKingdomTradeskill.max: Max
+  panelPlayKingdomTradeskill.craft: Craft
+  panelPlayKingdomTradeskill.noRecipesMatchYour: No recipes match your search.
+  panelPlayKingdomTradeskill.allAvailableRecipesAre: All available recipes are currently uncraftable.
+  panelPlayKingdomTradeskill.noRecipesAvailableYet: No recipes available yet.
+  panelPlayKingdomTradeskill.removeFromQueue: Remove from Queue?
+  panelPlayKingdomTradeskill.thisWillRemoveThe: This will remove the item from the queue. Unused materials will be refunded.
+  panelPlayKingdomTradeskill.yesRemoveIt: Yes, remove it
+  panelPlayKingdomTradeskill.noKeepIt: No, keep it
+  panelPlayKingdomTradeskill.notConsumed: '{{ name }} (not consumed)'
+  panelPlayKingdomTradeskill.chanceToGainTradeskill: '{{ xpChanceTier }} - {{ xpChance }}% chance to gain tradeskill XP. This will reduce in probability as your tradeskill level gets higher.'
+  panelPlayKingdomTradeskill.youCanTCraft: You can't craft this until {{ tradeskill }} Lv. {{ minTradeskillLevel }}.
+  panelTownCrafting.tradeskillLevels: Tradeskill Levels
+  panelTownCrafting.lv: Lv. {{ level }}
+  panelTownCrafting.craftingQueue: Crafting Queue
+  panelTownCrafting.craftingTimeForMatching: '{{ name }}: -{{ reduction }}% crafting time for matching recipes'
+  panelTownCrafting.craftingTimeForMatchingSpecialty: '{{ name }} (Specialty): -{{ reduction }}% crafting time for matching recipes'
+  panelTownQuests.commissions: Commissions
+  panelTownQuests.noCommissionsAreAvailable: No commissions are available yet.
+  panelTownRaid.raid: Raid
+  panelTownRaid.lv: Lv. {{ level }}
+  panelTownRaid.thisTownWasRecently: This town was recently raided, it will craft slower for {{ debuffRemaining }}.
+  panelTownRaid.rewards: Rewards
+  panelTownRaid.engageRaid: Engage Raid
+  panelTownRaid.noRaidIsCurrently: No raid is currently threatening this town.
+  panelTownRaid.couldNotMitigateThe: Could not mitigate the raid on {{ name }}.
+  panelTownRaid.couldNotEngageThe: Could not engage the raid on {{ name }}.
+  panelTownShop.shop: Shop
+  panelTownShop.materials: Materials
+  panelTownShop.townShopsSellNo: Town shops sell no equipment under the Edict of the Heated Forge.
+  panelTownShop.thisTownSShop: This town's shop hasn't opened for business yet.
+  panelTownShop.youBought: You bought {{ name }}!
+  panelTownShop.unknownItem: Unknown Item
+  panelTownWorkers.workers: Workers
+  panelTownWorkers.noWorkersHaveBeen: No workers have been assigned yet.
+  playAdventurelog.adventureLog: Adventure Log
+  playAdventurelog.searchByTagOr: Search by tag or message...
+  playAdventurelog.nothingHasHappenedYet: Nothing has happened yet.
+  playHeroesRegalia.regalias: Regalias
+  playHeroesRegalia.equip: Equip
+  playHeroesRegalia.rename: Rename
+  playHeroesRegalia.remove: Remove
+  playHeroesRegalia.heroes: Heroes
+  playHeroesRegalia.current: Current
+  playHeroesRegalia.missing: '{{ missingCount }} missing'
+  playHeroesRegalia.createRegalia: Create Regalia
+  playHeroesRegalia.saveCurrentLoadout: Save Current Loadout
+  playHeroesRegalia.noHeroesYet: No heroes yet.
+  playHeroesRegalia.equipment: Equipment
+  playHeroesRegalia.itemMissing: Item Missing
+  playHeroesRegalia.noEquipmentSaved: No equipment saved.
+  playHeroesRegalia.burstSkill: Burst Skill
+  playHeroesRegalia.noBurstSkillChosen: No burst skill chosen.
+  playHeroesRegalia.combatOrders: Combat Orders
+  playHeroesRegalia.skillTree: Skill Tree
+  playHeroesRegalia.sp: '{{ spent }}/{{ earned }} SP'
+  playHeroesRegalia.selectARegaliaOr: Select a regalia, or create one from this hero's current loadout.
+  playHeroesRegalia.renameRegalia: Rename Regalia
+  playHeroesRegalia.cancel: Cancel
+  playHeroesRegalia.replaceThisSkillTree: Replace This Skill Tree?
+  playHeroesRegalia.equipAnyway: Equip Anyway
+  playHeroesRegalia.removeThisRegalia: Remove This Regalia?
+  playHeroesRegalia.gearTheHeroIs: Gear the hero is wearing stays equipped. Stored gear only this regalia uses returns to the armory.
+  playHeroesRegalia.yesRemoveIt: Yes, remove it
+  playHeroesRegalia.sCurrentSkillTree: '{{ name }}''s current skill tree isn''t saved in any regalia. Equipping "{{ name2 }}" replaces it, and rebuilding it later would cost a Memory Flux.'
+  playHeroesRegalia.someOfThisRegalia: Some of this regalia's gear is unavailable.
+  playHeroesRegalia.setThisRegaliaAs: Set this regalia as active. This cannot be done in combat.
+  playHeroesRegalia.itemGone: This item is no longer available. It may have been sold or otherwise destroyed.
+  playHeroesRegalia.itemUnequippable: This hero can no longer equip this item.
+  playHeroesRegalia.itemDisplaced: Conflicts with another item in this regalia.
+  playHeroesSkillTree.skillTree: Skill Tree
+  playHeroesSkillTree.confirm: Confirm
+  playHeroesSkillTree.discard: Discard
+  playHeroesSkillTree.resetTreeFor: Reset Tree for
+  playHeroesSkillTree.spRemaining: '{{ sp }} SP remaining'
+  playHeroesSkillTree.eachJobStartsWith: Each job starts with their first skill and a passive that can be improved upon. You can click on skills to read what they do.
+  playHeroesSkillTree.pressXOnA: Press X on a skill to mark it to be learned (Y to unmark it) (indicated by orange outlines and arrows). Some skills can be learned multiple times. To confirm your choices, you must press R3 (the Confirm button).
+  playHeroesSkillTree.ifYouDoubleClick: If you double click a skill, you will mark it to be learned (indicated by orange outlines and arrows). Some skills can be learned multiple times. To confirm your choices, you must hit the Confirm button.
+  playHeroesSkillTree.additionallyYouCanChange: Additionally, you can change these later using an item found in the game, so experiment away!
+  playHeroesSkillTree.noHeroesYet: No heroes yet.
+  playHeroesSkillTree.stopWithoutConfirming: Stop Without Confirming?
+  playHeroesSkillTree.saveChanges: Save Changes
+  playHeroesSkillTree.discardChanges: Discard Changes
+  playHeroesSkillTree.keepEditing: Keep Editing
+  playHeroesSkillTree.yesResetIt: Yes, reset it
+  playHeroesSkillTree.cancel: Cancel
+  playHeroesSkillTree.resetSSkillTree: Reset {{ name }}'s {{ name2 }} skill tree?
+  playHeroesSkillTree.thereIsNothingTo: There is nothing to reset.
+  playKingdomArmory.armory: Armory
+  playKingdomArmory.sell: Sell
+  playKingdomArmory.cancel: Cancel
+  playKingdomArmory.shiftClickToSelect: Shift-click to select multiple items.
+  playKingdomArmory.sellItems: Sell Items?
+  playKingdomArmory.sellMode: Sell Mode
+  playKingdomArmory.enterSellMode: Enter Sell Mode
+  playKingdomArmory.autoSell: Auto Sell
+  playKingdomArmory.equipTheMatchingItems: Equip the matching items, in order, on the first hero who can use each one.
+  playKingdomArmory.equipThese: Equip These
+  playKingdomArmory.noHeroCouldEquip: No hero could equip any of those items.
+  playKingdomArmory.thisCannotBeDone: This cannot be done in combat.
+  playKingdomAstralprojector.astralProjector: Astral Projector
+  playKingdomAstralprojector.cast: Cast
+  playKingdomAstralprojector.noSpellsHaveBeen: No spells have been unlocked yet.
+  playKingdomAstralprojector.overwriteActiveSpell: Overwrite Active Spell?
+  playKingdomAstralprojector.yesCastIt: Yes, cast it
+  playKingdomAstralprojector.cancel: Cancel
+  playKingdomAstralprojector.youVeCast: You've cast {{ spell }}!
+  playKingdomAstralprojector.castingThisWillEnd: Casting this will end {{ spell }}. Continue?
+  playKingdomAstralprojector.theActiveSpell: the active spell
+  playKingdomBestiary.bestiary: Bestiary
+  playKingdomBestiary.searchByNameDrop: Search by name, drop, or location...
+  playKingdomBestiary.youAnalyzedThisFoe: You analyzed this foe!
+  playKingdomBestiary.noMonstersFound: No monsters found.
+  playKingdomBestiary.noMonsterSelected: No monster selected.
+  playKingdomColosseum.colosseum: Colosseum
+  playKingdomColosseum.backToSetup: Back to Setup
+  playKingdomColosseum.fightAgain: Fight Again
+  playKingdomColosseum.skipToEnd: Skip to End
+  playKingdomColosseum.stop: Stop
+  playKingdomColosseum.theseArenTYour: These aren't your real heroes, and these aren't real fights. The Colosseum copies your party so you can try out jobs, gear, skill trees and combat orders.
+  playKingdomColosseum.heroesUseTheirReal: Heroes use their real level in each job. Changing a hero's job here gives them the skill tree, orders and gear they have in that job.
+  playKingdomColosseum.fightLetsYouWatch: Fight lets you watch one run, in Auto or Turn-based. Simulate runs many fights instantly.
+  playKingdomColosseum.flee: Flee
+  playKingdomColosseum.simulating: Simulating {{ batchEncounterName }}
+  playKingdomColosseum.cancel: Cancel
+  playKingdomColosseum.simulateFightsToSee: Simulate fights to see results here.
+  playKingdomColosseum.lv: Lv. {{ min }}-{{ max }}
+  playKingdomColosseum.runs: '{{ runs }} runs'
+  playKingdomColosseum.winRate: '{{ winRate }} win rate'
+  playKingdomColosseum.fight: Fight {{ index }}
+  playKingdomColosseum.losses: '{{ losses }} losses'
+  playKingdomColosseum.avgDamage: Avg. Damage
+  playKingdomColosseum.avgHealing: Avg. Healing
+  playKingdomColosseum.avgKills: Avg. Kills
+  playKingdomColosseum.avgDeaths: Avg. Deaths
+  playKingdomColosseum.location: Location
+  playKingdomColosseum.fights.one: '{{ count }} fight'
+  playKingdomColosseum.fights.other: '{{ count }} fights'
+  playKingdomColosseum.visitALocationTo: Visit a location to fight there.
+  playKingdomColosseum.fights2: Fights
+  playKingdomColosseum.allFights: All Fights
+  playKingdomColosseum.fight2: Fight {{ number }}
+  playKingdomColosseum.lastSetupRestoredRemoved: 'Last setup restored. Removed since: {{ removed }}.'
+  playKingdomColosseum.resetAll: Reset All
+  playKingdomColosseum.edited: Edited
+  playKingdomColosseum.reset: Reset
+  playKingdomColosseum.avgRounds: Avg. Rounds
+  playKingdomColosseum.avgHeroDeaths: Avg. Hero Deaths
+  playKingdomColosseum.overview: Overview
+  playKingdomColosseum.job: Job
+  playKingdomColosseum.gear: Gear
+  playKingdomColosseum.skillTree: Skill Tree
+  playKingdomColosseum.combatOrders: Combat Orders
+  playKingdomColosseum.burstSkill: Burst Skill
+  playKingdomColosseum.resume: Resume
+  playKingdomColosseum.pause: Pause
+  playKingdomColosseum.auto: Auto
+  playKingdomColosseum.turnBased: Turn-Based
+  playKingdomColosseum.wins: Wins
+  playKingdomColosseum.stalemates: Stalemates
+  playKingdomColosseum.simulateCount: Simulate {{ count }}
+  playKingdomCommissions.commissions: Commissions
+  playKingdomCommissions.nextCommissionsIn: Next Commissions in {{ resetLabel }}
+  playKingdomCommissions.caravans: Caravans
+  playKingdomCommissions.youHaveNoActive: You have no active caravan commissions.
+  playKingdomCommissions.towns: Towns
+  playKingdomEdicts.edicts: Edicts
+  playKingdomEdicts.fragmentsScore: '{{ fragmentTotal }} Fragments · score ×{{ scoreMultiplier }}'
+  playKingdomEdicts.fragments: '{{ fragments }}{{ fragments2 }} Fragments'
+  playKingdomEdicts.thisRunHasNo: This run has no edicts.
+  playKingdomHome.kingdom: Kingdom
+  playKingdomHome.reserves: Reserves
+  playKingdomHome.items: '{{ armoryTotal }}/{{ armoryCapValue }} items'
+  playKingdomHome.collections: Collections
+  playKingdomHome.items2: '{{ foundCollectibles }}/{{ total }} items'
+  playKingdomHome.recipes: '{{ foundRecipes }}/{{ total }} recipes'
+  playKingdomHome.discovered: '{{ discovered }}/{{ total }} discovered'
+  playKingdomHome.remembrance: Remembrance
+  playKingdomHome.remembered: '{{ percent }}% remembered'
+  playKingdomHome.workforce: Workforce
+  playKingdomHome.workersBusy: '{{ workerBusyCount }}/{{ workerTotalCount }} workers busy'
+  playKingdomHome.crafting: Crafting
+  playKingdomHome.lv: '{{ label }} Lv. {{ level }}'
+  playKingdomHome.notCurrentlyCrafting: Not Currently Crafting
+  playKingdomHome.kingdomActions: Kingdom Actions
+  playKingdomHome.requestedDefenses: Requested Defenses
+  playKingdomHome.tasks: Tasks
+  playKingdomHome.rumors: Rumors
+  playKingdomHome.improvements: Improvements
+  playKingdomHome.reclassHeroes: Reclass Heroes
+  playKingdomHome.setHome: Set Home
+  playKingdomHome.theDuchyIsYour: The Duchy is your home once again!
+  playKingdomHome.reclassHeroesThisMust: Reclass heroes. This must be done at the Duchy.
+  playKingdomHome.setTheDuchyAs: Set the Duchy as your home. This must be done at the Duchy.
+  playKingdomMuseum.collectibles: Collectibles
+  playKingdomMuseum.recipes: Recipes
+  playKingdomMuseum.materials: Materials
+  playKingdomMuseum.equipment: Equipment
+  playKingdomMuseum.notEnoughTraderScrips: Not enough Trader Scrips to unlock this recipe.
+  playKingdomMuseum.recipeUnlocked: Recipe "{{ name }}" unlocked!
+  playKingdomStorage.storage: Storage
+  playKingdomWorkers.quartermasterSAnnex: Quartermaster's Annex
+  playKingdomWorkers.busy: '{{ busyCount }}/{{ total }} busy'
+  playKingdomWorkers.thisWorkerIsReady: This worker is ready to level up!
+  playKingdomWorkers.lv: Lv. {{ level }}
+  playKingdomWorkers.left: · {{ left }} left
+  playKingdomWorkers.noWorkersRescuedYet: No workers rescued yet.
+  playKingdomWorkers.xp: /{{ maximum }} XP
+  playKingdomWorkers.stamina: '{{ stamina }} stamina'
+  playKingdomWorkers.levelUp: Level Up
+  playKingdomWorkers.cancelThisWorkersCurrent: Cancel this workers current order. If they are currently gathering or fighting, they will return to the Duchy. If they are currently crafting, they will cease immediately.
+  playKingdomWorkers.cancelOrder: Cancel Order
+  playKingdomWorkers.noWorkerSelected: No worker selected.
+  playKingdomWorkers.atTheDuchy: At the Duchy
+  playKingdomWorkers.travelingToRemaining: Traveling to {{ nodeName }} ({{ remaining }} remaining)
+  playKingdomWorkers.returningToTheDuchy: Returning to the Duchy ({{ remaining }} remaining)
+  playKingdomWorkers.crafting: Crafting...
+  playKingdomWorkers.waitingForMaterials: Waiting for Materials
+  playKingdomWorkers.waitingForMaterials2: Waiting for materials ({{ name }})
+  playKingdomWorkers.gatheringAt: At {{ nodeName }} ({{ gathered }}/{{ capacity }} {{ item }})
+  playKingdomWorkers.craftingRemaining: Crafting {{ name }} ({{ remaining }} remaining)
+  playKingdomWorkshop.workshop: Workshop
+  playKingdomWorkshop.commonGearCannotBe: Common gear cannot be reforged
+  playKingdomWorkshop.noInfusionSlots: No Infusion Slots
+  playKingdomWorkshop.selectAnItemTo: Select an item to modify it.
+  playKingdomWorkshop.theWorkshopHasNothing: The Workshop has nothing to offer yet.
+  playKingdomWorkshop.infuse: Infuse
+  playKingdomWorkshop.reforge: Reforge
+  rowCombatOrderClause.thisHeroNoLonger: This hero no longer knows this skill family.
+  rowCombatOrderClause.notUsableWithThe: Not usable with the equipped weapon, or not the chosen burst skill.
+  rowCombatOrderClause.dependsOnEquippedGear: Depends on equipped gear.
+  rowCombatOrderClause.thisSkillCanNever: This skill can never hit a valid target with this targeting.
+  rowCombatOrderClause.toggle: Toggle
+  rowCombatOrderClause.edit: Edit
+  rowCombatOrderClause.remove: Remove
+  rowDecreeClause.youHave: (you have {{ owned }})
+  rowDecreeClause.yourPartyWillExplore: Your party will explore locations that match the specified difficulty. If they fail enough times, they will go to an easier location. They will do this until they get to the easiest location that still gives them XP. If there are none, this clause will be skipped.
+  rowDecreeClause.toggle: Toggle
+  rowDecreeClause.edit: Edit
+  rowDecreeClause.remove: Remove
+  rowDecreeClause.removeThisClause: Remove This Clause?
+  rowDecreeClause.yesRemoveIt: Yes, remove it
+  rowDecreeClause.noKeepIt: No, keep it
+  rowEquipmentSellValue.sellValue: 'Sell value:'
+  rowGatherYieldBonuses.materialGatherYield: '{{ tradeskillName }} Material Gather Yield +{{ value }}'
+  rowInfusedMaterials.emptyInfusionSlot: Empty Infusion Slot
+  rowSkillTechnique.to: to {{ targeting }}
+  rowSkillTechnique.chanceToHit: ({{ accuracy }}% chance to hit)
+  rowSkillTechnique.chance: ({{ chance }}% chance)
+  rowTrainerTeaching.learned: Learned
+  rowTrainerTeaching.lv: Lv. {{ requiredLevel }}
+  rowTrainerTeaching.learn: Learn {{ skill }}
+  rowTrainerTeaching.requires: 'Requires:'
+  screenTitleCrawl.holdToSkip: Hold to skip
+  screenTitleCrawl.holdSpaceToSkip: Hold SPACE to skip
+  screenTitleCrawl.holdToSkip2: Hold to Skip
+  slotCaravanTokenTrade.thisTraderSUnique: This trader's unique offering.
+  slotCaravanTokenTrade.unique: Unique
+  slotCaravanTrade.buyingThisRevealsWhere: Buying this reveals where the rumor leads.
+  slotCaravanTrade.owned: 'Owned: {{ ownedQuantity }}'
+  slotCaravanTrade.soldOut: Sold Out
+  slotCaravanTrade.caravanSelling: This caravan is selling this item to you.
+  slotCaravanTrade.caravanBuying: This caravan is buying this item from you.
+  slotCaravanTrade.townSelling: This town is selling this item to you.
+  slotCaravanTrade.townBuying: This town is buying this item from you.
+  slotCaravanTrade.buy: Buy
+  slotCaravanTrade.sell: Sell
+  slotCaravanTrade.stock: Stock
+  slotCaravanTrade.requested: Requested
+  slotCommission.activeCommission: Active Commission
+  slotCommission.for: 'For: {{ title }}'
+  slotCommission.dailyCommissionFulfilledCheck: Daily commission fulfilled! Check back after the reset for another.
+  slotCommission.reputation: +{{ reputationReward }} Reputation
+  slotCommission.turnIn: Turn In
+  slotCommission.turnInCommission: Turn In Commission
+  slotCompletionReward.quantity: 'Quantity: {{ qty }}'
+  slotCompletionReward.aRewardYetTo: A reward yet to be discovered.
+  slotCompletionReward.undiscoveredRecipe: A {{ tradeskill }} recipe yet to be discovered, craftable at Lv. {{ level }}.
+  slotEquipment.occupies: 'Occupies: {{ slots }}'
+  slotEquipment.rightClickToUnequip: Right-click to unequip.
+  slotGatherMaterial.quantity: 'Quantity: {{ qty }}'
+  slotGatherMaterial.aMaterialYetTo: A material yet to be discovered.
+  slotMuseumCollectible.found: 'Found: {{ displayQuantity }}'
+  slotMuseumCollectible.source: 'Source: {{ label }}'
+  slotMuseumCollectible.sourceUnknown: Source Unknown
+  slotMuseumCollectible.thisDoesNotCount: This does not count towards Remembrance.
+  slotMuseumEquipment.source: 'Source: {{ sourceNodeNames }}'
+  slotMuseumEquipment.sourceUnknown: Source Unknown
+  slotMuseumItem.source: 'Source: {{ sourceNodeNames }}'
+  slotMuseumItem.sourceUnknown: Source Unknown
+  slotMuseumRecipe.source: 'Source: {{ sourceNodeNames }}'
+  slotMuseumRecipe.unlockFor: Unlock for
+  slotMuseumRecipe.clickToUnlock: Click to unlock.
+  slotRequirement.owned: 'Owned: {{ owned }} / {{ quantity }}'
+  slotStorageItem.quantity: 'Quantity: {{ quantity }}'
+  statusEdicts.edicts: Edicts
+  statusRunTimer.noSplitsYet: No splits yet.
+  statusRunTimer.personalBest: Personal Best
+  statusTaskList.tasks: Tasks
+  tooltipEdict.canTBePicked: Can't be picked with your current edicts.
+  tooltipEdict.completed: Completed
+  tooltipEdict.incomplete: Incomplete
+  tooltipJobAbility.lv: 'Lv. {{ level }}: {{ value }}'
+  tooltipMonsterPreview.analyzeThisFoeTo: Analyze this foe to learn its strengths and weaknesses.
+  tooltipMonsterPreview.attacks: Attacks
+  tooltipMonsterPreview.none: None.
+  tooltipRecipePreview.foundIn: 'Found in: {{ sources }}'
+  tooltipSkillPreview.burst: Burst
+  tooltipStatuseffect.takes: Takes
+  tooltipStatuseffect.damagePerTurn: damage per turn
+  tooltipStatuseffect.total: ({{ turns }} total)
+  tooltipStatuseffect.heals: Heals
+  tooltipStatuseffect.hpPerTurn: HP per turn
+  tooltipStatuseffect.perTurn: per turn
+  tooltipStatuseffect.resistedBy: 'Resisted by:'
+  tutorialOverlay.stepOf: Step {{ stepIndex }} of {{ totalSteps }}
+  tutorialOverlay.ignore: Ignore
+  tutorialOverlay.ignoreThis: Ignore This
+  tutorialOverlay.skip: Skip
+  numberPopup.done: Done
+  gamePlay.paused: Paused
+  gameSetupWorld.createYourHeroParty: Create Your Hero Party
+  gameSetupWorld.randomize: Randomize
+  gameSetupWorld.heroName: Hero Name
+  gameSetupWorld.job: Job
+  gameSetupWorld.emptySeat: Empty Seat
+  gameSetupWorld.yourEdictsRequireEvery: Your edicts require every hero to share one class.
+  gameSetupWorld.itLooksLikeThis: It looks like this is your first playthrough of re:Form Kingdom. It's not recommended to choose Edicts until you've had the core game experience first!
+  gameSetupWorld.chooseYourEdicts: Choose Your Edicts
+  gameSetupWorld.noEdictsAreAvailable: No edicts are available yet.
+  gameSetupWorld.yourEdicts: Your Edicts
+  gameSetupWorld.noEdictsPickedThis: No edicts picked. This is the standard experience.
+  gameSetupWorld.fragments: '{{ fragmentTotal }} Fragments'
+  gameSetupWorld.scoreX: Score x{{ scoreMultiplier }}
+  gameSetupWorld.startGame: Start Game
+  home.reFormKingdom: re:Form Kingdom
+  home.demo: Demo
+  home.itHasNotBeen: It has not been overwritten.
+  home.noSavefileIsActive: No savefile is active, but backups of an earlier one exist.
+  home.foundADemoSavefile: Found a demo savefile. Want to resume from there?
+  home.noThanks: No Thanks
+  home.youAreOnA: You are on a device with a smaller resolution than is recommended to play re:Form Kingdom. Please consider playing on a device that has at least a resolution of 1280x720.
+  home.recoverSavefile: Recover Savefile
+  home.restoreABackup: Restore a Backup
+  home.resumeGame: Resume Game
+  home.newGame: New Game
+  home.legacy: Legacy
+  home.mods: Mods
+  home.version: Version {{ meta }}
+  home.analyticsOn: 'Analytics: On'
+  home.analyticsOff: 'Analytics: Off'
+  home.resetYourGame: Reset Your Game?
+  home.yesResetGame: Yes, reset game
+  home.noCancel: No, cancel
+  home.replaceYourSavefile: Replace Your Savefile?
+  home.yourExistingSavefileCouldn: Your existing savefile couldn't be loaded. Starting a new game will overwrite it - try Recover Savefile first.
+  home.yesStartANew: Yes, start a new game
+  icons.iconCatalog: Icon Catalog
+  icons.combatStats: Combat Stats
+  icons.monsterTypes: Monster Types
+  icons.stats: Stats
+  icons.resistances: Resistances
+  icons.elements: Elements
+  runSummary.modded: Modded
+  runSummary.finalTime: Final Time
+  runSummary.personalBest: Personal Best
+  runSummary.vsPreviousBest: '{{ delta }} vs previous best'
+  runSummary.party: Party
+  runSummary.lv: Lv. {{ level }} {{ job }}
+  runSummary.biggestHit: Biggest Hit
+  runSummary.mostUsedSkill: Most Used Skill
+  runSummary.none: None
+  runSummary.combatStatsWerenT: Combat stats weren't tracked for this run.
+  runSummary.jobs: Jobs
+  runSummary.journey: Journey
+  runSummary.goldFightsAndCrafting: Gold, fights and crafting weren't tracked for this run.
+  runSummary.thisRunBeganBefore: This run began before stats were tracked, so gold, fights and crafting only cover the last
+  runSummary.ofPlay: of play.
+  runSummary.felDefeatedAt: Fel Defeated at
+  runSummary.notTrackedForThis: Not tracked for this run
+  runSummary.remembrance: Remembrance
+  runSummary.edicts: Edicts
+  runSummary.fragmentsScoreX: '{{ fragments }} Fragments · score x{{ multiplier }}'
+  runSummary.unknownEdict: Unknown Edict
+  runSummary.noEdicts: No edicts.
+  runSummary.score: Score
+  runSummary.sealsWerenTTracked: Seals weren't tracked for this run.
+  runSummary.thisRunBeganBefore2: This run began before seals were tracked, so only regions sealed in the last
+  runSummary.ofPlayCount: of play count.
+  runSummary.sealedAt: Sealed at
+  runSummary.par: '{{ over }} par'
+  runSummary.notSealed: Not Sealed
+  runSummary.killedFel: Killed Fel
+  runSummary.baseScore: Base Score
+  runSummary.edictMultiplier: Edict Multiplier
+  runSummary.finalScore: Final Score
+  runSummary.achievementsEarned: Achievements Earned
+  runSummary.thisRunIsnT: This run isn't in your Legacy.
+  runSummary.mainMenu: Main Menu
+  runSummary.legacy: Legacy
+  runSummary.startANewRun: Start a New Run
+  runSummary.unknownJob: Unknown Job
+  runSummary.monstersDefeated: Monsters Defeated
+  runSummary.monsterTypesDefeated: Monster Types Defeated
+  runSummary.mapsReached: Maps Reached
+  runSummary.townsVisited: Towns Visited
+  runSummary.goldEarned: Gold Earned
+  runSummary.fightsWon: Fights Won
+  runSummary.fightsLost: Fights Lost
+  runSummary.itemsCrafted: Items Crafted
+  achievementAnnounce.achievementUnlocked: 'Achievement unlocked: {{ icon }}**{{ achievement }}**'
+  achievementAnnounce.achievementUnlocked2: Achievement Unlocked
+  achievementAnnounce.youHaveEarned: 'You have earned: {{ name }}'
+  achievementAnnounce.achievements: Achievements
+  colosseumRun.encounteringMonsterGroup: 'Encountering monster group #{{ fightIndex }}...'
+  colosseumRun.thePartyEscaped: The party escaped!
+  colosseumRun.theHeroesHaveFallen: The heroes have fallen.
+  colosseumRun.heroesWereNotAble: Heroes were not able to finish the fight.
+  combatAnalyze.learnedTheStrengthsAnd: '**{{ caster }}** learned the strengths and weaknesses of **{{ target }}**!'
+  combatDamage.dodgesS: '**{{ target }}** dodges **{{ combatant }}**''s **{{ name }}**!'
+  combatDamage.tookDamageInRetaliation: '**{{ combatant }}** took {{ damage }} damage in retaliation {{ combatant2 }}!'
+  combatDamage.hasBeenDefeated: '**{{ target }}** has been defeated!'
+  combatEnd.thePartyGainedXp: The party gained {{ xp }} XP!
+  combatEnd.gainedXp: '**{{ hero }}** gained {{ xp }} XP!'
+  combatEnd.thePartyHasFought: The party has fought enough **{{ name }}** to learn its strengths and weaknesses!
+  combatEnd.heroesHaveWonThe: Heroes have won the combat!
+  combatEnd.yourHeroesLoseAll: Your heroes lose all their coins!
+  combatEnd.crowsPickThroughYour: Crows pick through your items!
+  combatEnd.heroesHaveLostThe: Heroes have lost the combat!
+  combatEnd.theRaidersStillThreaten: The raiders still threaten {{ locationName }} - regroup and defend it before time runs out!
+  combatEnd.combatIsOver: Combat is over.
+  combatEnd.theMemoryOfIs: The memory of {{ name }} is set in stone.
+  combatEnd.regionSealed: Region Sealed
+  combatManual.allEnemies: All Enemies
+  combatManual.notEnoughEp: Not Enough EP
+  combatManual.coolingDown: Cooling Down
+  combatManual.unavailable: Unavailable
+  combatManual.noValidTargets: No Valid Targets
+  combatManual.theirSkill: their skill
+  combatManual.self: Self
+  combatManual.pickedWhenItFires: Picked when it fires
+  combatManual.taunting: '{{ name }} (taunting)'
+  combatManual.auto: '{{ name }} (auto)'
+  combatManual.party: Party
+  combatManual.everyone: Everyone
+  combatManual.charging: Charging
+  combatManual.losesTurnNoOrders: '**{{ combatant }}** has no orders and loses the turn!'
+  combatManual.losesTurnCouldntUse: '**{{ combatant }}** couldn''t use **{{ name }}** and loses the turn!'
+  combatRewards.yourArmoryIsFull: Your armory is full. An item drop was lost.
+  combatRewards.youAutomaticallySoldFor: You automatically sold {{ icon }}{{ content }} for {{ goldEarned }}.
+  combatRewards.thePartyFound: The party found {{ icon }}{{ content }}!
+  combatRewards.thePartyFound2: The party found {{ icon }}{{ collectible }}!
+  combatRewards.thePartyFound3: The party found {{ icon }}{{ recipe }}!
+  combatRewards.thePartyRescued: The party rescued {{ icon }}{{ name }}!
+  combatRewards.thePartyFound4: The party found {{ icon }}{{ quantity }}!
+  combatRewards.rescueSpeech: '**{{ name }}**: *"{{ text }}"*'
+  combatSkillElements.beginsCharging: '{{ name }} begins charging **{{ name2 }}**!'
+  combatSkillElements.beginsChargingConsuming: '{{ name }} begins charging **{{ name2 }}**, consuming {{ spent }}!'
+  combatSkillElements.channels: '{{ name }} channels {{ spent }}!'
+  combatSkillUse.covers: '**{{ cover }}** covers **{{ intendedTarget }}**!'
+  combatSkillUse.sMisses: '**{{ combatant }}**''s **{{ chosenSkill }}** misses **{{ target }}**!'
+  combatSkillUse.strikesAgain: '**{{ appliedSkill }}** strikes again!'
+  combatSkillUse.unleashes: '**{{ combatant }}** unleashes **{{ skill }}**!'
+  combatStatuseffectsTechnique.isResistedBy: '**{{ name }}** is resisted by **{{ target }}**!'
+  combatStatuseffects.isShruggedOffBy: '**{{ name }}** is shrugged off by **{{ combatant }}**!'
+  combatStatuseffects.takesDamage: Takes Damage
+  combatStatuseffects.heals: Heals
+  combatStatuseffects.basedOn: Based on {{ parts }}
+  combatStatuseffects.statUp: '{{ stat }} up'
+  combatStatuseffects.statDown: '{{ stat }} down'
+  combatStatuseffects.percentOfTargetStat: '{{ percent }}% of the target''s {{ stat }}'
+  combatStatuseffects.percentOfCasterStat: '{{ percent }}% of the caster''s {{ stat }}'
+  commissionTurnIn.youGotFromTurning: You got {{ html }} from turning in "{{ offerName }}"!
+  craftingQueue.failedToCraft: '{{ tradeskill }} failed to craft {{ name }}.'
+  craftingQueue.crafted: '{{ tradeskill }} crafted {{ icon }}{{ quantity }}!'
+  craftingQueue.crafted2: '{{ tradeskill }} crafted {{ icon }}{{ collectible }}!'
+  craftingQueue.craftedEquipment: '{{ tradeskill }} crafted {{ icon }}{{ equipment }}!'
+  craftingQueue.craftedEquipmentAutoSold: '{{ tradeskill }} crafted {{ icon }}{{ equipment }} and automatically sold it for {{ goldEarned }}.'
+  tradeskill.reachedLevel: '**{{ tradeskill }}** reached level {{ newLevel }}!'
+  encounterAutoWin.intimidatedTheEnemiesAt: '**{{ name }}** intimidated the enemies at {{ nodeName }} into surrendering!'
+  encounterRandomCombat.encounteringMonsterGroup: 'Encountering monster group #{{ fightIndex }}...'
+  encounter.encounteringMonsterGroup: 'Encountering monster group #{{ fightIndex }}...'
+  discord.discordInviteCopiedPaste: Discord invite copied! Paste it into a new tab to join.
+  discord.couldnTCopyThe: Couldn't copy the Discord invite. Visit {{ url }} to join.
+  exchange.became: '{{ action }}: "{{ oldName }}" became "{{ newName }}".'
+  exchange.xBecameX: '{{ action }}: {{ required }}x {{ inputName }} became {{ quantity }}x {{ outputName }}.'
+  exchange.received: '{{ action }}: received {{ name }}.'
+  exchange.error.missing: You no longer have what that exchange requires.
+  exchange.error.unaffordable: You cannot afford that exchange.
+  exchange.error.invalid: That exchange is no longer available.
+  characterProgress.reachedLevel: '**{{ name }}** reached level {{ level }}!'
+  characterProgress.levelUp: Level Up
+  characterProgress.reachedLevel2: '{{ name }} reached level {{ level }}.'
+  globalEffects.thePartyHasBeen: The party has been recalled home.
+  globalEffects.thePartyHasBeen2: The party has been revived where it fell.
+  globalEffects.thePartyHasFinished: The party has finished healing.
+  travel.thePartyHasArrived: The party has arrived at {{ destinationNodeName }}.
+  travel.thePartyChangedCourse: The party changed course for {{ destinationNodeName }}.
+  travel.thePartyLeftFor: The party left for {{ destinationNodeName }}.
+  travel.awaitsRevival: The fallen party awaits revival.
+  travel.awaitsRecall: The fallen party awaits recall home.
+  travel.pathingErrorRecalled: 'Pathing error: no route to {{ destinationNodeName }} could be found from {{ mapName }} ({{ x }}, {{ y }}). The party was recalled to the kingdom.'
+  gathering.thePartyBeginsGathering: The party begins gathering at {{ nodeName }}.
+  gathering.thePartyFound: The party found {{ descriptions }}!
+  gathering.sLuckDoubledThe: '**{{ name }}**''s luck doubled the haul!'
+  reforge.reforgedInto: Reforged "{{ oldName }}" into "{{ newName }}".
+  reforge.error.missing: That item is no longer in your possession.
+  reforge.error.unaffordable: You cannot afford to reforge that item.
+  reforge.error.in-combat: Equipped gear cannot be reforged during combat.
+  reforge.error.not-reforgeable: That item cannot be reforged.
+  trade.failure.armoryFull: Your armory is full.
+  trade.failure.vanished: That item has disappeared from the shop.
+  trade.bought: You bought {{ goods }}.
+  trade.boughtFor: You bought {{ goods }} for {{ price }}.
+  trade.sold: You sold {{ goods }}.
+  trade.soldFor: You sold {{ goods }} for {{ price }}.
+  trade.unlocked: You unlocked {{ goods }}.
+  trade.unlockedFor: You unlocked {{ goods }} for {{ price }}.
+  trade.claimed: You claimed {{ goods }}.
+  trade.claimedFor: You claimed {{ goods }} for {{ price }}.
+  trade.promoted: You promoted {{ goods }}.
+  trade.promotedFor: You promoted {{ goods }} for {{ price }}.
+  astralProjector.aNewAstralProjector: 'A new Astral Projector spell has been unlocked: **{{ name }}**.'
+  astralProjector.hasFaded: '**{{ name }}** has faded.'
+  astralProjector.hasFadedOverwrittenBy: '**{{ name }}** has faded, overwritten by **{{ name2 }}**.'
+  astralProjector.hasBeenCast: '**{{ name }}** has been cast.'
+  astralProjector.newAstralProjectorSpell: 'New Astral Projector spell unlocked: {{ name }}'
+  astralProjector.spellUnlocked: Spell Unlocked
+  founderWhisper.theFounderWhispers: '*The Founder whispers: "{{ text }}"*'
+  modNewgame.yourEnabledModsCould: Your enabled mods could not be applied. This run will start without them. {{ errors }}
+  savefileLoad.itHasNotBeen: '{{ reason }} It has not been overwritten - open Settings > Savefile to recover a backup.'
+  savefileLoad.couldNotBackUp: Could not back up your savefile before loading it. If this keeps happening, reset unreadable backups in Settings > Savefile.
+  savefileLoad.couldNotRestoreThe: 'Could not restore the backup from {{ backup }}: {{ failures }}'
+  savefileLoad.restoredTheBackupFrom: Restored the backup from {{ backup }}.
+  savefileLoad.yourSavefileCanBe: Your savefile can be read again - reload the game to load it instead of recovering a backup.
+  savefileLoad.recoveredYourSavefileFrom: Recovered your savefile from {{ backup }}.
+  savefileLoad.unreadableBackupsCouldNot: Unreadable backups could not be cleared.
+  savefileLoad.clearedUnreadableBackupsNew: Cleared unreadable backups. New backups can be made again.
+  savefileLoad.couldNotImportThat: 'Could not import that savefile: {{ failures }}'
+  savefileLoad.successfullyImportedSavefile: Successfully imported savefile!
+  savefileLoad.couldNotFindA: Could not find a savefile from the demo.
+  savefileLoad.anotherSavefileOperationIs: Another savefile operation is still running.
+  savefileLoad.noneOfYourBackups: None of your backups could be loaded. {{ lastFailures }}
+  savefileLoad.backupsCouldNotBe: Backups could not be read from storage.
+  savefileLoad.thatFileIsNot: 'That file is not a usable savefile: {{ problems }}'
+  savefileLoad.thatSavefileCanT: That savefile can't be loaded. {{ missingMods }}
+  savefileLoad.failure.storage: Your savefile could not be read from storage.
+  savefileLoad.failure.invalid: Your savefile appears to be corrupt.
+  savefileLoad.failure.migration: Your savefile could not be updated to this version.
+  savefileLoad.failure.mods: Your savefile needs mods that are not installed or could not be loaded.
+  savefileLoad.legacyWarning.restored.invalid: Your savefile was restored, but its Legacy couldn't be read.
+  savefileLoad.legacyWarning.restored.unsaved: Your savefile was restored, but its Legacy couldn't be saved. Free up storage and try again.
+  savefileLoad.legacyWarning.recovered.invalid: Your savefile was recovered, but its Legacy couldn't be read.
+  savefileLoad.legacyWarning.recovered.unsaved: Your savefile was recovered, but its Legacy couldn't be saved. Free up storage and try again.
+  savefileLoad.legacyWarning.imported.invalid: Your savefile was imported, but its Legacy couldn't be read.
+  savefileLoad.legacyWarning.imported.unsaved: Your savefile was imported, but its Legacy couldn't be saved. Free up storage and try again.
+  savefileLoad.noBackupsFound: No backups were found to recover from.
+  stateGame.yourSavefileCouldNot: Your savefile could not be read from browser storage, so the copy on disk was loaded.
+  stateGame.yourGameCouldNot: Your game could not be saved to storage.
+  stateGame.yourGameCouldNot2: Your game could not be saved to disk.
+  stateGame.unknownStorageError: Unknown storage error
+  taskComplete.taskComplete: 'Task complete: {{ name }}'
+  taskComplete.taskComplete2: 'Task complete: **{{ name }}**'
+  taskComplete.taskComplete3: Task Complete
+  townRaidCombat.theRaidOnBegins: The raid on {{ name }} begins!
+  townRaidResolve.lostTheFollowingItems: '{{ townName }} lost the following items: {{ stolenItems }}'
+  townRaidResolve.lostTheFollowingIn: '{{ townName }} lost the following in-progress crafts: {{ cancelledCrafts }}'
+  townRaidResolve.lostTheFollowingResources: '{{ townName }} lost the following resources: {{ descriptions }}'
+  townRaidResolve.sCraftingIsSlowed: '{{ townName }}''s crafting is slowed for {{ duration }} following the raid.'
+  townRaidTick.wasRaidedWhileUndefended: '**{{ name }}** was raided while undefended!'
+  townRaidTick.raidIncoming: Raid Incoming
+  townRaidTick.isAboutToBe: '{{ name }} is about to be raided. Defend it before time runs out.'
+  townRaidTick.wasRaidedWhileUndefended2: '{{ name }} was raided while undefended!'
+  townRaidTick.townRaided: Town Raided
+  townSpawn.isNowYourHome: '**{{ nodeName }}** is now your home.'
+  townSpawn.theDuchyIsYour: The **Duchy** is your home once again.
+  townVisit.youArrivedAtFor: You arrived at **{{ name }}** for the first time.
+  trainer.learned: '{{ characterName }} learned {{ teaching }}!'
+  trainer.learnedFrom: '**{{ characterName }}** learned **{{ teaching }}** from **{{ trainer }}**.'
+  workerCrafting.failedToCraft: '{{ name }} failed to craft {{ name2 }}.'
+  workerCrafting.crafted: '{{ name }} crafted {{ icon }}{{ delivered }}!'
+  workerCrafting.wasAssignedToCraft: '{{ workerName }} was assigned to craft {{ recipeName }}.'
+  workerCrafting.workerCrafting: Worker Crafting
+  workerCrafting.isWaitingForMaterials: '{{ name }} is waiting for materials to craft {{ name2 }}'
+  workerCrafting.isCrafting: '{{ name }} is crafting {{ name2 }}'
+  workerCrafting.isWaitingForMaterialsLeft: '{{ name }} is waiting for materials to craft {{ name2 }} ({{ left }} left)'
+  workerCrafting.isCraftingLeft: '{{ name }} is crafting {{ name2 }} ({{ left }} left)'
+  workerTripKingdom.returnedWith: '{{ name }} returned with {{ icon }}{{ quantity }}.'
+  workerTripKingdom.workerResources: Worker Resources
+  worldNodeCollectibleGate.isNowAccessible: '**{{ nodeName }}** is now accessible.'
+  worldNodeCollectibleGate.isNowAccessible2: '{{ nodeName }} is now accessible.'
+  worldNodeDiscovery.youDiscovered: You discovered {{ nodeName }}!
+  worldNodeOutpost.thePartyTeleportedFrom: The party teleported from {{ nodeName }} to {{ nodeName2 }}.
+  worldNodeShrine.thePartyHasPrayed: The party has prayed at **{{ name }}**, gaining **{{ name2 }}**.
+  worldNodes.youDiscovered: You discovered **{{ nodeName }}**!
+  worldNodes.unvisitedRegion: Unvisited Region
+  worldNodes.somewhereIn: Somewhere in {{ mapName }}
+  gamestateService.yourGameCouldNot: Your game could not be saved. Close again to quit without saving.
+  modsService.couldNotUpdateYour: Could not update your run's mods. {{ failures }}
+  combatStat.label.repeatActionChance: Extra Turn Chance
+  combatStat.label.skillStrikeAgainChance: Skill Repeat Chance
+  combatStat.label.redirectionChance: Confusion Chance
+  combatStat.label.missChance: Miss Chance
+  combatStat.label.debuffIgnoreChance: Debuff Resist Chance
+  combatStat.label.damageReflectPercent: Damage Reflect
+  combatStat.label.healingIgnorePercent: Healing Reduction
+  combatStat.label.reviveChance: Revive Chance
+  combatStat.label.stunChance: Self-Stun Chance
+  combatStat.label.epCostIncreasePercent: EP Cost Increase
+  combatStat.label.agroValue: Aggro
+  combatStat.label.coverThreshold: Cover Threshold
+  combatStat.info.repeatActionChance: Chance to take another turn right after acting.
+  combatStat.info.skillStrikeAgainChance: Chance for each hit of a skill to hit a second time on the same target.
+  combatStat.info.redirectionChance: Chance for each part of a skill to change targets. Attacks hit allies instead of enemies, and heals or buffs go to enemies.
+  combatStat.info.missChance: Chance for each hit to miss outright, even when it would otherwise hit. Skills that never miss are immune.
+  combatStat.info.debuffIgnoreChance: Chance to ignore a debuff entirely.
+  combatStat.info.damageReflectPercent: Part of damage taken from reflectable attacks that is dealt back to the attacker.
+  combatStat.info.healingIgnorePercent: Healing from skills is reduced.
+  combatStat.info.reviveChance: Chance each turn to come back at full HP after being defeated.
+  combatStat.info.stunChance: Chance to lose turn.
+  combatStat.info.epCostIncreasePercent: Skills cost this much more EP.
+  combatStat.info.agroValue: Positive aggro causes the target to be first in line for attacks; negative aggro causes the target to be last in line for any attacks.
+  combatStat.info.coverThreshold: Steps in to take hits for an ally whose HP percent is below this.
+  monsterType.damageLabel.Humanoid: Humanoid Damage
+  monsterType.damageLabel.Demon: Demon Damage
+  monsterType.damageLabel.Amalgamation: Amalgamation Damage
+  monsterType.damageLabel.Insect: Insect Damage
+  monsterType.damageLabel.Beast: Beast Damage
+  monsterType.damageLabel.Spirit: Spirit Damage
+  monsterType.damageLabel.Forgetter: Forgetter Damage
+  statusEffectTag.resistLabel.Stun: Stun Resist
+  statusEffectTag.resistLabel.StatDown: Stat Down Resist
+  statusEffectTag.resistLabel.Accuracy: Accuracy Down Resist
+  statusEffectTag.resistLabel.DamageOverTime: Damage Over Time Resist
+  statusEffectTag.resistLabel.Poison: Poison Resist
+  statusEffectTag.resistLabel.Burn: Burn Resist
+  statusEffectTag.resistLabel.Bleed: Bleed Resist
+  stat.info.Agility: Agility is used to determine turn order, and contributes to damage scaling for some skills.
+  stat.info.Energy: EP determines how many Energy Points a hero has when going into an encounter.
+  stat.info.Health: HP determines how many Health Points a hero has when going into an encounter.
+  stat.info.Intelligence: Intelligence is used primarily to scale magical skills.
+  stat.info.Strength: Strength is used primarily to scale physical skills.
+  stat.info.Luck: Luck is used to mitigate incoming damage, debuffs, get critical hits, and rarely contributes to damage scaling for some skills.
+  stat.info.Resistance: Resistance is used to mitigate incoming magical damage.
+  stat.info.Vitality: Vitality is used to mitigate incoming physical damage.
+  stat.info.Spirit: Spirit is used to regenerate Energy faster when out of combat.
+  stat.info.Constitution: Constitution is used to regenerate Health faster when out of combat.
+  stat.label.Intelligence: Intelligence
+  stat.label.Strength: Strength
+  stat.label.Vitality: Vitality
+  stat.label.Resistance: Resistance
+  stat.label.Agility: Agility
+  stat.label.Health: Health
+  stat.label.Energy: Energy
+  stat.label.Luck: Luck
+  stat.label.Constitution: Constitution
+  stat.label.Spirit: Spirit
+  stat.short.Agility: AGI
+  stat.short.Energy: EP
+  stat.short.Health: HP
+  stat.short.Intelligence: INT
+  stat.short.Luck: LUK
+  stat.short.Resistance: RES
+  stat.short.Strength: STR
+  stat.short.Vitality: VIT
+  stat.short.Spirit: SPR
+  stat.short.Constitution: CON
+  edict.kindLabel.PartySize: Party Size
+  edict.kindLabel.Challenge: Challenge
+  edict.kindLabel.Variant: Variant
+  edict.kindLabel.Boon: Boon
+  edict.kindGroupLabel.PartySize: Party Size
+  edict.kindGroupLabel.Challenge: Challenges
+  edict.kindGroupLabel.Variant: Variants
+  edict.kindGroupLabel.Boon: Boons
+  worldNodeType.pluralLabel.Kingdom: Duchies
+  worldNodeType.pluralLabel.NonPlayerKingdom: Towns
+  worldNodeType.pluralLabel.CaravanNode: Caravans
+  worldNodeType.pluralLabel.ExploreNode: Encounters
+  worldNodeType.pluralLabel.ExploreRandomNode: Mystical Locations
+  worldNodeType.pluralLabel.GatherNode: Gather Locations
+  worldNodeType.pluralLabel.Shrine: Shrines
+  worldNodeType.pluralLabel.Outpost: Outposts
+  worldNodeType.pluralLabel.Trainer: Trainers
+  worldNodeType.pluralLabel.ExchangeNode: Exchanges
+  worldNodeType.pluralLabel.TeleportNode: Teleports
+  worldNodeType.pluralLabel.CollectibleGate: Gates
+  remembrance.developmentName.shrine: Shrine Development
+  remembrance.developmentName.outpost: Outpost Development
+  remembrance.developmentName.gathering: Gather Location Development
+  remembrance.overall: Overall
+  kingdomNav.storage: Storage
+  kingdomNav.armory: Armory
+  kingdomNav.astralProjector: Astral Projector
+  kingdomNav.museum: Museum
+  kingdomNav.bestiary: Bestiary
+  kingdomNav.workshop: Workshop
+  kingdomNav.commissions: Commissions
+  kingdomNav.edicts: Edicts
+  kingdomNav.colosseum: Colosseum
+  kingdomNav.quartermastersAnnex: Quartermaster's Annex
+  slotArmoryItem.selectRange: Select Range
+  ffTriggerTabsDirective.switchTab: Switch Tab
+  gamepad.switchHero: Switch Hero
+  gamepad.back: Back
+  gamepad.close: Close
+  gamepad.dismiss: Dismiss
+  gamepad.move: Move
+  gamepad.select: Select
+  gamepad.map: Map
+  gamepad.resume: Resume
+  gamepad.menu: Menu
+  gamepad.pause: Pause
+  gamepad.cancel: Cancel
+  gamepad.unequip: Unequip
+  gamepad.done: Done
+  gamepad.next: Next
+  gamepad.type: Type
+  gamepad.drop: Drop
+  gamepad.choose: Choose
+  gamepad.none: None
+  gamepad.edit: Edit
+  gamepad.adjust: Adjust
+  gamepad.page: Page
+  gamepad.confirm: Confirm
+  gamepad.inspect: Inspect
+  gamepad.browse: Browse
+  colosseumSetup.noLongerOwned: '{{ name }} (no longer owned)'
+  colosseumSetup.notVisited: '{{ location }} (not visited)'
+  colosseumSetup.aLocation: A location
+  colosseumSetup.gear: Gear
+  colosseumSetup.heroJob: '{{ hero }}''s job'
+  windowAttention.gameOver: Game Over
+  windowAttention.armoryFull: Armory Full
+  windowAttention.craftingFinished: Crafting Finished
+  windowAttention.hasNothingLeftTo: '{{ tradeskill }} has nothing left to craft.'
+  windowAttention.workerXpFull: Worker XP Full
+  windowAttention.hasFullXpAnd: '{{ worker }} has full XP and is waiting to level up.'
+  windowAttention.aWorker: A worker
+  windowAttention.victory: Victory
+  windowAttention.felDefeated: Fel has been defeated.
+  windowAttention.partyFallen: Your party has fallen.
+  windowAttention.armoryFullBody: New equipment has nowhere to go until you clean out your armory.
+  jobAbility.xConPerSecond: '{{ value }}x CON per second'
+  jobAbility.xSprPerSecond: '{{ value }}x SPR per second'
+  jobAbility.resetTime: -{{ value }} reset time
+  jobAbility.onPathSpeed: +{{ value }} on-path speed
+  jobAbility.offPathSpeed: +{{ value }} off-path speed
+  jobAbility.enemiesSurrenderWhenLevels: Enemies surrender when {{ value }}+ levels under
+  jobAbility.xLukChance: '{{ value }}x LUK chance'
+  jobAbility.equipmentDropRate: +{{ value }}% equipment drop rate
+  jobAbility.itemDropRate: +{{ value }}% item drop rate
+  jobAbility.skillRepeatChance: +{{ value }}% skill repeat chance
+  jobAbility.coversAlliesBelowHp: Covers allies below {{ value }}% HP
+  jobAbility.stacks: Stacks.
+  jobAbility.doesNotStack: Does not stack.
+  jobAbility.durationBonus: +{{ value }} duration
+  jobAbility.reputationBonus: +{{ value }} reputation
+  jobAbility.chance: '{{ value }}% chance'
+  jobAbility.strengthBonus: +{{ value }} strength
+  jobAbility.gatherLuckOnMonsters: Explorers in the party have a chance, based on their Luck, to double the gathering materials monsters drop.
+  jobAbility.shrineBoostToAstral: While this Healer is in the party, Astral Projector spells last longer.
+  jobAbility.shrineBoostToStrength: While this Healer is in the party, shrine buffs are stronger.
+  jobAbility.descriptionWithStacking: '{{ description }} {{ stacking }}'
+  skillModifier.alsoCasts: Also casts
+  skillModifier.epCost: -{{ value }}% EP cost
+  skillModifier.chanceToGrant: '{{ chance }}% chance to grant'
+  skillModifier.chanceToInflict: '{{ chance }}% chance to inflict'
+  skillModifier.bonusChanceToGrant: +{{ chance }}% chance to grant
+  skillModifier.bonusChanceToInflict: +{{ chance }}% chance to inflict
+  skillModifier.forTurns: for {{ turns }}
+  skillModifier.forTurnsOnHits: for {{ turns }} on {{ element }} hits
+  skillModifier.turnsOf: '{{ turns }} of'
+  skillModifier.unknown: UNKNOWN
+  skillModifier.scaling: +{{ value }}x {{ stat }} scaling
+  skillModifier.accuracy: +{{ value }}% accuracy
+  skillPreview.aStatusEffect: a status effect
+  skillPreview.onlyIfItHas: Only if it has {{ effectName }}
+  skillPreview.onlyIfItLacks: Only if it lacks {{ effectName }}
+  skillPreview.onlyIfNoSummon: Only if no summon is active
+  skillPreview.onlyIfUnshielded: Only if unshielded
+  skillPreview.heroesFirst: Heroes first
+  skillPreview.unknownEffect: Unknown Effect
+  skillTreeLayout.willForgetEverySkill: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned and get all {{ refund }} SP back.'
+  skillTreeLayout.theirRegaliaIsReset: Their regalia "{{ name }}" is reset too; other regalias keep their builds.
+  skillTreeLayout.thisUses1Memory: This uses 1 Memory Flux (you have {{ fluxOwned }}).
+  skillTreeLayout.willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
+  museum.unmetTrader: an unmet trader
+  museum.craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})
+  museum.unknownTradeskill: Unknown
+  museum.unknownSource: Unknown
+  rumor.wordOfSomethingHidden: Word of something hidden in {{ name }}.
+  rumor.sourceUnknown: Source Unknown
+  rumor.fromUnmetTrader: 'From: an unmet trader in {{ regions }}'
+  rumor.wordOfSomethingHiddenNowhere: Word of something hidden.
+  savefileMods.missingMod: 'Missing mod: {{ ref }}'
+  savefileMods.notInstalledOrIt: '{{ id }}: not installed, or it has errors.'
+  savefileMods.demoCannotLoadMods: The demo cannot load modded savefiles.
+  savefileValidate.theSavefileIsNot: The savefile is not a game state.
+  savefileValidate.partyDataIsCorrupt: Party data is corrupt.
+  taskClaim.claimedTheRewardFor: Claimed the reward for {{ name }}!
+  taskClaim.claimedTheRewardsFor: Claimed the rewards for {{ count }} tasks!
+  task.youMustBeIn: You must be in {{ mapName }} to locate this location.
+  townRaidBuyoff.youPaidTributeTo: You paid tribute to {{ townName }}, allowing them to quickly bolster their defenses.
+  townRaidBuyoff.youFortifiedLeadingTo: You fortified {{ townName }}, leading to an overwhelmingly successful defense.
+  townCommissionFulfill.reputationWith: '{{ gained }} reputation with {{ name }}'
+  townWorkerRoster.travelingToRemaining: Traveling to {{ nodeName }} ({{ remaining }} remaining)
+  townWorkerRoster.returningToTownRemaining: Returning to town ({{ remaining }} remaining)
+  townWorkerRoster.atTown: At Town
+  townWorkerRoster.fightingAt: Fighting at {{ nodeName }}
+  townWorkerRoster.gatheringAt: Gathering at {{ nodeName }}
+  townWorkerRoster.resting: Resting
+  workerDiscovery.youRescued: You rescued {{ name }}!
+  workerDiscovery.workerRescued: Worker Rescued
+  workerProgression.toLevel: '{{ html }} to level {{ level }}'
+  worldNodeDevelopmentTick.hasBeenBuilt: '{{ name }} has been built.'
+  worldNodeDevelopmentTick.hasBeenDevelopedTo: '{{ name }} has been developed to +{{ level }}.'
+  worldNodeDevelopmentTick.developmentFinished: Development Finished
+  worldNodeDevelopment.thePartyHasBegun: The party has begun building **{{ name }}**.
+  worldNodeDevelopment.thePartyHasBegun2: The party has begun developing **{{ name }}** to +{{ targetLevel }}.
+  worldNodeStatus.fullGame: Full Game
+  townRaid.buyoffLabel.Tribute: Pay Tribute
+  townRaid.buyoffLabel.Fortify: Fortify
+  tutorial.mainUi.name: Getting Started
+  tutorial.mainUi.world: World
+  tutorial.mainUi.yourPartyExploresThe: Your party explores the map here - travel between locations, gather materials, and fight encounters.
+  tutorial.mainUi.kingdom: Kingdom
+  tutorial.mainUi.manageYourStorageCrafting: Manage your storage, crafting buildings, armory, and other kingdom facilities from here.
+  tutorial.mainUi.heroes: Heroes
+  tutorial.mainUi.reviewYourPartyEquipment: Review your party equipment/skills, equip gear, give your heroes orders.
+  tutorial.mainUi.adventureLog: Adventure Log
+  tutorial.mainUi.aRecordOfEverything: A record of everything your party and kingdom has done - combat, travel, gathering, and crafting.
+  tutorial.losingStreak.name: Struggling?
+  tutorial.losingStreak.youMightBeUnderpowered: You might be underpowered, underleveled, or both, for the creatures you're trying to face in combat. You should seek out crafting materials, craft items using the Kingdom tradeskills, and boost your overall power first!
+  tutorial.workers.name: Workers
+  tutorial.workers.rescuedWorkersCanBe: Rescued workers can be assigned to gather materials automatically and independently of your party. They can level up to reach further out locations, too!
+  tutorial.infusion.name: Infusion
+  tutorial.infusion.hereYouCanInfuse: Here you can infuse your equipment with materials found on your travels to increase your exploration and combat power!
+  tutorial.reforge.name: Reforge
+  tutorial.reforge.hereYouCanReforge: Here you can reforge your gear by spending gold and Duskhall Flux to reroll the affixes on a piece of equipment!
+  tutorial.decree.name: Decree
+  tutorial.decree.theDecreeAllowsYou: The Decree allows you to tell your hero party how to explore the world, what items to gather, and what dungeons to farm for loot. There are other orders you can specify too - be sure to check them out! For the decree to be active, you must turn auto mode ON!
+  tutorial.combatOrders.name: Combat Orders
+  tutorial.combatOrders.eachHeroHasA: Each hero has a set of combat orders that you can use to loosely guide their actions in combat.
+  tutorial.town.name: Town
+  tutorial.town.townsHaveTheirOwn: Towns have their own shop, commissions, and crafting. As you build reputation, they'll offer you more perks.
+  tutorial.commissions.name: Commissions
+  tutorial.commissions.caravansAreAllOver: Caravans are all over the world, selling items and offering commissions. Complete their commissions to earn Trader Scrip, a currency you can use to unlock more permanent rewards.
+  tutorial.teachings.name: Teachings
+  tutorial.teachings.trainersAroundTheWorld: Trainers around the world teach permanent upgrades to your heroes. Each teaching is learned per hero, per job, and applies to every job the hero has unlocked.
+  tutorial.burstSkills.name: Burst Skills
+  tutorial.burstSkills.thisHeroHasLearned: This hero has learned a burst skill - a powerful special attack. Each hero can slot one burst skill per job here, and it will be used in combat alongside their normal skills.
+  tutorial.skillTrees.name: Skill Trees
+  tutorial.skillTrees.thisHeroHasSkill: This hero has skill points to spend. Heroes earn skill points when they level up. They can be spent in the skill tree on new skills, abilities and a specialization.
+  titleCrawl.paragraph1: Once, there was a kingdom.
+  titleCrawl.paragraph2: The Founder formed it from nothing, setting a single stone at its heart. While the Founding Stone stood firm, the paths, towers, rivers and forests stayed within sight. Thus, the kingdom came to life.
+  titleCrawl.paragraph3: Then came the Sundering. The Founding Stone cracked, and slowly, the kingdom became fractured.
+  titleCrawl.paragraph4: The land began to forget itself. Paths became lost, towers vanished, rivers ran dry, and forests thinned. Those who left the kingdom never found their way back.
+  titleCrawl.paragraph5: Beyond the Felway lies Fel, the Demon of Forgetting. The Sundering was his doing, and his wish is for everything to be forgotten.
+  titleCrawl.paragraph6: 'Only the Duchy of Carrina remembered. There, beside the fractured Founding Stone, the Founder still rules: unseen, but not unheard.'
+  titleCrawl.paragraph7: Now, the Founder has issued a decree. You have a party of heroes, the Founder's authority, and a great deal of paperwork. You must help find the lost, rebuild what is broken, and re-form the kingdom.
+  outroCrawl.paragraph1: Fel, the Forgetter, has fallen.
+  outroCrawl.paragraph2: Without him, his demons scatter back toward the Pale. The Astral Observatory collapses and the land he forgot begins, slowly, to remember itself.
+  outroCrawl.paragraph3: The memories he devoured will slowly find their way home. The sands of Larsia recall the soil beneath them. The Erden trees recall how to grow. The mire, the mountains and the frozen summit each recall their own shape.
+  outroCrawl.paragraph4: The Founding Stone is still cracked. It may never recover from that. But a kingdom was never only a stone - it is roads that lead somewhere, towns that trade, and travelers who explore. The damage may never be fully undone, but together with the Founder, you can mend the scars.
+  outroCrawl.paragraph5: 'In Carrina, the Founder reads your final report and issues one more decree: the work will continue. You both know the work will never be done.'
+  outroCrawl.paragraph6: There are still the lost to find, roads to mend, and, as ever, a great deal of paperwork.
+  outroCrawl.paragraph7: Once, there was a kingdom - expansive and diverse. Thanks to you, there still is.
+  timeago.justNow: just now
+  decreeFarmNode.mysticalLocation: This is a mystical location, it will only be visited while it is active.
+  buttonConnect.discord: Discord
+  buttonConnect.blog: Blog
+  buttonConnect.email: Email
+  panelModsTranslationCheck.title: 'Translation Check: {{ language }} ({{ locale }})'
+  panelModsTranslationCheck.translated: '{{ translated }}/{{ total }} lines translated'
+  panelModsTranslationCheck.upToDate: Every line is translated
+  panelModsTranslationCheck.downloadPatch: Download Patch
+  panelModsTranslationCheck.downloadPatchTip: A zip with only the missing and out-of-date lines, in English with their _en source. Each file and key matches your i18n/ folder; merge the lines into place and translate them.
+  panelModsTranslationCheck.close: Close
+  panelModsTranslationCheck.problems: Problems ({{ count }})
+  panelModsTranslationCheck.missing: Missing ({{ count }})
+  panelModsTranslationCheck.outdated: English Changed ({{ count }})
+  panelModsTranslationCheck.unchanged: Same as English ({{ count }})
+  panelModsTranslationCheck.was: 'Was: {{ text }}'
+  panelModsTranslationCheck.andMore: …and {{ count }} more.
+  panelModsTranslationCheck.andMoreInPatch: …and {{ count }} more. Download the patch for the full list.

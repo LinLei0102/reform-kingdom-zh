@@ -1,0 +1,60 @@
+Rumor of Elven Trainers:
+  name: 精灵导师之传闻
+  description: 精灵仍在我的公爵领远东、前哨之外训练他们的年轻人。他们以为我没注意到。
+  _en:
+    name: Rumor of Elven Trainers
+    description: The elves still train their young in the far east of my Duchy, past the outpost. They think I haven't noticed.
+Rumor of Silken Leaves:
+  name: 丝质叶片之传闻
+  description: 沿精灵乡皇家矿场以南的道路走到树林尽头。蜘蛛会在那里留下丝线，给愿意搜寻的人。
+  _en:
+    name: Rumor of Silken Leaves
+    description: Follow the roads south of the Elfheim Royal Mines to the very edge of the woods. The spiders leave silk there for those willing to search for it.
+Rumor of a Crimson Altar:
+  name: 绯红祭坛之传闻
+  description: 在归往卡琳娜的道路西北，恶魔正将绯红能量注入月光下的石块。或许对你有用。
+  _en:
+    name: Rumor of a Crimson Altar
+    description: Northwest of the path home to Carrina, the demons drain crimson energies into the moonlit stones. It may be of use to you.
+Rumor of a Lost Satchel:
+  name: 失落背包之传闻
+  description: 一位精灵在流沙之地丢失了背包。里面的东西会帮你记起通往精灵林的路。
+  _en:
+    name: Rumor of a Lost Satchel
+    description: An elf lost a satchel in the Rolling Sands. Whatever is inside will help you remember the way into the elven woods.
+Rumor of a Lucky Fool:
+  name: 幸运愚者之传闻
+  description: 一个好运的傻瓜就藏在绿洲泉源以东的明处。他以为树木与蜃景能遮住他，可惜不能。
+  _en:
+    name: Rumor of a Lucky Fool
+    description: A lucky fool hides in plain sight just east of the Oasis Wellspring. He thinks the trees and mirages hide him, but they don't.
+Rumor of a Royal Path:
+  name: 皇家小径之传闻
+  description: 好好守卫拉尔西亚，国王也许会分享一条在他城市与我的城市之间更快的路。
+  _en:
+    name: Rumor of a Royal Path
+    description: Defend Larsia well, and its king may share a faster path between his city and mine.
+Rumor of a Templar Road:
+  name: 圣殿骑士道路之传闻
+  description: 圣殿骑士出我公爵领的路，只对携带泥沼兽人钱币者开放。嶙峋泥沼的兽人对自己的钱币并不在意。
+  _en:
+    name: Rumor of a Templar Road
+    description: The templars' road out of my Duchy opens only for those carrying coin from the mire orcs. The orcs of the Craggled Mire are careless with theirs.
+Rumor of a Webbed Tower:
+  name: 缠网塔之传闻
+  description: 有一座塔只向携带其蛛网者显现。哥布绸森林的哥布林有很多，他们并不急需。
+  _en:
+    name: Rumor of a Webbed Tower
+    description: There's a tower that only shows itself to those carrying its web. The goblins of Gobsilk Forest have plenty, and they're not in desperate need of it.
+Rumor of an Elven Glade:
+  name: 一个精灵林间空地之传闻
+  description: 石娜·洛以东，精灵保留着一片材料丰饶的林间空地。他们宁愿你永远找不到，但我看法不同。
+  _en:
+    name: Rumor of an Elven Glade
+    description: East of Stona Lowe, the elves keep a glade rich with materials. They would prefer you never find it, but I think differently.
+Rumor of the Founder's Well:
+  name: 创始者井之传闻
+  description: 我在公爵领里造了一口井，它记得遗忘所夺走之物。一支漫游星海的商队携着通往那里又返回的思绪。
+  _en:
+    name: Rumor of the Founder's Well
+    description: I made a well in the Duchy that remembers what the forgetting takes. A caravan wandering the stars carries the thoughts that lead there and back.

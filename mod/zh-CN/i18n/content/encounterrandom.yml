@@ -1,0 +1,36 @@
+Felstone Temple:
+  name: 费尔石神殿
+  description: 一座完全由费尔石建成的神殿。恶魔一族令人过目难忘的诡异壮举。
+  _en:
+    name: Felstone Temple
+    description: A temple created entirely of felstone. An impressively haunting feat of demonkind.
+Gobslime Temple:
+  name: 哥布史莱姆神殿
+  description: 一处神秘且不断变化的神殿，栖居着似乎无穷无尽的各类生物。
+  _en:
+    name: Gobslime Temple
+    description: A mysterious, ever-changing shrine inhabited by a variety of creatures with seemingly no end.
+Kor'ratha:
+  name: 科尔拉塔
+  description: 一座深埋于厄登林地的神殿。精灵来此祈祷，并从事各类仪式活动。
+  _en:
+    name: Kor'ratha
+    description: A temple buried in the depths of the Erden Woodland. Elves come here to pray, and pursue all sorts of ritualistic endeavours.
+Mausoleum of the Zelks:
+  name: 泽尔克人之陵墓
+  description: 一座塞满失落民族古老尸骸的陵墓。各类生物为其中蕴含的强大魔法所吸引，纷纷来此。
+  _en:
+    name: Mausoleum of the Zelks
+    description: A mausoleum filled to the brim with ancient corpses of a lost people. All manner of creatures find their way in here, attracted by the strong magic contained within.
+Miserable Mire:
+  name: 悲惨泥沼
+  description: 一座失落于古老泥沼中的神殿。这里居住着各式生物，也是众多魔法精魂的家。
+  _en:
+    name: Miserable Mire
+    description: A temple lost in the ancient mire. It's home to a diverse set of creatures and is a home to many magical spirits.
+Sandhenge:
+  name: 沙环阵
+  description: 沙漠中央一处神秘的遗迹。四周铺就的石道，加上信徒的神秘消失，让这里像是被强行弃置。
+  _en:
+    name: Sandhenge
+    description: A mystical ruin in the middle of the desert. The paved pathing surrounding paired with the mysterious disappearance of any devotees makes this place seem like it was forcibly abandoned.

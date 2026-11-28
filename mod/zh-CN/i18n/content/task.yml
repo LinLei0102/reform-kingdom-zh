@@ -1,0 +1,700 @@
+Acquire the Ghost Orbs:
+  name: 获取幽灵宝珠
+  description: 前往嶙峋泥沼，在精魂枢纽寻找幽灵宝珠。
+  _en:
+    name: Acquire the Ghost Orbs
+    description: Head to the Craggled Mire and seek the Ghost Orbs at the Spirit Nexus.
+Acquire the Goblin Ruby:
+  name: 获取哥布林红宝石
+  description: 击败卡琳娜公爵领附近野外遗迹中的哥布林，取回哥布林红宝石。
+  whisper: The unending praise of wealth leads to their downfall. How predictable.
+  _en:
+    name: Acquire the Goblin Ruby
+    description: Defeat the Goblins of the Field Ruins, near the Duchy of Carrina, to recover the Goblin Ruby.
+    whisper: The unending praise of wealth leads to their downfall. How predictable.
+Analyze 10 Foes:
+  name: 分析 10 敌人
+  description: 掌握 10 种不同敌人的长处与短处。
+  _en:
+    name: Analyze 10 Foes
+    description: Learn the strengths and weaknesses of 10 different foes.
+Analyze 15 Foes:
+  name: 分析 15 敌人
+  description: 掌握 15 种不同敌人的长处与短处。
+  _en:
+    name: Analyze 15 Foes
+    description: Learn the strengths and weaknesses of 15 different foes.
+Analyze 25 Foes:
+  name: 分析 25 敌人
+  description: 掌握 25 种不同敌人的长处与短处。
+  _en:
+    name: Analyze 25 Foes
+    description: Learn the strengths and weaknesses of 25 different foes.
+Analyze 5 Foes:
+  name: 分析 5 敌人
+  description: 掌握 5 种不同敌人的长处与短处，可在战斗中分析，或击败足够数量。
+  _en:
+    name: Analyze 5 Foes
+    description: Learn the strengths and weaknesses of 5 different foes, either by analyzing them in combat or by defeating enough of them.
+Analyze 50 Foes:
+  name: 分析 50 敌人
+  description: 掌握 50 种不同敌人的长处与短处。
+  _en:
+    name: Analyze 50 Foes
+    description: Learn the strengths and weaknesses of 50 different foes.
+Become Honored in Larsia:
+  name: 在拉尔西亚获得尊崇
+  description: 持续完成拉尔西亚的委托，直到声望达到第 2 阶。
+  _en:
+    name: Become Honored in Larsia
+    description: Keep fulfilling commissions for Larsia until you reach reputation tier 2.
+Cast Fortitude of the Warden:
+  name: 守望者之施放坚毅
+  description: 来自精魂枢纽的幽灵宝珠可解锁一个护佑法术。施放「守望者之坚毅 I」。
+  _en:
+    name: Cast Fortitude of the Warden
+    description: Ghost Orbs from the Spirit Nexus unlock a warding spell. Cast Fortitude of the Warden I.
+Cast Magic of the Cimmerians:
+  name: 幽暗人之施放魔法
+  description: 果冻花可解锁星界投影仪中的另一个法术。用它施放「幽暗人之魔法 I」。
+  _en:
+    name: Cast Magic of the Cimmerians
+    description: The Jelly Flower unlocks another Astral Projector spell. Use it to cast Magic of the Cimmerians I.
+Cast Strength of the Duchy:
+  name: 施放「公爵领之力」
+  description: 哥布林红宝石可解锁星界投影仪中的一个法术。用它施放「公爵领之力 I」。
+  _en:
+    name: Cast Strength of the Duchy
+    description: The Goblin Ruby unlocks a spell in the Astral Projector. Use it to cast Strength of the Duchy I.
+Clear Copperorc Retreat:
+  name: 清剿铜兽人营地
+  description: 击败铜兽人营地的所有战斗，该营地藏于卡琳娜公爵领东北方的山脉中。
+  _en:
+    name: Clear Copperorc Retreat
+    description: Defeat every fight in Copperorc Retreat, nestled in the mountain range in the northeast of the Duchy of Carrina.
+Clear Craggleorc Bluff:
+  name: 清剿嶙峋兽人崖
+  description: 击败嶙峋泥沼中嶙峋兽人崖的所有战斗。
+  _en:
+    name: Clear Craggleorc Bluff
+    description: Defeat every fight on Craggleorc Bluff, located in the Craggled Mire.
+Clear Forgetter's Fane:
+  name: 清剿遗忘者神殿
+  description: 突破遗忘者的屏障，在他神殿中击败费尔。
+  _en:
+    name: Clear Forgetter's Fane
+    description: Break through the Forgetter's Barrier and defeat Fel in his temple.
+Clear Gobsilk Forest:
+  name: 清剿哥布绸森林
+  description: 击败哥布绸森林中凶恶的哥布林与蜘蛛小队，该森林位于卡琳娜公爵领西北的森林。
+  _en:
+    name: Clear Gobsilk Forest
+    description: Defeat the vicious Goblin & Spider teams in the Gobsilk Forest, located in the northwest forest of the Duchy of Carrina.
+Clear Jelly Fields:
+  name: 清剿果冻原野
+  description: 清剿卡琳娜公爵领南方果冻原野的凶恶史莱姆。
+  _en:
+    name: Clear Jelly Fields
+    description: Cull the vicious slimes of the Jelly Fields, located south of the Duchy of Carrina.
+Clear Koralin:
+  name: 清剿科拉林
+  description: 击败科拉林镇中的所有恶魔与霜之造物。
+  whisper: They seem just like us. Just less human.
+  _en:
+    name: Clear Koralin
+    description: Defeat every demon and frost construct in the town of Koralin.
+    whisper: They seem just like us. Just less human.
+Clear Sharitsa:
+  name: 清剿沙里察
+  description: 击败沙里察镇的所有恶魔与恶魔造物。
+  whisper: Fel is watching. He knows you're close, and he's trying desperately to forget you, too. He won't succeed, but he'll try.
+  _en:
+    name: Clear Sharitsa
+    description: Defeat every demon and demonic creature in the town of Sharitsa.
+    whisper: Fel is watching. He knows you're close, and he's trying desperately to forget you, too. He won't succeed, but he'll try.
+Clear Spiderwolf Forest:
+  name: 清剿蛛狼森林
+  description: 清剿蛛狼森林中的狼与蜘蛛。
+  _en:
+    name: Clear Spiderwolf Forest
+    description: Clear out the wolves and spiders of the Spiderwolf Forest.
+Clear the Cimmerian Temple:
+  name: 清剿幽暗神殿
+  description: 击败拉尔西亚沙漠幽暗神殿中的所有阿克罗基与魔法生物。
+  whisper: A temple once filled with people who are now lost to time. It's strange to think they've just vanished.
+  _en:
+    name: Clear the Cimmerian Temple
+    description: Defeat every Akroki and magical creature in the Cimmerian Temple in the Larsian Desert.
+    whisper: A temple once filled with people who are now lost to time. It's strange to think they've just vanished.
+Clear the Demon Foray:
+  name: 清剿恶魔突袭队
+  description: 沿精灵路进入厄登林地，击败恶魔突袭队的恶魔。
+  whisper: Remember their color - the pale blue. The Pale is not natural. It does not belong in this world.
+  _en:
+    name: Clear the Demon Foray
+    description: Take the Elfway into the Erden Woodland and defeat the demons of the Demon Foray.
+    whisper: Remember their color - the pale blue. The Pale is not natural. It does not belong in this world.
+Clear the Elven River Camp:
+  name: 清剿精灵河营地
+  description: 击败卡琳娜公爵领东北方精灵河营地的所有战斗。
+  _en:
+    name: Clear the Elven River Camp
+    description: Defeat every fight in the Elven River Camp, northeast of the Duchy of Carrina.
+Clear the Forest Ruins:
+  name: 清剿森林遗迹
+  description: 击败卡琳娜公爵领附近森林遗迹中的所有哥布林。
+  _en:
+    name: Clear the Forest Ruins
+    description: Defeat every Goblin in the Forest Ruins, located near the Duchy of Carrina.
+Clear the Frostcore Refinery:
+  name: 清剿霜核精炼坊
+  description: 击败守卫霜核精炼坊的所有恶魔与霜之造物。
+  whisper: So this is where they make the cores. Every golem on this summit was born here, from pieces of a land that no longer remembers them. Sad.
+  _en:
+    name: Clear the Frostcore Refinery
+    description: Defeat every demon and frost construct guarding the Frostcore Refinery.
+    whisper: So this is where they make the cores. Every golem on this summit was born here, from pieces of a land that no longer remembers them. Sad.
+Clear the Ghostmirage Wreck:
+  name: 清剿幽灵蜃景残骸
+  description: 击败拉尔西亚沙漠幽灵蜃景残骸中的所有幽灵、蟹与阿克罗基。
+  _en:
+    name: Clear the Ghostmirage Wreck
+    description: Defeat every ghost, crab, and Akroki in the Ghostmirage Wreck in the Larsian Desert.
+Clear the Mired Ruins:
+  name: 清剿泥沼遗迹
+  description: 穿过卡琳娜公爵领西侧的嶙峋洞窟进入嶙峋泥沼，击败泥沼遗迹中的所有战斗。
+  whisper: The Mire will fight you every step you take. Keep fighting back.
+  _en:
+    name: Clear the Mired Ruins
+    description: Pass through Craggled Cave, west of the Duchy of Carrina, into the Craggled Mire and defeat every fight in the Mired Ruins.
+    whisper: The Mire will fight you every step you take. Keep fighting back.
+Craft a Copper Ingot:
+  name: 制作铜锭
+  description: 前往王国，在锻造建筑中制作一块铜锭。
+  _en:
+    name: Craft a Copper Ingot
+    description: Head to the Kingdom and craft a Copper Ingot in the Blacksmithing building.
+Craft a Finely-made Sharp Star:
+  name: 制作精制锐利星
+  description: 制作一件精制的锐利之星，让锻造能突破 15 级。
+  _en:
+    name: Craft a Finely-made Sharp Star
+    description: Craft a Finely-made Sharp Star so Blacksmithing can grow past level 15.
+Craft a Minor Blacksmithing Effigy:
+  name: 制作次级锻造雕像
+  description: 制作一件次级锻造雕像，让锻造能突破 5 级。
+  _en:
+    name: Craft a Minor Blacksmithing Effigy
+    description: Craft a Minor Blacksmithing Effigy so Blacksmithing can grow past level 5.
+Defeat 25 Angry Spirits:
+  name: 击败 25 个愤怒之灵
+  description: 击败 25 只作祟于嶙峋泥沼幽灵墓园的愤怒之灵。
+  _en:
+    name: Defeat 25 Angry Spirits
+    description: Defeat 25 of the Angry Spirits that haunt the Ghostyard in the Craggled Mire.
+Defeat 25 Goblins:
+  name: 击败 25 只哥布林
+  description: 击败游荡在卡琳娜公爵领周边遗迹与洞窟中的 25 只哥布林。
+  _en:
+    name: Defeat 25 Goblins
+    description: Defeat 25 of the Goblins roaming the ruins and caves around the Duchy of Carrina.
+Defeat 25 Toxic Toads:
+  name: 击败 25 剧毒蟾蜍
+  description: 击败潜伏于嶙峋泥沼各处的 25 只剧毒蟾蜍。
+  _en:
+    name: Defeat 25 Toxic Toads
+    description: Defeat 25 of the Toxic Toads that lurk across the Craggled Mire.
+Defeat 25 Woodwolves:
+  name: 击败 25 只木狼
+  description: 击败 25 只祸害厄登林地的木狼。
+  _en:
+    name: Defeat 25 Woodwolves
+    description: Defeat 25 of the Woodwolves that plague the Erden Woodland.
+Defeat 30 Akroki Vanguards:
+  name: 击败 30 名阿克罗基先锋
+  description: 击败 30 名巡逻拉尔西亚沙漠、威胁拉尔西亚和平的阿克罗基先锋。
+  _en:
+    name: Defeat 30 Akroki Vanguards
+    description: Defeat 30 Akroki Vanguards that patrol the Larsian Desert, threatening the peace of Larsia.
+Defeat 30 Beholders:
+  name: 击败 30 只眼魔
+  description: 击败费尔路中协助恶魔的 30 只眼魔。
+  _en:
+    name: Defeat 30 Beholders
+    description: Defeat 30 Beholders that assist demons in the Felway.
+Defeat 30 Demon Knights:
+  name: 击败 30 名恶魔骑士
+  description: 击败守卫费尔路的 30 名恶魔骑士。
+  _en:
+    name: Defeat 30 Demon Knights
+    description: Defeat 30 Demon Knights that guard the Felway.
+Defeat 30 Frost Golems:
+  name: 击败 30 只霜巨像
+  description: 击败守卫费尔山顶的 30 只霜巨像。
+  _en:
+    name: Defeat 30 Frost Golems
+    description: Defeat 30 Frost Golems that guard the Fel Summit.
+Defeat 30 Frost Toads:
+  name: 击败 30 霜蟾蜍
+  description: 击败潜伏在费尔山顶雪下的 30 只霜蟾蜍。
+  _en:
+    name: Defeat 30 Frost Toads
+    description: Defeat 30 Frost Toads lurking beneath the snow of the Fel Summit.
+Defeat 30 Pixies:
+  name: 击败 30 只小妖精
+  description: 击败费尔路中协助恶魔的 30 只小妖精。
+  _en:
+    name: Defeat 30 Pixies
+    description: Defeat 30 Pixies that assist demons in the Felway.
+Defeat 30 Vengeful Spirits:
+  name: 击败 30 复仇精魂
+  description: 击败 30 只作祟于费尔山顶的复仇之灵。
+  whisper: They were travelers once, lost like Sefirah and Selan. Nobody came looking for them, and now they've forgotten what they were looking for. The Zelks were an angry people, after all.
+  _en:
+    name: Defeat 30 Vengeful Spirits
+    description: Defeat 30 Vengeful Spirits that haunt the Fel Summit.
+    whisper: They were travelers once, lost like Sefirah and Selan. Nobody came looking for them, and now they've forgotten what they were looking for. The Zelks were an angry people, after all.
+Earn Your First Trader Scrip:
+  name: 获得你的第一张商人票据
+  description: 完成一份商队委托以赚取商人票据。
+  whisper: The traders may seem unscrupulous, but they're your allies. They were mine, too.
+  _en:
+    name: Earn Your First Trader Scrip
+    description: Fulfill a caravan commission to earn Trader Scrip.
+    whisper: The traders may seem unscrupulous, but they're your allies. They were mine, too.
+Earn the Respect of Larsia:
+  name: 赢得拉尔西亚的尊敬
+  description: 为拉尔西亚完成委托，直到声望达到第 1 阶。
+  _en:
+    name: Earn the Respect of Larsia
+    description: Fulfill commissions for Larsia until you reach reputation tier 1.
+Find the Elven Satchel:
+  name: 找到精灵背包
+  description: 在拉尔西亚沙漠中搜索幽灵蜃景残骸，直到找到精灵背包。它会揭示一条通往卡琳娜公爵领东北方厄登林地的隐秘路径。
+  _en:
+    name: Find the Elven Satchel
+    description: In the Larsian Desert, search the Ghostmirage Wreck until you find the Elven Satchel. It reveals a hidden path to the Erden Woodland, northeast of the Duchy of Carrina.
+Gather 15 Flax Flowers:
+  name: 采集 15 亚麻花
+  description: 前往菲伦原野，采集 15 朵亚麻花。
+  _en:
+    name: Gather 15 Flax Flowers
+    description: Travel to Fieren Fields and gather until you have collected 15 Flax Flowers.
+Gather 25 Crimson Ore:
+  name: 采集 25 绯红矿
+  description: 前往精灵乡皇家矿场，采集 25 块绯红矿。
+  _en:
+    name: Gather 25 Crimson Ore
+    description: Travel to the Elfheim Royal Mines and gather until you have collected 25 Crimson Ore.
+Gather 25 Felfrost:
+  name: 采集 25 费尔霜
+  description: 前往费尔霜地窖，取得 25 份费尔霜。
+  whisper: Even the frost here remembers being something else. Nothing the Fel touch stays what it was.
+  _en:
+    name: Gather 25 Felfrost
+    description: Travel to the Felfrost Cellar and acquire 25 Felfrost.
+    whisper: Even the frost here remembers being something else. Nothing the Fel touch stays what it was.
+Gather 25 Felrock:
+  name: 采集 25 费尔岩
+  description: 前往费尔岩采石场，取得 25 块费尔岩。
+  whisper: I see, they call it Felrock. It wasn't always this color. It wasn't always called this.
+  _en:
+    name: Gather 25 Felrock
+    description: Travel to the Felrock Quarry and acquire 25 Felrock.
+    whisper: I see, they call it Felrock. It wasn't always this color. It wasn't always called this.
+Gather 25 Frozen Felrock:
+  name: 采集 25 冰冻费尔岩
+  description: 前往费尔霜地窖，取得 25 块冰冻费尔岩。
+  _en:
+    name: Gather 25 Frozen Felrock
+    description: Travel to the Felfrost Cellar and acquire 25 Frozen Felrock.
+Gather 25 Miremetal Ore:
+  name: 采集 25 泥沼铁矿
+  description: 前往泥沼铁矿场，采集 25 块泥沼铁矿。
+  _en:
+    name: Gather 25 Miremetal Ore
+    description: Travel to the Miremetal Mines and gather until you have collected 25 Miremetal Ore.
+Gather 25 Timberfuzz:
+  name: 采集 25 木绒
+  description: 前往拉尔西亚沙漠的绿洲泉源，采集 25 份木绒。
+  _en:
+    name: Gather 25 Timberfuzz
+    description: Travel to the Oasis Wellspring in the Larsian Desert and gather until you have collected 25 Timberfuzz.
+Gather 5 Copper Ore:
+  name: 采集 5 铜矿
+  description: 前往卡琳娜铜矿，采集 5 块铜矿。
+  _en:
+    name: Gather 5 Copper Ore
+    description: Travel to the Carrina Copper Mines and gather until you have collected 5 Copper Ore.
+Gather 5 Wergen Sticks:
+  name: 采集 5 韦尔根枝条
+  description: 前往韦尔根森林，采集 5 根韦尔根枝条。
+  whisper: Everyone starts somewhere. Every kingdom begins with a few sticks. Mine certainly did.
+  _en:
+    name: Gather 5 Wergen Sticks
+    description: Travel to Wergen Woods and gather until you have collected 5 Wergen Sticks.
+    whisper: Everyone starts somewhere. Every kingdom begins with a few sticks. Mine certainly did.
+Gather 50 Cactspine:
+  name: 采集 50 份仙人掌刺
+  description: 前往拉尔西亚沙漠的麦斯卡林旷野，采集 50 份仙人掌刺。
+  _en:
+    name: Gather 50 Cactspine
+    description: Travel to the Mescalin Expanse in the Larsian Desert and gather until you have collected 50 Cactspine.
+Gather 50 Mireweed:
+  name: 采集 50 泥沼草
+  description: 前往沼泽原野，采集 50 份泥沼草。
+  _en:
+    name: Gather 50 Mireweed
+    description: Travel to Swampfields and gather until you have collected 50 Mireweed.
+Infuse Your Equipment:
+  name: 为你的装备注能
+  description: 使用王国工坊将一种材料注入一件装备。
+  _en:
+    name: Infuse Your Equipment
+    description: Use the Kingdom Workshop to infuse a material into a piece of equipment.
+Issue 3 Combat Orders:
+  name: 发布 3 战斗指令
+  description: 打开一名英雄的战斗指令，为其设置 3 条启用的指令。这能让他们打得更聪明。
+  _en:
+    name: Issue 3 Combat Orders
+    description: Open a hero's Combat Orders and give them 3 enabled orders. This will allow them to fight more intelligently.
+Issue 4 Combat Orders:
+  name: 发布 4 战斗指令
+  description: 为单名英雄设置 4 条启用的战斗指令。
+  _en:
+    name: Issue 4 Combat Orders
+    description: Give a single hero 4 enabled Combat Orders.
+Reach Artificing Level 10:
+  name: 达到 10 级法器制作
+  description: 制作法器制作配方，直到该建筑达到 10 级。要突破 5 级需要一件次级法器制作雕像。
+  _en:
+    name: Reach Artificing Level 10
+    description: Craft Artificing recipes until the building reaches level 10. It needs a Minor Artificing Effigy to grow past level 5.
+Reach Artificing Level 15:
+  name: 达到 15 级法器制作
+  description: 制作法器制作配方，直到该建筑达到 15 级。
+  _en:
+    name: Reach Artificing Level 15
+    description: Craft Artificing recipes until the building reaches level 15.
+Reach Artificing Level 20:
+  name: 达到 20 级法器制作
+  description: 制作法器制作配方，直到该建筑达到 20 级。要突破 15 级需要一块覆泥泥沼铁。
+  _en:
+    name: Reach Artificing Level 20
+    description: Craft Artificing recipes until the building reaches level 20. It needs an Ooze-coated Miremetal to grow past level 15.
+Reach Artificing Level 25:
+  name: 达到 25 级法器制作
+  description: 制作法器制作配方，直到该建筑达到 25 级。
+  _en:
+    name: Reach Artificing Level 25
+    description: Craft Artificing recipes until the building reaches level 25.
+Reach Artificing Level 5:
+  name: 达到 5 级法器制作
+  description: 制作法器制作配方，直到该建筑达到 5 级。
+  _en:
+    name: Reach Artificing Level 5
+    description: Craft Artificing recipes until the building reaches level 5.
+Reach Blacksmithing Level 10:
+  name: 达到 10 级锻造
+  description: 制作锻造配方，直到该建筑达到 10 级。
+  _en:
+    name: Reach Blacksmithing Level 10
+    description: Craft Blacksmithing recipes until the building reaches level 10.
+Reach Blacksmithing Level 15:
+  name: 达到 15 级锻造
+  description: 制作锻造配方，直到该建筑达到 15 级。
+  _en:
+    name: Reach Blacksmithing Level 15
+    description: Craft Blacksmithing recipes until the building reaches level 15.
+Reach Blacksmithing Level 20:
+  name: 达到 20 级锻造
+  description: 制作锻造配方，直到该建筑达到 20 级。要突破 15 级需要一件精制的锐利之星。
+  _en:
+    name: Reach Blacksmithing Level 20
+    description: Craft Blacksmithing recipes until the building reaches level 20. It needs a Finely-made Sharp Star to grow past level 15.
+Reach Blacksmithing Level 25:
+  name: 达到 25 级锻造
+  description: 制作锻造配方，直到该建筑达到 25 级。
+  _en:
+    name: Reach Blacksmithing Level 25
+    description: Craft Blacksmithing recipes until the building reaches level 25.
+Reach Blacksmithing Level 5:
+  name: 达到 5 级锻造
+  description: 制作锻造配方，直到该建筑达到 5 级。
+  _en:
+    name: Reach Blacksmithing Level 5
+    description: Craft Blacksmithing recipes until the building reaches level 5.
+Reach Jewelcrafting Level 10:
+  name: 达到 10 级珠宝加工
+  description: 制作珠宝加工配方，直到该建筑达到 10 级。要突破 5 级需要一件次级珠宝加工雕像。
+  _en:
+    name: Reach Jewelcrafting Level 10
+    description: Craft Jewelcrafting recipes until the building reaches level 10. It needs a Minor Jewelcrafting Effigy to grow past level 5.
+Reach Jewelcrafting Level 15:
+  name: 达到 15 级珠宝加工
+  description: 制作珠宝加工配方，直到该建筑达到 15 级。
+  _en:
+    name: Reach Jewelcrafting Level 15
+    description: Craft Jewelcrafting recipes until the building reaches level 15.
+Reach Jewelcrafting Level 20:
+  name: 达到 20 级珠宝加工
+  description: 制作珠宝加工配方，直到该建筑达到 20 级。要突破 15 级需要一枚精工泥沼铁戒指。
+  _en:
+    name: Reach Jewelcrafting Level 20
+    description: Craft Jewelcrafting recipes until the building reaches level 20. It needs an Artistically-crafted Miremetal Ring to grow past level 15.
+Reach Jewelcrafting Level 25:
+  name: 达到 25 级珠宝加工
+  description: 制作珠宝加工配方，直到该建筑达到 25 级。
+  _en:
+    name: Reach Jewelcrafting Level 25
+    description: Craft Jewelcrafting recipes until the building reaches level 25.
+Reach Jewelcrafting Level 5:
+  name: 达到 5 级珠宝加工
+  description: 制作珠宝加工配方，直到该建筑达到 5 级。
+  _en:
+    name: Reach Jewelcrafting Level 5
+    description: Craft Jewelcrafting recipes until the building reaches level 5.
+Reach Level 10:
+  name: 达到 10 级
+  description: 持续冒险，直到一名英雄达到 10 级。
+  whisper: Your strength is growing. It has not gone unnoticed.
+  _en:
+    name: Reach Level 10
+    description: Keep adventuring until a hero reaches level 10.
+    whisper: Your strength is growing. It has not gone unnoticed.
+Reach Level 15:
+  name: 达到 15 级
+  description: 持续冒险，直到一名英雄达到 15 级。
+  _en:
+    name: Reach Level 15
+    description: Keep adventuring until a hero reaches level 15.
+Reach Level 20:
+  name: 达到 20 级
+  description: 持续冒险，直到一名英雄达到 20 级。
+  _en:
+    name: Reach Level 20
+    description: Keep adventuring until a hero reaches level 20.
+Reach Level 25:
+  name: 达到 25 级
+  description: 持续冒险，直到一名英雄达到 25 级。
+  _en:
+    name: Reach Level 25
+    description: Keep adventuring until a hero reaches level 25.
+Reach Level 3:
+  name: 达到 3 级
+  description: 在卡琳娜公爵领周边战斗或采集材料，直到一名英雄达到 3 级。
+  _en:
+    name: Reach Level 3
+    description: Fight encounters around the Duchy of Carrina or gather materials until a hero reaches level 3.
+Reach Level 30:
+  name: 达到 30 级
+  description: 持续冒险，直到一名英雄达到 30 级。
+  _en:
+    name: Reach Level 30
+    description: Keep adventuring until a hero reaches level 30.
+Reach Level 35:
+  name: 达到 35 级
+  description: 持续冒险，直到一名英雄达到 35 级。
+  _en:
+    name: Reach Level 35
+    description: Keep adventuring until a hero reaches level 35.
+Reach Level 40:
+  name: 达到 40 级
+  description: 持续冒险，直到一名英雄达到 40 级。
+  _en:
+    name: Reach Level 40
+    description: Keep adventuring until a hero reaches level 40.
+Reach Level 45:
+  name: 达到 45 级
+  description: 持续冒险，直到一名英雄达到 45 级。
+  _en:
+    name: Reach Level 45
+    description: Keep adventuring until a hero reaches level 45.
+Reach Level 5:
+  name: 达到 5 级
+  description: 持续冒险，直到一名英雄达到 5 级。
+  _en:
+    name: Reach Level 5
+    description: Keep adventuring until a hero reaches level 5.
+Reach Level 50:
+  name: 达到 50 级
+  description: 持续冒险，直到一名英雄达到 50 级。
+  _en:
+    name: Reach Level 50
+    description: Keep adventuring until a hero reaches level 50.
+Reach Level 55:
+  name: 达到 55 级
+  description: 持续冒险，直到一名英雄达到 55 级。
+  _en:
+    name: Reach Level 55
+    description: Keep adventuring until a hero reaches level 55.
+Reach Level 60:
+  name: 达到 60 级
+  description: 持续冒险，直到一名英雄达到 60 级。
+  _en:
+    name: Reach Level 60
+    description: Keep adventuring until a hero reaches level 60.
+Reach Tailoring Level 10:
+  name: 达到 10 级裁缝
+  description: 制作裁缝配方，直到该建筑达到 10 级。要突破 5 级需要一件次级裁缝雕像。
+  _en:
+    name: Reach Tailoring Level 10
+    description: Craft Tailoring recipes until the building reaches level 10. It needs a Minor Tailoring Effigy to grow past level 5.
+Reach Tailoring Level 15:
+  name: 达到 15 级裁缝
+  description: 制作裁缝配方，直到该建筑达到 15 级。
+  _en:
+    name: Reach Tailoring Level 15
+    description: Craft Tailoring recipes until the building reaches level 15.
+Reach Tailoring Level 20:
+  name: 达到 20 级裁缝
+  description: 制作裁缝配方，直到该建筑达到 20 级。要突破 15 级需要一只充绒绒布生物。
+  _en:
+    name: Reach Tailoring Level 20
+    description: Craft Tailoring recipes until the building reaches level 20. It needs a Fluff-filled Plushy Creature to grow past level 15.
+Reach Tailoring Level 25:
+  name: 达到 25 级裁缝
+  description: 制作裁缝配方，直到该建筑达到 25 级。
+  _en:
+    name: Reach Tailoring Level 25
+    description: Craft Tailoring recipes until the building reaches level 25.
+Reach Tailoring Level 5:
+  name: 达到 5 级裁缝
+  description: 制作裁缝配方，直到该建筑达到 5 级。
+  _en:
+    name: Reach Tailoring Level 5
+    description: Craft Tailoring recipes until the building reaches level 5.
+Reach Woodworking Level 10:
+  name: 达到 10 级木工
+  description: 制作木工配方，直到该建筑达到 10 级。要突破 5 级需要一件次级木工雕像。
+  _en:
+    name: Reach Woodworking Level 10
+    description: Craft Woodworking recipes until the building reaches level 10. It needs a Minor Woodworking Effigy to grow past level 5.
+Reach Woodworking Level 15:
+  name: 达到 15 级木工
+  description: 制作木工配方，直到该建筑达到 15 级。
+  _en:
+    name: Reach Woodworking Level 15
+    description: Craft Woodworking recipes until the building reaches level 15.
+Reach Woodworking Level 20:
+  name: 达到 20 级木工
+  description: 制作木工配方，直到该建筑达到 20 级。要突破 15 级需要一件注泥绘图工具。
+  _en:
+    name: Reach Woodworking Level 20
+    description: Craft Woodworking recipes until the building reaches level 20. It needs an Ooze-filled Drawing Tool to grow past level 15.
+Reach Woodworking Level 25:
+  name: 达到 25 级木工
+  description: 制作木工配方，直到该建筑达到 25 级。
+  _en:
+    name: Reach Woodworking Level 25
+    description: Craft Woodworking recipes until the building reaches level 25.
+Reach Woodworking Level 5:
+  name: 达到 5 级木工
+  description: 制作木工配方，直到该建筑达到 5 级。
+  _en:
+    name: Reach Woodworking Level 5
+    description: Craft Woodworking recipes until the building reaches level 5.
+Rescue Dekar Anten:
+  name: 营救德卡尔安腾
+  description: 清剿哥布史莱姆神殿，救出德卡尔·安腾。
+  whisper: Some would say he got lost in the ruins. I say the ruins lost him.
+  _en:
+    name: Rescue Dekar Anten
+    description: Clear the Gobslime Temple to rescue Dekar Anten.
+    whisper: Some would say he got lost in the ruins. I say the ruins lost him.
+Rescue Sefirah Hornacis:
+  name: 营救塞菲拉霍纳西斯
+  description: 前往嶙峋泥沼，从悲惨泥沼中救出塞菲拉·霍纳西斯。
+  whisper: No explorer is truly safe from the Mire. The fault lies entirely with Fel, that fiend.
+  _en:
+    name: Rescue Sefirah Hornacis
+    description: Head to the Craggled Mire and rescue Sefirah Hornacis from the Miserable Mire.
+    whisper: No explorer is truly safe from the Mire. The fault lies entirely with Fel, that fiend.
+Rescue Selan Rose:
+  name: 营救赛兰萝丝
+  description: 进入沙环阵，寻找被阿克罗基俘获的拉尔西亚市民赛兰·萝丝。
+  whisper: She walked the sands and landed on an Akroki altar. Another one saved.
+  _en:
+    name: Rescue Selan Rose
+    description: Enter Sandhenge and seek Selan Rose, a Larsian citizen captured by the Akroki.
+    whisper: She walked the sands and landed on an Akroki altar. Another one saved.
+Rescue Weaver Welch:
+  name: 营救织者韦尔奇
+  description: 织者韦尔奇被囚于蜘蛛塔。救出她以获得你的第一名工人。
+  whisper: One of the Lost has been brought back, eh? She'll help you greatly.
+  _en:
+    name: Rescue Weaver Welch
+    description: Weaver Welch is held captive in the Spider Tower. Rescue her to obtain your first worker.
+    whisper: One of the Lost has been brought back, eh? She'll help you greatly.
+Train with Elfen Ledi:
+  name: 训练与精灵蕾迪
+  description: 拜访精灵·蕾迪，让一名英雄学会她的一项教导。
+  _en:
+    name: Train with Elfen Ledi
+    description: Visit Elfen Ledi and have a hero learn one of her teachings.
+Train with Maxim Tasnica:
+  name: 训练与马克西姆塔斯尼卡
+  description: 将一枚幽暗护符交给嶙峋泥沼的马克西姆·塔斯尼卡，让一名英雄学会他的一项教导。
+  _en:
+    name: Train with Maxim Tasnica
+    description: Bring a Cimmerian charm to Maxim Tasnica in the Craggled Mire and have a hero learn one of his teachings.
+Train with Reyn Astra:
+  name: 训练与雷恩星芒
+  description: 拜访雷恩·阿斯特拉，让一名英雄学会他的一项教导。
+  _en:
+    name: Train with Reyn Astra
+    description: Visit Reyn Astra and have a hero learn one of his teachings.
+Train with Stona Lowe:
+  name: 训练与石娜洛
+  description: 拜访石娜·洛，让一名英雄学会她的一项教导。
+  _en:
+    name: Train with Stona Lowe
+    description: Visit Stona Lowe and have a hero learn one of her teachings.
+Upgrade the Shrine of Culcula:
+  name: 库尔库拉之升级神龛
+  description: 在库尔库拉神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
+  whisper: I remember Culcula. They were the first cartographer the realm had. Their talent for getting lost made them exceptional at it.
+  _en:
+    name: Upgrade the Shrine of Culcula
+    description: Make an offering at the Shrine of Culcula to raise it to level 1, then pray there for its blessing.
+    whisper: I remember Culcula. They were the first cartographer the realm had. Their talent for getting lost made them exceptional at it.
+Upgrade the Shrine of Medina:
+  name: 梅迪娜之升级神龛
+  description: 在梅迪娜神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
+  whisper: Ah, Medina. An immeasurable talent for growth. I see her sunflowers persist even to this day. A shame that she's no longer around.
+  _en:
+    name: Upgrade the Shrine of Medina
+    description: Make an offering at the Shrine of Medina to raise it to level 1, then pray there for its blessing.
+    whisper: Ah, Medina. An immeasurable talent for growth. I see her sunflowers persist even to this day. A shame that she's no longer around.
+Upgrade the Shrine of Parcilyte:
+  name: 帕西莱特之升级神龛
+  description: 在帕西莱特神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
+  whisper: The orcs remember Parcilyte. She was my champion, and she was a damn good general.
+  _en:
+    name: Upgrade the Shrine of Parcilyte
+    description: Make an offering at the Shrine of Parcilyte to raise it to level 1, then pray there for its blessing.
+    whisper: The orcs remember Parcilyte. She was my champion, and she was a damn good general.
+Upgrade the Shrine of the Founder:
+  name: 创始者之升级神龛
+  description: 在创始者神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
+  whisper: How quaint - a shrine dedicated to me. I'm right here, you know.
+  _en:
+    name: Upgrade the Shrine of the Founder
+    description: Make an offering at the Shrine of the Founder to raise it to level 1, then pray there for its blessing.
+    whisper: How quaint - a shrine dedicated to me. I'm right here, you know.
+Visit Elfheim:
+  name: 拜访精灵乡
+  description: 拜访厄登林地的精灵城镇精灵乡。
+  whisper: Elfheim hasn't changed in all this time. They've waited patiently for my help; I only wish I could've given it to them sooner.
+  _en:
+    name: Visit Elfheim
+    description: Visit the elven town of Elfheim in the Erden Woodland.
+    whisper: Elfheim hasn't changed in all this time. They've waited patiently for my help; I only wish I could've given it to them sooner.
+Visit Larsia:
+  name: 拜访拉尔西亚
+  description: 穿过拉尔西亚通道进入拉尔西亚沙漠，并拜访拉尔西亚镇。
+  whisper: Ah, Larsia. It looks so different now. It seems even I've forgotten what it used to be.
+  _en:
+    name: Visit Larsia
+    description: Cross the Larsian Traverse into the Larsian Desert and visit the town of Larsia.
+    whisper: Ah, Larsia. It looks so different now. It seems even I've forgotten what it used to be.

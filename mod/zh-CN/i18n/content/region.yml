@@ -1,0 +1,48 @@
+Astral Observatory:
+  name: 星界观测台
+  description: 一处无时无空之地。俯瞰世界之巅。这里有万物，这里也空无一物。除了遗忘恶魔费尔。在这里，你将记起一切。我希望如此。
+  _en:
+    name: Astral Observatory
+    description: A place of no time and no space. A view from the top of the world. Here, there is everything. Here, there is nothing. Nothing except the Demon of Forgetting, Fel. Here, you'll remember everything. I hope.
+Carrina:
+  name: 卡琳娜
+  description: 创始者的家园，也是唯一还记得自己的地方。花田遍布，矿藏待采，林木待伐。资源丰饶，哥布林也一样多。至少他们不全是坏的。
+  _en:
+    name: Carrina
+    description: Home of the Founder, and the only place that remembers itself. Filled with flowery fields, mines ripe for the taking, and woods ready to be felled. The resources are plentiful, but so are the goblins. At least they're not all bad.
+Craggled Mire:
+  name: 嶙峋泥沼
+  description: 一片介于群山之间的沼泽，也是亡者重返世间作祟之地。兽人的家园，他们追寻更深的知识与亡者的联系。此举果实可疑，但终究是果实。
+  _en:
+    name: Craggled Mire
+    description: A bog seated between the mountains, and a place where the dead come back to haunt the world. Home of the orcs, who pursue greater knowledge and a relationship with the dead. Such an act bears questionable fruit, but fruit all the same.
+Erden Woodland:
+  name: 厄登林地
+  description: 一片宁静的林地，精灵的家园。精灵乡居于中心，但恶魔潜伏在每个角落，等着打乱平静，腐化更多人归顺其道。无处可去时，很难逃离。
+  _en:
+    name: Erden Woodland
+    description: A serene woodland, and home of the elves. Elfheim sits at the center, but demons lurk around every corner, waiting for their chance to disrupt the peace and corrupt more to their way of life. It's hard to escape when there's nowhere to go.
+Fel Summit:
+  name: 费尔山顶
+  description: 一片被无数山脉割裂的广袤冻原。费尔在此聚集资源，为其最精锐备战。地形残酷，风势凛冽，积雪几乎无法通行。但你仍须坚持。
+  _en:
+    name: Fel Summit
+    description: A vast expanse of tundra broken up by myriad mountain ranges. Here, the Fel gather resources to prepare their most elite for war. The terrain is cruel, the winds harsh, and the snow nigh unnavigable. Yet, you must persist.
+Felway:
+  name: 费尔路
+  description: 费尔的前线——正是这些恶魔引发了断裂。在这里，他们过着寻常日子：做饭、狩猎、耕作，与宠物和谐相处。可惜你们无法共存。
+  _en:
+    name: Felway
+    description: Frontline of the Fel, the demons who caused the Sundering. Here, they live ordinary lives. They cook, they hunt, they farm, and they live in harmony with their pets. It's a shame you can't coexist.
+Larsian Desert:
+  name: 拉尔西安沙漠
+  description: 这里曾郁郁葱葱，如今大地只记得荒凉。这就是拉尔西亚人的家。一个水源日渐枯竭、又时时面临阿克罗基劫掠的家。真是艰难的生活。
+  _en:
+    name: Larsian Desert
+    description: Once lush, the land has forgotten all but desolation. This is what the Larsian people call home. A home filled with dwindling water supplies, and the constant threat of being raided by the Akroki. What a life it is.
+Templar's Retreat:
+  name: 圣殿骑士营地
+  description: 一处幽灵洞窟，一座神秘神龛。圣殿骑士在此礼拜、研究，并召唤失落者的精魂。他们以多种方式失落：失于时间，失于空间，却总能找到归途。他们一向如此。
+  _en:
+    name: Templar's Retreat
+    description: 'A ghostly cavern, a mystical shrine. Here, templars worship, research, and summon the spirits of the lost. Lost in many ways: lost in time, lost in space, and yet they find their way back somehow. They always do.'

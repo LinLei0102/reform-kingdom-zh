@@ -1,0 +1,714 @@
+Artistically-crafted Miremetal Ring:
+  name: 精工泥沼铁戒指
+  description: 一枚泥沼铁小戒指，镶着一颗可爱的橄榄石。更偏艺术而非实用。
+  _en:
+    name: Artistically-crafted Miremetal Ring
+    description: A small ring made of miremetal, set with a lovely peridot. It's more artistic than useful.
+Blank Playing Card:
+  name: 空白扑克牌
+  description: 骗子的挚友——一张空白扑克牌，用来摆布与你玩牌的人。
+  _en:
+    name: Blank Playing Card
+    description: A tricksters best friend - a blank playing card to manipulate those you play games with.
+Blank Templar Scroll:
+  name: 空白圣殿卷轴
+  description: 一卷从圣殿骑士处取得的卷轴，上面尚未写任何字。虽是空白，却带着强烈的魔法气息。
+  _en:
+    name: Blank Templar Scroll
+    description: A scroll taken from a templar before anything was written on it. It possesses an intense magical aura despite being blank.
+Broken Zelk Doll:
+  name: 破损的泽尔克人偶
+  description: 众多与泽尔克人同葬的人偶之一。这一个没能经受住时间的考验。
+  _en:
+    name: Broken Zelk Doll
+    description: One of many dolls buried with the Zelk. This one did not survive the test of time.
+Brother Figurine:
+  name: 兄弟雕像
+  description: 一尊由妹妹赠予兄长的雕像。他走在为他铺就的路上。
+  _en:
+    name: Brother Figurine
+    description: A figurine gifted from a sister to a brother. He walks the path set forth for him.
+Cane of Etheria:
+  name: 埃瑟里亚手杖
+  description: 一根散发魔法能量的红色手杖。在另一个世界，握住它便会产生实体化的能量。
+  _en:
+    name: Cane of Etheria
+    description: A red cane emanating magical energy. In another world, holding it would create tangible energy.
+Chillspikes:
+  name: 寒刺
+  description: 一套冰冻的尖刺，凡霜之造物走过之处都会散落在雪原上。
+  _en:
+    name: Chillspikes
+    description: A frozen set of spikes that litter the snowlands anywhere frost constructs walk.
+Copper Catcher:
+  name: 捕铜器
+  description: 一件哥布林用来接住河中漂过之铜的粗糙工具。看起来不太管用。
+  _en:
+    name: Copper Catcher
+    description: A crude tool used by goblins to catch copper as it floats by in the river. It doesn't look very effective.
+Copper Pickaxe:
+  name: 铜镐
+  description: 一把铜镐，唯一用途就是挖到更多铜。
+  _en:
+    name: Copper Pickaxe
+    description: A pickaxe made of copper, for the simple purpose of getting more copper.
+Craggle Pebble:
+  name: 嶙峋卵石
+  description: 一小块被嶙峋泥沼兽人当作货币的金属。它有助于揭示通往圣殿骑士营地的路。
+  _en:
+    name: Craggle Pebble
+    description: A small chunk of metal used as currency by the Craggled Mire orcs. It helps reveal the way to Templar's Retreat.
+Crude Treasure Map:
+  name: 粗糙藏宝图
+  description: 一张画得粗糙的藏宝图，似乎指向……你买下它的那个地方。
+  _en:
+    name: Crude Treasure Map
+    description: A crudely-drawn treasure map that seems to lead... to exactly where you bought it.
+Cyclops Skull:
+  name: 独眼巨人颅骨
+  description: 一颗只有一个眼窝的大颅骨，发现于嶙峋泥沼的一处陵墓。
+  _en:
+    name: Cyclops Skull
+    description: A large skull with one eye hole, found in a Craggled Mire mausoleum.
+Darkway Torch:
+  name: 暗路火把
+  description: 一支取自恶魔洞窟墙壁的火把。它照亮通往未知的前路。
+  _en:
+    name: Darkway Torch
+    description: A torch taken from the walls of a demonic cave. It lights the way forward into the unknown.
+Deadwoods Sunflower:
+  name: 枯木向日葵
+  description: 一朵在枯木林中发现的灿烂向日葵。周围植物皆已枯死，它们却似乎在此繁茂。
+  _en:
+    name: Deadwoods Sunflower
+    description: A beaming sunflower found in the Deadwoods. Despite all the other dead plant growth, these seem to thrive there.
+Demon Supply Pouch:
+  name: 恶魔补给小袋
+  description: 一只装满恶魔召唤与腐化用品的袋子。
+  _en:
+    name: Demon Supply Pouch
+    description: A small pouch filled with demonic summoning and corrupting supplies.
+Desertcrab Claw:
+  name: 沙漠蟹爪
+  description: 一只在拉尔西亚沙漠常被食用的蟹钳。看起来太老旧，恐怕不好吃。
+  _en:
+    name: Desertcrab Claw
+    description: The claw of a crab often used as food in the Larsia Desert. It looks too aged to be tasty.
+Elven Dowsing Bangle:
+  name: 精灵探水手镯
+  description: 一只精灵斥候用来辨认方向的镯子。
+  _en:
+    name: Elven Dowsing Bangle
+    description: A bangle used by elven scouts to help find their way.
+Elven Leaf:
+  name: 精灵叶
+  description: 一枚精灵持有的叶形徽记，象征他们与森林的同心。
+  _en:
+    name: Elven Leaf
+    description: A leaf emblem held by elves to symbolize their unity with the forest.
+Elven Satchel:
+  name: 精灵背包
+  description: 一只小精灵背包，装着水、口粮和其他简单的冒险物资。丢在残骸上对谁都没好处。
+  _en:
+    name: Elven Satchel
+    description: A small elven satchel filled with water, rations, and other simple adventuring goods. It doesn't do anyone any good lost on a wreck.
+Elven Staffrune Book:
+  name: 精灵法杖符文书
+  description: 一本教读者以精灵之法使用法杖的书。
+  _en:
+    name: Elven Staffrune Book
+    description: A book that teaches the reader to use staves the elven way.
+Elvish Boomerang:
+  name: 精灵回旋镖
+  description: 一件罕见的娱乐器具，发给某些年轻精灵练习灵巧度。
+  _en:
+    name: Elvish Boomerang
+    description: A rare entertainment tool given to some young elves to practice their dexterity.
+Failed Frostcores:
+  name: 失败霜核
+  description: 未能通过精炼的霜核。不过作为魔法物品仍有几分用处。
+  _en:
+    name: Failed Frostcores
+    description: Frostcores that failed the refinement process. They still provide some utility as magical items, though.
+Fel Ancient Magic Helm:
+  name: 费尔远古魔法盔
+  description: 一顶古代恶魔施法者所戴的头盔。它让他们看不太清，却能从中眼射出强力魔法。
+  _en:
+    name: Fel Ancient Magic Helm
+    description: A helm worn by ancient demon spellcasters. It didn't let them see very well, but fired potent magic from the center eye.
+Fel Crown:
+  name: 费尔王冠
+  description: 一顶由第一次对公爵领发动战争的恶魔首领所戴的王冠。
+  _en:
+    name: Fel Crown
+    description: A crown worn by the leader of the demons from the first war waged on the Duchy.
+Fel Demon Feather:
+  name: 费尔恶魔羽毛
+  description: 一根折断的羽毛，从一只费尔恶魔的翅膀上扯下。它提醒着世人：邪恶仍侵染着这个世界。
+  _en:
+    name: Fel Demon Feather
+    description: A broken feather, torn from the wing of a fel demon. It stands as a reminder of the evil that infests the world.
+Fel Knightcrest Shield:
+  name: 费尔骑士纹章盾
+  description: 一面古老的木盾，由第一次对公爵领发动战争的恶魔所使用。
+  _en:
+    name: Fel Knightcrest Shield
+    description: An ancient wooden shield used by the first demons who waged war on the Duchy.
+Fel Sewing Gloves:
+  name: 费尔缝纫手套
+  description: 一双缝纫手套，用于将费尔精华织入每一件作品。
+  _en:
+    name: Fel Sewing Gloves
+    description: A pair of sewing gloves used to weave fel essence into every craft.
+Fel Sword Prototype:
+  name: 费尔剑原型
+  description: 一把古老的剑，由第一次对公爵领发动战争的恶魔所使用。
+  _en:
+    name: Fel Sword Prototype
+    description: An ancient sword used by the first demons who waged war on the Duchy.
+Finely-made Sharp Star:
+  name: 精制锐利星
+  description: 一件以精湛锻造技艺制成的小星星。说不定能当武器使。
+  _en:
+    name: Finely-made Sharp Star
+    description: A small star made with excellent blacksmithing techniques. Maybe it could be used as a weapon.
+Fluff-filled Plushy Creature:
+  name: 充绒绒布生物
+  description: 一只以最精细的线与绒制成的小生物，两颗宝石作眼。真可爱！
+  _en:
+    name: Fluff-filled Plushy Creature
+    description: A tiny creature made of the finest threading and fluff, with two gems for eyes. It's cute!
+Food-eating Prototype:
+  name: 吞食原型
+  description: 一件失败的装置，原本用于在两个恶魔使用者之间调和法力波。它在餐桌上获得了新生。
+  _en:
+    name: Food-eating Prototype
+    description: A failed device, originally meant to tune mana waves between two demon users. It found new life on the dinner table.
+Founder's Thoughts:
+  name: 创始者思绪
+  description: 创始者的思绪，盘旋而空灵。低语短暂却深刻。卡琳娜在呼唤你！
+  _en:
+    name: Founder's Thoughts
+    description: Thoughts from the Founder, swirling and ethereal. The whispers are ephemeral but profound. Carrina calls to you!
+Founding Stone:
+  name: 奠基石
+  description: 一块用于奠定王国的石头。据说它具有魔力。
+  _en:
+    name: Founding Stone
+    description: A stone that was used to found the kingdom. It is said to have magical properties.
+Ghost Orbs:
+  name: 幽灵宝珠
+  description: 一套灵质宝珠。以法器制作工具凝缩幽灵精华制成，因此可以实体化。
+  _en:
+    name: Ghost Orbs
+    description: A set of ethereal orbs. These are made by condensing ghostly essence with artificing tools, and are then made tangible as a result.
+Goblin Ruby:
+  name: 哥布林红宝石
+  description: 一颗从某群低阶哥布林那里偷来的红宝石。它们把它当作首领来崇拜，而它也带来了它们的覆灭。
+  _en:
+    name: Goblin Ruby
+    description: A ruby pilfered from some very low level goblins. They worshipped it as a leader and it brought their demise.
+Gobslime Flower:
+  name: 哥布史莱姆花
+  description: 一朵以哥布史莱姆神殿命名的花，只在该处生长。
+  _en:
+    name: Gobslime Flower
+    description: A flower named after the Gobslime Shrine, the only place it grows.
+Gobsweet:
+  name: 哥布甜
+  description: 哥布林能承受的最甜的糖。
+  _en:
+    name: Gobsweet
+    description: The sweetest candy a goblin can handle.
+Gobweb:
+  name: 哥布网
+  description: 一张再无用处、无法捕食的废网。它暴露了蜘蛛塔的存在。
+  _en:
+    name: Gobweb
+    description: A useless web that can no longer serve the purpose of catching food. It reveals the presence of the Spider Tower.
+Golden Orc Skull:
+  name: 黄金兽人颅骨
+  description: 一颗金色的兽人颅骨。它让人不禁要问：兽人到底是盗墓贼还是匠人？
+  _en:
+    name: Golden Orc Skull
+    description: A golden orc skull. It raises the question of whether orcs are graverobbers or artisans.
+Griffin Feather:
+  name: 狮鹫羽毛
+  description: 一根取自神秘狮鹫的魔法羽毛。精灵珍视此物，持有一根便会莫名有财富上门。
+  _en:
+    name: Griffin Feather
+    description: A magical feather taken from a mystical griffin. These are treasured by elves, and having one makes wealth mysteriously appear.
+Jelly Flower:
+  name: 果冻花
+  description: 一朵被史莱姆果冻整个包住的花。
+  _en:
+    name: Jelly Flower
+    description: A flower encased entirely in slime jelly.
+Larsian House Model:
+  name: 拉尔西安之家模型
+  description: 一座拉尔西亚房屋的小模型，以仅在拉尔西亚国王守护的矿中才有的特殊材料制成。
+  _en:
+    name: Larsian House Model
+    description: A small model of a Larsian house made of a special material found only in mines protected by the Larsian king.
+Memory of the Akroki:
+  name: 阿克罗基之记忆
+  description: 关于那些被冻结在时空中、身披寒意的阿克罗基的记忆。
+  _en:
+    name: Memory of the Akroki
+    description: A memory of the chilled Akroki, frozen in space, frozen in time.
+Memory of the Cimmerians:
+  name: 幽暗人之记忆
+  description: 关于那些认清自己在世间位置并全心拥抱它的人的记忆。
+  _en:
+    name: Memory of the Cimmerians
+    description: A memory of those who realize their place in the world and embrace it fully.
+Memory of the Fallen:
+  name: 陨落之记忆
+  description: 一个无名兽人的鲜活记忆。他持斧不为战斗，而为伐木。他在清澈水畔建起家园，激励着更多人追随他的脚步。
+  _en:
+    name: Memory of the Fallen
+    description: A vivid memory of a nameless orc. He wields an axe not for combat, but to chop down trees. He builds a home, surrounded by crystal clear waters. He inspires many more to follow in his footsteps.
+Memory of the Fel:
+  name: 费尔之记忆
+  description: 没有人该被遗忘，连费尔也不该——即便他们造成了那样的惨剧。这颗由狂战士们携带的石头，会与所有触碰它的人共鸣，令其充满嗜血之欲。
+  _en:
+    name: Memory of the Fel
+    description: No one deserves to be forgotten, not even the Fel. Not even with the tragedy they wrought. This stone, carried by the berserkers, resonates with all who touch it and fill them with bloodlust.
+Memory of the Forgetter:
+  name: 遗忘者之记忆
+  description: 一个无名噬时者的鲜活记忆。他穿行于时空之中，吞噬了无数记忆。他贪求一切，吞噬一切。他的结局恰如其分：他将被记作遗忘者。
+  _en:
+    name: Memory of the Forgetter
+    description: 'A vivid memory of a nameless chronovore. He traveled through time and space. He devoured so many memories. He covets all, he consumes all. His end is fitting: he will be remembered as the Forgetter.'
+Memory of the Guardians:
+  name: 守护者之记忆
+  description: 关于那些守护林地免受危险之人的记忆。见到它，便足以让守护者从其流放中归来。
+  _en:
+    name: Memory of the Guardians
+    description: A memory of those who protect the Woodlands from danger. Seeing it is enough to bring the protectors back from their exile.
+Memory of the Hungry:
+  name: 饥饿之记忆
+  description: 一个无名匠人的鲜活记忆。她敏锐无双、技艺无匹，造出奇妙的机械。她以名为「魔法」的神秘力量驱动它们，不知疲倦地创造，只为达成梦想。
+  _en:
+    name: Memory of the Hungry
+    description: A vivid memory of a nameless artisan. Unparalleled in acuity, unrivaled in practice, she creates machines of wonder. She powers them with a mysterious force called "magic". She tirelessly creates to achieve her dream.
+Memory of the Hunters:
+  name: 猎手之记忆
+  description: 一个无名精灵的鲜活记忆。他手持弓穿行林中，射出三箭，各中其一：一蛇、一狼、一蛛。他作为猎手的本领无人能及。
+  _en:
+    name: Memory of the Hunters
+    description: 'A vivid memory of a nameless elf. He runs through the woods, bow in hand. He looses 3 arrows, and each of them hit: a snake, a wolf, and a spider. His prowess as a hunter is unmatched.'
+Memory of the Land:
+  name: 之地之记忆
+  description: 一个无名农夫的鲜活记忆。她在拉尔西亚周边的沃土上种花。附近的河流充沛，山间瀑布带来清冽净水。
+  _en:
+    name: Memory of the Land
+    description: A vivid memory of a nameless farmer. She grows flowers in the fertile land surrounding Larsia. The nearby river flows with vigor, and a waterfall from the mountain range brings fresh, clean water.
+Memory of the Lost Rulers:
+  name: 失落统治者之记忆
+  description: 关于那些统治者的记忆。他们以铁腕统治。他们被遗忘了，却没有被原谅。
+  _en:
+    name: Memory of the Lost Rulers
+    description: A memory of those who ruled. They ruled with power, with an iron fist. They were forgotten, but not forgiven.
+Memory of the Makers:
+  name: 制作者之记忆
+  description: 关于那些帮助库尔库拉在艰难之地开辟道路的人的记忆。他们人数众多，人人手持镐子。
+  _en:
+    name: Memory of the Makers
+    description: A memory of those who helped Culcula make paths where it was tough to. They are many, and they all carry pickaxes.
+Memory of the Ritualists:
+  name: 祭仪者之记忆
+  description: 一个无名苦修者的鲜活记忆。黎明祈祷，夜晚宴饮。山间一座幽静的神殿是他的家。他引领着许多像他一样的人。
+  _en:
+    name: Memory of the Ritualists
+    description: A vivid memory of a nameless ascetic. By dawn, they pray. By evening, they feast. A secluded temple in the mountains is where they call home. They lead many like them.
+Minor Artificing Effigy:
+  name: 次级法器制作雕像
+  description: 一套以魔法能量铸成的小珠宝。
+  _en:
+    name: Minor Artificing Effigy
+    description: A small jewel set forged with magic energies.
+Minor Blacksmithing Effigy:
+  name: 次级锻造雕像
+  description: 一套合并成徽记的小型剑饰。
+  _en:
+    name: Minor Blacksmithing Effigy
+    description: A small set of tiny swords merged together to create an emblem.
+Minor Jewelcrafting Effigy:
+  name: 次级珠宝加工雕像
+  description: 一大块由小块孔雀石合成的孔雀石。
+  _en:
+    name: Minor Jewelcrafting Effigy
+    description: A large piece of malachite made from smaller pieces of malachite.
+Minor Tailoring Effigy:
+  name: 次级裁缝雕像
+  description: 一朵用线头和布片缝成的小花。
+  _en:
+    name: Minor Tailoring Effigy
+    description: A small flower stitched together from scraps of thread and cloth.
+Minor Woodworking Effigy:
+  name: 次级木工雕像
+  description: 一块由单个木节削成的小木板。
+  _en:
+    name: Minor Woodworking Effigy
+    description: A small wooden slab whittled from a single knot of wood.
+Mirefrog Tongue:
+  name: 泥沼蛙舌
+  description: 一条从嶙峋泥沼的蛙类身上取下的小而腐坏的舌头。
+  _en:
+    name: Mirefrog Tongue
+    description: A tiny, rotting tongue taken from the frogs of Craggled Mire.
+Mystical Mirror:
+  name: 神秘镜
+  description: 一面手镜，幽暗神殿一带常用来照见自我。使用者会渐渐看穿自己。
+  _en:
+    name: Mystical Mirror
+    description: A hand mirror, often used for self reflection in the Cimmerian Temple area. Those who use it slowly see through themselves.
+Ooze-coated Miremetal:
+  name: 覆泥泥沼铁
+  description: 一块鲜艳而具魔力的泥沼铁锭，覆着魔法黏液。
+  _en:
+    name: Ooze-coated Miremetal
+    description: A vibrantly magical miremetal ingot coated in magical ooze.
+Ooze-filled Drawing Tool:
+  name: 注泥绘图工具
+  description: 一件用于绘制复杂魔法阵的小型木制工具。魔法黏液充盈其中，使其成为强力器具。
+  _en:
+    name: Ooze-filled Drawing Tool
+    description: A small wooden tool used to draw complex magical circles. Magic ooze fills it, making it a potent tool.
+Outlaw Flag:
+  name: 亡命徒旗帜
+  description: 一面叛逆精灵用来在荒野中彼此相认的旗帜。
+  _en:
+    name: Outlaw Flag
+    description: A flag used by rebellious elves to find one another in the wild.
+Purple Lotus:
+  name: 紫莲花
+  description: 一朵在森林遗迹附近纯净空地中发现的莲花。
+  _en:
+    name: Purple Lotus
+    description: A lotus found in a pristine clearing near a forest ruin.
+Ritual Crown:
+  name: 仪式王冠
+  description: 一顶精灵在圣所或恶魔之地举行仪式时所戴的王冠。
+  _en:
+    name: Ritual Crown
+    description: A crown worn by elves conducting rituals in sacred or demonic places.
+Ritualistic Fel Tines:
+  name: 仪式费尔叉齿
+  description: 一件能发出萦绕之音的乐器，常为恶魔信徒与恶魔本身所用。其乐声可从远处召唤恶魔生物。
+  _en:
+    name: Ritualistic Fel Tines
+    description: A musical instrument that produces haunting tones, often utilized by demonic worshippers and demons themselves. The music it produces can summon demonic creatures from afar.
+Safety Float:
+  name: 安全浮空
+  description: 一件浮具，许多人用它漂过卡琳娜激流。
+  _en:
+    name: Safety Float
+    description: A floatation device used by many to swim in the Carrina Rapids.
+Salt Barrel:
+  name: 盐桶
+  description: 一只装着海量盐的木桶。
+  _en:
+    name: Salt Barrel
+    description: A barrel containing an enormous amount of salt.
+Sandslime Kataclump:
+  name: 沙史莱姆卡塔团
+  description: 一颗红色大史莱姆核，裹着一层又一层沙。
+  _en:
+    name: Sandslime Kataclump
+    description: A large red slime core coated in layer upon layer of sand.
+Shiny Hat:
+  name: 闪亮帽
+  description: 一顶在沙漠中反射阳光的亮帽。想法不错，做工很差。
+  _en:
+    name: Shiny Hat
+    description: A shiny hat that reflects the sun in the desert. The idea is good, but the execution is poor.
+Sister Figurine:
+  name: 姐妹雕像
+  description: 一尊由兄长赠予妹妹的雕像。她走在一条非常规的路上。
+  _en:
+    name: Sister Figurine
+    description: A figurine gifted from a brother to a sister. She travels an unconvential path.
+Slime Chunks:
+  name: 史莱姆碎块
+  description: 一块被黏稠黏液整个包住的石头。
+  _en:
+    name: Slime Chunks
+    description: A rock encased entirely in viscious slime.
+Slime Eggs:
+  name: 史莱姆卵
+  description: 卖你这东西的哥布林坚称史莱姆会下蛋，而这些是尚未孵化的史莱姆。
+  _en:
+    name: Slime Eggs
+    description: The goblin you bought this from insists that slimes lay eggs, and that these are unhatched slimes.
+Smuggler's Knapsack:
+  name: 走私者背包
+  description: 走私者用来隐秘运送大件货物的背包。
+  _en:
+    name: Smuggler's Knapsack
+    description: A knapsack used by smugglers to transport large goods covertly.
+Smuggler's Pouch:
+  name: 走私者小袋
+  description: 一个走私者用来隐秘运送小件货物的袋子。
+  _en:
+    name: Smuggler's Pouch
+    description: A pouch used by smugglers to transport small goods covertly.
+Soul Cubes:
+  name: 魂方块
+  description: 由幽灵之力速冻而成的、不完美也不完整的霜魂精华方块。
+  _en:
+    name: Soul Cubes
+    description: Imperfect and incomplete cubes of frostsoul essence, created by ghostly energies being flash-frozen.
+Soul Totem:
+  name: 魂图腾
+  description: 一根古怪的冬之图腾，会吸引各色精魂前来。
+  _en:
+    name: Soul Totem
+    description: A strange, wintry totem that attracts all manner of spirits to it.
+Stuffed Panda Bear Plushie:
+  name: 填充熊猫熊玩偶
+  description: 一只保存完好的填充熊猫玩偶。又蓬松又可爱！
+  _en:
+    name: Stuffed Panda Bear Plushie
+    description: A well-kept stuffed panda bear plushie. It's as fuzzy as it is adorable!
+Swamp Clam:
+  name: 沼泽蛤
+  description: 一只在沼泽中发现的蛤。沼泽的哥布林觉得它很美味。
+  _en:
+    name: Swamp Clam
+    description: A clam found in the swamp. The goblins of the swamp found these to be delicious.
+Templar Summoning Scroll:
+  name: 圣殿骑士召唤卷轴
+  description: 一卷由圣殿骑士所写的卷轴，用于将精魂召至世间并束缚于活人灵魂之上。
+  _en:
+    name: Templar Summoning Scroll
+    description: A scroll penned by a templar, used to summon spirits to the world and bind them to a living soul.
+Three-Leaf Clover:
+  name: 三叶三叶草
+  description: 一株几乎算幸运的三叶草，在沙环阵的一处祭坛上找到。看来它还不够幸运。
+  _en:
+    name: Three-Leaf Clover
+    description: An almost-lucky clover found in an altar in the Sandhenge. It must not have been lucky enough.
+Trained Hawk Feathers:
+  name: 训练有素猎鹰羽毛
+  description: 从精灵秘密训练场中受训猎鹰身上偷来的羽毛。
+  _en:
+    name: Trained Hawk Feathers
+    description: Stolen feathers from a hawk trained by elves in their secret training grounds.
+Venom Orb:
+  name: 中毒宝珠
+  description: 一颗被蜘蛛拼命守护的宝珠，似乎在为它们的毒液能力供能。
+  _en:
+    name: Venom Orb
+    description: An orb protected feverishly by spiders, seemingly powering their venomous abilities.
+Vow of Artificial Scarcity:
+  name: 人造匮乏之誓言
+  description: 一份誓言：永不忘记，你所拥有的东西随时可能被人一时兴起夺走。
+  _en:
+    name: Vow of Artificial Scarcity
+    description: A vow to never forget what can be taken from you at the mere whims of another.
+Vow of Astral Abatement:
+  name: 星界减免之誓言
+  description: 一份誓言：仰望星辰时也要脚踏实地。
+  _en:
+    name: Vow of Astral Abatement
+    description: A vow to stay grounded while looking at the stars.
+Vow of Calm Nature:
+  name: 宁静自然之誓言
+  description: 一份誓言：永不忘记自然的宁静。
+  _en:
+    name: Vow of Calm Nature
+    description: A vow to never forget the serenity of nature.
+Vow of Cold Steel:
+  name: 寒冷钢之誓言
+  description: 一份誓言：永远记得，当一切手段失效时，还有钢铁那冰冷的现实。
+  _en:
+    name: Vow of Cold Steel
+    description: A vow to always remember that when all else fails, there exists the cold reality of steel.
+Vow of Craven Frailty:
+  name: 怯懦脆弱之誓言
+  description: 一份誓言：永不忘记何为弱小，如叶片般随风飘摇。
+  _en:
+    name: Vow of Craven Frailty
+    description: A vow to never forget what it means to be weak, to blow in the wind like a leaf.
+Vow of Esurient Poverty:
+  name: 贪食贫困之誓言
+  description: 一份誓言：永不忘记那份驱使你攀向更高处的渴望。
+  _en:
+    name: Vow of Esurient Poverty
+    description: A vow to never forget the hunger that drives you to greater heights.
+Vow of Eternal Blessings:
+  name: 永恒祝福之誓言
+  description: 一份誓言：常数你的福分，并让其延续。
+  _en:
+    name: Vow of Eternal Blessings
+    description: A vow to always count your blessings, and ensure they persevere.
+Vow of Exogenous Support:
+  name: 外源支援之誓言
+  description: 一份誓言：永不忘记那些支持你、看重你的人。
+  _en:
+    name: Vow of Exogenous Support
+    description: A vow to never forget those who support you, who hold you in high regard.
+Vow of Fickle Curses:
+  name: 无常诅咒之誓言
+  description: 一份誓言：记得变革之风随时、随地都可能吹起。
+  _en:
+    name: Vow of Fickle Curses
+    description: A vow to remember that the winds of change can blow at any time, in any place.
+Vow of Fleet Feet:
+  name: 疾行足之誓言
+  description: 一份誓言：永不忘记前行的价值。
+  _en:
+    name: Vow of Fleet Feet
+    description: A vow to never forget the value of moving forward.
+Vow of Golden Monopoly:
+  name: 黄金垄断之誓言
+  description: 一份誓言：记得你无法掌控一切。
+  _en:
+    name: Vow of Golden Monopoly
+    description: A vow to remember that you cannot control everything.
+Vow of Hasty Hammers:
+  name: 仓促锤之誓言
+  description: 一份誓言：永远记得在「快速解决问题」与「妥善解决问题」之间取得平衡。
+  _en:
+    name: Vow of Hasty Hammers
+    description: A vow to always remember to strike a balance between solving your problems fast, and solving your problems well.
+Vow of Heroic Might:
+  name: 英雄威能之誓言
+  description: 一份誓言：永远以你希望被支持的方式，展现支持他人的英雄气概与力量。
+  _en:
+    name: Vow of Heroic Might
+    description: A vow to always embody the heroism and might to support others as you wish to be supported.
+Vow of Impeccable Foresight:
+  name: 无瑕预见之誓言
+  description: 一份誓言：永不忘记远见与谋划能带来天差地别。
+  _en:
+    name: Vow of Impeccable Foresight
+    description: A vow to never forget that foresight and planning can make a world of difference.
+Vow of Iron Blood:
+  name: 铁血之誓言
+  description: 一份誓言：铭记铁腕的力量，以及它所占据的位置。
+  _en:
+    name: Vow of Iron Blood
+    description: A vow to remember the strength of an iron fist and the place it has.
+Vow of Magic Wilds:
+  name: 魔法荒野之誓言
+  description: 一份誓言：记得荒野那变幻的力量。它扭曲、它吞没、它成形。
+  _en:
+    name: Vow of Magic Wilds
+    description: A vow to remember the shifting power of the wilderness. It twists, it envelops, it becomes.
+Vow of Nature's Wrath:
+  name: 自然暴怒之誓言
+  description: 一份誓言：永不忘记自然之力。它所含的怒意有盛有衰。
+  _en:
+    name: Vow of Nature's Wrath
+    description: A vow to never forget the power of nature. The fury it contains waxes and wanes.
+Vow of Nomadic Departure:
+  name: 游牧离去之誓言
+  description: 一份誓言：记得有时最好的路，是走上尘土小径、开辟自己的道、追寻更多、永不安于现状。
+  _en:
+    name: Vow of Nomadic Departure
+    description: A vow to remember that taking to the dusty trail and forging your own path, seeking more, and never settling, is sometimes the best path forward.
+Vow of Reflective Mirrors:
+  name: 反照镜之誓言
+  description: 一份誓言：永不忘记，只是他人的倒影不足以促成自我成长。
+  _en:
+    name: Vow of Reflective Mirrors
+    description: A vow to never forget that being a reflection of another is insufficient for personal growth.
+Vow of Scavenging Crows:
+  name: 拾荒乌鸦之誓言
+  description: 一份誓言：慎用钱财，免得它在你最不方便的时候消失。
+  _en:
+    name: Vow of Scavenging Crows
+    description: A vow to be cautious with currency, lest it disappear at the most inconvenient of times.
+Vow of Sharp Unionization:
+  name: 锐利联合之誓言
+  description: 一份誓言：艰难时刻也要彼此相守。
+  _en:
+    name: Vow of Sharp Unionization
+    description: A vow to stick together through tough times.
+Vow of Skillful Humility:
+  name: 娴熟谦卑之誓言
+  description: 一份誓言：永不忘记「装备碾压加技术精湛」所带来的力量。
+  _en:
+    name: Vow of Skillful Humility
+    description: A vow to never forget the power that comes from being overgeared and skillful.
+Vow of Speed Running:
+  name: 速度奔跑之誓言
+  description: 一份誓言：享受打破个人纪录的乐趣，并在其中寻找进步的机会。
+  _en:
+    name: Vow of Speed Running
+    description: A vow to enjoy breaking personal records, and seek out opportunities to get better whilst doing so.
+Vow of Spontaneous Memory:
+  name: 自发记忆之誓言
+  description: 一份誓言：在最不可能的地方寻求帮助。
+  _en:
+    name: Vow of Spontaneous Memory
+    description: A vow to seek help in the most unlikely of places.
+Vow of Storied Development:
+  name: 传奇发展之誓言
+  description: 一份誓言：给你的故事应得的铺陈。
+  _en:
+    name: Vow of Storied Development
+    description: A vow to give your stories the expositions they deserve.
+Vow of Swift Mending:
+  name: 迅捷修补之誓言
+  description: 一份誓言：永远不惜一切在被击倒后重新站起。
+  _en:
+    name: Vow of Swift Mending
+    description: A vow to always do what it takes to get back up after being knocked down.
+Vow of True Devotion:
+  name: 真实虔诚之誓言
+  description: 一份誓言：永远忠于自己、你的理想与你的目标。
+  _en:
+    name: Vow of True Devotion
+    description: A vow to always stay true to yourself, your ideals, and your goals.
+Vow of the Blessed Cornucopia:
+  name: 受福丰饶之誓言
+  description: 一份誓言：去追寻并收获你劳作的果实。
+  _en:
+    name: Vow of the Blessed Cornucopia
+    description: A vow to seek out and harvest the fruits of your labors.
+Vow of the Heated Forge:
+  name: 炽热锻炉之誓言
+  description: 一份誓言：永远不要把所有的铁都从火里取出来。
+  _en:
+    name: Vow of the Heated Forge
+    description: A vow to never take all of your irons out of the fire.
+Vow of the Mercantile Winds:
+  name: 商贸风之誓言
+  description: 一份誓言：去寻找属于自己的财富，随变革之风而动。
+  _en:
+    name: Vow of the Mercantile Winds
+    description: A vow to find your own fortune and blow with the winds of change.
+Vow of the Starry Sky:
+  name: 星空天空之誓言
+  description: 一份誓言：永不忘记星海之浩瀚。
+  _en:
+    name: Vow of the Starry Sky
+    description: A vow to never forget the vastness of the sea of stars.
+Vow of the Taskmaster's Intervention:
+  name: 监工干预之誓言
+  description: 一份誓言：顺其自然。只在必要时才介入。
+  _en:
+    name: Vow of the Taskmaster's Intervention
+    description: A vow to let what happens, happen. A vow to intervene only when necessary.
+Vow of the Warren Hunt:
+  name: 兔窟狩猎之誓言
+  description: 一份誓言：负责地使用你所取之物，不取过量。
+  _en:
+    name: Vow of the Warren Hunt
+    description: A vow to responsibly use what you take, and to not take in excess.
+Weapon Claim Tag:
+  name: 武器宣示标签
+  description: 一位精灵留下的认领标签，他把武器忘在了这儿，也许还想找回去。哎呀！
+  _en:
+    name: Weapon Claim Tag
+    description: A claim tag left behind by an elf who left their weapon behind and might want it back. Oops!
+Woodwolf Skull:
+  name: 木狼颅骨
+  description: 一颗被林中居民啃得干干净净的木狼颅骨。
+  _en:
+    name: Woodwolf Skull
+    description: A woodwolf skull picked clean by woodland inhabitants.

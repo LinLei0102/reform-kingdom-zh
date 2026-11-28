@@ -1,0 +1,114 @@
+Carrina Cave:
+  name: 卡琳娜洞窟
+  description: 一条返回卡琳娜公爵领的短通道。
+  _en:
+    name: Carrina Cave
+    description: A short passageway back to the Duchy of Carrina.
+Carrina Chronoport:
+  name: 卡琳娜时港
+  description: 一处从星界观测台返回卡琳娜的时港。
+  _en:
+    name: Carrina Chronoport
+    description: A chronoport leading from the Astral Observatory back to Carrina.
+Carrina Path:
+  name: 卡琳娜小径
+  description: 一条费尔恶魔用于入侵卡琳娜的通道。
+  _en:
+    name: Carrina Path
+    description: A passageway used by the demons of Fel to invade Carrina.
+Carrina Support Portal:
+  name: 卡琳娜支援传送门
+  description: 拉尔西亚国王开启的传送门，可在卡琳娜与拉尔西亚之间快速往来。
+  _en:
+    name: Carrina Support Portal
+    description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+Chronoport:
+  name: 时港
+  description: 一处从星界观测台的压缩时空通往费尔山顶的传送门。
+  _en:
+    name: Chronoport
+    description: A portal from the compressed timespace of the Astral Observatory back to the Fel Summit.
+Craggled Cave:
+  name: 嶙峋洞窟
+  description: 一条通往嶙峋泥沼的短通道。
+  _en:
+    name: Craggled Cave
+    description: A short passageway towards the Craggled Mire.
+Duchy of Carrina:
+  name: 卡琳娜之公爵领
+  description: 卡琳娜家族的家宅——一个朴素而自豪的公爵领，守望墙外的原野与遗迹。随时欢迎回家！
+  _en:
+    name: Duchy of Carrina
+    description: The seat of House Carrina, a modest but proud duchy standing watch over the fields and ruins beyond its walls. Come home any time!
+Elfway Entrance:
+  name: 精灵路入口
+  description: 一处深藏于精灵林中的传送法阵。无人指引，根本不可能找到。
+  _en:
+    name: Elfway Entrance
+    description: A teleportation circle hidden deep within the elven woods. Without help, it'd be impossible to find.
+Elfway Exit:
+  name: 精灵路出口
+  description: 一处从厄登林地通往卡琳娜的传送法阵。
+  _en:
+    name: Elfway Exit
+    description: A teleportation circle leading to Carrina from the Erden Woodland.
+Felway Path:
+  name: 费尔路小径
+  description: 一条费尔恶魔用于入侵卡琳娜的通道。
+  _en:
+    name: Felway Path
+    description: A passageway used by the demons of Fel to invade Carrina.
+Frostway Entrance:
+  name: 霜路入口
+  description: 一处贯流着强劲寒风的洞窟。
+  _en:
+    name: Frostway Entrance
+    description: A cave with a powerfully cold breeze flowing through it.
+Frostway Exit:
+  name: 霜路出口
+  description: 一处冰封洞窟，穿行其间时会慢慢融化。
+  _en:
+    name: Frostway Exit
+    description: A frozen cave that slowly melts as you travel through it.
+Larsia Support Portal:
+  name: 拉尔西亚支援传送门
+  description: 拉尔西亚国王开启的传送门，可在卡琳娜与拉尔西亚之间快速往来。
+  _en:
+    name: Larsia Support Portal
+    description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+Larsian Traverse:
+  name: 拉尔西安穿越
+  description: 一条帮助旅人从嶙峋泥沼前往拉尔西亚沙漠的洞道。
+  _en:
+    name: Larsian Traverse
+    description: A caveway that helps travelers get from the Craggled Mire to the Larsian Desert.
+Mire Traverse:
+  name: 泥沼穿越
+  description: 一条帮助旅人从拉尔西亚沙漠前往嶙峋泥沼的洞道。
+  _en:
+    name: Mire Traverse
+    description: A caveway that helps travelers get from the Larsian Desert to the Craggled Mire.
+Mysterious Boat:
+  name: 神秘船
+  description: 一艘停泊在更加不祥的潟湖中的不祥之船。这船是做什么用的？
+  _en:
+    name: Mysterious Boat
+    description: An ominous boat moored in an even more ominous lagoon. What could this boat be for?
+Observatory Chronoport:
+  name: 观测台时港
+  description: 一处从卡琳娜通往星界观测台的时港。由创始者与当今英雄之间的联结所造。
+  _en:
+    name: Observatory Chronoport
+    description: A chronoport leading from Carrina to the Astral Observatory. Created by a link between the Founder and the current Heroes.
+Templar's Exit:
+  name: 圣殿骑士出口
+  description: 一条从圣殿骑士营地返回卡琳娜的通道。
+  _en:
+    name: Templar's Exit
+    description: A passageway from Templar's Retreat back to Carrina.
+Templar's Pathway:
+  name: 圣殿骑士通途
+  description: 一条通往圣殿骑士营地的隐秘通道。
+  _en:
+    name: Templar's Pathway
+    description: A hidden passageway to Templar's Retreat.

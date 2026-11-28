@@ -1,0 +1,96 @@
+Aguro:
+  name: 阿古罗
+  description: 英雄们！来买兽人的货！
+  _en:
+    name: Aguro
+    description: Heroes! Buy orc goods!
+Alekia Figaro:
+  name: 阿蕾琪娅·费加罗
+  description: 向公爵领的英雄们致敬。我经营神秘配方。
+  _en:
+    name: Alekia Figaro
+    description: Greetings, Duchy heroes. I deal in mystical recipes.
+Alger Hall:
+  name: 阿尔杰礼堂
+  description: 你好，人类。我有些在路边捡到的好东西要卖。请买下来吧，好让我支持我父亲的买卖！
+  _en:
+    name: Alger Hall
+    description: Hello, humans. I have some wonderful things for sale that I found on the side of the road. Please buy them so I can support my father's mercantile activites!
+Audrey Hall:
+  name: 奥德丽礼堂
+  description: 你好，人类。我有些好东西要卖，是我父亲替我找来的。请买下来吧，好让我支持我父亲的买卖！
+  _en:
+    name: Audrey Hall
+    description: Hello, humans. I have some wonderful things for sale that my father found for me. Please buy them so I can support my father's mercantile activites!
+Bart:
+  name: 巴特
+  description: 人类！来买东西！
+  _en:
+    name: Bart
+    description: Humans! Buy stuff!
+Boozle Potos:
+  name: 布兹尔·波托斯
+  description: 向各位英雄致意。
+  _en:
+    name: Boozle Potos
+    description: Greetingsssss heroesssss.
+Galt:
+  name: 加尔特
+  description: 人类！卖史莱姆核！快！
+  _en:
+    name: Galt
+    description: Humans! Sell slime cores! Need!
+Gary Forcena:
+  name: 加里福塞纳
+  description: 精灵、费尔、人类——钱花起来都一样。别告诉精灵我说了这话——他们的钱在精灵乡外对咱们没用。
+  _en:
+    name: Gary Forcena
+    description: Elves, Fel, humans - coin spends the same. Don't tell the elves I said that - their money doesn't do us any good outside Elfheim.
+Graagnus:
+  name: 格拉格努斯
+  description: 人类！来买东西！
+  _en:
+    name: Graagnus
+    description: Humans! Buy stuff!
+Juke Itos:
+  name: 朱克伊托斯
+  description: 向英雄致敬！我经营公爵领最上乘的护甲与防御材料！
+  _en:
+    name: Juke Itos
+    description: Greetings, heroes! I deal in the Duchy's finest armor & defensive materials!
+Pondias Albel:
+  name: 蓬迪亚斯阿尔贝尔
+  description: 人类。我有一些你可能用得上的制作材料。当然，想看就看吧。
+  _en:
+    name: Pondias Albel
+    description: Humans. I have crafting materials that you might find useful. If you want to look, anyway.
+Rae Aewenditi:
+  name: 蕾艾文迪蒂
+  description: 创始者向你致意，也奉上他的涌动尘。只怕这两样都不便宜。
+  _en:
+    name: Rae Aewenditi
+    description: The Founder sends their regards and their flux. I'm afraid neither comes cheap.
+Renaud Hall:
+  name: 勒诺礼堂
+  description: 我经营精灵装备。你也许能在这里淘到好东西。
+  _en:
+    name: Renaud Hall
+    description: I deal in elvish equipment. You might find some good items here.
+Sedgwick D. Kenny:
+  name: 塞奇威克·D·肯尼
+  description: 向英雄致敬！我经营公爵领最上乘的武器与进攻材料！
+  _en:
+    name: Sedgwick D. Kenny
+    description: Greetings, heroes! I deal in the Duchy's finest weaponry & offensive materials!
+Stori Kesan:
+  name: 斯托里凯桑
+  description: 你好，公爵领的亲爱的朋友们！我正在收集珍稀护符！
+  _en:
+    name: Stori Kesan
+    description: Hello, sweet friends of the Duchy! I'm collecting rare charms!
+Valg Brvyot:
+  name: 瓦格布尔维奥特
+  description: 你找到，我搬走。剩下的没人需要知道。
+  _en:
+    name: Valg Brvyot
+    description: You found it, I move it. Nobody needs to know the rest.

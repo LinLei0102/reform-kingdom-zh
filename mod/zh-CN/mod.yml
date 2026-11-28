@@ -1,0 +1,7 @@
+id: reform-kingdom-zh-cn
+name: 简体中文 (Simplified Chinese)
+version: 1.0.0
+kind: i18n
+author: LinLei0102
+description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。
+gameVersion: "0.18.1"

@@ -1,0 +1,36 @@
+Carrina Outpost:
+  name: 卡琳娜前哨
+  description: 一处临近卡琳娜公爵领精灵的冷清前哨。任何足够执着的冒险者修复它后，都能获得极大助益。
+  _en:
+    name: Carrina Outpost
+    description: A lightly-traveled outpost near the elves of the Duchy of Carrina. It can provide great boon to any adventurer tenacious enough to repair it.
+Erden Outpost:
+  name: 厄登前哨
+  description: 一处靠近厄登林地恶魔信徒的废弃前哨。任何足够执着的冒险者修复它后，都能获得极大助益。
+  _en:
+    name: Erden Outpost
+    description: An abandoned outpost near the demoniacs of the Erden Woodland. It can provide great boon to any adventurer tenacious enough to repair it.
+Fel Summit Outpost:
+  name: 费尔山顶前哨
+  description: 一处被严酷气候摧毁的前哨。
+  _en:
+    name: Fel Summit Outpost
+    description: An outpost destroyed by the harsh elements.
+Felway Outpost:
+  name: 费尔路前哨
+  description: 一处被费尔摧毁的前哨。他们不需要这种东西。
+  _en:
+    name: Felway Outpost
+    description: An outpost destroyed by the Fel. They have no need of such things.
+Larsian Outpost:
+  name: 拉尔西安前哨
+  description: 一处被沙漠侵蚀、靠近拉尔西亚沙漠枯木林的前哨。任何足够执着的冒险者修复它后，都能获得极大助益。
+  _en:
+    name: Larsian Outpost
+    description: An outpost overtaken by the desert sands near the deadwoods of the Larsian Desert. It can provide great boon to any adventurer tenacious enough to repair it.
+Mired Outpost:
+  name: 泥陷前哨
+  description: 嶙峋泥沼腹地一处残破的前哨。任何足够执着的冒险者修复它后，都能获得极大助益。
+  _en:
+    name: Mired Outpost
+    description: A run-down outpost in the heart of the Craggled Mire. It can provide great boon to any adventurer tenacious enough to repair it.
