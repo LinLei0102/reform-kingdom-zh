@@ -3,7 +3,7 @@
 import fs from "node:fs";
 const SITE = process.argv[2] || "site";
 const BT = String.fromCharCode(96);
-const END = "maxRank)}" + BT + "}";
+const END = "maxRank)})" + BT + "}";
 const HEAD = "{name:" + BT;
 let ok = null;
 for (const f of fs.readdirSync(SITE).filter(x => x.endsWith(".js"))) {

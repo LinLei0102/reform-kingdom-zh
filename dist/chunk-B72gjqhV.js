@@ -1,0 +1,3 @@
+import{ti as kC}from"./chunk-Du2CFeli.js";import{qS as ve,ut as C}from"./chunk-Cb4T1-nt.js";import{h as g}from"./chunk-DvPQprPc.js";function n(){let o=new Map(C(`collectible`).flatMap(e=>{let l=g({collectibleId:e.id});return l.length>0?[[e.id,l]]:[]}));return o.forEach((e,l)=>{e.length>1&&ve(`CollectibleSource:Collision`,`Collectible "${l}" has more than one source:`,e)}),o}var u=kC(()=>n());function f(o){return u().get(o)?.[0]}export{n,u as r,f as t};
+//# debugId=281865c0-a458-53e7-8ddb-c84e71ee078d
+//# sourceMappingURL=chunk-B72gjqhV.js.map
