@@ -801,7 +801,7 @@ pagePagedGrid:
   page: 页
   page2: 第 {{ page }} / {{ totalPages }} 页
   nextPage: 下一页
-  searchByNameOr: 按名称或描述搜索…
+  searchByNameOr: 按英文名称或描述搜索…
   noResultsFound: 未找到结果。
 panelCombatScene:
   round: 第 {{ rounds }} 轮
@@ -976,8 +976,8 @@ panelKingdomWorkersAssignmentNode:
 panelKingdomWorkshopInfuse:
   infuse: 注能
   infuseSlot: 注能槽位 {{ slotIndex }}
-  searchByNameOr: 按名称或加成搜索…
-  noMaterialsMatchYour: 没有符合你搜索条件的材料。
+  searchByNameOr: 按英文名称或加成搜索…
+  noMaterialsMatchYour: 没有材料符合你的搜索。
   noInfusableMaterialsOwned: 没有可注能的材料。
   thisItemHasNo: 此物品没有注能插槽。
   infuseThisSlot: 为此插槽注能？
@@ -1210,7 +1210,7 @@ panelOptionsUi:
 panelPlayKingdomTradeskill:
   lv: "{{ tradeskill }} 等级 {{ level }}"
   hideUncraftable: 隐藏无法制作（{{ uncraftableTotal }}）
-  searchByItemOr: 按物品或材料搜索…
+  searchByItemOr: 按英文物品或材料搜索…
   youWillNotBe: 除非你获得，否则无法将 {{ tradeskill }} 提升至等级 {{ gateNextLevel }}
   xp: /{{ maximum }} 经验
   clickToRemoveFrom: 点击从队列中移除
@@ -1222,7 +1222,7 @@ panelPlayKingdomTradeskill:
   quantity: 数量
   max: 最大
   craft: 制作
-  noRecipesMatchYour: 没有符合条件的配方。
+  noRecipesMatchYour: 没有配方符合你的搜索。
   allAvailableRecipesAre: 目前所有可用配方都无法制作。
   noRecipesAvailableYet: 还没有可用配方。
   removeFromQueue: 从队列中移除？
@@ -1341,7 +1341,7 @@ playKingdomAstralprojector:
   theActiveSpell: 当前法术
 playKingdomBestiary:
   bestiary: 图鉴
-  searchByNameDrop: 按名称、掉落或地点搜索…
+  searchByNameDrop: 按英文名称、掉落或地点搜索…
   youAnalyzedThisFoe: 你已分析此敌人！
   noMonstersFound: 未找到怪物。
   noMonsterSelected: 未选择怪物。

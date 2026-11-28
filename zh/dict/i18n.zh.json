@@ -499,5 +499,13 @@
  "Was: {{ text }}": "原为：{{ text }}",
  "…and {{ count }} more.": "……还有 {{ count }} 项。",
  "[{{ hp }}/{{ maxHp }} HP] [{{ ep }}/{{ maxEp }} EP]": "生命 {{ hp }}/{{ maxHp }}　能量 {{ ep }}/{{ maxEp }}",
- "[{{ hp }}/{{ maxHp }} HP] [{{ shield }} shield] [{{ ep }}/{{ maxEp }} EP]": "生命 {{ hp }}/{{ maxHp }}　护盾 {{ shield }}　能量 {{ ep }}/{{ maxEp }}"
+ "[{{ hp }}/{{ maxHp }} HP] [{{ shield }} shield] [{{ ep }}/{{ maxEp }} EP]": "生命 {{ hp }}/{{ maxHp }}　护盾 {{ shield }}　能量 {{ ep }}/{{ maxEp }}",
+ "Search by name or description...": "按英文名称或描述搜索…",
+ "Search by name or bonus...": "按英文名称或加成搜索…",
+ "Search by item or material...": "按英文物品或材料搜索…",
+ "Search by tag or message...": "按标签或消息搜索…",
+ "Search by name, drop, or location...": "按英文名称、掉落或地点搜索…",
+ "Search mods by name...": "按名称搜索模组…",
+ "No materials match your search.": "没有材料符合你的搜索。",
+ "No recipes match your search.": "没有配方符合你的搜索。"
 }
