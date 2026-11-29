@@ -1,0 +1,102 @@
+- name: Arbor Oblitus
+  id: e999e12e-e21d-4760-9b5f-6c4f02db2ab4
+- name: Chillswept Snowfield
+  id: 97e1d2bd-8254-4290-b4e8-7b50a55f1965
+- name: Chiuni
+  id: ad31b53d-2e8b-4641-882c-8738c25324d2
+- name: Cimmerian Temple
+  id: cc216288-7eae-4b1f-8132-b9e8480ff0e4
+- name: Collapsed Temple
+  id: f072f35a-29c1-4e90-a057-3ebdf15d392f
+- name: Copperorc Retreat
+  id: dedfdf96-94ff-4dcc-9f16-b046fe6a0d03
+- name: Copperpan Cave
+  id: f98cf9b9-2060-4e50-80cf-a5cbc041905a
+- name: Craggleorc Bluff
+  id: 0de2b10e-51ff-4b6d-b46c-99288fccb560
+- name: Deadwoods
+  id: d320f709-1d7a-40ae-ac56-84912be9c71d
+- name: Demon Foray
+  id: 1ebbb90e-8a9f-412b-ab29-269b037f220c
+- name: Demon's Den
+  id: 550e4813-163d-47a9-8467-1af243008eb8
+- name: Demonelf Hideaway
+  id: 3c362132-eb38-483f-9670-60a91511ec62
+- name: Diurtar
+  id: b352565d-7178-46df-877c-450af9c3665a
+- name: Elven River Camp
+  id: 0ceb0531-c96d-48b5-b920-1c5556542df4
+- name: Elven Training Grounds
+  id: c31d693b-7018-4cae-897c-b7a1435d76b7
+- name: Fallen Elven Outpost
+  id: 6f35047f-8aea-4e79-9513-f90a20971ebf
+- name: Felway Gate
+  id: 0270fc1f-781f-4e7e-98b1-211c3b92b544
+- name: Field Ruins
+  id: c3f38a12-890d-492c-bca9-90ce717d6ecf
+- name: Forest Ruins
+  id: c6e4119c-b365-4de1-a952-5bf86f7ff173
+- name: Forgetter's Fane
+  id: 06df087c-cc8b-4b30-97c8-143ce6ec3944
+- name: Forgotten Bridge
+  id: 0897ddc1-750f-4acd-a266-e17213f743d8
+- name: Forgotten Demonopolis
+  id: eeca89b5-76c3-4d12-9926-efd896a12b44
+- name: Forgotten Grotto
+  id: 13c57fcf-4c15-48c3-bd84-b85af7edccf8
+- name: Forgotten Grove
+  id: 5ffc9d51-108f-4eb0-a31e-fb41c0b5b82d
+- name: Forgotten Monastery
+  id: 0588ea7c-f0ca-4f79-9ddf-ebfd193eff01
+- name: Forgotten Townstead
+  id: 233b1f61-3e8a-44b4-b092-9ee5bcb83027
+- name: Frigid Graveyard
+  id: 25507534-e1ae-44e0-819e-bb7183163e79
+- name: Frostcore Refinery
+  id: 128ee236-5e3c-461c-8571-450c11d9f32c
+- name: Frostsoul Forest
+  id: ac349f86-8a3e-4ee2-b786-5ca8928b7ddf
+- name: Ghostmirage Wreck
+  id: 7239ede2-311e-4114-a595-afcf52842699
+- name: Ghostyard
+  id: 7e651b41-48d6-434f-87ea-bab973915b14
+- name: Glacis Oblitus
+  id: 3ad978d9-a758-415f-b7f6-91bb8a4deb4c
+- name: Gobsilk Forest
+  id: c405b6a7-bbf2-4b6a-b7cb-d22bd42aea82
+- name: Jelly Fields
+  id: 1c711838-085f-4be3-b1cb-2d672f8b4660
+- name: Koralin
+  id: 14aba9eb-91cc-47f0-99d5-67e17d0974ed
+- name: Lutum Oblitus
+  id: ce958e1c-1ce1-4566-b25e-3ab52cc9728a
+- name: Mired Ruins
+  id: a08cd1a5-5f7d-464f-bd95-9a9ca98df86d
+- name: Mirefrog Marsh
+  id: b04d13b9-586f-4c56-8002-5413ce5ed552
+- name: Mons Oblitus
+  id: 3353a9c5-176a-4b64-817d-76b674eed7d9
+- name: Pulvis Oblitus
+  id: 6bcef894-2408-4cd4-9ed7-524739fa3407
+- name: Qualan
+  id: 07ecadc4-1434-4ff2-ad9b-c54ef2e748eb
+- name: Rolling Sands
+  id: 80050323-967a-4ae1-989d-9c9b2bd0be8e
+- name: S.S. Antigonus
+  id: be1a482f-5a94-4af9-b820-5a6c782900ff
+- name: Sandslime Mound
+  id: fabdbd60-f9d9-4266-b048-59f601979c9b
+- name: Sharitsa
+  id: dd3110d5-c5a4-4e04-bf84-d1a1d651f12a
+- name: Slimed Waystation
+  id: c89e5d32-f802-4398-ae81-ceb0fdc04224
+- name: Spider Tower
+  id: def818a1-e9b4-462a-a108-4544d388ba4f
+- name: Spiderwolf Forest
+  id: 9d2e1a40-bf0b-4ed5-bcbc-58d59ed81d94
+- name: Spirit Nexus
+  id: 4fc58634-8a5c-4336-930a-e926fa32d348
+- name: Taulen
+  id: 1131df69-cac7-4015-a321-654b2d5855b9
+- name: Windwood Training
+  id: d3d0f964-ff09-481e-81ee-9470ac6c4e2b

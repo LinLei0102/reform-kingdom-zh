@@ -1,0 +1,714 @@
+Artistically-crafted Miremetal Ring:
+  name: Artistically-crafted Miremetal Ring
+  description: A small ring made of miremetal, set with a lovely peridot. It's more artistic than useful.
+  _en:
+    name: Artistically-crafted Miremetal Ring
+    description: A small ring made of miremetal, set with a lovely peridot. It's more artistic than useful.
+Blank Playing Card:
+  name: Blank Playing Card
+  description: A tricksters best friend - a blank playing card to manipulate those you play games with.
+  _en:
+    name: Blank Playing Card
+    description: A tricksters best friend - a blank playing card to manipulate those you play games with.
+Blank Templar Scroll:
+  name: Blank Templar Scroll
+  description: A scroll taken from a templar before anything was written on it. It possesses an intense magical aura despite being blank.
+  _en:
+    name: Blank Templar Scroll
+    description: A scroll taken from a templar before anything was written on it. It possesses an intense magical aura despite being blank.
+Broken Zelk Doll:
+  name: Broken Zelk Doll
+  description: One of many dolls buried with the Zelk. This one did not survive the test of time.
+  _en:
+    name: Broken Zelk Doll
+    description: One of many dolls buried with the Zelk. This one did not survive the test of time.
+Brother Figurine:
+  name: Brother Figurine
+  description: A figurine gifted from a sister to a brother. He walks the path set forth for him.
+  _en:
+    name: Brother Figurine
+    description: A figurine gifted from a sister to a brother. He walks the path set forth for him.
+Cane of Etheria:
+  name: Cane of Etheria
+  description: A red cane emanating magical energy. In another world, holding it would create tangible energy.
+  _en:
+    name: Cane of Etheria
+    description: A red cane emanating magical energy. In another world, holding it would create tangible energy.
+Chillspikes:
+  name: Chillspikes
+  description: A frozen set of spikes that litter the snowlands anywhere frost constructs walk.
+  _en:
+    name: Chillspikes
+    description: A frozen set of spikes that litter the snowlands anywhere frost constructs walk.
+Copper Catcher:
+  name: Copper Catcher
+  description: A crude tool used by goblins to catch copper as it floats by in the river. It doesn't look very effective.
+  _en:
+    name: Copper Catcher
+    description: A crude tool used by goblins to catch copper as it floats by in the river. It doesn't look very effective.
+Copper Pickaxe:
+  name: Copper Pickaxe
+  description: A pickaxe made of copper, for the simple purpose of getting more copper.
+  _en:
+    name: Copper Pickaxe
+    description: A pickaxe made of copper, for the simple purpose of getting more copper.
+Craggle Pebble:
+  name: Craggle Pebble
+  description: A small chunk of metal used as currency by the Craggled Mire orcs. It helps reveal the way to Templar's Retreat.
+  _en:
+    name: Craggle Pebble
+    description: A small chunk of metal used as currency by the Craggled Mire orcs. It helps reveal the way to Templar's Retreat.
+Crude Treasure Map:
+  name: Crude Treasure Map
+  description: A crudely-drawn treasure map that seems to lead... to exactly where you bought it.
+  _en:
+    name: Crude Treasure Map
+    description: A crudely-drawn treasure map that seems to lead... to exactly where you bought it.
+Cyclops Skull:
+  name: Cyclops Skull
+  description: A large skull with one eye hole, found in a Craggled Mire mausoleum.
+  _en:
+    name: Cyclops Skull
+    description: A large skull with one eye hole, found in a Craggled Mire mausoleum.
+Darkway Torch:
+  name: Darkway Torch
+  description: A torch taken from the walls of a demonic cave. It lights the way forward into the unknown.
+  _en:
+    name: Darkway Torch
+    description: A torch taken from the walls of a demonic cave. It lights the way forward into the unknown.
+Deadwoods Sunflower:
+  name: Deadwoods Sunflower
+  description: A beaming sunflower found in the Deadwoods. Despite all the other dead plant growth, these seem to thrive there.
+  _en:
+    name: Deadwoods Sunflower
+    description: A beaming sunflower found in the Deadwoods. Despite all the other dead plant growth, these seem to thrive there.
+Demon Supply Pouch:
+  name: Demon Supply Pouch
+  description: A small pouch filled with demonic summoning and corrupting supplies.
+  _en:
+    name: Demon Supply Pouch
+    description: A small pouch filled with demonic summoning and corrupting supplies.
+Desertcrab Claw:
+  name: Desertcrab Claw
+  description: The claw of a crab often used as food in the Larsia Desert. It looks too aged to be tasty.
+  _en:
+    name: Desertcrab Claw
+    description: The claw of a crab often used as food in the Larsia Desert. It looks too aged to be tasty.
+Elven Dowsing Bangle:
+  name: Elven Dowsing Bangle
+  description: A bangle used by elven scouts to help find their way.
+  _en:
+    name: Elven Dowsing Bangle
+    description: A bangle used by elven scouts to help find their way.
+Elven Leaf:
+  name: Elven Leaf
+  description: A leaf emblem held by elves to symbolize their unity with the forest.
+  _en:
+    name: Elven Leaf
+    description: A leaf emblem held by elves to symbolize their unity with the forest.
+Elven Satchel:
+  name: Elven Satchel
+  description: A small elven satchel filled with water, rations, and other simple adventuring goods. It doesn't do anyone any good lost on a wreck.
+  _en:
+    name: Elven Satchel
+    description: A small elven satchel filled with water, rations, and other simple adventuring goods. It doesn't do anyone any good lost on a wreck.
+Elven Staffrune Book:
+  name: Elven Staffrune Book
+  description: A book that teaches the reader to use staves the elven way.
+  _en:
+    name: Elven Staffrune Book
+    description: A book that teaches the reader to use staves the elven way.
+Elvish Boomerang:
+  name: Elvish Boomerang
+  description: A rare entertainment tool given to some young elves to practice their dexterity.
+  _en:
+    name: Elvish Boomerang
+    description: A rare entertainment tool given to some young elves to practice their dexterity.
+Failed Frostcores:
+  name: Failed Frostcores
+  description: Frostcores that failed the refinement process. They still provide some utility as magical items, though.
+  _en:
+    name: Failed Frostcores
+    description: Frostcores that failed the refinement process. They still provide some utility as magical items, though.
+Fel Ancient Magic Helm:
+  name: Fel Ancient Magic Helm
+  description: A helm worn by ancient demon spellcasters. It didn't let them see very well, but fired potent magic from the center eye.
+  _en:
+    name: Fel Ancient Magic Helm
+    description: A helm worn by ancient demon spellcasters. It didn't let them see very well, but fired potent magic from the center eye.
+Fel Crown:
+  name: Fel Crown
+  description: A crown worn by the leader of the demons from the first war waged on the Duchy.
+  _en:
+    name: Fel Crown
+    description: A crown worn by the leader of the demons from the first war waged on the Duchy.
+Fel Demon Feather:
+  name: Fel Demon Feather
+  description: A broken feather, torn from the wing of a fel demon. It stands as a reminder of the evil that infests the world.
+  _en:
+    name: Fel Demon Feather
+    description: A broken feather, torn from the wing of a fel demon. It stands as a reminder of the evil that infests the world.
+Fel Knightcrest Shield:
+  name: Fel Knightcrest Shield
+  description: An ancient wooden shield used by the first demons who waged war on the Duchy.
+  _en:
+    name: Fel Knightcrest Shield
+    description: An ancient wooden shield used by the first demons who waged war on the Duchy.
+Fel Sewing Gloves:
+  name: Fel Sewing Gloves
+  description: A pair of sewing gloves used to weave fel essence into every craft.
+  _en:
+    name: Fel Sewing Gloves
+    description: A pair of sewing gloves used to weave fel essence into every craft.
+Fel Sword Prototype:
+  name: Fel Sword Prototype
+  description: An ancient sword used by the first demons who waged war on the Duchy.
+  _en:
+    name: Fel Sword Prototype
+    description: An ancient sword used by the first demons who waged war on the Duchy.
+Finely-made Sharp Star:
+  name: Finely-made Sharp Star
+  description: A small star made with excellent blacksmithing techniques. Maybe it could be used as a weapon.
+  _en:
+    name: Finely-made Sharp Star
+    description: A small star made with excellent blacksmithing techniques. Maybe it could be used as a weapon.
+Fluff-filled Plushy Creature:
+  name: Fluff-filled Plushy Creature
+  description: A tiny creature made of the finest threading and fluff, with two gems for eyes. It's cute!
+  _en:
+    name: Fluff-filled Plushy Creature
+    description: A tiny creature made of the finest threading and fluff, with two gems for eyes. It's cute!
+Food-eating Prototype:
+  name: Food-eating Prototype
+  description: A failed device, originally meant to tune mana waves between two demon users. It found new life on the dinner table.
+  _en:
+    name: Food-eating Prototype
+    description: A failed device, originally meant to tune mana waves between two demon users. It found new life on the dinner table.
+Founder's Thoughts:
+  name: Founder's Thoughts
+  description: Thoughts from the Founder, swirling and ethereal. The whispers are ephemeral but profound. Carrina calls to you!
+  _en:
+    name: Founder's Thoughts
+    description: Thoughts from the Founder, swirling and ethereal. The whispers are ephemeral but profound. Carrina calls to you!
+Founding Stone:
+  name: Founding Stone
+  description: A stone that was used to found the kingdom. It is said to have magical properties.
+  _en:
+    name: Founding Stone
+    description: A stone that was used to found the kingdom. It is said to have magical properties.
+Ghost Orbs:
+  name: Ghost Orbs
+  description: A set of ethereal orbs. These are made by condensing ghostly essence with artificing tools, and are then made tangible as a result.
+  _en:
+    name: Ghost Orbs
+    description: A set of ethereal orbs. These are made by condensing ghostly essence with artificing tools, and are then made tangible as a result.
+Goblin Ruby:
+  name: Goblin Ruby
+  description: A ruby pilfered from some very low level goblins. They worshipped it as a leader and it brought their demise.
+  _en:
+    name: Goblin Ruby
+    description: A ruby pilfered from some very low level goblins. They worshipped it as a leader and it brought their demise.
+Gobslime Flower:
+  name: Gobslime Flower
+  description: A flower named after the Gobslime Shrine, the only place it grows.
+  _en:
+    name: Gobslime Flower
+    description: A flower named after the Gobslime Shrine, the only place it grows.
+Gobsweet:
+  name: Gobsweet
+  description: The sweetest candy a goblin can handle.
+  _en:
+    name: Gobsweet
+    description: The sweetest candy a goblin can handle.
+Gobweb:
+  name: Gobweb
+  description: A useless web that can no longer serve the purpose of catching food. It reveals the presence of the Spider Tower.
+  _en:
+    name: Gobweb
+    description: A useless web that can no longer serve the purpose of catching food. It reveals the presence of the Spider Tower.
+Golden Orc Skull:
+  name: Golden Orc Skull
+  description: A golden orc skull. It raises the question of whether orcs are graverobbers or artisans.
+  _en:
+    name: Golden Orc Skull
+    description: A golden orc skull. It raises the question of whether orcs are graverobbers or artisans.
+Griffin Feather:
+  name: Griffin Feather
+  description: A magical feather taken from a mystical griffin. These are treasured by elves, and having one makes wealth mysteriously appear.
+  _en:
+    name: Griffin Feather
+    description: A magical feather taken from a mystical griffin. These are treasured by elves, and having one makes wealth mysteriously appear.
+Jelly Flower:
+  name: Jelly Flower
+  description: A flower encased entirely in slime jelly.
+  _en:
+    name: Jelly Flower
+    description: A flower encased entirely in slime jelly.
+Larsian House Model:
+  name: Larsian House Model
+  description: A small model of a Larsian house made of a special material found only in mines protected by the Larsian king.
+  _en:
+    name: Larsian House Model
+    description: A small model of a Larsian house made of a special material found only in mines protected by the Larsian king.
+Memory of the Akroki:
+  name: Memory of the Akroki
+  description: A memory of the chilled Akroki, frozen in space, frozen in time.
+  _en:
+    name: Memory of the Akroki
+    description: A memory of the chilled Akroki, frozen in space, frozen in time.
+Memory of the Cimmerians:
+  name: Memory of the Cimmerians
+  description: A memory of those who realize their place in the world and embrace it fully.
+  _en:
+    name: Memory of the Cimmerians
+    description: A memory of those who realize their place in the world and embrace it fully.
+Memory of the Fallen:
+  name: Memory of the Fallen
+  description: A vivid memory of a nameless orc. He wields an axe not for combat, but to chop down trees. He builds a home, surrounded by crystal clear waters. He inspires many more to follow in his footsteps.
+  _en:
+    name: Memory of the Fallen
+    description: A vivid memory of a nameless orc. He wields an axe not for combat, but to chop down trees. He builds a home, surrounded by crystal clear waters. He inspires many more to follow in his footsteps.
+Memory of the Fel:
+  name: Memory of the Fel
+  description: No one deserves to be forgotten, not even the Fel. Not even with the tragedy they wrought. This stone, carried by the berserkers, resonates with all who touch it and fill them with bloodlust.
+  _en:
+    name: Memory of the Fel
+    description: No one deserves to be forgotten, not even the Fel. Not even with the tragedy they wrought. This stone, carried by the berserkers, resonates with all who touch it and fill them with bloodlust.
+Memory of the Forgetter:
+  name: Memory of the Forgetter
+  description: 'A vivid memory of a nameless chronovore. He traveled through time and space. He devoured so many memories. He covets all, he consumes all. His end is fitting: he will be remembered as the Forgetter.'
+  _en:
+    name: Memory of the Forgetter
+    description: 'A vivid memory of a nameless chronovore. He traveled through time and space. He devoured so many memories. He covets all, he consumes all. His end is fitting: he will be remembered as the Forgetter.'
+Memory of the Guardians:
+  name: Memory of the Guardians
+  description: A memory of those who protect the Woodlands from danger. Seeing it is enough to bring the protectors back from their exile.
+  _en:
+    name: Memory of the Guardians
+    description: A memory of those who protect the Woodlands from danger. Seeing it is enough to bring the protectors back from their exile.
+Memory of the Hungry:
+  name: Memory of the Hungry
+  description: A vivid memory of a nameless artisan. Unparalleled in acuity, unrivaled in practice, she creates machines of wonder. She powers them with a mysterious force called "magic". She tirelessly creates to achieve her dream.
+  _en:
+    name: Memory of the Hungry
+    description: A vivid memory of a nameless artisan. Unparalleled in acuity, unrivaled in practice, she creates machines of wonder. She powers them with a mysterious force called "magic". She tirelessly creates to achieve her dream.
+Memory of the Hunters:
+  name: Memory of the Hunters
+  description: 'A vivid memory of a nameless elf. He runs through the woods, bow in hand. He looses 3 arrows, and each of them hit: a snake, a wolf, and a spider. His prowess as a hunter is unmatched.'
+  _en:
+    name: Memory of the Hunters
+    description: 'A vivid memory of a nameless elf. He runs through the woods, bow in hand. He looses 3 arrows, and each of them hit: a snake, a wolf, and a spider. His prowess as a hunter is unmatched.'
+Memory of the Land:
+  name: Memory of the Land
+  description: A vivid memory of a nameless farmer. She grows flowers in the fertile land surrounding Larsia. The nearby river flows with vigor, and a waterfall from the mountain range brings fresh, clean water.
+  _en:
+    name: Memory of the Land
+    description: A vivid memory of a nameless farmer. She grows flowers in the fertile land surrounding Larsia. The nearby river flows with vigor, and a waterfall from the mountain range brings fresh, clean water.
+Memory of the Lost Rulers:
+  name: Memory of the Lost Rulers
+  description: A memory of those who ruled. They ruled with power, with an iron fist. They were forgotten, but not forgiven.
+  _en:
+    name: Memory of the Lost Rulers
+    description: A memory of those who ruled. They ruled with power, with an iron fist. They were forgotten, but not forgiven.
+Memory of the Makers:
+  name: Memory of the Makers
+  description: A memory of those who helped Culcula make paths where it was tough to. They are many, and they all carry pickaxes.
+  _en:
+    name: Memory of the Makers
+    description: A memory of those who helped Culcula make paths where it was tough to. They are many, and they all carry pickaxes.
+Memory of the Ritualists:
+  name: Memory of the Ritualists
+  description: A vivid memory of a nameless ascetic. By dawn, they pray. By evening, they feast. A secluded temple in the mountains is where they call home. They lead many like them.
+  _en:
+    name: Memory of the Ritualists
+    description: A vivid memory of a nameless ascetic. By dawn, they pray. By evening, they feast. A secluded temple in the mountains is where they call home. They lead many like them.
+Minor Artificing Effigy:
+  name: Minor Artificing Effigy
+  description: A small jewel set forged with magic energies.
+  _en:
+    name: Minor Artificing Effigy
+    description: A small jewel set forged with magic energies.
+Minor Blacksmithing Effigy:
+  name: Minor Blacksmithing Effigy
+  description: A small set of tiny swords merged together to create an emblem.
+  _en:
+    name: Minor Blacksmithing Effigy
+    description: A small set of tiny swords merged together to create an emblem.
+Minor Jewelcrafting Effigy:
+  name: Minor Jewelcrafting Effigy
+  description: A large piece of malachite made from smaller pieces of malachite.
+  _en:
+    name: Minor Jewelcrafting Effigy
+    description: A large piece of malachite made from smaller pieces of malachite.
+Minor Tailoring Effigy:
+  name: Minor Tailoring Effigy
+  description: A small flower stitched together from scraps of thread and cloth.
+  _en:
+    name: Minor Tailoring Effigy
+    description: A small flower stitched together from scraps of thread and cloth.
+Minor Woodworking Effigy:
+  name: Minor Woodworking Effigy
+  description: A small wooden slab whittled from a single knot of wood.
+  _en:
+    name: Minor Woodworking Effigy
+    description: A small wooden slab whittled from a single knot of wood.
+Mirefrog Tongue:
+  name: Mirefrog Tongue
+  description: A tiny, rotting tongue taken from the frogs of Craggled Mire.
+  _en:
+    name: Mirefrog Tongue
+    description: A tiny, rotting tongue taken from the frogs of Craggled Mire.
+Mystical Mirror:
+  name: Mystical Mirror
+  description: A hand mirror, often used for self reflection in the Cimmerian Temple area. Those who use it slowly see through themselves.
+  _en:
+    name: Mystical Mirror
+    description: A hand mirror, often used for self reflection in the Cimmerian Temple area. Those who use it slowly see through themselves.
+Ooze-coated Miremetal:
+  name: Ooze-coated Miremetal
+  description: A vibrantly magical miremetal ingot coated in magical ooze.
+  _en:
+    name: Ooze-coated Miremetal
+    description: A vibrantly magical miremetal ingot coated in magical ooze.
+Ooze-filled Drawing Tool:
+  name: Ooze-filled Drawing Tool
+  description: A small wooden tool used to draw complex magical circles. Magic ooze fills it, making it a potent tool.
+  _en:
+    name: Ooze-filled Drawing Tool
+    description: A small wooden tool used to draw complex magical circles. Magic ooze fills it, making it a potent tool.
+Outlaw Flag:
+  name: Outlaw Flag
+  description: A flag used by rebellious elves to find one another in the wild.
+  _en:
+    name: Outlaw Flag
+    description: A flag used by rebellious elves to find one another in the wild.
+Purple Lotus:
+  name: Purple Lotus
+  description: A lotus found in a pristine clearing near a forest ruin.
+  _en:
+    name: Purple Lotus
+    description: A lotus found in a pristine clearing near a forest ruin.
+Ritual Crown:
+  name: Ritual Crown
+  description: A crown worn by elves conducting rituals in sacred or demonic places.
+  _en:
+    name: Ritual Crown
+    description: A crown worn by elves conducting rituals in sacred or demonic places.
+Ritualistic Fel Tines:
+  name: Ritualistic Fel Tines
+  description: A musical instrument that produces haunting tones, often utilized by demonic worshippers and demons themselves. The music it produces can summon demonic creatures from afar.
+  _en:
+    name: Ritualistic Fel Tines
+    description: A musical instrument that produces haunting tones, often utilized by demonic worshippers and demons themselves. The music it produces can summon demonic creatures from afar.
+Safety Float:
+  name: Safety Float
+  description: A floatation device used by many to swim in the Carrina Rapids.
+  _en:
+    name: Safety Float
+    description: A floatation device used by many to swim in the Carrina Rapids.
+Salt Barrel:
+  name: Salt Barrel
+  description: A barrel containing an enormous amount of salt.
+  _en:
+    name: Salt Barrel
+    description: A barrel containing an enormous amount of salt.
+Sandslime Kataclump:
+  name: Sandslime Kataclump
+  description: A large red slime core coated in layer upon layer of sand.
+  _en:
+    name: Sandslime Kataclump
+    description: A large red slime core coated in layer upon layer of sand.
+Shiny Hat:
+  name: Shiny Hat
+  description: A shiny hat that reflects the sun in the desert. The idea is good, but the execution is poor.
+  _en:
+    name: Shiny Hat
+    description: A shiny hat that reflects the sun in the desert. The idea is good, but the execution is poor.
+Sister Figurine:
+  name: Sister Figurine
+  description: A figurine gifted from a brother to a sister. She travels an unconvential path.
+  _en:
+    name: Sister Figurine
+    description: A figurine gifted from a brother to a sister. She travels an unconvential path.
+Slime Chunks:
+  name: Slime Chunks
+  description: A rock encased entirely in viscious slime.
+  _en:
+    name: Slime Chunks
+    description: A rock encased entirely in viscious slime.
+Slime Eggs:
+  name: Slime Eggs
+  description: The goblin you bought this from insists that slimes lay eggs, and that these are unhatched slimes.
+  _en:
+    name: Slime Eggs
+    description: The goblin you bought this from insists that slimes lay eggs, and that these are unhatched slimes.
+Smuggler's Knapsack:
+  name: Smuggler's Knapsack
+  description: A knapsack used by smugglers to transport large goods covertly.
+  _en:
+    name: Smuggler's Knapsack
+    description: A knapsack used by smugglers to transport large goods covertly.
+Smuggler's Pouch:
+  name: Smuggler's Pouch
+  description: A pouch used by smugglers to transport small goods covertly.
+  _en:
+    name: Smuggler's Pouch
+    description: A pouch used by smugglers to transport small goods covertly.
+Soul Cubes:
+  name: Soul Cubes
+  description: Imperfect and incomplete cubes of frostsoul essence, created by ghostly energies being flash-frozen.
+  _en:
+    name: Soul Cubes
+    description: Imperfect and incomplete cubes of frostsoul essence, created by ghostly energies being flash-frozen.
+Soul Totem:
+  name: Soul Totem
+  description: A strange, wintry totem that attracts all manner of spirits to it.
+  _en:
+    name: Soul Totem
+    description: A strange, wintry totem that attracts all manner of spirits to it.
+Stuffed Panda Bear Plushie:
+  name: Stuffed Panda Bear Plushie
+  description: A well-kept stuffed panda bear plushie. It's as fuzzy as it is adorable!
+  _en:
+    name: Stuffed Panda Bear Plushie
+    description: A well-kept stuffed panda bear plushie. It's as fuzzy as it is adorable!
+Swamp Clam:
+  name: Swamp Clam
+  description: A clam found in the swamp. The goblins of the swamp found these to be delicious.
+  _en:
+    name: Swamp Clam
+    description: A clam found in the swamp. The goblins of the swamp found these to be delicious.
+Templar Summoning Scroll:
+  name: Templar Summoning Scroll
+  description: A scroll penned by a templar, used to summon spirits to the world and bind them to a living soul.
+  _en:
+    name: Templar Summoning Scroll
+    description: A scroll penned by a templar, used to summon spirits to the world and bind them to a living soul.
+Three-Leaf Clover:
+  name: Three-Leaf Clover
+  description: An almost-lucky clover found in an altar in the Sandhenge. It must not have been lucky enough.
+  _en:
+    name: Three-Leaf Clover
+    description: An almost-lucky clover found in an altar in the Sandhenge. It must not have been lucky enough.
+Trained Hawk Feathers:
+  name: Trained Hawk Feathers
+  description: Stolen feathers from a hawk trained by elves in their secret training grounds.
+  _en:
+    name: Trained Hawk Feathers
+    description: Stolen feathers from a hawk trained by elves in their secret training grounds.
+Venom Orb:
+  name: Venom Orb
+  description: An orb protected feverishly by spiders, seemingly powering their venomous abilities.
+  _en:
+    name: Venom Orb
+    description: An orb protected feverishly by spiders, seemingly powering their venomous abilities.
+Vow of Artificial Scarcity:
+  name: Vow of Artificial Scarcity
+  description: A vow to never forget what can be taken from you at the mere whims of another.
+  _en:
+    name: Vow of Artificial Scarcity
+    description: A vow to never forget what can be taken from you at the mere whims of another.
+Vow of Astral Abatement:
+  name: Vow of Astral Abatement
+  description: A vow to stay grounded while looking at the stars.
+  _en:
+    name: Vow of Astral Abatement
+    description: A vow to stay grounded while looking at the stars.
+Vow of Calm Nature:
+  name: Vow of Calm Nature
+  description: A vow to never forget the serenity of nature.
+  _en:
+    name: Vow of Calm Nature
+    description: A vow to never forget the serenity of nature.
+Vow of Cold Steel:
+  name: Vow of Cold Steel
+  description: A vow to always remember that when all else fails, there exists the cold reality of steel.
+  _en:
+    name: Vow of Cold Steel
+    description: A vow to always remember that when all else fails, there exists the cold reality of steel.
+Vow of Craven Frailty:
+  name: Vow of Craven Frailty
+  description: A vow to never forget what it means to be weak, to blow in the wind like a leaf.
+  _en:
+    name: Vow of Craven Frailty
+    description: A vow to never forget what it means to be weak, to blow in the wind like a leaf.
+Vow of Esurient Poverty:
+  name: Vow of Esurient Poverty
+  description: A vow to never forget the hunger that drives you to greater heights.
+  _en:
+    name: Vow of Esurient Poverty
+    description: A vow to never forget the hunger that drives you to greater heights.
+Vow of Eternal Blessings:
+  name: Vow of Eternal Blessings
+  description: A vow to always count your blessings, and ensure they persevere.
+  _en:
+    name: Vow of Eternal Blessings
+    description: A vow to always count your blessings, and ensure they persevere.
+Vow of Exogenous Support:
+  name: Vow of Exogenous Support
+  description: A vow to never forget those who support you, who hold you in high regard.
+  _en:
+    name: Vow of Exogenous Support
+    description: A vow to never forget those who support you, who hold you in high regard.
+Vow of Fickle Curses:
+  name: Vow of Fickle Curses
+  description: A vow to remember that the winds of change can blow at any time, in any place.
+  _en:
+    name: Vow of Fickle Curses
+    description: A vow to remember that the winds of change can blow at any time, in any place.
+Vow of Fleet Feet:
+  name: Vow of Fleet Feet
+  description: A vow to never forget the value of moving forward.
+  _en:
+    name: Vow of Fleet Feet
+    description: A vow to never forget the value of moving forward.
+Vow of Golden Monopoly:
+  name: Vow of Golden Monopoly
+  description: A vow to remember that you cannot control everything.
+  _en:
+    name: Vow of Golden Monopoly
+    description: A vow to remember that you cannot control everything.
+Vow of Hasty Hammers:
+  name: Vow of Hasty Hammers
+  description: A vow to always remember to strike a balance between solving your problems fast, and solving your problems well.
+  _en:
+    name: Vow of Hasty Hammers
+    description: A vow to always remember to strike a balance between solving your problems fast, and solving your problems well.
+Vow of Heroic Might:
+  name: Vow of Heroic Might
+  description: A vow to always embody the heroism and might to support others as you wish to be supported.
+  _en:
+    name: Vow of Heroic Might
+    description: A vow to always embody the heroism and might to support others as you wish to be supported.
+Vow of Impeccable Foresight:
+  name: Vow of Impeccable Foresight
+  description: A vow to never forget that foresight and planning can make a world of difference.
+  _en:
+    name: Vow of Impeccable Foresight
+    description: A vow to never forget that foresight and planning can make a world of difference.
+Vow of Iron Blood:
+  name: Vow of Iron Blood
+  description: A vow to remember the strength of an iron fist and the place it has.
+  _en:
+    name: Vow of Iron Blood
+    description: A vow to remember the strength of an iron fist and the place it has.
+Vow of Magic Wilds:
+  name: Vow of Magic Wilds
+  description: A vow to remember the shifting power of the wilderness. It twists, it envelops, it becomes.
+  _en:
+    name: Vow of Magic Wilds
+    description: A vow to remember the shifting power of the wilderness. It twists, it envelops, it becomes.
+Vow of Nature's Wrath:
+  name: Vow of Nature's Wrath
+  description: A vow to never forget the power of nature. The fury it contains waxes and wanes.
+  _en:
+    name: Vow of Nature's Wrath
+    description: A vow to never forget the power of nature. The fury it contains waxes and wanes.
+Vow of Nomadic Departure:
+  name: Vow of Nomadic Departure
+  description: A vow to remember that taking to the dusty trail and forging your own path, seeking more, and never settling, is sometimes the best path forward.
+  _en:
+    name: Vow of Nomadic Departure
+    description: A vow to remember that taking to the dusty trail and forging your own path, seeking more, and never settling, is sometimes the best path forward.
+Vow of Reflective Mirrors:
+  name: Vow of Reflective Mirrors
+  description: A vow to never forget that being a reflection of another is insufficient for personal growth.
+  _en:
+    name: Vow of Reflective Mirrors
+    description: A vow to never forget that being a reflection of another is insufficient for personal growth.
+Vow of Scavenging Crows:
+  name: Vow of Scavenging Crows
+  description: A vow to be cautious with currency, lest it disappear at the most inconvenient of times.
+  _en:
+    name: Vow of Scavenging Crows
+    description: A vow to be cautious with currency, lest it disappear at the most inconvenient of times.
+Vow of Sharp Unionization:
+  name: Vow of Sharp Unionization
+  description: A vow to stick together through tough times.
+  _en:
+    name: Vow of Sharp Unionization
+    description: A vow to stick together through tough times.
+Vow of Skillful Humility:
+  name: Vow of Skillful Humility
+  description: A vow to never forget the power that comes from being overgeared and skillful.
+  _en:
+    name: Vow of Skillful Humility
+    description: A vow to never forget the power that comes from being overgeared and skillful.
+Vow of Speed Running:
+  name: Vow of Speed Running
+  description: A vow to enjoy breaking personal records, and seek out opportunities to get better whilst doing so.
+  _en:
+    name: Vow of Speed Running
+    description: A vow to enjoy breaking personal records, and seek out opportunities to get better whilst doing so.
+Vow of Spontaneous Memory:
+  name: Vow of Spontaneous Memory
+  description: A vow to seek help in the most unlikely of places.
+  _en:
+    name: Vow of Spontaneous Memory
+    description: A vow to seek help in the most unlikely of places.
+Vow of Storied Development:
+  name: Vow of Storied Development
+  description: A vow to give your stories the expositions they deserve.
+  _en:
+    name: Vow of Storied Development
+    description: A vow to give your stories the expositions they deserve.
+Vow of Swift Mending:
+  name: Vow of Swift Mending
+  description: A vow to always do what it takes to get back up after being knocked down.
+  _en:
+    name: Vow of Swift Mending
+    description: A vow to always do what it takes to get back up after being knocked down.
+Vow of True Devotion:
+  name: Vow of True Devotion
+  description: A vow to always stay true to yourself, your ideals, and your goals.
+  _en:
+    name: Vow of True Devotion
+    description: A vow to always stay true to yourself, your ideals, and your goals.
+Vow of the Blessed Cornucopia:
+  name: Vow of the Blessed Cornucopia
+  description: A vow to seek out and harvest the fruits of your labors.
+  _en:
+    name: Vow of the Blessed Cornucopia
+    description: A vow to seek out and harvest the fruits of your labors.
+Vow of the Heated Forge:
+  name: Vow of the Heated Forge
+  description: A vow to never take all of your irons out of the fire.
+  _en:
+    name: Vow of the Heated Forge
+    description: A vow to never take all of your irons out of the fire.
+Vow of the Mercantile Winds:
+  name: Vow of the Mercantile Winds
+  description: A vow to find your own fortune and blow with the winds of change.
+  _en:
+    name: Vow of the Mercantile Winds
+    description: A vow to find your own fortune and blow with the winds of change.
+Vow of the Starry Sky:
+  name: Vow of the Starry Sky
+  description: A vow to never forget the vastness of the sea of stars.
+  _en:
+    name: Vow of the Starry Sky
+    description: A vow to never forget the vastness of the sea of stars.
+Vow of the Taskmaster's Intervention:
+  name: Vow of the Taskmaster's Intervention
+  description: A vow to let what happens, happen. A vow to intervene only when necessary.
+  _en:
+    name: Vow of the Taskmaster's Intervention
+    description: A vow to let what happens, happen. A vow to intervene only when necessary.
+Vow of the Warren Hunt:
+  name: Vow of the Warren Hunt
+  description: A vow to responsibly use what you take, and to not take in excess.
+  _en:
+    name: Vow of the Warren Hunt
+    description: A vow to responsibly use what you take, and to not take in excess.
+Weapon Claim Tag:
+  name: Weapon Claim Tag
+  description: A claim tag left behind by an elf who left their weapon behind and might want it back. Oops!
+  _en:
+    name: Weapon Claim Tag
+    description: A claim tag left behind by an elf who left their weapon behind and might want it back. Oops!
+Woodwolf Skull:
+  name: Woodwolf Skull
+  description: A woodwolf skull picked clean by woodland inhabitants.
+  _en:
+    name: Woodwolf Skull
+    description: A woodwolf skull picked clean by woodland inhabitants.

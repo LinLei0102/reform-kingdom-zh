@@ -1,30 +1,40 @@
 Explorer:
   name: 探险家
+  shorthand: 探险家
   description: 探险家：追寻新土地与经历的职业。专注削弱敌人以支援盟友。各方面都偏弱，但与其它职业不同，能变得更幸运。
   _en:
     name: Explorer
+    shorthand: EXP
     description: A job for heroes who seek out new lands and experiences. They focus on debuffing their enemies to better support their allies. They lack in many areas - both offensively and defensively - but unlike other jobs, can grow luckier.
 Healer:
   name: 治疗者
+  shorthand: 治疗者
   description: 治疗者：擅长治疗他人与自身的职业。也能为盟友增益，并对敌人造成魔法伤害。防御成长稳定，但往往缺少进攻手段。
   _en:
     name: Healer
+    shorthand: HLR
     description: A job for heroes who heal others and themselves. They also have the ability to buff their allies and do some magical damage to their enemies. They have very consistent defensive growth, but often lack offensive capabilities.
 Magician:
   name: 魔法师
+  shorthand: 魔法师
   description: 魔法师：以魔法歼灭敌人的职业。拥有极强的单体魔法伤害与一定的魔法溅射，但防御不高。攻防两端魔法成长稳定，物理成长偏弱。
   _en:
     name: Magician
+    shorthand: MAG
     description: A job for heroes who use magic to decimate their foes. They have incredible magical single target damage and some magical splash damage, but don't have a lot of defense. They have very consistent magical growth - offensively and defensively - but lack in any physical growth.
 Ranger:
   name: 游侠
+  shorthand: 游侠
   description: 猎手：擅长追踪猎物的职业。拥有极强的单体物理伤害，并能以物理溅射反复打击敌人。力量与敏捷成长稳定，但防御全面偏弱。
   _en:
     name: Ranger
+    shorthand: RNG
     description: A job for heroes who hunt and tracks their prey. They have incredible physical single target damage and can repeatedly hit their foes with physical splash damage. They have very consistent physical strength and agility growth, but lack in all defensive areas.
 Warrior:
   name: 战士
+  shorthand: 战士
   description: 战士：为同伴而战的职业。专注在存活的同时伤害敌人。生命与物理防御成长最高，但缺少魔法手段。
   _en:
     name: Warrior
+    shorthand: WAR
     description: A job for heroes who fights for their friends. They focus on damaging their foes while staying alive. They have the highest growth for health and physical defense, but lack in any magical capabilities.

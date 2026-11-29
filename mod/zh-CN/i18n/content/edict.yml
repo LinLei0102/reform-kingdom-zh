@@ -1,7 +1,7 @@
 Edict of Artificial Scarcity:
   name: 人造匮乏之敕令
   description: 配方所需每种材料增加 100%。制作的装备必定多出一条词缀。
-  shortName: Artificial Scarcity
+  shortName: 人造匮乏
   _en:
     name: Edict of Artificial Scarcity
     description: Recipes need 100% more of every material. Crafted gear always rolls one extra affix.
@@ -9,7 +9,7 @@ Edict of Artificial Scarcity:
 Edict of Astral Abatement:
   name: 星界减免之敕令
   description: 星界投影仪法术的材料消耗减少 50%。
-  shortName: Astral Abatement
+  shortName: 星界减免
   _en:
     name: Edict of Astral Abatement
     description: Astral projector spells cost 50% fewer materials.
@@ -17,7 +17,7 @@ Edict of Astral Abatement:
 Edict of Calm Nature:
   name: 宁静自然之敕令
   description: 怪物属性降低 25%。
-  shortName: Calm Nature
+  shortName: 宁静自然
   _en:
     name: Edict of Calm Nature
     description: Monster stats are reduced by 25%.
@@ -25,7 +25,7 @@ Edict of Calm Nature:
 Edict of Cold Steel:
   name: 寒冷钢之敕令
   description: 经验获取提高 50%。
-  shortName: Cold Steel
+  shortName: 冷钢
   _en:
     name: Edict of Cold Steel
     description: XP gain is increased by 50%.
@@ -33,7 +33,7 @@ Edict of Cold Steel:
 Edict of Craven Frailty:
   name: 怯懦脆弱之敕令
   description: 英雄属性降低 25%。
-  shortName: Craven Frailty
+  shortName: 怯懦脆弱
   _en:
     name: Edict of Craven Frailty
     description: Hero stats are reduced by 25%.
@@ -41,7 +41,7 @@ Edict of Craven Frailty:
 Edict of Esurient Poverty:
   name: 贪食贫困之敕令
   description: 经验与战斗金币获取降低 50%。
-  shortName: Esurient Poverty
+  shortName: 贪食贫困
   _en:
     name: Edict of Esurient Poverty
     description: XP and combat gold gains are reduced by 50%.
@@ -49,7 +49,7 @@ Edict of Esurient Poverty:
 Edict of Eternal Blessings:
   name: 永恒祝福之敕令
   description: 神龛增益永不过期。
-  shortName: Eternal Blessings
+  shortName: 永恒祝福
   _en:
     name: Edict of Eternal Blessings
     description: Shrine buffs never expire.
@@ -57,7 +57,7 @@ Edict of Eternal Blessings:
 Edict of Exogenous Support:
   name: 外源支援之敕令
   description: 兑换被永久遗忘。城镇委托给予 2 倍声望，城镇多提供 2 个委托位。
-  shortName: Exogenous Support
+  shortName: 外源支援
   _en:
     name: Edict of Exogenous Support
     description: Exchanges are permanently forgotten. Town commissions grant 2x reputation, and towns offer 2 more commission slots.
@@ -65,7 +65,7 @@ Edict of Exogenous Support:
 Edict of Fickle Curses:
   name: 无常诅咒之敕令
   description: 每件掉落的装备都会滚出一条诅咒词缀，以及一条额外的良性词缀。
-  shortName: Fickle Curses
+  shortName: 无常诅咒
   _en:
     name: Edict of Fickle Curses
     description: Every dropped piece of equipment rolls a curse affix, and one extra good affix.
@@ -73,7 +73,7 @@ Edict of Fickle Curses:
 Edict of Fleet Feet:
   name: 疾行足之敕令
   description: 移动速度提高 50%，路上路下都算。
-  shortName: Fleet Feet
+  shortName: 疾行之足
   _en:
     name: Edict of Fleet Feet
     description: Travel speed is increased by 50%, both on and off paths.
@@ -81,7 +81,7 @@ Edict of Fleet Feet:
 Edict of Golden Monopoly:
   name: 黄金垄断之敕令
   description: 城镇商店价格翻倍。商队价格降低 75%。
-  shortName: Golden Monopoly
+  shortName: 黄金垄断
   _en:
     name: Edict of Golden Monopoly
     description: Town shop prices are doubled. Caravan prices are reduced by 75%.
@@ -89,7 +89,7 @@ Edict of Golden Monopoly:
 Edict of Hasty Hammers:
   name: 仓促锤之敕令
   description: 制作计时减少 50%。
-  shortName: Hasty Hammers
+  shortName: 仓促之锤
   _en:
     name: Edict of Hasty Hammers
     description: Crafting timers are reduced by 50%.
@@ -97,7 +97,7 @@ Edict of Hasty Hammers:
 Edict of Heroic Might:
   name: 英雄威能之敕令
   description: 英雄属性提高 25%。
-  shortName: Heroic Might
+  shortName: 英雄威能
   _en:
     name: Edict of Heroic Might
     description: Hero stats are increased by 25%.
@@ -105,7 +105,7 @@ Edict of Heroic Might:
 Edict of Impeccable Foresight:
   name: 无瑕预见之敕令
   description: 所有游戏功能在 1 级即全部揭示，而非随时间解锁。
-  shortName: Impeccable Foresight
+  shortName: 无瑕预见
   _en:
     name: Edict of Impeccable Foresight
     description: Every game feature is revealed at level 1, rather than over time.
@@ -113,7 +113,7 @@ Edict of Impeccable Foresight:
 Edict of Iron Blood:
   name: 铁血之敕令
   description: 一次全灭即结束本轮。
-  shortName: Iron Blood
+  shortName: 铁血
   _en:
     name: Edict of Iron Blood
     description: A wipe ends the run.
@@ -121,7 +121,7 @@ Edict of Iron Blood:
 Edict of Magic Wilds:
   name: 魔法荒野之敕令
   description: 每只怪物额外获得一个来自其所在区域技能池的技能。
-  shortName: Magic Wilds
+  shortName: 魔法荒野
   _en:
     name: Edict of Magic Wilds
     description: Every monster gets one extra skill from its region's pool.
@@ -129,7 +129,7 @@ Edict of Magic Wilds:
 Edict of Nature's Wrath:
   name: 自然暴怒之敕令
   description: 怪物属性提高 25%。
-  shortName: Nature's Wrath
+  shortName: 自然之怒
   _en:
     name: Edict of Nature's Wrath
     description: Monster stats are increased by 25%.
@@ -137,7 +137,7 @@ Edict of Nature's Wrath:
 Edict of Nomadic Departure:
   name: 游牧离去之敕令
   description: 前哨被永久遗忘。神龛增益强度提高 50%。
-  shortName: Nomadic Departure
+  shortName: 游牧离去
   _en:
     name: Edict of Nomadic Departure
     description: Outposts are permanently forgotten. Shrine buffs are 50% stronger.
@@ -145,7 +145,7 @@ Edict of Nomadic Departure:
 Edict of Reflective Mirrors:
   name: 反照镜之敕令
   description: 所有英雄必须共用同一职业，转职必须整队一起转。多数队伍职业能力会叠加。
-  shortName: Reflective Mirrors
+  shortName: 反照镜
   _en:
     name: Edict of Reflective Mirrors
     description: Every hero must share one job, and reclassing must change the whole party. Most party job abilities will stack together.
@@ -153,7 +153,7 @@ Edict of Reflective Mirrors:
 Edict of Scavenging Crows:
   name: 拾荒乌鸦之敕令
   description: 战斗倒下将失去你全部通用货币，以及随机一半材料中的半数。
-  shortName: Scavenging Crows
+  shortName: 拾荒乌鸦
   _en:
     name: Edict of Scavenging Crows
     description: Falling in combat will cost all of your common currencies, and half of a random half of your materials.
@@ -161,7 +161,7 @@ Edict of Scavenging Crows:
 Edict of Sharp Unionization:
   name: 锐利联合之敕令
   description: 工人获得 +300% 经验。
-  shortName: Sharp Unionization
+  shortName: 锐利联合
   _en:
     name: Edict of Sharp Unionization
     description: Workers get +300% XP.
@@ -169,7 +169,7 @@ Edict of Sharp Unionization:
 Edict of Skillful Humility:
   name: 娴熟谦卑之敕令
   description: 英雄无法从升级、职业或专精中获得属性。
-  shortName: Skillful Humility
+  shortName: 娴熟谦卑
   _en:
     name: Edict of Skillful Humility
     description: Heroes gain no stats from leveling, from their class or their specialization.
@@ -177,7 +177,7 @@ Edict of Skillful Humility:
 Edict of Speed Running:
   name: 速度奔跑之敕令
   description: 与自己或他人竞速，打出最好的一轮。游戏内计时器、内置分段、个人最佳记录。快就完事了！
-  shortName: Speed Running
+  shortName: 速通
   _en:
     name: Edict of Speed Running
     description: Race yourself or others to get the best run you can. There is a timer in-game, built-in splits, and personal best tracking. Gotta go fast!
@@ -185,7 +185,7 @@ Edict of Speed Running:
 Edict of Spontaneous Memory:
   name: 自发记忆之敕令
   description: 制作与工人被永久遗忘。怪物有 10% 几率掉落以其所在区域材料制成、等级相近的装备，另有 10% 几率掉落该区域的制作材料。
-  shortName: Spontaneous Memory
+  shortName: 自发记忆
   _en:
     name: Edict of Spontaneous Memory
     description: Crafting and workers are permanently forgotten. Monsters have a 10% chance to drop gear made from their region's materials, near their own level, and a 10% chance to drop the region's crafted materials.
@@ -193,7 +193,7 @@ Edict of Spontaneous Memory:
 Edict of Storied Development:
   name: 传奇发展之敕令
   description: 每处前哨与采集地点起始为 +1。
-  shortName: Storied Development
+  shortName: 传奇发展
   _en:
     name: Edict of Storied Development
     description: Every outpost and gather location starts at +1.
@@ -201,7 +201,7 @@ Edict of Storied Development:
 Edict of Swift Mending:
   name: 迅捷修补之敕令
   description: 倒下的队伍会在倒下之处复活。
-  shortName: Swift Mending
+  shortName: 迅捷修补
   _en:
     name: Edict of Swift Mending
     description: The fallen party revives where it fell.
@@ -209,7 +209,7 @@ Edict of Swift Mending:
 Edict of True Devotion:
   name: 真实虔诚之敕令
   description: 转职被移除。英雄每 2 级额外获得 1 点技能点。
-  shortName: True Devotion
+  shortName: 真誓约
   _en:
     name: Edict of True Devotion
     description: Reclassing is gone. Heroes earn 1 extra skill point every 2 levels.
@@ -217,7 +217,7 @@ Edict of True Devotion:
 Edict of the Blessed Cornucopia:
   name: 受福丰饶之敕令
   description: 物品掉落几率提高 25%，工人采集速度提高 25%。
-  shortName: Blessed Cornucopia
+  shortName: 受福丰饶
   _en:
     name: Edict of the Blessed Cornucopia
     description: Item drop chance is increased by 25%, and workers gather 25% faster.
@@ -225,7 +225,7 @@ Edict of the Blessed Cornucopia:
 Edict of the Dynamic Duo:
   name: 动态双人之敕令
   description: 你的队伍有 2 名英雄。
-  shortName: Dynamic Duo
+  shortName: 动态双人
   _en:
     name: Edict of the Dynamic Duo
     description: Your party has 2 heroes.
@@ -233,7 +233,7 @@ Edict of the Dynamic Duo:
 Edict of the Fretless:
   name: 无品之敕令
   description: 你的队伍只有一名英雄。
-  shortName: Fretless
+  shortName: 无品
   _en:
     name: Edict of the Fretless
     description: Your party has a single hero.
@@ -241,7 +241,7 @@ Edict of the Fretless:
 Edict of the Heated Forge:
   name: 炽热锻炉之敕令
   description: 城镇商店不再出售装备。工人制作速度提高 50%，每条生产技能队列多容纳 1 件。
-  shortName: Heated Forge
+  shortName: 炽热锻炉
   _en:
     name: Edict of the Heated Forge
     description: Town shops no longer sell equipment. Workers craft 50% faster, and every tradeskill queue holds 1 more craft.
@@ -249,7 +249,7 @@ Edict of the Heated Forge:
 Edict of the Mercantile Winds:
   name: 商贸风之敕令
   description: 初始金币更多，商队与城镇商店价格降低 25%。
-  shortName: Mercantile Winds
+  shortName: 商贸之风
   _en:
     name: Edict of the Mercantile Winds
     description: Start with extra gold, and caravan/town shop prices are reduced by 25%.
@@ -257,7 +257,7 @@ Edict of the Mercantile Winds:
 Edict of the Starry Sky:
   name: 星空天空之敕令
   description: 神龛被永久遗忘。星界投影仪法术持续时间翻倍、效果翻倍。
-  shortName: Starry Sky
+  shortName: 星空
   _en:
     name: Edict of the Starry Sky
     description: Shrines are permanently forgotten. Astral projector spells last 2x as long and are 2x as strong.
@@ -265,7 +265,7 @@ Edict of the Starry Sky:
 Edict of the Taskmaster's Intervention:
   name: 监工干预之敕令
   description: 战斗中由你操控英雄行动。敕令只能把英雄派往你已封印区域内的地点。英雄获得 +300% 经验。
-  shortName: Taskmaster's Intervention
+  shortName: 监工的干预
   _en:
     name: Edict of the Taskmaster's Intervention
     description: You control hero actions in combat. The Decree can only send them to locations in regions you've sealed. Heroes gain +300% XP.
@@ -273,7 +273,7 @@ Edict of the Taskmaster's Intervention:
 Edict of the Triad:
   name: 三位一体之敕令
   description: 你的队伍有 3 名英雄。
-  shortName: Triad
+  shortName: 三位一体
   _en:
     name: Edict of the Triad
     description: Your party has 3 heroes.
@@ -281,7 +281,7 @@ Edict of the Triad:
 Edict of the Warren Hunt:
   name: 兔窟狩猎之敕令
   description: 采集地点被永久遗忘。怪物有 50% 几率掉落区域采集材料。
-  shortName: Warren Hunt
+  shortName: 兔窟狩猎
   _en:
     name: Edict of the Warren Hunt
     description: Gathering locations are permanently forgotten. Monsters have a 50% chance to drop regional gathering materials.

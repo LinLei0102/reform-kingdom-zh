@@ -1,0 +1,268 @@
+- name: Amalgamation-harming
+  id: 3ddee140-33b0-4c5c-ba2d-24bab498c312
+- name: Amalgamation-slaying
+  id: 75938678-8243-426a-aeee-3195d094951c
+- name: Beast-harming
+  id: 910d517a-64b0-4a05-9608-22f17fb67306
+- name: Beast-slaying
+  id: d06ed37d-d19b-4901-b852-c24cf15d2320
+- name: Blazing
+  id: 82a53916-a90b-4b39-9b87-90653f8a956f
+- name: Charmed
+  id: da011f3e-9ba5-4414-8fbf-27326b8f27c6
+- name: Chilling
+  id: 6445cc25-6c53-457a-914b-6ec5b92adc41
+- name: Clumsy
+  id: 261fb527-2777-47b8-b4aa-d10e60bf4e82
+- name: Crumbling
+  id: 54d6aea8-9332-4bc3-adf0-fb01d731cd70
+- name: Deadeye
+  id: e6843069-a04b-4fb2-a09d-1793e2e745a1
+- name: Demon-harming
+  id: 60931860-1aaa-4ded-8477-9db8b7e0f9ca
+- name: Demon-slaying
+  id: 986c2c8f-cc70-4595-b270-a18377c33d68
+- name: Drenching
+  id: 27076980-bd04-4c71-a2fa-7b083a22b115
+- name: Dueling
+  id: bfd7a2ea-2f40-4413-9d0d-c6c5ae06d3ab
+- name: Dulling
+  id: fc078b8b-a6d7-42e9-897f-3c322005890c
+- name: Duskforged
+  id: 41c66d5f-d620-4186-baff-4f60dfad322b
+- name: Exposing
+  id: d809b615-bd32-40ac-9cfe-8058125bed98
+- name: Fatiguing
+  id: 8361aae1-8582-4f59-b626-4781aa8c5b3e
+- name: Fiery
+  id: a16549ff-9f78-4b16-a159-73a68ce4f76c
+- name: Flameproof
+  id: 9b21af4d-8564-410d-8e71-375a88f48163
+- name: Flameward
+  id: c832ba07-8f43-4e4a-99ba-741d4a6a08c4
+- name: Flammable
+  id: 38481073-244a-44d8-87db-a9db3e164cbd
+- name: Frail
+  id: 1d3f09e3-7a12-4fb9-ba51-ce7d09ff5694
+- name: Galeproof
+  id: cc6f1c63-7c70-48e4-a9be-24fb9797e5f0
+- name: Galeward
+  id: eff1ea95-5e60-4af8-8592-4cfe3cf4c54c
+- name: Gilded
+  id: 1774f472-1c8e-4669-b9f8-432e2f707eec
+- name: Gusting
+  id: 8eedd02f-511f-48c8-ac4e-73096352e57a
+- name: Haggling
+  id: bdfb9c2c-d582-4f02-b60a-a5484f5940f0
+- name: Hastened
+  id: 4f0ab10c-4c68-4fa5-9bc8-4c6fde5375c1
+- name: Hearty
+  id: 184aca6e-5fc8-4ba2-ae36-48164ac700bb
+- name: Humanoid-harming
+  id: 624daff5-3f7c-4691-9cb8-d47514390d8d
+- name: Humanoid-slaying
+  id: 884d7672-0964-49fd-8821-250ba55ac2b3
+- name: Insect-harming
+  id: 061a546f-bef7-4098-8319-6a4de8ae49e2
+- name: Insect-slaying
+  id: 883eee69-afcf-420d-9d0c-b00ed39e8c70
+- name: Keen
+  id: ea3ab61d-74c6-467f-af26-bdb7ffe2dbd6
+- name: Mercantile
+  id: a16701cb-156b-48bd-bdb5-6ca1db1c5fd1
+- name: Nimble
+  id: ca3ce823-af14-493f-83f4-f40d11214dfb
+- name: of Abundance
+  id: 8b88a908-4a21-4373-bb7f-7f9c9fe91048
+- name: of Agility
+  id: 06912630-e8c2-4ad8-946f-f77900a5a633
+- name: of Antidotes
+  id: 736be102-f810-4552-8eea-8ec13884b5b4
+- name: of Basic Agility
+  id: ea92c671-8179-44a2-8652-a6fe2a55786b
+- name: of Basic Energy
+  id: 57ce6904-899b-4872-9cf1-ad86cc83dfb8
+- name: of Basic Health
+  id: 81556ade-3bb2-4dfd-91f6-2e55cdc62822
+- name: of Basic Intelligence
+  id: c8b166bf-0a51-4f75-9fa3-92daabfb1e84
+- name: of Basic Luck
+  id: 79077678-789d-424f-8c4a-7738d24878ce
+- name: of Basic Resistance
+  id: 1639dd96-1487-44ce-9343-a3836f26db6f
+- name: of Basic Strength
+  id: 7680e4e8-c17d-48ff-9ee5-42b027fd2357
+- name: of Basic Vitality
+  id: 5c690b96-f376-47cd-969b-cbb992409a94
+- name: of Clotting
+  id: b0f3cddc-f595-431e-ad38-cf10f0206f94
+- name: of Energy
+  id: 8aa93903-5065-4980-979b-38ce93074cf8
+- name: of Flame
+  id: 26abc3f2-cc5f-4de2-b174-3433a2e12edd
+- name: of Frost
+  id: 0cdff672-ba68-4f7a-89f5-3371aa3eae2c
+- name: of Healing
+  id: dbcd6e28-bdf9-41ae-89d3-30619c40a405
+- name: of Health
+  id: 8d2655ae-cd1b-44e2-8bf7-89eed1eb831e
+- name: of Intelligence
+  id: 1e32fcc6-949c-47d7-927e-a5a472c15334
+- name: of Lamplighting
+  id: d06ea435-d7ba-45cc-b5c7-c6ccdc9f8d30
+- name: of Luck
+  id: a00eb987-d715-4edb-993b-2cf7b4ee8e68
+- name: of Major Fortunes
+  id: 6b9ec6e6-6655-4d19-bdd0-ed4b4a928958
+- name: of Minor Agility
+  id: 791c6f70-0e47-452d-a851-aed56a67d351
+- name: of Minor Energy
+  id: 0b7ae800-928f-4a8a-a072-5254c38a1be6
+- name: of Minor Fortunes
+  id: f991e3df-9ae3-4848-9033-9e2cecb23bda
+- name: of Minor Health
+  id: 9b1068c4-cd42-4b78-b5eb-2464f7c822df
+- name: of Minor Intelligence
+  id: 81fd44c6-2833-491d-bd82-00353dd1040a
+- name: of Minor Luck
+  id: c04d08ad-531e-4895-81f7-13eeb968bc6a
+- name: of Minor Resistance
+  id: 0345a5ab-3e18-46e7-98a1-d358a5019280
+- name: of Minor Strength
+  id: e4c1b801-5a5e-48b7-80d2-f505f4bc8c4a
+- name: of Minor Vitality
+  id: 31426090-b199-43f4-8407-babfafea94bd
+- name: of Resistance
+  id: 774d85ba-3391-498d-a77b-88756259b0b4
+- name: of Stone
+  id: 7b540aea-d7c3-4ded-af85-9aea1598cbda
+- name: of Strength
+  id: 60eab916-5417-47a1-9bd9-6a7f431e69b3
+- name: of the Armadillo
+  id: bd0d5db6-86ad-4b00-8ea3-6c75f0cc1d3a
+- name: of the Artificer
+  id: d48471c7-1939-4df8-aba6-bb89f14de62b
+- name: of the Bastion
+  id: 538e74ce-49dc-4e3a-a00a-a26feb929133
+- name: of the Bear
+  id: b56c9a62-7623-4dd2-acf7-b5120c6d1490
+- name: of the Bunny
+  id: 17cfa401-490a-44c8-b297-e2e8c0657977
+- name: of the Dusk
+  id: a60b8409-b5d4-47d6-a1b7-903a94bcfe0c
+- name: of the Eclipse
+  id: dc675a56-63aa-4c19-8c33-67e37a9f1e0b
+- name: of the Gale
+  id: b1c534b4-b640-48b6-87a1-ac20b4f7e38f
+- name: of the Gemwright
+  id: 4aa9a32f-1c55-40f0-aa16-ff6f18900e7b
+- name: of the Goldsmith
+  id: 92d01984-6c57-4c7d-b32f-1c4f18a54e2b
+- name: of the Groundhog
+  id: bf114622-af6c-4c78-a785-5057724023ee
+- name: of the Infuser
+  id: 108ab5e7-a1ba-4da5-95d2-657010532ca0
+- name: of the Jeweler
+  id: c58c8ee1-b528-4746-bd94-b983c5b889dc
+- name: of the Loomwright
+  id: 02ad6e10-6f21-440e-be70-91a1a71b34af
+- name: of the Owl
+  id: 44a0ed4e-9d05-4fa0-9d2d-664bc00ea901
+- name: of the Scientist
+  id: bbe6136f-b8a0-4466-8cd4-6b19e8931ff3
+- name: of the Stars
+  id: e89c2b49-1b53-4a6a-8703-cce557ff4544
+- name: of the Tide
+  id: 4ea936be-ee62-410c-9e22-e4fb212d5be0
+- name: of the Tinker
+  id: 60ed9736-6806-4d31-93c5-be80795b78af
+- name: of the Turtle
+  id: 95930a2b-8ce9-41d2-a97c-521aaff0d8a6
+- name: of the Wooden
+  id: 3f0d4429-7347-4b13-a974-9c78b42af994
+- name: of the Woodsmith
+  id: c0d67008-3a37-41a9-a17b-f0818d29dc12
+- name: of Thorns
+  id: 41c85fbd-26a7-4bd5-a4e6-46f48e82ec02
+- name: of Toxicity
+  id: bfacbca1-d407-4aa5-a7d0-a702fa8e1067
+- name: of Vitality
+  id: 155e1c1d-5eb7-482b-aa1c-2ec6777075e0
+- name: Perceptive
+  id: 53de7cbb-1e8f-4647-8baa-21d10b6a32d1
+- name: Prismatic
+  id: 9c1db213-a3ca-4f2d-9317-908f060a3bac
+- name: Quaking
+  id: 1e7b4316-bf35-42f1-a414-ddbfb5e1968a
+- name: Rabbit's
+  id: 788f0157-6e19-4430-8071-1513758bc1c2
+- name: Resilient
+  id: dd1082ba-234c-4ad2-86f8-2f96b47043a7
+- name: Resistant
+  id: 5e04df76-6317-42b9-874c-038f7bd5855c
+- name: Restorative
+  id: c5f74b9d-3df9-4ab3-9e9b-1502f7e77fb5
+- name: Robust
+  id: 324f1e8f-260e-41d8-be19-560a2556884d
+- name: Rumbling
+  id: 8496193f-d917-4a90-8b36-94518f4fadbe
+- name: Sanctified
+  id: 8d97b5b2-e9cb-445f-ace6-33ad144dce67
+- name: Searing
+  id: d0c52d98-3e6c-4f93-969b-f176f67dd667
+- name: Seismic
+  id: 9fef81e6-311e-4ae4-a34e-93f1ac961b6e
+- name: Sickly
+  id: 3215602e-ed66-4219-b4ba-716a2fb78ace
+- name: Slayer's
+  id: 6d46c842-75a7-4d40-8221-8edd54aaa4d9
+- name: Smithing
+  id: a6d41904-f368-4af1-af13-85ee7f9243aa
+- name: Smiting
+  id: c37bd787-3fb9-4ef6-9cbd-ffa324760499
+- name: Spirit-harming
+  id: efb9c530-b6a1-467a-b0c2-c6b246cdf444
+- name: Spirit-slaying
+  id: 36d84b1e-02dd-4eb6-80ea-bdc55ced4b92
+- name: Spiritual
+  id: fc5bd10b-460e-4cef-8cc7-efff089684a3
+- name: Spry
+  id: 303a7f9f-3d47-41c5-8b9a-3254514b51de
+- name: Steadfast
+  id: bf10685e-b29b-4a5a-8099-a8fcf8630847
+- name: Stoneproof
+  id: 7fed1124-d2ff-43c3-8429-ff7bc9ae502b
+- name: Stoneward
+  id: 5385c31a-df14-4780-b469-ed523a24f4d4
+- name: Sturdy
+  id: 6f3561de-f941-4356-a5a2-c0337cf37608
+- name: Tailored
+  id: ff922a56-211e-4620-8a6b-b78d1072fa50
+- name: Tempestuous
+  id: ca00bdf8-efa1-4117-9c14-3df3a8214c4d
+- name: Thundering
+  id: fe5f1d38-1ffd-49ce-871d-f1a0124779d7
+- name: Tidal
+  id: c01ccb0c-bc2e-4cb9-b67a-7f141a7c6b59
+- name: Tideproof
+  id: 1807f61f-07b9-4e0e-a001-eeaaa455a844
+- name: Tideward
+  id: 021323f1-9dfc-4155-95d6-103cad256b29
+- name: Tremoring
+  id: 18707a49-723d-4355-acf0-7ce239bea515
+- name: Undying
+  id: 77f79670-fa53-4320-a445-7307c7195af8
+- name: Unlucky
+  id: 54725178-4166-4fd7-90dd-f62b6f35939c
+- name: Unshakable
+  id: 6bb84994-ed11-4676-ade2-3e23fed09d12
+- name: Valuable
+  id: a8995f65-c656-4df2-b11d-3b37e5fe6436
+- name: Warded
+  id: 7efc34e4-8e25-4af9-b5ca-00c304ee512f
+- name: Waterlogged
+  id: c3784383-33fb-4925-8244-fddd82b3cbd4
+- name: Weakening
+  id: 149e7c50-d397-4eda-b616-f961836a44d7
+- name: Windblown
+  id: c9ac9e5f-45c4-49f0-94bf-0b9e16baee8f

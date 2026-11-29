@@ -1,8 +1,8 @@
 Alerian Exchange:
   name: 阿莱里安交易所
   description: 卡琳娜人接待远近来客兑换的地方。他们在此以各类资源换取更为玄妙之物。
-  emptyText: You do not have anything that can be exchanged here.
-  actionLabel: Exchange
+  emptyText: 你没有任何可以在此兑换的物品。
+  actionLabel: 兑换
   _en:
     name: Alerian Exchange
     description: A place where those of Carrina go to exchange with visitors from lands far and near. Here, they exchange the various resources they have for things more esoteric.
@@ -11,8 +11,8 @@ Alerian Exchange:
 Astral Purifier:
   name: 星界净化者
   description: 一处精灵圣水池。它能净化某些恶魔物品，并赋予其新的力量。
-  emptyText: You do not have anything that can be purified.
-  actionLabel: Purify
+  emptyText: 你没有任何可以净化的物品。
+  actionLabel: 净化
   _en:
     name: Astral Purifier
     description: An elven font of holy water. It can purify some demonic items and bring them new power.
@@ -21,8 +21,8 @@ Astral Purifier:
 Crimson Stones:
   name: 绯红石
   description: 一座恶魔仪式祭坛，在绯红之月下拥有腐化并附加绯红的力量。想渗透精灵生活方式的恶魔大量使用它。
-  emptyText: You do not have anything that can be converted.
-  actionLabel: Convert
+  emptyText: 你没有任何可以转化的物品。
+  actionLabel: 转化
   _en:
     name: Crimson Stones
     description: A demonic ritual altar containing the power to corrupt and add crimson under the Crimson Moon. This is heavily utilized by demons who wish to infiltrate the elven way of life.
@@ -31,8 +31,8 @@ Crimson Stones:
 Dies Irae:
   name: 日怒
   description: 一处献给创始者永不愿忘却之人的所在。可用失落者的记忆交换强力装备，以取得他们的独有之物。
-  emptyText: You do not have anything the well can remember.
-  actionLabel: Remember
+  emptyText: 你没有任何能被这口井记住的东西。
+  actionLabel: 铭记
   _en:
     name: Dies Irae
     description: A dedication to those the Founder never wants to forget. Powerful gear can be traded with the memories of the Lost to acquire their unique items.
@@ -41,8 +41,8 @@ Dies Irae:
 Pond of Memories:
   name: 记忆之池塘
   description: 一泓映着阳光的倒影之池。它承载你的记忆，并询问你想唤回什么。
-  emptyText: The pond reflects nothing more.
-  actionLabel: Recall
+  emptyText: 池水不再映出任何东西。
+  actionLabel: 追忆
   _en:
     name: Pond of Memories
     description: A reflective pond, glistening in the sunlight. It holds your memories, and asks of you what you wish to recall.

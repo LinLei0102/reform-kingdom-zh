@@ -100,23 +100,22 @@ for (const file of fs.readdirSync(contentDir)) {
   const out = [];
   let curName = null, inEn = false;
   for (const ln of lines) {
-    const top = ln.match(/^([^\s#][^:]*):\s*$/);
-    if (top) { curName = top[1].trim(); inEn = false; out.push(ln); stat.content++; continue; }
+    const top = ln.match(/^('([^']*)'|"([^"]*)"|[^\s#][^:]*):\s*$/);
+    if (top) { curName = top[1].replace(/^['"]|['"]$/g, '').trim(); inEn = false; out.push(ln); stat.content++; continue; }
     if (/^\s+_en:\s*$/.test(ln)) { inEn = true; out.push(ln); continue; }
     if (inEn) { out.push(ln); continue; }
-    const f = ln.match(/^(\s+)(name|description):\s?(.*)$/);
+    const f = ln.match(/^(\s{2})([A-Za-z0-9_.]+):\s?(.*)$/);
     if (f && curName) {
       const [, ind, field, rawVal] = f;
-      const val = rawVal.replace(/^["']|["']$/g, "");
+      const val = rawVal.replace(/^["\']|["\']$/g, "");
       let t = val;
-      if (field === "name") {
-        t = tr(val);
-        if (t !== val) stat.nameHit++;
+      const meta = nameToId[curName];
+      const byId = meta ? DATA[meta.kind + "|" + meta.id + "|" + field] : null;
+      if (byId && byId.s === val) {
+        t = byId.t; stat.descHit++;
       } else {
-        const meta = nameToId[curName];
-        const hit = meta ? DATA[meta.kind + "|" + meta.id + "|description"] : null;
-        if (hit && hit.s === val) { t = hit.t; stat.descHit++; }
-        else { const t2 = tr(val); if (t2 !== val) { t = t2; stat.descHit++; } }
+        const t2 = tr(val);
+        if (t2 !== val) { t = t2; stat.descHit++; }
       }
       out.push(ind + field + ": " + yq(t));
       continue;

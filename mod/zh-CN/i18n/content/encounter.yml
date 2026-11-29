@@ -1,7 +1,7 @@
 Arbor Oblitus:
   name: 遗忘之树
   description: 一片被遗忘的森林，藉费尔对林地的记忆重建。在这里，树木忘了被砍倒，也忘了生长。不久，费尔还想让它们忘了发芽。
-  fights.0.postFightWhisper: Now, the forest will grow again. The elves will be thrilled.
+  fights.0.postFightWhisper: 现在，森林又会生长了。精灵们会很高兴的。
   _en:
     name: Arbor Oblitus
     description: A forgotten forest, rebuilt through Fel's memory of the woodland. Here, the trees forget being cut down. They forget growing. Soon, Fel will try to make them forget sprouting, too.
@@ -117,9 +117,9 @@ Forest Ruins:
 Forgetter's Fane:
   name: 遗忘者神殿
   description: 一座献给遗忘者的神殿。在这里，他让自己被一切他试图遗忘之物包围。这既是他最大的弱点，也是他最强的力量。
-  fights.0.postFightWhisper: He's losing part of himself to try to slow you down. Good. That means he's afraid.
-  fights.1.postFightWhisper: That was the face he shows the world. What comes next is the one he hides. Steady now.
-  fights.2.postFightWhisper: It's done. The demons will disappear without him. The Stone is still cracked, but we can work around that. Back to work.
+  fights.0.postFightWhisper: 他在牺牲自己的一部分来拖慢你。很好，这说明他害怕了。
+  fights.1.postFightWhisper: 那是他示人的面孔。接下来要面对的是他藏起来的那一面。稳住。
+  fights.2.postFightWhisper: 结束了。没有他，恶魔会消失。石头仍有裂痕，但我们可以绕过。继续干活吧。
   _en:
     name: Forgetter's Fane
     description: A temple dedicated to the Forgetter. Here, he surrounds himself with all he tries to forget. It's both his greatest weakness and his strongest power.
@@ -195,7 +195,7 @@ Ghostyard:
 Glacis Oblitus:
   name: 斜堤遗忘
   description: 一片被遗忘的雪原，藉费尔对山顶的记忆重建。在这里，一块费尔碎片将试图连刺骨寒风也一并遗忘。
-  fights.0.postFightWhisper: No one can truly forget the harsh winds. Not even Fel.
+  fights.0.postFightWhisper: 没人能真正忘记那刺骨的寒风，即使是费尔也不行。
   _en:
     name: Glacis Oblitus
     description: A forgotten snowscape, rebuilt through Fel's memory of the summit. Here, a fragment of Fel will try to forget even the cold, biting winds.
@@ -221,7 +221,7 @@ Koralin:
 Lutum Oblitus:
   name: 泥遗忘
   description: 一片被遗忘的沼泽，藉费尔对泥沼的记忆重建。在这里，费尔将试图遗忘那可怕的气味及其中所含的一切。
-  fights.0.postFightWhisper: Maybe now the bog will be lush again. Or maybe the orcs want it how it is.
+  fights.0.postFightWhisper: 也许沼泽现在会重新繁茂。也可能兽人就喜欢它现在的样子。
   _en:
     name: Lutum Oblitus
     description: A forgotten bog, rebuilt through Fel's memory of the mire. Here, Fel will try to forget the terrible stench and all contained by it.
@@ -241,7 +241,7 @@ Mirefrog Marsh:
 Mons Oblitus:
   name: 山遗忘
   description: 一座被遗忘的山，藉费尔对山谷的记忆重建。这里存在一块费尔的碎片，与他同类交织在一起。他们也会随时间被遗忘。
-  fights.0.postFightWhisper: Maybe now the valley will remember...
+  fights.0.postFightWhisper: 也许现在，山谷会记起来了……
   _en:
     name: Mons Oblitus
     description: A forgotten mountain, rebuilt through Fel's memory of the valley. Here exists a fragment of Fel, enmeshed with his own kind. They, too, may be forgotten with time.
@@ -249,7 +249,7 @@ Mons Oblitus:
 Pulvis Oblitus:
   name: 遗忘之尘
   description: 一片被遗忘的沙漠，藉费尔对沙的记忆重建。这片土地忘了如何生长植物，假以时日，它也许会忘记自己。
-  fights.0.postFightWhisper: I'm sure the sands will now remember how to be soil, and soon Medina's flowers will return.
+  fights.0.postFightWhisper: 我相信沙地现在会记起如何成为土壤，很快梅迪娜的花就会回来。
   _en:
     name: Pulvis Oblitus
     description: A forgotten desert, rebuilt through Fel's memory of the sands. The land forgot how to grow plantlife, and in time, it may forget itself.

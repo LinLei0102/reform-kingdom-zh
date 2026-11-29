@@ -1,7 +1,7 @@
 Commission - Akroki Bounty:
   name: 委托 - 阿克罗基悬赏
   description: 商人想先削减当地阿克罗基的队伍，免得他们再劫一批货。
-  shortName: Akroki Bounty
+  shortName: 阿克洛基 恩赐
   _en:
     name: Commission - Akroki Bounty
     description: The trader wants the local Akroki groups thinned out before they raid another shipment.
@@ -9,7 +9,7 @@ Commission - Akroki Bounty:
 Commission - Animal Product Supplies:
   name: 委托 - 动物成品补给
   description: 商人需要未经加工的动物制品用于装备制作。
-  shortName: Animal Product Supplies
+  shortName: 动物产物补给
   _en:
     name: Commission - Animal Product Supplies
     description: The trader needs raw animal products for equipment crafting.
@@ -17,7 +17,7 @@ Commission - Animal Product Supplies:
 Commission - Basket of Cactspines:
   name: 委托 - 仙人掌刺之篮
   description: 商人需要大量仙人掌刺用于魔法制作。
-  shortName: Basket of Cactspines
+  shortName: 篮·仙人掌刺
   _en:
     name: Commission - Basket of Cactspines
     description: The trader needs a lot of cactspines for magical crafting.
@@ -25,7 +25,7 @@ Commission - Basket of Cactspines:
 Commission - Basket of Dried Mireweeds:
   name: 委托 - 干燥泥沼草之篮
   description: 商人需要一批泥沼草来补充裁缝材料。
-  shortName: Basket of Dried Mireweeds
+  shortName: 篮·干燥 泥沼草
   _en:
     name: Commission - Basket of Dried Mireweeds
     description: The trader needs a bunch of Mireweed for restocking tailoring supplies.
@@ -33,7 +33,7 @@ Commission - Basket of Dried Mireweeds:
 Commission - Basket of Flax Flowers:
   name: 委托 - 亚麻花之篮
   description: 商人需要亚麻花来补充裁缝材料。
-  shortName: Basket of Flax Flowers
+  shortName: 篮·亚麻 花
   _en:
     name: Commission - Basket of Flax Flowers
     description: The trader needs Flax Flowers to restock their tailoring supplies.
@@ -41,7 +41,7 @@ Commission - Basket of Flax Flowers:
 Commission - Basket of Strongreeds:
   name: 委托 - 壮芦之篮
   description: 商人需要大量壮芦来制作衣物。
-  shortName: Basket of Strongreeds
+  shortName: 篮·坚韧芦苇
   _en:
     name: Commission - Basket of Strongreeds
     description: The trader needs a lot of strongreed for making clothing.
@@ -49,7 +49,7 @@ Commission - Basket of Strongreeds:
 Commission - Batch of Crimson Materials:
   name: 委托 - 绯红材料之批次
   description: 商人需要大量绯红材料来补充库存。
-  shortName: Batch of Crimson Materials
+  shortName: 批次·绯红 材料
   _en:
     name: Commission - Batch of Crimson Materials
     description: The trader needs a lot of crimson materials to resupply their caches.
@@ -57,7 +57,7 @@ Commission - Batch of Crimson Materials:
 Commission - Batch of Raw Metals:
   name: 委托 - 原料金属之批次
   description: 商人需要大量原金属用于精炼作业。
-  shortName: Batch of Raw Metals
+  shortName: 批次·粗制 金属
   _en:
     name: Commission - Batch of Raw Metals
     description: The trader needs a lot of raw metals for refining operations.
@@ -65,7 +65,7 @@ Commission - Batch of Raw Metals:
 Commission - Batch of Refined Metals:
   name: 委托 - 精炼金属之批次
   description: 商人需要大量精炼金属用于制作。
-  shortName: Batch of Refined Metals
+  shortName: 批次·精炼 金属
   _en:
     name: Commission - Batch of Refined Metals
     description: The trader needs a lot of refined metals for crafting.
@@ -73,7 +73,7 @@ Commission - Batch of Refined Metals:
 Commission - Bottles of Firmwater:
   name: 委托 - 坚水之瓶
   description: 商人需要大量坚水来补充水分。
-  shortName: Bottles of Firmwater
+  shortName: 瓶·坚水
   _en:
     name: Commission - Bottles of Firmwater
     description: The trader needs a lot of firmwater for hydration.
@@ -81,7 +81,7 @@ Commission - Bottles of Firmwater:
 Commission - Box of Goblin Nails:
   name: 委托 - 哥布林钉子之盒
   description: 商人想收购从哥布林身上取得的哥布林钉，以助其战事。
-  shortName: Box of Goblin Nails
+  shortName: 箱·哥布林 钉
   _en:
     name: Commission - Box of Goblin Nails
     description: The trader wants Goblin Nails collected from goblins to help in their war efforts.
@@ -89,7 +89,7 @@ Commission - Box of Goblin Nails:
 Commission - Box of Goblin Teeth:
   name: 委托 - 哥布林牙之盒
   description: 商人想收购从哥布林身上取得的哥布林牙齿，以助其战事。
-  shortName: Box of Goblin Teeth
+  shortName: 箱·哥布林牙
   _en:
     name: Commission - Box of Goblin Teeth
     description: The trader wants Goblin Teeth collected from goblins to help in their war efforts.
@@ -97,7 +97,7 @@ Commission - Box of Goblin Teeth:
 Commission - Box of Pumpkin Gems:
   name: 委托 - 南瓜宝石之盒
   description: 商人需要各式南瓜宝石。
-  shortName: Box of Pumpkin Gems
+  shortName: 箱·南瓜宝石
   _en:
     name: Commission - Box of Pumpkin Gems
     description: The trader needs an assortment of pumpkin gems.
@@ -105,7 +105,7 @@ Commission - Box of Pumpkin Gems:
 Commission - Box of Small Goblin Bones:
   name: 委托 - 小型哥布林骨之盒
   description: 商人想收购从哥布林身上取得的小型哥布林骨，以助其战事。
-  shortName: Box of Small Goblin Bones
+  shortName: 箱·小哥布林骨骸
   _en:
     name: Commission - Box of Small Goblin Bones
     description: The trader wants Small Goblin Bones collected from goblins to help in their war efforts.
@@ -113,7 +113,7 @@ Commission - Box of Small Goblin Bones:
 Commission - Bundle of Tattered Hides:
   name: 委托 - 褴褛皮革之捆扎
   description: 商人需要一捆褴褛兽皮来修理货车并制作衣物。
-  shortName: Bundle of Tattered Hides
+  shortName: 捆·褴褛 兽皮
   _en:
     name: Commission - Bundle of Tattered Hides
     description: The trader needs a bundle of Tattered Hides to repair carts and create clothing.
@@ -121,7 +121,7 @@ Commission - Bundle of Tattered Hides:
 Commission - Bundle of Wergen Sticks:
   name: 委托 - 韦尔根枝条之捆扎
   description: 商人需要一捆韦尔根枝条来修理货车。
-  shortName: Bundle of Wergen Sticks
+  shortName: 捆·韦尔根 枝条
   _en:
     name: Commission - Bundle of Wergen Sticks
     description: The trader needs a bundle of Wergen Sticks for cart repairs.
@@ -129,7 +129,7 @@ Commission - Bundle of Wergen Sticks:
 Commission - Cart of Copper Ore:
   name: 委托 - 铜矿之推车
   description: 商人需要一捆铜矿，用于护甲与武器制作。
-  shortName: Cart of Copper Ore
+  shortName: 推车·铜矿
   _en:
     name: Commission - Cart of Copper Ore
     description: The trader needs a bundle of Copper Ore for armor and weapon crafting.
@@ -137,7 +137,7 @@ Commission - Cart of Copper Ore:
 Commission - Case of Ambers:
   name: 委托 - 琥珀之匣
   description: 商人需要大量壮芦用于珠宝加工。
-  shortName: Case of Ambers
+  shortName: 盒·琥珀
   _en:
     name: Commission - Case of Ambers
     description: The trader needs a lot of strongreed for jewelcrafting.
@@ -145,7 +145,7 @@ Commission - Case of Ambers:
 Commission - Case of Azurite:
   name: 委托 - 蓝铜矿之匣
   description: 商人需要蓝铜矿来补充珠宝加工材料。
-  shortName: Case of Azurite
+  shortName: 盒·蓝铜矿
   _en:
     name: Commission - Case of Azurite
     description: The trader needs Azurite to restock their jewelcrafting supplies.
@@ -153,7 +153,7 @@ Commission - Case of Azurite:
 Commission - Case of Brightwisp Cores:
   name: 委托 - 明光精灵核心之匣
   description: 商人需要各式明光精灵之核，用于法器制作。
-  shortName: Case of Brightwisp Cores
+  shortName: 盒·明光精灵 核心
   _en:
     name: Commission - Case of Brightwisp Cores
     description: The trader needs an assortment of brightwisp cores for artificing purposes.
@@ -161,7 +161,7 @@ Commission - Case of Brightwisp Cores:
 Commission - Case of Malachite:
   name: 委托 - 孔雀石之匣
   description: 商人需要孔雀石来补充珠宝加工材料。
-  shortName: Case of Malachite
+  shortName: 盒·孔雀石
   _en:
     name: Commission - Case of Malachite
     description: The trader needs Malachite to restock their jewelcrafting supplies.
@@ -169,7 +169,7 @@ Commission - Case of Malachite:
 Commission - Case of Miremetal Ore:
   name: 委托 - 泥沼铁矿之匣
   description: 商人需要一批泥沼铁矿来修理护甲与武器。
-  shortName: Case of Miremetal Ore
+  shortName: 盒·泥沼铁矿
   _en:
     name: Commission - Case of Miremetal Ore
     description: The trader needs a bunch of Miremetal Ore for repairing armor and weaponry.
@@ -177,7 +177,7 @@ Commission - Case of Miremetal Ore:
 Commission - Clear the Patrol Route:
   name: 委托 - 清剿巡逻路线
   description: 走私者希望削减沿途的恶魔骑士。他们越少，检查就越少。
-  shortName: Clear the Patrol Route
+  shortName: 清理巡逻路线
   _en:
     name: Commission - Clear the Patrol Route
     description: The smugglers want the demon knights thinned out along their route. The less there are, the fewer inspections there are.
@@ -185,7 +185,7 @@ Commission - Clear the Patrol Route:
 Commission - Container of Oozehides:
   name: 委托 - 泥皮之容器
   description: 商人需要各式泥皮来翻新护甲与武器。
-  shortName: Container of Oozehides
+  shortName: 容器·软泥皮
   _en:
     name: Commission - Container of Oozehides
     description: The trader needs an assortment of Oozehides to re-finish their armor and weaponry.
@@ -193,7 +193,7 @@ Commission - Container of Oozehides:
 Commission - Container of Orc Bones:
   name: 委托 - 兽人骨之容器
   description: 商人需要回收兽人骨来安葬先祖。
-  shortName: Container of Orc Bones
+  shortName: 容器·兽人 骨骸
   _en:
     name: Commission - Container of Orc Bones
     description: The trader needs to reclaim Orc Bones to bury their ancestors.
@@ -201,7 +201,7 @@ Commission - Container of Orc Bones:
 Commission - Container of Peridots:
   name: 委托 - 橄榄石之容器
   description: 商人需要一批橄榄石来补充珠宝加工材料。
-  shortName: Container of Peridots
+  shortName: 容器·橄榄石
   _en:
     name: Commission - Container of Peridots
     description: The trader needs a bunch of Peridot for restocking their jewelcrafting supplies.
@@ -209,7 +209,7 @@ Commission - Container of Peridots:
 Commission - Cord of Elven Wood:
   name: 委托 - 精灵木之绳索
   description: 商人需要一捆精灵木来打造武器。
-  shortName: Cord of Elven Wood
+  shortName: 绳索·精灵木
   _en:
     name: Commission - Cord of Elven Wood
     description: The trader needs a bundle of Elven Wood to create weaponry.
@@ -217,7 +217,7 @@ Commission - Cord of Elven Wood:
 Commission - Cord of Mirewood:
   name: 委托 - 泥沼木之绳索
   description: 商人需要一批泥沼木来修缮建筑。
-  shortName: Cord of Mirewood
+  shortName: 绳索·泥沼木
   _en:
     name: Commission - Cord of Mirewood
     description: The trader needs a bunch of Mirewood for repairing structures.
@@ -225,7 +225,7 @@ Commission - Cord of Mirewood:
 Commission - Cord of Petrifiwood:
   name: 委托 - 化石木之绳索
   description: 商人需要大量化石木用于制作。
-  shortName: Cord of Petrifiwood
+  shortName: 绳索·化石木
   _en:
     name: Commission - Cord of Petrifiwood
     description: The trader needs a lot of petrifiwood for crafting.
@@ -233,7 +233,7 @@ Commission - Cord of Petrifiwood:
 Commission - Cord of Timberfuzz:
   name: 委托 - 木绒之绳索
   description: 商人需要大量木绒用于制作。
-  shortName: Cord of Timberfuzz
+  shortName: 绳索·木绒
   _en:
     name: Commission - Cord of Timberfuzz
     description: The trader needs a lot of timberfuzz for crafting.
@@ -241,7 +241,7 @@ Commission - Cord of Timberfuzz:
 Commission - Cord of Wergen Wood:
   name: 委托 - 韦尔根木之绳索
   description: 商人需要一捆韦尔根木来修理货车。
-  shortName: Cord of Wergen Wood
+  shortName: 绳索·韦尔根木
   _en:
     name: Commission - Cord of Wergen Wood
     description: The trader needs a bundle of Wergen Wood for cart repairs.
@@ -249,7 +249,7 @@ Commission - Cord of Wergen Wood:
 Commission - Craggled Armor:
   name: 委托 - 嶙峋护甲
   description: 商人需要补充基础护甲。
-  shortName: Craggled Armor
+  shortName: 嶙峋 护甲
   _en:
     name: Commission - Craggled Armor
     description: The trader needs to restock their basic armor.
@@ -257,7 +257,7 @@ Commission - Craggled Armor:
 Commission - Craggled Weaponry:
   name: 委托 - 嶙峋兵器
   description: 商人需要补充基础武器。
-  shortName: Craggled Weaponry
+  shortName: 嶙峋 兵器
   _en:
     name: Commission - Craggled Weaponry
     description: The trader needs to restock their basic weaponry.
@@ -265,7 +265,7 @@ Commission - Craggled Weaponry:
 Commission - Crate of Duchy Staples:
   name: 委托 - 公爵领订书钉之木箱
   description: 商人需要一整箱公爵领的常备品，以供应下一段路程。
-  shortName: Crate of Duchy Staples
+  shortName: 公爵领常备品之箱
   _en:
     name: Commission - Crate of Duchy Staples
     description: The trader needs a full crate of the Duchy's staple goods to supply the next leg of their route.
@@ -273,7 +273,7 @@ Commission - Crate of Duchy Staples:
 Commission - Demon Proof:
   name: 委托 - 恶魔之证
   description: 商人需要未经加工的恶魔角来加固防御。
-  shortName: Demon Proof
+  shortName: 恶魔 证明
   _en:
     name: Commission - Demon Proof
     description: The trader needs raw demon horns for reinforcing their defenses.
@@ -281,7 +281,7 @@ Commission - Demon Proof:
 Commission - Demonic Ritual Slowing:
   name: 委托 - 恶魔仪式迟缓
   description: 商人想拖慢遍布林地的恶魔仪式。
-  shortName: Demonic Ritual Slowing
+  shortName: 恶魔仪式迟滞
   _en:
     name: Commission - Demonic Ritual Slowing
     description: The trader wants to slow down the demonic rituals that take place across the woodland.
@@ -289,7 +289,7 @@ Commission - Demonic Ritual Slowing:
 Commission - Elfheim Coffers:
   name: 委托 - 精灵乡金库
   description: 城镇金库永远乐意接手你慷慨的绯红赃款捐赠。
-  shortName: Elfheim Coffers
+  shortName: 精灵乡 宝箱
   _en:
     name: Commission - Elfheim Coffers
     description: The town treasury is always happy to take a generous crimson lucre donation off your hands.
@@ -297,7 +297,7 @@ Commission - Elfheim Coffers:
 Commission - False-Bottom Crates:
   name: 委托 - 假底木箱
   description: 走私者需要费尔岩与费尔木，用来打造看起来比实际空得多的箱子。
-  shortName: False-Bottom Crates
+  shortName: 假底木箱
   _en:
     name: Commission - False-Bottom Crates
     description: The smugglers need felrock and felwood to build crates that look a lot emptier than they are.
@@ -305,7 +305,7 @@ Commission - False-Bottom Crates:
 Commission - Flying Bounty:
   name: 委托 - 飞行悬赏
   description: 商人想削减当地魔法生物的数量，免得它们给旅人添更多麻烦。
-  shortName: Flying Bounty
+  shortName: 飞行 恩赐
   _en:
     name: Commission - Flying Bounty
     description: The trader wants to thin out local magical creatures before they cause more problems with travelers.
@@ -313,7 +313,7 @@ Commission - Flying Bounty:
 Commission - Jarred Eyeballs:
   name: 委托 - 罐装眼球
   description: 走私者需要眼魔眼球，有买家想试试自己是否真能看到未来。
-  shortName: Jarred Eyeballs
+  shortName: 震荡 眼球
   _en:
     name: Commission - Jarred Eyeballs
     description: The smugglers need beholder eyeballs for someone who wants to test if they can really see the future.
@@ -321,7 +321,7 @@ Commission - Jarred Eyeballs:
 Commission - Larsian Coffers:
   name: 委托 - 拉尔西安金库
   description: 城镇金库永远乐意接手你慷慨的黄金捐赠。
-  shortName: Larsian Coffers
+  shortName: 拉尔西亚 宝箱
   _en:
     name: Commission - Larsian Coffers
     description: The town treasury is always happy to take a generous gold donation off your hands.
@@ -329,7 +329,7 @@ Commission - Larsian Coffers:
 Commission - Larsian Rings:
   name: 委托 - 拉尔西安戒指
   description: 拉尔西亚需要材料来打造一套其特色戒指。
-  shortName: Larsian Rings
+  shortName: 拉尔西亚 戒指
   _en:
     name: Commission - Larsian Rings
     description: Larsia needs materials to craft a set of its specialty rings.
@@ -337,7 +337,7 @@ Commission - Larsian Rings:
 Commission - Muffled Belltags:
   name: 委托 - 闷响铃牌
   description: 走私者希望收走骑士铃牌，以降低巡逻队彼此听见的风险。
-  shortName: Muffled Belltags
+  shortName: 沉闷 铃牌
   _en:
     name: Commission - Muffled Belltags
     description: The smugglers want knight belltags taken to minimize the risk of patrols hearing each other.
@@ -345,7 +345,7 @@ Commission - Muffled Belltags:
 Commission - Pixie Claw Contraband:
   name: 委托 - 小妖精爪违禁品
   description: 走私者有小妖精爪的买家。由于小妖精属濒危宠物，售卖其部件可判死刑——但每一分钱都值。
-  shortName: Pixie Claw Contraband
+  shortName: 小妖精爪走私品
   _en:
     name: Commission - Pixie Claw Contraband
     description: The smugglers have a buyer for pixie claws. As endangered pets, selling their parts is punishable by death - but worth every penny.
@@ -353,7 +353,7 @@ Commission - Pixie Claw Contraband:
 Commission - Set of Green Slime Cores:
   name: 委托 - 绿史莱姆核心之套装
   description: 商人想收购从当地野兽身上取得的绿色史莱姆核，用来帮助市民。
-  shortName: Set of Green Slime Cores
+  shortName: 套装·绿史莱姆核心
   _en:
     name: Commission - Set of Green Slime Cores
     description: The trader wants Green Slime Cores collected from local wildlife to help citizens with.
@@ -361,7 +361,7 @@ Commission - Set of Green Slime Cores:
 Commission - Set of Purple Slime Cores:
   name: 委托 - 紫史莱姆核心之套装
   description: 商人想收购从当地野兽身上取得的紫色史莱姆核，用来帮助市民。
-  shortName: Set of Purple Slime Cores
+  shortName: 套装·紫史莱姆核心
   _en:
     name: Commission - Set of Purple Slime Cores
     description: The trader wants Purple Slime Cores collected from local wildlife to help citizens with.
@@ -369,7 +369,7 @@ Commission - Set of Purple Slime Cores:
 Commission - Set of Red Slime Cores:
   name: 委托 - 红史莱姆核心之套装
   description: 商人想收购从当地野兽身上取得的红色史莱姆核，用来帮助市民。
-  shortName: Set of Red Slime Cores
+  shortName: 套装·红史莱姆核心
   _en:
     name: Commission - Set of Red Slime Cores
     description: The trader wants Red Slime Cores collected from local wildlife to help citizens with.
@@ -377,7 +377,7 @@ Commission - Set of Red Slime Cores:
 Commission - Simple Armor:
   name: 委托 - 简易护甲
   description: 商人需要补充基础护甲。
-  shortName: Simple Armor
+  shortName: 简易 护甲
   _en:
     name: Commission - Simple Armor
     description: The trader needs to restock their basic armor.
@@ -385,7 +385,7 @@ Commission - Simple Armor:
 Commission - Simple Weaponry:
   name: 委托 - 简易兵器
   description: 商人需要补充基础武器。
-  shortName: Simple Weaponry
+  shortName: 简易 兵器
   _en:
     name: Commission - Simple Weaponry
     description: The trader needs to restock their basic weaponry.
@@ -393,7 +393,7 @@ Commission - Simple Weaponry:
 Commission - Slats of Preserved Bloodmoths:
   name: 委托 - 保存血蛾之板条
   description: 商人需要各式保存的血蛾，用于法器制作。
-  shortName: Slats of Preserved Bloodmoths
+  shortName: 板条·防腐 血蛾
   _en:
     name: Commission - Slats of Preserved Bloodmoths
     description: The trader needs an assortment of preserved bloodmoths for artificing purposes.
@@ -401,7 +401,7 @@ Commission - Slats of Preserved Bloodmoths:
 Commission - Spindles of Thread:
   name: 委托 - 线之纺锤
   description: 商人需要补充裁缝材料。
-  shortName: Spindles of Thread
+  shortName: 纺锤·线
   _en:
     name: Commission - Spindles of Thread
     description: The trader needs to restock their tailoring materials.
@@ -409,7 +409,7 @@ Commission - Spindles of Thread:
 Commission - Spools of Weak Spider Silk:
   name: 委托 - 虚弱蜘蛛丝之线轴
   description: 商人想收购从当地野兽身上取得的劣质蛛丝，用来帮助市民。
-  shortName: Spools of Weak Spider Silk
+  shortName: 线轴·虚弱蜘蛛丝
   _en:
     name: Commission - Spools of Weak Spider Silk
     description: The trader wants Weak Spider Silk collected from local wildlife to help citizens with.
@@ -417,7 +417,7 @@ Commission - Spools of Weak Spider Silk:
 Commission - Vessels of Cimmerian Dust:
   name: 委托 - 幽暗粉尘之器皿
   description: 商人需要大量幽暗粉尘来升级装备。
-  shortName: Vessels of Cimmerian Dust
+  shortName: 容器·幽暗粉尘
   _en:
     name: Commission - Vessels of Cimmerian Dust
     description: The trader needs a lot of cimmerian dust for upgrading their equipment.
@@ -425,7 +425,7 @@ Commission - Vessels of Cimmerian Dust:
 Commission - Vessels of Ghostcopper Dust:
   name: 委托 - 幽铜粉尘之器皿
   description: 商人需要一捆幽铜粉尘来施展神秘技艺。
-  shortName: Vessels of Ghostcopper Dust
+  shortName: 容器·幽铜粉尘
   _en:
     name: Commission - Vessels of Ghostcopper Dust
     description: The trader needs a bundle of ghostcopper dust to engage in mystic arts.
@@ -433,7 +433,7 @@ Commission - Vessels of Ghostcopper Dust:
 Commission - Vessels of Spirit Flesh:
   name: 委托 - 灵魂肉之器皿
   description: 商人需要各式精魂血肉，以便与当地精魂沟通。
-  shortName: Vessels of Spirit Flesh
+  shortName: 容器·灵魂肉
   _en:
     name: Commission - Vessels of Spirit Flesh
     description: The trader needs an assortment of Spirit Flesh to commune with the local spirits.
@@ -441,7 +441,7 @@ Commission - Vessels of Spirit Flesh:
 Commission - Vials of Purity Water:
   name: 委托 - 纯净水之小瓶
   description: 商人需要补充纯净水，用于制作先祖装备。
-  shortName: Vials of Purity Water
+  shortName: 药瓶·纯净 水
   _en:
     name: Commission - Vials of Purity Water
     description: The trader needs to restock their purity water for Ancestral gear crafting.
@@ -449,7 +449,7 @@ Commission - Vials of Purity Water:
 Commission - Woods Extermination:
   name: 委托 - 森林剿除
   description: 商人想削减当地林地生物的数量，以降低补给线路出问题的风险。
-  shortName: Woods Extermination
+  shortName: 树林 剿灭
   _en:
     name: Commission - Woods Extermination
     description: The trader wants the local wooded creatures population thinned to minimize risk of supply route problems.

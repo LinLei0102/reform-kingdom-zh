@@ -1,0 +1,252 @@
+Auto Mode:
+  name: Auto Mode
+  description: The party is following standing orders.
+  _en:
+    name: Auto Mode
+    description: The party is following standing orders.
+Champion's Harvest I:
+  name: Champion's Harvest I
+  _en:
+    name: Champion's Harvest I
+Champion's Harvest II:
+  name: Champion's Harvest II
+  _en:
+    name: Champion's Harvest II
+Champion's Harvest III:
+  name: Champion's Harvest III
+  _en:
+    name: Champion's Harvest III
+Champion's Harvest IV:
+  name: Champion's Harvest IV
+  _en:
+    name: Champion's Harvest IV
+Champion's Harvest V:
+  name: Champion's Harvest V
+  _en:
+    name: Champion's Harvest V
+Deaths Door:
+  name: Deaths Door
+  description: The fallen party lies at Deaths Door.
+  _en:
+    name: Deaths Door
+    description: The fallen party lies at Deaths Door.
+Elven Influence:
+  name: Elven Influence
+  description: The power of Elfheim, the kingdom in the forest.
+  _en:
+    name: Elven Influence
+    description: The power of Elfheim, the kingdom in the forest.
+Encumbered:
+  name: Encumbered
+  description: The armory is nearing capacity. Sell some items to make space for others.
+  _en:
+    name: Encumbered
+    description: The armory is nearing capacity. Sell some items to make space for others.
+Fortitude of the Warden I:
+  name: Fortitude of the Warden I
+  _en:
+    name: Fortitude of the Warden I
+Fortitude of the Warden II:
+  name: Fortitude of the Warden II
+  _en:
+    name: Fortitude of the Warden II
+Fortitude of the Warden III:
+  name: Fortitude of the Warden III
+  _en:
+    name: Fortitude of the Warden III
+Grovetender's Bounty I:
+  name: Grovetender's Bounty I
+  _en:
+    name: Grovetender's Bounty I
+Grovetender's Bounty II:
+  name: Grovetender's Bounty II
+  _en:
+    name: Grovetender's Bounty II
+Grovetender's Bounty III:
+  name: Grovetender's Bounty III
+  _en:
+    name: Grovetender's Bounty III
+Grovetender's Bounty IV:
+  name: Grovetender's Bounty IV
+  _en:
+    name: Grovetender's Bounty IV
+Grovetender's Bounty V:
+  name: Grovetender's Bounty V
+  _en:
+    name: Grovetender's Bounty V
+Healing:
+  name: Healing
+  description: The party is recovering from a difficult battle.
+  _en:
+    name: Healing
+    description: The party is recovering from a difficult battle.
+Idle:
+  name: Idle
+  description: The heroes are idle and resting, slowly recovering HP and EP.
+  _en:
+    name: Idle
+    description: The heroes are idle and resting, slowly recovering HP and EP.
+Ingenuity of the Artificer I:
+  name: Ingenuity of the Artificer I
+  _en:
+    name: Ingenuity of the Artificer I
+Ingenuity of the Artificer II:
+  name: Ingenuity of the Artificer II
+  _en:
+    name: Ingenuity of the Artificer II
+Ingenuity of the Artificer III:
+  name: Ingenuity of the Artificer III
+  _en:
+    name: Ingenuity of the Artificer III
+Ingenuity of the Artificer IV:
+  name: Ingenuity of the Artificer IV
+  _en:
+    name: Ingenuity of the Artificer IV
+Ingenuity of the Artificer V:
+  name: Ingenuity of the Artificer V
+  _en:
+    name: Ingenuity of the Artificer V
+Invigoration of the Zelks I:
+  name: Invigoration of the Zelks I
+  _en:
+    name: Invigoration of the Zelks I
+Invigoration of the Zelks II:
+  name: Invigoration of the Zelks II
+  _en:
+    name: Invigoration of the Zelks II
+Invigoration of the Zelks III:
+  name: Invigoration of the Zelks III
+  _en:
+    name: Invigoration of the Zelks III
+Larsian Influence:
+  name: Larsian Influence
+  description: The power of Larsia, the kingdom in the desert.
+  _en:
+    name: Larsian Influence
+    description: The power of Larsia, the kingdom in the desert.
+Luck of the Elvish I:
+  name: Luck of the Elvish I
+  _en:
+    name: Luck of the Elvish I
+Luck of the Elvish II:
+  name: Luck of the Elvish II
+  _en:
+    name: Luck of the Elvish II
+Luck of the Elvish III:
+  name: Luck of the Elvish III
+  _en:
+    name: Luck of the Elvish III
+Magic of the Cimmerians I:
+  name: Magic of the Cimmerians I
+  _en:
+    name: Magic of the Cimmerians I
+Magic of the Cimmerians II:
+  name: Magic of the Cimmerians II
+  _en:
+    name: Magic of the Cimmerians II
+Magic of the Cimmerians III:
+  name: Magic of the Cimmerians III
+  _en:
+    name: Magic of the Cimmerians III
+Mobility of the Pioneer I:
+  name: Mobility of the Pioneer I
+  _en:
+    name: Mobility of the Pioneer I
+Mobility of the Pioneer II:
+  name: Mobility of the Pioneer II
+  _en:
+    name: Mobility of the Pioneer II
+Mobility of the Pioneer III:
+  name: Mobility of the Pioneer III
+  _en:
+    name: Mobility of the Pioneer III
+Mobility of the Pioneer IV:
+  name: Mobility of the Pioneer IV
+  _en:
+    name: Mobility of the Pioneer IV
+Mobility of the Pioneer V:
+  name: Mobility of the Pioneer V
+  _en:
+    name: Mobility of the Pioneer V
+Over Capacity:
+  name: Over Capacity
+  description: Your armory is beyond capacity and can no longer accept new items.
+  _en:
+    name: Over Capacity
+    description: Your armory is beyond capacity and can no longer accept new items.
+Overburdened:
+  name: Overburdened
+  description: The armory is full, but some random monster drops can still be added.
+  _en:
+    name: Overburdened
+    description: The armory is full, but some random monster drops can still be added.
+Raid Defense Requested:
+  name: Raid Defense Requested
+  description: Some towns are requesting help defending against a raid. Failure to clear their raiders will result in a loss of reputation and resources for the towns. Check your Kingdom to see how long they have.
+  _en:
+    name: Raid Defense Requested
+    description: Some towns are requesting help defending against a raid. Failure to clear their raiders will result in a loss of reputation and resources for the towns. Check your Kingdom to see how long they have.
+Regional Outpost:
+  name: Regional Outpost
+  description: The outpost of this region helps the party travel throughout the region.
+  _en:
+    name: Regional Outpost
+    description: The outpost of this region helps the party travel throughout the region.
+Strength of the Duchy I:
+  name: Strength of the Duchy I
+  _en:
+    name: Strength of the Duchy I
+Strength of the Duchy II:
+  name: Strength of the Duchy II
+  _en:
+    name: Strength of the Duchy II
+Strength of the Duchy III:
+  name: Strength of the Duchy III
+  _en:
+    name: Strength of the Duchy III
+Trepidation:
+  name: Trepidation
+  description: The party cannot pray at shrines.
+  _en:
+    name: Trepidation
+    description: The party cannot pray at shrines.
+Triumph of the Magnate I:
+  name: Triumph of the Magnate I
+  _en:
+    name: Triumph of the Magnate I
+Triumph of the Magnate II:
+  name: Triumph of the Magnate II
+  _en:
+    name: Triumph of the Magnate II
+Triumph of the Magnate III:
+  name: Triumph of the Magnate III
+  _en:
+    name: Triumph of the Magnate III
+Triumph of the Magnate IV:
+  name: Triumph of the Magnate IV
+  _en:
+    name: Triumph of the Magnate IV
+Triumph of the Magnate V:
+  name: Triumph of the Magnate V
+  _en:
+    name: Triumph of the Magnate V
+Wisdom of the Founder I:
+  name: Wisdom of the Founder I
+  _en:
+    name: Wisdom of the Founder I
+Wisdom of the Founder II:
+  name: Wisdom of the Founder II
+  _en:
+    name: Wisdom of the Founder II
+Wisdom of the Founder III:
+  name: Wisdom of the Founder III
+  _en:
+    name: Wisdom of the Founder III
+Wisdom of the Founder IV:
+  name: Wisdom of the Founder IV
+  _en:
+    name: Wisdom of the Founder IV
+Wisdom of the Founder V:
+  name: Wisdom of the Founder V
+  _en:
+    name: Wisdom of the Founder V

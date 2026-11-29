@@ -7,7 +7,7 @@ Acquire the Ghost Orbs:
 Acquire the Goblin Ruby:
   name: 获取哥布林红宝石
   description: 击败卡琳娜公爵领附近野外遗迹中的哥布林，取回哥布林红宝石。
-  whisper: The unending praise of wealth leads to their downfall. How predictable.
+  whisper: 对财富无止境的渴求导致了他们的覆灭。真是可预测。
   _en:
     name: Acquire the Goblin Ruby
     description: Defeat the Goblins of the Field Ruins, near the Duchy of Carrina, to recover the Goblin Ruby.
@@ -99,7 +99,7 @@ Clear Jelly Fields:
 Clear Koralin:
   name: 清剿科拉林
   description: 击败科拉林镇中的所有恶魔与霜之造物。
-  whisper: They seem just like us. Just less human.
+  whisper: 他们看起来就像我们。只是没那么有人味。
   _en:
     name: Clear Koralin
     description: Defeat every demon and frost construct in the town of Koralin.
@@ -107,7 +107,7 @@ Clear Koralin:
 Clear Sharitsa:
   name: 清剿沙里察
   description: 击败沙里察镇的所有恶魔与恶魔造物。
-  whisper: Fel is watching. He knows you're close, and he's trying desperately to forget you, too. He won't succeed, but he'll try.
+  whisper: 费尔正在看着。他知道你就在附近，也在拼命地试图忘记你。他不会成功，但他会试。
   _en:
     name: Clear Sharitsa
     description: Defeat every demon and demonic creature in the town of Sharitsa.
@@ -121,7 +121,7 @@ Clear Spiderwolf Forest:
 Clear the Cimmerian Temple:
   name: 清剿幽暗神殿
   description: 击败拉尔西亚沙漠幽暗神殿中的所有阿克罗基与魔法生物。
-  whisper: A temple once filled with people who are now lost to time. It's strange to think they've just vanished.
+  whisper: 这座神殿曾满是如今已被时光遗忘的人。想到他们就这样消失，感觉很奇怪。
   _en:
     name: Clear the Cimmerian Temple
     description: Defeat every Akroki and magical creature in the Cimmerian Temple in the Larsian Desert.
@@ -129,7 +129,7 @@ Clear the Cimmerian Temple:
 Clear the Demon Foray:
   name: 清剿恶魔突袭队
   description: 沿精灵路进入厄登林地，击败恶魔突袭队的恶魔。
-  whisper: Remember their color - the pale blue. The Pale is not natural. It does not belong in this world.
+  whisper: 记住他们的颜色——那种淡蓝。苍白之地并不自然，它本不属于这个世界。
   _en:
     name: Clear the Demon Foray
     description: Take the Elfway into the Erden Woodland and defeat the demons of the Demon Foray.
@@ -149,7 +149,7 @@ Clear the Forest Ruins:
 Clear the Frostcore Refinery:
   name: 清剿霜核精炼坊
   description: 击败守卫霜核精炼坊的所有恶魔与霜之造物。
-  whisper: So this is where they make the cores. Every golem on this summit was born here, from pieces of a land that no longer remembers them. Sad.
+  whisper: 原来他们就在这儿造核。这山顶上每一只巨像都在此诞生，由一片已不再记得他们的土地碎块拼成。可悲。
   _en:
     name: Clear the Frostcore Refinery
     description: Defeat every demon and frost construct guarding the Frostcore Refinery.
@@ -163,7 +163,7 @@ Clear the Ghostmirage Wreck:
 Clear the Mired Ruins:
   name: 清剿泥沼遗迹
   description: 穿过卡琳娜公爵领西侧的嶙峋洞窟进入嶙峋泥沼，击败泥沼遗迹中的所有战斗。
-  whisper: The Mire will fight you every step you take. Keep fighting back.
+  whisper: 泥沼会在你每一步都与你作对。继续回击。
   _en:
     name: Clear the Mired Ruins
     description: Pass through Craggled Cave, west of the Duchy of Carrina, into the Craggled Mire and defeat every fight in the Mired Ruins.
@@ -249,7 +249,7 @@ Defeat 30 Pixies:
 Defeat 30 Vengeful Spirits:
   name: 击败 30 复仇精魂
   description: 击败 30 只作祟于费尔山顶的复仇之灵。
-  whisper: They were travelers once, lost like Sefirah and Selan. Nobody came looking for them, and now they've forgotten what they were looking for. The Zelks were an angry people, after all.
+  whisper: 他们曾是旅人，像塞菲拉与赛兰一样迷失。无人前来寻找，如今他们已忘了自己在找什么。毕竟泽尔克人是个愤怒的民族。
   _en:
     name: Defeat 30 Vengeful Spirits
     description: Defeat 30 Vengeful Spirits that haunt the Fel Summit.
@@ -257,7 +257,7 @@ Defeat 30 Vengeful Spirits:
 Earn Your First Trader Scrip:
   name: 获得你的第一张商人票据
   description: 完成一份商队委托以赚取商人票据。
-  whisper: The traders may seem unscrupulous, but they're your allies. They were mine, too.
+  whisper: 商人们看起来或许不择手段，但他们是你的盟友。他们也曾经是我的。
   _en:
     name: Earn Your First Trader Scrip
     description: Fulfill a caravan commission to earn Trader Scrip.
@@ -289,7 +289,7 @@ Gather 25 Crimson Ore:
 Gather 25 Felfrost:
   name: 采集 25 费尔霜
   description: 前往费尔霜地窖，取得 25 份费尔霜。
-  whisper: Even the frost here remembers being something else. Nothing the Fel touch stays what it was.
+  whisper: 连这里的霜都记得自己曾是别的东西。凡费尔触及之物，都不会保持原样。
   _en:
     name: Gather 25 Felfrost
     description: Travel to the Felfrost Cellar and acquire 25 Felfrost.
@@ -297,7 +297,7 @@ Gather 25 Felfrost:
 Gather 25 Felrock:
   name: 采集 25 费尔岩
   description: 前往费尔岩采石场，取得 25 块费尔岩。
-  whisper: I see, they call it Felrock. It wasn't always this color. It wasn't always called this.
+  whisper: 我知道了，他们叫它费尔岩。它不是一直这个颜色，也不是一直叫这个名字。
   _en:
     name: Gather 25 Felrock
     description: Travel to the Felrock Quarry and acquire 25 Felrock.
@@ -329,7 +329,7 @@ Gather 5 Copper Ore:
 Gather 5 Wergen Sticks:
   name: 采集 5 韦尔根枝条
   description: 前往韦尔根森林，采集 5 根韦尔根枝条。
-  whisper: Everyone starts somewhere. Every kingdom begins with a few sticks. Mine certainly did.
+  whisper: 每个人都从某处起步。每个王国都是从几根枝条开始的。我的当然也是。
   _en:
     name: Gather 5 Wergen Sticks
     description: Travel to Wergen Woods and gather until you have collected 5 Wergen Sticks.
@@ -457,7 +457,7 @@ Reach Jewelcrafting Level 5:
 Reach Level 10:
   name: 达到 10 级
   description: 持续冒险，直到一名英雄达到 10 级。
-  whisper: Your strength is growing. It has not gone unnoticed.
+  whisper: 你的力量正在增长。这并非无人察觉。
   _en:
     name: Reach Level 10
     description: Keep adventuring until a hero reaches level 10.
@@ -597,7 +597,7 @@ Reach Woodworking Level 5:
 Rescue Dekar Anten:
   name: 营救德卡尔安腾
   description: 清剿哥布史莱姆神殿，救出德卡尔·安腾。
-  whisper: Some would say he got lost in the ruins. I say the ruins lost him.
+  whisper: 有人会说他在遗迹中迷了路。我说是遗迹失去了他。
   _en:
     name: Rescue Dekar Anten
     description: Clear the Gobslime Temple to rescue Dekar Anten.
@@ -605,7 +605,7 @@ Rescue Dekar Anten:
 Rescue Sefirah Hornacis:
   name: 营救塞菲拉霍纳西斯
   description: 前往嶙峋泥沼，从悲惨泥沼中救出塞菲拉·霍纳西斯。
-  whisper: No explorer is truly safe from the Mire. The fault lies entirely with Fel, that fiend.
+  whisper: 没有探险家能真正从泥沼中全身而退。这都怪费尔，那个恶徒。
   _en:
     name: Rescue Sefirah Hornacis
     description: Head to the Craggled Mire and rescue Sefirah Hornacis from the Miserable Mire.
@@ -613,7 +613,7 @@ Rescue Sefirah Hornacis:
 Rescue Selan Rose:
   name: 营救赛兰萝丝
   description: 进入沙环阵，寻找被阿克罗基俘获的拉尔西亚市民赛兰·萝丝。
-  whisper: She walked the sands and landed on an Akroki altar. Another one saved.
+  whisper: 她走过沙地，落入了阿克罗基的祭坛。又一个得救了。
   _en:
     name: Rescue Selan Rose
     description: Enter Sandhenge and seek Selan Rose, a Larsian citizen captured by the Akroki.
@@ -621,7 +621,7 @@ Rescue Selan Rose:
 Rescue Weaver Welch:
   name: 营救织者韦尔奇
   description: 织者韦尔奇被囚于蜘蛛塔。救出她以获得你的第一名工人。
-  whisper: One of the Lost has been brought back, eh? She'll help you greatly.
+  whisper: 一位失落者被带回来了，是吗？她会给你很大帮助。
   _en:
     name: Rescue Weaver Welch
     description: Weaver Welch is held captive in the Spider Tower. Rescue her to obtain your first worker.
@@ -653,7 +653,7 @@ Train with Stona Lowe:
 Upgrade the Shrine of Culcula:
   name: 库尔库拉之升级神龛
   description: 在库尔库拉神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
-  whisper: I remember Culcula. They were the first cartographer the realm had. Their talent for getting lost made them exceptional at it.
+  whisper: 我记得库尔库拉。他们是这片疆域的第一位制图师。他们迷路的天赋让他们在这行格外出色。
   _en:
     name: Upgrade the Shrine of Culcula
     description: Make an offering at the Shrine of Culcula to raise it to level 1, then pray there for its blessing.
@@ -661,7 +661,7 @@ Upgrade the Shrine of Culcula:
 Upgrade the Shrine of Medina:
   name: 梅迪娜之升级神龛
   description: 在梅迪娜神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
-  whisper: Ah, Medina. An immeasurable talent for growth. I see her sunflowers persist even to this day. A shame that she's no longer around.
+  whisper: 啊，梅迪娜。无可限量的成长天赋。我看她的向日葵至今仍在盛开。可惜她已不在了。
   _en:
     name: Upgrade the Shrine of Medina
     description: Make an offering at the Shrine of Medina to raise it to level 1, then pray there for its blessing.
@@ -669,7 +669,7 @@ Upgrade the Shrine of Medina:
 Upgrade the Shrine of Parcilyte:
   name: 帕西莱特之升级神龛
   description: 在帕西莱特神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
-  whisper: The orcs remember Parcilyte. She was my champion, and she was a damn good general.
+  whisper: 兽人记得帕西莱特。她是我的勇士，也是个了不起的将军。
   _en:
     name: Upgrade the Shrine of Parcilyte
     description: Make an offering at the Shrine of Parcilyte to raise it to level 1, then pray there for its blessing.
@@ -677,7 +677,7 @@ Upgrade the Shrine of Parcilyte:
 Upgrade the Shrine of the Founder:
   name: 创始者之升级神龛
   description: 在创始者神龛献上供品将其升至 1 级，然后在那里祈祷获得祝福。
-  whisper: How quaint - a shrine dedicated to me. I'm right here, you know.
+  whisper: 真雅致——一座供奉我的神龛。你知道我就在这儿吧。
   _en:
     name: Upgrade the Shrine of the Founder
     description: Make an offering at the Shrine of the Founder to raise it to level 1, then pray there for its blessing.
@@ -685,7 +685,7 @@ Upgrade the Shrine of the Founder:
 Visit Elfheim:
   name: 拜访精灵乡
   description: 拜访厄登林地的精灵城镇精灵乡。
-  whisper: Elfheim hasn't changed in all this time. They've waited patiently for my help; I only wish I could've given it to them sooner.
+  whisper: 精灵乡在这段时间里毫无变化。他们耐心地等待我的帮助；我只希望能更早些给他们。
   _en:
     name: Visit Elfheim
     description: Visit the elven town of Elfheim in the Erden Woodland.
@@ -693,7 +693,7 @@ Visit Elfheim:
 Visit Larsia:
   name: 拜访拉尔西亚
   description: 穿过拉尔西亚通道进入拉尔西亚沙漠，并拜访拉尔西亚镇。
-  whisper: Ah, Larsia. It looks so different now. It seems even I've forgotten what it used to be.
+  whisper: 啊，拉尔西亚。如今看起来大不一样了。似乎连我都忘了它曾经的模样。
   _en:
     name: Visit Larsia
     description: Cross the Larsian Traverse into the Larsian Desert and visit the town of Larsia.

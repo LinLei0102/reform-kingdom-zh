@@ -1,0 +1,70 @@
+Darwin Nork:
+  name: Darwin Nork
+  description: Darwin is a hard worker.
+  _en:
+    name: Darwin Nork
+    description: Darwin is a hard worker.
+Dekar Anten:
+  name: Dekar Anten
+  description: Dekar got lost exploring the Gobslime Shrine, but now that he's saved, he'll go do all of the gathering requested of him.
+  rescueText: I'm so glad you found me. There were so many slimes...
+  _en:
+    name: Dekar Anten
+    description: Dekar got lost exploring the Gobslime Shrine, but now that he's saved, he'll go do all of the gathering requested of him.
+    rescueText: I'm so glad you found me. There were so many slimes...
+Elena Jadd:
+  name: Elena Jadd
+  description: Elena is a hard worker.
+  _en:
+    name: Elena Jadd
+    description: Elena is a hard worker.
+Fiore Jadd:
+  name: Fiore Jadd
+  description: An extremely capable elf, nearly sacrificed for a dark, demonic ritual. Her eternal gratitude will manifest in gathering for the Duchy of Carrina.
+  rescueText: I had no idea we had demons in the woodland...
+  _en:
+    name: Fiore Jadd
+    description: An extremely capable elf, nearly sacrificed for a dark, demonic ritual. Her eternal gratitude will manifest in gathering for the Duchy of Carrina.
+    rescueText: I had no idea we had demons in the woodland...
+Nevyn Maeling:
+  name: Nevyn Maeling
+  description: Nevyn is a hard worker.
+  _en:
+    name: Nevyn Maeling
+    description: Nevyn is a hard worker.
+Sasha Rosago:
+  name: Sasha Rosago
+  description: Sasha is a hard worker.
+  _en:
+    name: Sasha Rosago
+    description: Sasha is a hard worker.
+Sefirah Hornacis:
+  name: Sefirah Hornacis
+  description: A great explorer, but like most, got lost in the Miserable Mire. She knows her way around the Craggled Mire region.
+  rescueText: I never thought the Mire would get me, too. I'm glad I wasn't a cautionary tale.
+  _en:
+    name: Sefirah Hornacis
+    description: A great explorer, but like most, got lost in the Miserable Mire. She knows her way around the Craggled Mire region.
+    rescueText: I never thought the Mire would get me, too. I'm glad I wasn't a cautionary tale.
+Selan Rose:
+  name: Selan Rose
+  description: A traveler at heart with impossibly high stamina, but very slow movements.
+  rescueText: I can't believe I let those Akroki catch me. I was almost lizard food!
+  _en:
+    name: Selan Rose
+    description: A traveler at heart with impossibly high stamina, but very slow movements.
+    rescueText: I can't believe I let those Akroki catch me. I was almost lizard food!
+Talbot Frore:
+  name: Talbot Frore
+  description: Talbot is a hard worker.
+  _en:
+    name: Talbot Frore
+    description: Talbot is a hard worker.
+Weaver Welch:
+  name: Weaver Welch
+  description: Welch was once stuck in the tower, lost while gathering spider silk. She knows how to gather a thing or two, despite how clumsy she appears.
+  rescueText: I was so lost in the tangled maze, I couldn't tell up from down! Thank you!
+  _en:
+    name: Weaver Welch
+    description: Welch was once stuck in the tower, lost while gathering spider silk. She knows how to gather a thing or two, despite how clumsy she appears.
+    rescueText: I was so lost in the tangled maze, I couldn't tell up from down! Thank you!

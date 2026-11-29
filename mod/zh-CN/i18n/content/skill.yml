@@ -1,119 +1,144 @@
 Aegis:
   name: 神盾
   description: 为每名队员罩上一层相当于其最大生命值两倍的护盾。
-  techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 为 **{{ target.name }}** 施加 {{ absdamage }} 点护盾 {{ targetStatus }}。"
+  family: 神盾
   _en:
     name: Aegis
     description: Shield each of your party members with a shield twice as strong as their max HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+    family: Aegis
 Analyze I:
   name: 分析 I
   description: 分析一名敌人，施加弱点，并掌握其长处与短处。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 分析
   _en:
     name: Analyze I
     description: Analyze an enemy, inflicting Weakspot and learning its strengths and weaknesses.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Analyze
 Analyze II:
   name: 分析 II
   description: 分析一名敌人，造成 {{ value }} 点伤害，施加弱点，并掌握其长处与短处。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 分析
   _en:
     name: Analyze II
     description: Analyze an enemy, dealing {{ value }} damage, inflicting Weakspot, and learning its strengths and weaknesses.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Analyze
 Analyze III:
   name: 分析 III
   description: 分析一名敌人，造成 {{ value }} 点伤害，施加弱点，并掌握其长处与短处。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 分析
   _en:
     name: Analyze III
     description: Analyze an enemy, dealing {{ value }} damage, inflicting Weakspot, and learning its strengths and weaknesses.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Analyze
 Analyze IV:
   name: 分析 IV
   description: 分析 2 名敌人，造成 {{ value }} 点伤害，施加弱点，并掌握其长处与短处。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 分析
   _en:
     name: Analyze IV
     description: Analyze 2 enemies, dealing {{ value }} damage, inflicting Weakspot, and learning their strengths and weaknesses.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Analyze
 Arcane Drain:
   name: 奥术汲取
   description: 从每个敌人身上汲取至多 {{ value }} 点 EP。
-  techniques.0.combatMessage: '**{{ combatant.name }}** drains {{ absdamage }} EP from **{{ target.name }}** {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 从 **{{ target.name }}** 汲取 {{ absdamage }} 点能量 {{ targetStatus }}。"
+  family: 奥术汲取
   _en:
     name: Arcane Drain
     description: Siphon up to {{ value }} EP from every enemy.
     techniques.0.combatMessage: '**{{ combatant.name }}** drains {{ absdamage }} EP from **{{ target.name }}** {{ targetStatus }}.'
+    family: Arcane Drain
 Arrow Rain I:
   name: 箭雨 I
   description: 倾泻箭雨，对每个目标至多造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 箭雨
   _en:
     name: Arrow Rain I
     description: Unleash a rain of arrows, doing at most {{ value }} damage per target.
     techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Arrow Rain
 Arrow Rain II:
   name: 箭雨 II
   description: 倾泻箭雨，对每个目标至多造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 箭雨
   _en:
     name: Arrow Rain II
     description: Unleash a rain of arrows, doing at most {{ value }} damage per target.
     techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Arrow Rain
 Arrow Rain III:
   name: 箭雨 III
   description: 倾泻箭雨，对每个目标至多造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 倾泻箭雨，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 箭雨
   _en:
     name: Arrow Rain III
     description: Unleash a rain of arrows, doing at most {{ value }} damage per target.
     techniques.0.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** rains arrows on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Arrow Rain
 Attack:
   name: 攻击
   description: 攻击单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** attacks **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 攻击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 攻击
   _en:
     name: Attack
     description: Attack a single enemy, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** attacks **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Attack
 Barbed Shot I:
   name: 倒刺射击 I
   description: 向敌人射出倒刺箭，造成 {{ value }} 点伤害，有几率使其流血。
-  techniques.0.combatMessage: '**{{ combatant.name }}** fires a barbed arrow at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 射出倒刺箭，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 倒刺射击
   _en:
     name: Barbed Shot I
     description: Fire a barbed arrow at an enemy for {{ value }} damage, with a chance of inflicting Bleed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** fires a barbed arrow at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Barbed Shot
 Barbed Shot II:
   name: 倒刺射击 II
   description: 向敌人射出倒刺箭，造成 {{ value }} 点伤害，有几率使其流血。
-  techniques.0.combatMessage: '**{{ combatant.name }}** fires a barbed arrow at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 射出倒刺箭，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 倒刺射击
   _en:
     name: Barbed Shot II
     description: Fire a barbed arrow at an enemy for {{ value }} damage, with a chance of inflicting Bleed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** fires a barbed arrow at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Barbed Shot
 Blade Dance:
   name: 刃舞
   description: 跳起摄人的刃舞，对敌人共造成 {{ value }} 点伤害，随后继续舞蹈，使技能攻击两次。
-  techniques.0.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.4.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.5.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.6.combatMessage: '**{{ combatant.name }}** keeps dancing.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.4.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.5.combatMessage: "**{{ combatant.name }}** 斩击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.6.combatMessage: "**{{ combatant.name }}** 继续舞动。"
+  family: 刃舞
   _en:
     name: Blade Dance
     description: Do an entrancing blade dance, slashing enemies for {{ value }} damage total, then keep dancing so skills strike twice.
@@ -124,585 +149,725 @@ Blade Dance:
     techniques.4.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.5.combatMessage: '**{{ combatant.name }}** slashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.6.combatMessage: '**{{ combatant.name }}** keeps dancing.'
+    family: Blade Dance
 Broil I:
   name: 炙烤 I
   description: 活活炙烤 1 名敌人，造成 {{ value }} 点火伤害，75% 几率施加灼烧、50% 几率施加焦灼。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 炙烤
   _en:
     name: Broil I
     description: Broil 1 enemy alive for {{ value }} fire damage, with a 75% chance of inflicting Burning and a 50% chance of inflicting Scorched.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Broil
 Broil II:
   name: 炙烤 II
   description: 活活炙烤 1 名敌人，造成 {{ value }} 点火伤害，85% 几率施加灼烧、65% 几率施加焦灼。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 炙烤
   _en:
     name: Broil II
     description: Broil 1 enemy alive for {{ value }} fire damage, with an 85% chance of inflicting Burning and a 65% chance of inflicting Scorched.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Broil
 Brood Frenzy:
   name: 族群狂乱
   description: 呼唤虫群扑向所有敌人，造成 {{ value }} 点伤害，50% 几率使其中毒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 族群狂乱
   _en:
     name: Brood Frenzy
     description: Call the brood down on every enemy for {{ value }} damage, with a 50% chance of inflicting Venom.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Brood Frenzy
 Burrowing Fang:
   name: 穿地之牙
   description: 自地底突起攻击，造成 {{ value }} 点土伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 穿地之牙
   _en:
     name: Burrowing Fang
     description: Strike up from beneath the earth for {{ value }} earth damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Burrowing Fang
 Call the Hawks:
   name: 召唤猎鹰
   description: 从树冠召下一只猎鹰参战。
-  techniques.0.combatMessage: '**{{ combatant.name }}** calls down **{{ summon.name }}**!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 召来 **{{ summon.name }}**！"
+  family: 召唤猎鹰
   _en:
     name: Call the Hawks
     description: Call a Hawk down from the canopy to fight.
     techniques.0.combatMessage: '**{{ combatant.name }}** calls down **{{ summon.name }}**!'
+    family: Call the Hawks
 Cave-In:
   name: 塌方
   description: 令穹顶崩塌砸向所有敌人，造成 {{ value }} 点土伤害，使其眩晕并施加重力。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 塌方
   _en:
     name: Cave-In
     description: Bring the ceiling down on every enemy for {{ value }} earth damage, stunning them and inflicting Gravity on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Cave-In
 Charged Strike I:
   name: 充能打击 I
   description: 蓄力 2 回合，随后对敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛砸 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 充能打击
   _en:
     name: Charged Strike I
     description: Gather strength for 2 turns, then strike an enemy for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Charged Strike
 Charged Strike II:
   name: 充能打击 II
   description: 蓄力 2 回合，随后对敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛砸 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 充能打击
   _en:
     name: Charged Strike II
     description: Gather strength for 2 turns, then strike an enemy for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Charged Strike
 Charged Strike III:
   name: 充能打击 III
   description: 蓄力 2 回合，随后对敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛砸 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 充能打击
   _en:
     name: Charged Strike III
     description: Gather strength for 2 turns, then strike an enemy for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** slams **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Charged Strike
 Chilling Touch I:
   name: 冰寒之触 I
   description: 以触摸冰封敌人，造成 {{ value }} 点伤害并使其脆化。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 冰寒之触
   _en:
     name: Chilling Touch I
     description: Chill a foe with your touch, dealing {{ value }} damage and inflicting Brittle.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Chilling Touch
 Chilling Touch II:
   name: 冰寒之触 II
   description: 以触摸冰封敌人，造成 {{ value }} 点伤害并使其脆化。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 冰寒之触
   _en:
     name: Chilling Touch II
     description: Chill a foe with your touch, dealing {{ value }} damage and inflicting Brittle.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Chilling Touch
 Cure I:
   name: 治疗 I
   description: 为一名存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 治疗
   _en:
     name: Cure I
     description: Heal a living ally for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Cure
 Cure II:
   name: 治疗 II
   description: 为一名存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 治疗
   _en:
     name: Cure II
     description: Heal a living ally for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Cure
 Cure III:
   name: 治疗 III
   description: 为一名存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 治疗
   _en:
     name: Cure III
     description: Heal a living ally for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Cure
 Cure IV:
   name: 治疗 IV
   description: 为一名存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 治疗
   _en:
     name: Cure IV
     description: Heal a living ally for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Cure
 Defensive Stance I:
   name: 防御姿态 I
   description: 稳住身形，获得相当于最大生命值 25% 的护盾。
-  techniques.0.combatMessage: '**{{ combatant.name }}** braces, shielding themself for {{ absdamage }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 稳住身形，为自己施加 {{ absdamage }} 点护盾 {{ targetStatus }}。"
+  family: 防御姿态
   _en:
     name: Defensive Stance I
     description: Brace yourself, shielding for 25% of your max HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** braces, shielding themself for {{ absdamage }} {{ targetStatus }}.'
+    family: Defensive Stance
 Defensive Stance II:
   name: 防御姿态 II
   description: 稳住身形，获得相当于自身最大生命值 50% 的护盾。
-  techniques.0.combatMessage: '**{{ combatant.name }}** braces, shielding themself for {{ absdamage }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 稳住身形，为自己施加 {{ absdamage }} 点护盾 {{ targetStatus }}。"
+  family: 防御姿态
   _en:
     name: Defensive Stance II
     description: Brace yourself, shielding yourself for 50% of your max HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** braces, shielding themself for {{ absdamage }} {{ targetStatus }}.'
+    family: Defensive Stance
 Double Strike I:
   name: 双重打击 I
   description: 对 2 名敌人各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 双重打击
   _en:
     name: Double Strike I
     description: Strike two enemies for {{ value }} damage each.
     techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Double Strike
 Double Strike II:
   name: 双重打击 II
   description: 对 2 名敌人各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 双重打击
   _en:
     name: Double Strike II
     description: Strike two enemies for {{ value }} damage each.
     techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Double Strike
 Double Strike III:
   name: 双重打击 III
   description: 对 2 名敌人各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 双重打击
   _en:
     name: Double Strike III
     description: Strike two enemies for {{ value }} damage each.
     techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Double Strike
 Double Strike IV:
   name: 双重打击 IV
   description: 对 2 名敌人各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 双重打击
   _en:
     name: Double Strike IV
     description: Strike two enemies for {{ value }} damage each.
     techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Double Strike
 Earthshake I:
   name: 地动 I
   description: 让大地颤抖，击中 2 名敌人造成 {{ value }} 点土伤害，有几率使其颤抖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 地动
   _en:
     name: Earthshake I
     description: Make the earth tremble, hitting 2 enemies for {{ value }} earth damage, with a chance of inflicting Trembling.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Earthshake
 Earthshake II:
   name: 地动 II
   description: 让大地颤抖，击中 2 名敌人造成 {{ value }} 点土伤害，有几率使其颤抖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 地动
   _en:
     name: Earthshake II
     description: Make the earth tremble, hitting 2 enemies for {{ value }} earth damage, with a chance of inflicting Trembling.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Earthshake
 Earthshake III:
   name: 地动 III
   description: 让大地颤抖，击中 3 名敌人造成 {{ value }} 点土伤害，有几率使其颤抖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 地动
   _en:
     name: Earthshake III
     description: Make the earth tremble, hitting 3 enemies for {{ value }} earth damage, with a chance of inflicting Trembling.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Earthshake
 Earthshake IV:
   name: 地动 IV
   description: 让大地颤抖，击中 3 名敌人造成 {{ value }} 点土伤害，有几率使其颤抖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 地动
   _en:
     name: Earthshake IV
     description: Make the earth tremble, hitting 3 enemies for {{ value }} earth damage, with a chance of inflicting Trembling.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Earthshake
 Empower I:
   name: 强化 I
   description: 强化一名盟友，使其力量提升 40%，持续 3 回合。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 强化
   _en:
     name: Empower I
     description: Empower an ally, increasing their Strength by 40% for 3 turns.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Empower
 Empower II:
   name: 强化 II
   description: 强化一名盟友，使其力量提升 80%，持续 3 回合。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 强化
   _en:
     name: Empower II
     description: Empower an ally, increasing their Strength by 80% for 3 turns.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Empower
 Enslime:
   name: 裹泥
   description: 以黏滑之皮覆盖 2 名盟友，提升其 VIT 与 RES。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 裹泥
   _en:
     name: Enslime
     description: Cover 2 allies with slimy skin, increasing their VIT and RES.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Enslime
 Fireball I:
   name: 火球 I
   description: 爆裂 3 名敌人造成 {{ value }} 点火伤害，20% 几率施加灼烧。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 火球
   _en:
     name: Fireball I
     description: Burst 3 enemies for {{ value }} fire damage, with a 20% chance of inflicting Burning.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Fireball
 Fireball II:
   name: 火球 II
   description: 爆裂 3 名敌人造成 {{ value }} 点火伤害，30% 几率施加灼烧。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 火球
   _en:
     name: Fireball II
     description: Burst 3 enemies for {{ value }} fire damage, with a 30% chance of inflicting Burning.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Fireball
 Fireball III:
   name: 火球 III
   description: 爆裂 3 名敌人造成 {{ value }} 点火伤害，40% 几率施加灼烧。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 火球
   _en:
     name: Fireball III
     description: Burst 3 enemies for {{ value }} fire damage, with a 40% chance of inflicting Burning.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Fireball
 Fireball IV:
   name: 火球 IV
   description: 爆裂 4 名敌人造成 {{ value }} 点火伤害，40% 几率施加灼烧。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 火球
   _en:
     name: Fireball IV
     description: Burst 4 enemies for {{ value }} fire damage, with a 40% chance of inflicting Burning.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Fireball
 Flash I:
   name: 闪光 I
   description: 以强光致盲敌人，使其命中率降低 50%。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 闪光
   _en:
     name: Flash I
     description: Blind a foe with bright light, lowering their hit chance by 50%.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Flash
 Forgetter's Caress:
   name: 遗忘者抚触
   description: 遗忘目标的一小部分，造成 {{ value }} 点伤害，60% 几率使其受咒缚。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 遗忘者抚触
   _en:
     name: Forgetter's Caress
     description: Forget a small portion of the target, dealing {{ value }} damage, with a 60% chance of inflicting Hexed.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Forgetter's Caress
 Fortify I:
   name: 加固 I
   description: 鼓舞一名盟友，使其体魄提升 20%，持续 3 回合。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 加固
   _en:
     name: Fortify I
     description: Invigorate an ally, increasing their Vitality by 20% for 3 turns.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Fortify
 Frostfire Bolt I:
   name: 霜火弩矢 I
   description: 以霜与火轰击单个敌人，造成 {{ value }} 点伤害，有几率施加灼烧与冰寒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 霜火弩矢
   _en:
     name: Frostfire Bolt I
     description: Blast a single enemy with frost and fire, dealing {{ value }} damage with a chance of inflicting Burning and Chilled on the enemy.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Frostfire Bolt
 Frostfire Bolt II:
   name: 霜火弩矢 II
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害，有几率施加灼烧与冰寒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 霜火弩矢
   _en:
     name: Frostfire Bolt II
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage with a chance of inflicting Burning and Chilled on the enemy.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Frostfire Bolt
 Frostfire Bolt III:
   name: 霜火弩矢 III
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害，有几率施加灼烧与冰寒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 霜火弩矢
   _en:
     name: Frostfire Bolt III
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage with a chance of inflicting Burning and Chilled on the enemy.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Frostfire Bolt
 Frozen Angel:
   name: 冰封天使
   description: 以水晶裹住所有盟友，可反弹伤害并缓慢治愈伤势。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 冰封天使
   _en:
     name: Frozen Angel
     description: Coat every ally in crystals that reflect damage and slowly regenerate their wounds.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Frozen Angel
 Gale Volley:
   name: 狂风齐射
   description: 向所有敌人放出两轮借风之齐射，每轮至多造成 {{ value }} 点风伤害。绝不落空。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 狂风齐射
   _en:
     name: Gale Volley
     description: Loose two wind-borne volleys at every enemy, each doing up to {{ value }} air damage. It never misses.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Gale Volley
 Gnash I:
   name: 撕咬 I
   description: 撕咬敌人造成 {{ value }} 点伤害，有几率使其流血。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 撕咬
   _en:
     name: Gnash I
     description: Gnash an enemy for {{ value }} damage, with a chance of inflicting Bleed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Gnash
 Gust Grab:
   name: 疾风抓握
   description: 用力将气流掷向敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 疾风抓握
   _en:
     name: Gust Grab
     description: Forcefully throw air at your enemy for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Gust Grab
 Hex I:
   name: 咒缚 I
   description: 诅咒一名敌人，使其力量、体魄、智力、敏捷、抗性与幸运降低 20%。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 咒缚
   _en:
     name: Hex I
     description: Curse an enemy, lowering their Strength, Vitality, Intelligence, Agility, Resistance, and Luck by 20%.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Hex
 Holy Smite I:
   name: 神圣惩戒 I
   description: 惩戒单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 神圣惩戒
   _en:
     name: Holy Smite I
     description: Smite a single enemy, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Holy Smite
 Holy Smite II:
   name: 神圣惩戒 II
   description: 惩戒单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 神圣惩戒
   _en:
     name: Holy Smite II
     description: Smite a single enemy, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Holy Smite
 Holy Smite III:
   name: 神圣惩戒 III
   description: 惩戒单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 神圣惩戒
   _en:
     name: Holy Smite III
     description: Smite a single enemy, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Holy Smite
 Holy Smite IV:
   name: 神圣惩戒 IV
   description: 惩戒单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 神圣惩戒
   _en:
     name: Holy Smite IV
     description: Smite a single enemy, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Holy Smite
 Hydroify:
   name: 化水
   description: 吞吐干热空气，化为湿云造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 化水
   _en:
     name: Hydroify
     description: Consume dry air, replacing it with a moist cloud for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Hydroify
 Inferno:
   name: 炼狱
   description: 以炽热烈焰吞没所有敌人，造成 {{ value }} 点火伤害，并使全部陷入灼烧。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 炼狱
   _en:
     name: Inferno
     description: Engulf every enemy in a blazing heat for {{ value }} fire damage, inflicting them all with Burning.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Inferno
 Judgment:
   name: 裁决
   description: 对每个敌人施以裁决，造成 {{ value }} 点圣光伤害，随后治疗所有盟友。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 裁决
   _en:
     name: Judgment
     description: Pass judgment on every enemy for {{ value }} holy damage, then heal every ally.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Judgment
 Lady Luck:
   name: 幸运女神
   description: 以极佳的运气眷顾所有盟友，并致盲所有敌人。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 幸运女神
   _en:
     name: Lady Luck
     description: Smile on every ally with great fortune, and blind every enemy.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Lady Luck
 Landslide:
   name: 山崩
   description: 将每个敌人埋葬，造成 {{ value }} 点土伤害，60% 几率使其颤抖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 山崩
   _en:
     name: Landslide
     description: Bury every enemy for {{ value }} earth damage, with a 60% chance of leaving them Trembling.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Landslide
 Leech I:
   name: 汲取 I
   description: 咬击敌人造成 {{ value }} 点伤害，随后治疗自身。
-  techniques.0.combatMessage: '**{{ combatant.name }}** bites **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** drains life force, healing for {{ absdamage }} HP {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 撕咬 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 汲取生命之力，治疗 {{ absdamage }} 点生命 {{ targetStatus }}。"
+  family: 汲取
   _en:
     name: Leech I
     description: Bite an enemy for {{ value }} damage, then heal self.
     techniques.0.combatMessage: '**{{ combatant.name }}** bites **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** drains life force, healing for {{ absdamage }} HP {{ targetStatus }}.'
+    family: Leech
 Lifesurge I:
   name: 生命涌流 I
   description: 复活一名失能盟友，恢复 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 生命涌流
   _en:
     name: Lifesurge I
     description: Revive an incapacitated ally with {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Lifesurge
 Lifesurge II:
   name: 生命涌流 II
   description: 复活一名失能盟友，恢复 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 生命涌流
   _en:
     name: Lifesurge II
     description: Revive an incapacitated ally with {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Lifesurge
 Look for Trouble I:
   name: 外观用于麻烦 I
   description: 引诱一只游荡的哥布林来助战！
-  techniques.0.combatMessage: '**{{ combatant.name }}** goes looking for trouble and finds **{{ summon.name }}**!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 想找点麻烦，结果找到了 **{{ summon.name }}**！"
+  family: 外观用于麻烦
   _en:
     name: Look for Trouble I
     description: Lure a wandering Goblin to help out in combat!
     techniques.0.combatMessage: '**{{ combatant.name }}** goes looking for trouble and finds **{{ summon.name }}**!'
+    family: Look for Trouble
 Look for Trouble II:
   name: 外观用于麻烦 II
   description: 引诱一只游荡的阿克罗基先锋来助战！
-  techniques.0.combatMessage: '**{{ combatant.name }}** goes looking for trouble and finds **{{ summon.name }}**!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 想找点麻烦，结果找到了 **{{ summon.name }}**！"
+  family: 外观用于麻烦
   _en:
     name: Look for Trouble II
     description: Lure a wandering Akroki Vanguard to help out in combat!
     techniques.0.combatMessage: '**{{ combatant.name }}** goes looking for trouble and finds **{{ summon.name }}**!'
+    family: Look for Trouble
 Lucky Charm I:
   name: 幸运护符 I
   description: 提升所有盟友的幸运！
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 幸运护符
   _en:
     name: Lucky Charm I
     description: Improve the luck of all allies!
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Lucky Charm
 Lucky Charm II:
   name: 幸运护符 II
   description: 提升所有盟友的幸运！
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 幸运护符
   _en:
     name: Lucky Charm II
     description: Improve the luck of all allies!
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Lucky Charm
 Lucky Charm III:
   name: 幸运护符 III
   description: 提升所有盟友的幸运！
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 幸运护符
   _en:
     name: Lucky Charm III
     description: Improve the luck of all allies!
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Lucky Charm
 Nature Lance I:
   name: 自然长枪 I
   description: 蓄积自然之力 1 回合，随后穿刺敌人造成 {{ value }} 点伤害，施加流血与转移。
-  techniques.0.combatMessage: '**{{ combatant.name }}** pierces **{{ target.name }}** with nature for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 以自然之力刺穿 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 自然长枪
   _en:
     name: Nature Lance I
     description: Gather nature's force for 1 turn, then pierce an enemy for {{ value }} damage, inflicting Bleeding and Redirect.
     techniques.0.combatMessage: '**{{ combatant.name }}** pierces **{{ target.name }}** with nature for {{ damageText }} {{ targetStatus }}.'
+    family: Nature Lance
 Nature Lance II:
   name: 自然长枪 II
   description: 蓄积自然之力 1 回合，随后穿刺敌人造成 {{ value }} 点伤害，施加流血与转移。
-  techniques.0.combatMessage: '**{{ combatant.name }}** pierces **{{ target.name }}** with nature for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 以自然之力刺穿 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 自然长枪
   _en:
     name: Nature Lance II
     description: Gather nature's force for 1 turn, then pierce an enemy for {{ value }} damage, inflicting Bleeding and Redirect.
     techniques.0.combatMessage: '**{{ combatant.name }}** pierces **{{ target.name }}** with nature for {{ damageText }} {{ targetStatus }}.'
+    family: Nature Lance
 Nature's Reclaim:
   name: 自然的回收
   description: 从自然中汲取力量，为自身恢复 {{ value }}。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 自然的回收
   _en:
     name: Nature's Reclaim
     description: Draw strength from nature, healing yourself for {{ value }}.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Nature's Reclaim
 Nihil:
   name: 虚无
   description: 吞噬所有元素以解构时空，每个目标受到 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 虚无
   _en:
     name: Nihil
     description: Consume every element to unmake time and space, each taking {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Nihil
 Oblivion:
   name: 湮灭
   description: 瓦解每个敌人的记忆，造成 {{ value }} 点伤害，并在他们遗忘法术时汲取其 EP。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ target.name }}** forgets {{ absdamage }} EP {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ target.name }}** 遗忘了 {{ absdamage }} 点能量 {{ targetStatus }}。"
+  family: 湮灭
   _en:
     name: Oblivion
     description: Unmake every enemy's memories for {{ value }} damage, draining their EP as they forget their spells.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ target.name }}** forgets {{ absdamage }} EP {{ targetStatus }}.'
+    family: Oblivion
 Oblivisci Aqua:
   name: 遗忘水
   description: 遗忘 1 层水之充能。
-  techniques.0.combatMessage: '**{{ combatant.name }}** forgets the rain.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 遗忘了雨。"
+  family: 遗忘水
   _en:
     name: Oblivisci Aqua
     description: Forget one Water charge.
     techniques.0.combatMessage: '**{{ combatant.name }}** forgets the rain.'
+    family: Oblivisci Aqua
 Oblivisci Ignis:
   name: 遗忘火
   description: 遗忘 1 层火之充能。
-  techniques.0.combatMessage: '**{{ combatant.name }}** forgets the flame.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 遗忘了火。"
+  family: 遗忘火
   _en:
     name: Oblivisci Ignis
     description: Forget one Fire charge.
     techniques.0.combatMessage: '**{{ combatant.name }}** forgets the flame.'
+    family: Oblivisci Ignis
 Oblivisci Terra:
   name: 遗忘土
   description: 遗忘 1 层土之充能。
-  techniques.0.combatMessage: '**{{ combatant.name }}** forgets the soil.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 遗忘了土。"
+  family: 遗忘土
   _en:
     name: Oblivisci Terra
     description: Forget one Earth charge.
     techniques.0.combatMessage: '**{{ combatant.name }}** forgets the soil.'
+    family: Oblivisci Terra
 Oblivisci Ventus:
   name: 遗忘风
   description: 遗忘 1 层风之充能。
-  techniques.0.combatMessage: '**{{ combatant.name }}** forgets the wind.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 遗忘了风。"
+  family: 遗忘风
   _en:
     name: Oblivisci Ventus
     description: Forget one Air charge.
     techniques.0.combatMessage: '**{{ combatant.name }}** forgets the wind.'
+    family: Oblivisci Ventus
 Octa Strike I:
   name: 八重打击 I
   description: 连续攻击 8 次，共造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.4.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.5.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.6.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.7.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.4.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.5.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.6.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.7.combatMessage: "**{{ combatant.name }}** 击打 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 八重打击
   _en:
     name: Octa Strike I
     description: Strike 8 times for {{ value }} damage total.
@@ -714,45 +879,55 @@ Octa Strike I:
     techniques.5.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.6.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.7.combatMessage: '**{{ combatant.name }}** strikes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Octa Strike
 Phoenix Soul:
   name: 不死鸟之魂
   description: 以不死鸟之火笼罩所有盟友，若在 10 回合内倒下，各自复活一次。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 不死鸟之魂
   _en:
     name: Phoenix Soul
     description: Shroud every ally in phoenix flames, reviving each of them once if they fall within 10 turns.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Phoenix Soul
 Piercing Scream I:
   name: 穿刺尖啸 I
   description: 朝敌人尖啸，造成 {{ value }} 点魔法伤害并有几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 穿刺尖啸
   _en:
     name: Piercing Scream I
     description: Scream at a foe, dealing {{ value }} magical damage and potentially stunning them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Piercing Scream
 Piercing Scream II:
   name: 穿刺尖啸 II
   description: 向 2 名敌人尖啸，造成 {{ value }} 点魔法伤害并有几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 穿刺尖啸
   _en:
     name: Piercing Scream II
     description: Scream at 2 foes, dealing {{ value }} magical damage and potentially stunning them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Piercing Scream
 Pocket Sand:
   name: 口袋沙
   description: 向目标投掷干燥沙砾，造成 {{ value }} 点伤害，并可能使其致盲。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 口袋沙
   _en:
     name: Pocket Sand
     description: Throw arid sand at the target, dealing {{ value }} damage and potentially inflicting blindness on the target.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Pocket Sand
 Prismatic Burst I:
   name: 棱彩爆发 I
   description: 汇聚所有元素后倾泻于每个敌人，各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 棱彩爆发
   _en:
     name: Prismatic Burst I
     description: Gather every element and then unleash them on every enemy for {{ value }} damage each.
@@ -760,13 +935,15 @@ Prismatic Burst I:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Prismatic Burst
 Prismatic Burst II:
   name: 棱彩爆发 II
   description: 汇聚所有元素后倾泻于每个敌人，各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 棱彩爆发
   _en:
     name: Prismatic Burst II
     description: Gather every element and then unleash them on every enemy for {{ value }} damage each.
@@ -774,13 +951,15 @@ Prismatic Burst II:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Prismatic Burst
 Prismatic Burst III:
   name: 棱彩爆发 III
   description: 汇聚所有元素后倾泻于每个敌人，各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 棱彩爆发
   _en:
     name: Prismatic Burst III
     description: Gather every element and then unleash them on every enemy for {{ value }} damage each.
@@ -788,13 +967,15 @@ Prismatic Burst III:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Prismatic Burst
 Prismatic Burst IV:
   name: 棱彩爆发 IV
   description: 汇聚所有元素后倾泻于每个敌人，各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 棱彩爆发
   _en:
     name: Prismatic Burst IV
     description: Gather every element and then unleash them on every enemy for {{ value }} damage each.
@@ -802,13 +983,15 @@ Prismatic Burst IV:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Prismatic Burst
 Prismatic Burst V:
   name: 棱彩爆发 V
   description: 汇聚所有元素后倾泻于每个敌人，各造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 棱彩爆发
   _en:
     name: Prismatic Burst V
     description: Gather every element and then unleash them on every enemy for {{ value }} damage each.
@@ -816,29 +999,35 @@ Prismatic Burst V:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Prismatic Burst
 Purify Evil I:
   name: 净化邪恶 I
   description: 以圣光包裹并灼烧敌人，使其眩晕 2 回合。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 净化邪恶
   _en:
     name: Purify Evil I
     description: Envelop and burn an enemy with holy light, stunning them for 2 turns.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Purify Evil
 Rake I:
   name: 抓击 I
   description: 抓击 2 名敌人，并使其流血。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 抓击
   _en:
     name: Rake I
     description: Rake at 2 enemies, inflicting Bleed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Rake
 Rapidfire I:
   name: 速射 I
   description: 射出 4 支箭，共造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 速射
   _en:
     name: Rapidfire I
     description: Shoot 4 arrows, doing a total of {{ value }} damage.
@@ -846,14 +1035,16 @@ Rapidfire I:
     techniques.1.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Rapidfire
 Rapidfire II:
   name: 速射 II
   description: 射出 5 支箭，共造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.4.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.4.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 速射
   _en:
     name: Rapidfire II
     description: Shoot 5 arrows, doing a total of {{ value }} damage.
@@ -862,15 +1053,17 @@ Rapidfire II:
     techniques.2.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.4.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Rapidfire
 Rapidfire III:
   name: 速射 III
   description: 射出 6 支箭，共造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.4.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.5.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.4.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.5.combatMessage: "**{{ combatant.name }}** 向 **{{ target.name }}** 连射，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 速射
   _en:
     name: Rapidfire III
     description: Shoot 6 arrows, doing a total of {{ value }} damage.
@@ -880,351 +1073,435 @@ Rapidfire III:
     techniques.3.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.4.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.5.combatMessage: '**{{ combatant.name }}** rapidly fires at **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Rapidfire
 Recall the Fallen:
   name: 召回陨落
   description: 从费尔尚未遗忘的记忆中召回一只女妖。
-  techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 记起了 **{{ summon.name }}**，使其重现！"
+  family: 召回陨落
   _en:
     name: Recall the Fallen
     description: Recall a Banshee from a memory Fel has not yet forgotten.
     techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+    family: Recall the Fallen
 Recall the Hungry:
   name: 召回饥饿
   description: 从费尔尚未遗忘的记忆中召回一只霜巨像。
-  techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 记起了 **{{ summon.name }}**，使其重现！"
+  family: 召回饥饿
   _en:
     name: Recall the Hungry
     description: Recall a Frost Golem from a memory Fel has not yet forgotten.
     techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+    family: Recall the Hungry
 Recall the Ritualists:
   name: 召回祭仪者
   description: 从危机时刻妥善保存的记忆中召回一只费尔恶魔。
-  techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 记起了 **{{ summon.name }}**，使其重现！"
+  family: 召回祭仪者
   _en:
     name: Recall the Ritualists
     description: Recall a Fel Demon from a memory kept safe in times of emergency.
     techniques.0.combatMessage: '**{{ combatant.name }}** remembers **{{ summon.name }}** back into being!'
+    family: Recall the Ritualists
 Red Slash I:
   name: 红斩击 I
   description: 对所有战斗者造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 横扫 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 红斩击
   _en:
     name: Red Slash I
     description: Strike all combatants for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Red Slash
 Refresh I:
   name: 刷新 I
   description: 为自身恢复 {{ value }} 点 EP。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} energy {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，恢复 {{ absdamage }} 点能量 {{ targetStatus }}。"
+  family: 刷新
   _en:
     name: Refresh I
     description: Restore {{ value }} EP to self.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} energy {{ targetStatus }}.'
+    family: Refresh
 Refresh II:
   name: 刷新 II
   description: 为自身恢复 {{ value }} 点 EP。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} energy {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，恢复 {{ absdamage }} 点能量 {{ targetStatus }}。"
+  family: 刷新
   _en:
     name: Refresh II
     description: Restore {{ value }} EP to self.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} energy {{ targetStatus }}.'
+    family: Refresh
 Regrowth I:
   name: 再生 I
   description: 治疗多名盟友，共恢复 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 再生
   _en:
     name: Regrowth I
     description: Heal multiple allies, healing a total of {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Regrowth
 Regrowth II:
   name: 再生 II
   description: 治疗多名盟友，共恢复 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 再生
   _en:
     name: Regrowth II
     description: Heal multiple allies, healing a total of {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Regrowth
 Rejuvenating Gust I:
   name: 回春疾风 I
   description: 向 2 名受伤盟友送出舒缓微风，为其恢复 {{ value }} 点生命，并使 2 名盟友进入专注。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** helps **{{ target.name }}** focus.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 帮助 **{{ target.name }}** 集中精神。"
+  family: 回春疾风
   _en:
     name: Rejuvenating Gust I
     description: Waft a soothing breeze to 2 wounded allies, healing them for {{ value }} HP, and make 2 allies Focused.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** helps **{{ target.name }}** focus.'
+    family: Rejuvenating Gust
 Rejuvenating Gust II:
   name: 回春疾风 II
   description: 向 2 名受伤盟友送出舒缓微风，为其恢复 {{ value }} 点生命，并使 2 名盟友进入专注。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** helps **{{ target.name }}** focus.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 帮助 **{{ target.name }}** 集中精神。"
+  family: 回春疾风
   _en:
     name: Rejuvenating Gust II
     description: Waft a soothing breeze to 2 wounded allies, healing them for {{ value }} HP, and make 2 allies Focused.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
     techniques.1.combatMessage: '**{{ combatant.name }}** helps **{{ target.name }}** focus.'
+    family: Rejuvenating Gust
 Safe Passage:
   name: 安全通行
   description: 使所有敌人减速，并让盟友获得再生。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**。"
+  family: 安全通行
   _en:
     name: Safe Passage
     description: Slow every enemy and give regeneration to allies.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Safe Passage
 Shadowburn I:
   name: 影灼 I
   description: 以黑暗之火灼烧敌人，造成 {{ value }} 点伤害，有几率施加灼烧与致盲。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 影灼
   _en:
     name: Shadowburn I
     description: Scorch an enemy with dark fire for {{ value }} damage, with a chance to inflict Burning and Blind.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Shadowburn
 Silk Snare:
   name: 丝缠绕
   description: 吐出黏丝造成 {{ value }} 点伤害，有几率使目标减速。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 丝缠绕
   _en:
     name: Silk Snare
     description: Spit sticky silk for {{ value }} damage, with a chance to inflict slow.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Silk Snare
 Silken Tomb:
   name: 丝质陵墓
   description: 以丝线缠裹敌人，造成 {{ value }} 点伤害并使其减速。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 丝质陵墓
   _en:
     name: Silken Tomb
     description: Wrap an enemy in silk for {{ value }} damage, inflicting Slowed.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Silken Tomb
 Slime Toss:
   name: 史莱姆投掷
   description: 向敌人投掷黏液，造成 {{ value }} 点伤害并降低其抗性。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 史莱姆投掷
   _en:
     name: Slime Toss
     description: Toss slime at an enemy for {{ value }} damage, lowering their resistance.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Slime Toss
 Slow Web I:
   name: 迟缓蛛网 I
   description: 以蛛网困住敌人，造成 {{ value }} 点伤害并使其减速。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 迟缓蛛网
   _en:
     name: Slow Web I
     description: Web an enemy for {{ value }} damage, slowing them down.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Slow Web
 Slow Web II:
   name: 迟缓蛛网 II
   description: 以蛛网困住敌人，造成 {{ value }} 点伤害并使其定身。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 迟缓蛛网
   _en:
     name: Slow Web II
     description: Web an enemy for {{ value }} damage, stopping them in place.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Slow Web
 Smashing Board I:
   name: 猛击板 I
   description: 以盾猛砸敌人，造成 {{ value }} 点伤害并使其目眩。
-  techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 猛击板
   _en:
     name: Smashing Board I
     description: Smash your shield into an enemy, dealing {{ value }} damage and inflicting Dazed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Smashing Board
 Smashing Board II:
   name: 猛击板 II
   description: 以盾猛砸敌人，造成 {{ value }} 点伤害并使其目眩。
-  techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 猛击板
   _en:
     name: Smashing Board II
     description: Smash your shield into an enemy, dealing {{ value }} damage and inflicting Dazed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Smashing Board
 Smashing Board III:
   name: 猛击板 III
   description: 以盾猛砸敌人，造成 {{ value }} 点伤害并使其目眩。
-  techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 猛击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 猛击板
   _en:
     name: Smashing Board III
     description: Smash your shield into an enemy, dealing {{ value }} damage and inflicting Dazed on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** smashes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Smashing Board
 Snipe I:
   name: 狙击 I
   description: 全力射出致命而精准的一箭，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 狙击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 狙击
   _en:
     name: Snipe I
     description: Exert a lot of effort to shoot a deadly, accurate shot for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Snipe
 Snipe II:
   name: 狙击 II
   description: 全力射出致命而精准的一箭，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 狙击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 狙击
   _en:
     name: Snipe II
     description: Exert a lot of effort to shoot a deadly, accurate shot for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Snipe
 Snipe III:
   name: 狙击 III
   description: 全力射出致命而精准的一箭，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 狙击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 狙击
   _en:
     name: Snipe III
     description: Exert a lot of effort to shoot a deadly, accurate shot for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Snipe
 Snipe IV:
   name: 狙击 IV
   description: 全力射出致命而精准的一箭，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 狙击 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 狙击
   _en:
     name: Snipe IV
     description: Exert a lot of effort to shoot a deadly, accurate shot for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** snipes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Snipe
 Sonic Screech I:
   name: 音波尖啸 I
   description: 朝敌人尖啸，造成 {{ value }} 点伤害并有几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 音波尖啸
   _en:
     name: Sonic Screech I
     description: Screech at a foe, dealing {{ value }} damage and potentially stunning them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Sonic Screech
 Spellshield I:
   name: 法术护盾 I
   description: 为一名未获护盾的盟友罩上相当于施法者最大生命值 15% 的护盾。
-  techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 为 **{{ target.name }}** 施加 {{ absdamage }} 点护盾 {{ targetStatus }}。"
+  family: 法术护盾
   _en:
     name: Spellshield I
     description: Ward an unshielded ally with a shield for 15% of the caster's max HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+    family: Spellshield
 Spellshield II:
   name: 法术护盾 II
   description: 为一名未获护盾的盟友罩上相当于施法者最大生命值 25% 的护盾。
-  techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 为 **{{ target.name }}** 施加 {{ absdamage }} 点护盾 {{ targetStatus }}。"
+  family: 法术护盾
   _en:
     name: Spellshield II
     description: Ward an unshielded ally with a shield for 25% of the caster's max HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** shields **{{ target.name }}** for {{ absdamage }} {{ targetStatus }}.'
+    family: Spellshield
 Spiked Smash I:
   name: 尖刺猛砸 I
   description: 以钉锤尖刺猛砸敌人，造成 {{ value }} 点伤害，有几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 碾压 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 尖刺猛砸
   _en:
     name: Spiked Smash I
     description: Smash the spikes of your mace into an enemy, dealing {{ value }} damage and having a chance to inflict Stunned on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Spiked Smash
 Spiked Smash II:
   name: 尖刺猛砸 II
   description: 以钉锤尖刺猛砸敌人，造成 {{ value }} 点伤害，有几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 碾压 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 尖刺猛砸
   _en:
     name: Spiked Smash II
     description: Smash the spikes of your mace into an enemy, dealing {{ value }} damage and having a chance to inflict Stunned on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Spiked Smash
 Starshine I:
   name: 星辉 I
   description: 为所有存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 星辉
   _en:
     name: Starshine I
     description: Heal all living allies for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Starshine
 Starshine II:
   name: 星辉 II
   description: 为所有存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 星辉
   _en:
     name: Starshine II
     description: Heal all living allies for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Starshine
 Starshine III:
   name: 星辉 III
   description: 为所有存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 星辉
   _en:
     name: Starshine III
     description: Heal all living allies for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Starshine
 Starshine IV:
   name: 星辉 IV
   description: 为所有存活盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 星辉
   _en:
     name: Starshine IV
     description: Heal all living allies for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Starshine
 Static Gust I:
   name: 静电疾风 I
   description: 向敌人放出充能气流，造成 {{ value }} 点伤害，有几率施加颤抖、重力与转移。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 静电疾风
   _en:
     name: Static Gust I
     description: Shoot out a charged burst of air at an enemy for {{ value }} damage, with a chance of inflicting Trembling, Gravity, and Redirect.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Static Gust
 Stunning Blow:
   name: 眩晕打击
   description: 向敌人落下毁灭一击，造成 {{ value }} 点伤害，75% 几率使其眩晕。
-  techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 碾压 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 眩晕打击
   _en:
     name: Stunning Blow
     description: Bring a crushing blow down on an enemy for {{ value }} damage, with a 75% chance of inflicting Stunned.
     techniques.0.combatMessage: '**{{ combatant.name }}** crushes **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Stunning Blow
 Summon Earth Elemental:
   name: 召唤土元素
   description: 从土壤中唤起一只土元素参战。
-  techniques.0.combatMessage: '**{{ combatant.name }}** raises **{{ summon.name }}** from the ground!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 从地下唤出 **{{ summon.name }}**！"
+  family: 召唤土元素
   _en:
     name: Summon Earth Elemental
     description: Raise an Earth Elemental from the soil to fight.
     techniques.0.combatMessage: '**{{ combatant.name }}** raises **{{ summon.name }}** from the ground!'
+    family: Summon Earth Elemental
 Sweep I:
   name: 横扫 I
   description: 对 4 名敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 横扫 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 横扫
   _en:
     name: Sweep I
     description: Strike four enemies for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Sweep
 Sweep II:
   name: 横扫 II
   description: 对 4 名敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 横扫 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 横扫
   _en:
     name: Sweep II
     description: Strike four enemies for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Sweep
 Sweep III:
   name: 横扫 III
   description: 对 4 名敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 横扫 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 横扫
   _en:
     name: Sweep III
     description: Strike four enemies for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Sweep
 Sweep IV:
   name: 横扫 IV
   description: 对 5 名敌人造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 横扫 **{{ target.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 横扫
   _en:
     name: Sweep IV
     description: Strike five enemies for {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** sweeps **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Sweep
 Taunt I:
   name: 嘲讽 I
   description: 提高敌人以施法者为目标的几率。
-  techniques.0.combatMessage: '**{{ combatant.name }}** taunts all foes!'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 嘲讽了所有敌人！"
+  family: 嘲讽
   _en:
     name: Taunt I
     description: Increase the chance of enemies targetting the caster.
     techniques.0.combatMessage: '**{{ combatant.name }}** taunts all foes!'
+    family: Taunt
 Tempest:
   name: 暴风
   description: 以风连击四次，每次造成 {{ value }} 点风伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
-  techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.1.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.2.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  techniques.3.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 暴风
   _en:
     name: Tempest
     description: Strike four times with the wind, each hit doing {{ value }} air damage.
@@ -1232,115 +1509,144 @@ Tempest:
     techniques.1.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.2.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
     techniques.3.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Tempest
 Thunderbolt I:
   name: 雷霆 I
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 雷霆
   _en:
     name: Thunderbolt I
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Thunderbolt
 Thunderbolt II:
   name: 雷霆 II
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 雷霆
   _en:
     name: Thunderbolt II
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Thunderbolt
 Thunderbolt III:
   name: 雷霆 III
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 雷霆
   _en:
     name: Thunderbolt III
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Thunderbolt
 Thunderbolt IV:
   name: 雷霆 IV
   description: 以强烈电击轰击单个敌人，造成 {{ value }} 点伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 雷霆
   _en:
     name: Thunderbolt IV
     description: Blast a single enemy with an intense shock, dealing {{ value }} damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Thunderbolt
 Tidal Grace:
   name: 潮涌优雅
   description: 为每位盟友治疗 {{ value }} 点生命。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**，治疗 {{ absdamage }} 点 {{ targetStatus }}。"
+  family: 潮涌优雅
   _en:
     name: Tidal Grace
     description: Heal each ally for {{ value }} HP.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}** for {{ absdamage }} healing {{ targetStatus }}.'
+    family: Tidal Grace
 Toxic Breath:
   name: 剧毒吐息
   description: 向 3 名敌人喷吐毒素，造成 {{ value }} 点伤害并使其厌恶。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 剧毒吐息
   _en:
     name: Toxic Breath
     description: Breathe toxicity at 3 foes for {{ value }} damage, and inflicting them with Disgusted.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Toxic Breath
 Vanish:
   name: 消失
   description: 从视野中消失，成为敌人最低的攻击优先级，并在潜行时获得额外行动。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 使用 **{{ skill.name }}**。"
+  family: 消失
   _en:
     name: Vanish
     description: Disappear from sight, becoming the lowest target priority for enemies, and taking extra turns while hidden.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}**.'
+    family: Vanish
 Venom Bite I:
   name: 中毒撕咬 I
   description: 咬击敌人造成 {{ value }} 点伤害，并使其中毒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 中毒撕咬
   _en:
     name: Venom Bite I
     description: Bite an enemy for {{ value }} damage, inflicting Venom on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Venom Bite
 Venom Bite II:
   name: 中毒撕咬 II
   description: 咬击敌人造成 {{ value }} 点伤害，并使其中毒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 中毒撕咬
   _en:
     name: Venom Bite II
     description: Bite an enemy for {{ value }} damage, inflicting Venom on them.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Venom Bite
 Venom Spit I:
   name: 中毒吐击 I
   description: 向敌人吐口水，造成 {{ value }} 点伤害，有时使其中毒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 中毒吐击
   _en:
     name: Venom Spit I
     description: Spit at an enemy for {{ value }} damage, inflicting Venom on them sometimes.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Venom Spit
 Venom Spit II:
   name: 中毒吐击 II
   description: 向敌人吐口水，造成 {{ value }} 点伤害，有时使其中毒。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 中毒吐击
   _en:
     name: Venom Spit II
     description: Spit at an enemy for {{ value }} damage, inflicting Venom on them sometimes.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Venom Spit
 Verdant Barrage:
   name: 翠绿弹幕
   description: 精准无比的一击，无视防御，造成 {{ value }} 点土伤害。
-  techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 使用 **{{ skill.name }}**，造成 {{ damageText }} {{ targetStatus }}。"
+  family: 翠绿弹幕
   _en:
     name: Verdant Barrage
     description: An unerring shot that ignores defense for {{ value }} earth damage.
     techniques.0.combatMessage: '**{{ combatant.name }}** uses **{{ skill.name }}** on **{{ target.name }}** for {{ damageText }} {{ targetStatus }}.'
+    family: Verdant Barrage
 Zephyr I:
   name: 和风 I
   description: 提升所有盟友的敏捷与连击几率。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 和风
   _en:
     name: Zephyr I
     description: Increase the Agility and repeat action chance of all allies.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Zephyr
 Zephyr II:
   name: 和风 II
   description: 提升所有盟友的敏捷与连击几率。
-  techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+  techniques.0.combatMessage: "**{{ combatant.name }}** 对 **{{ target.name }}** 施放 **{{ skill.name }}**。"
+  family: 和风
   _en:
     name: Zephyr II
     description: Increase the Agility and repeat action chance of all allies.
     techniques.0.combatMessage: '**{{ combatant.name }}** cast **{{ skill.name }}** on **{{ target.name }}**.'
+    family: Zephyr

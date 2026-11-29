@@ -1,200 +1,200 @@
 'Explorer: Aftershock':
-  name: 'Explorer: Aftershock'
-  shortName: Aftershock
+  name: 探险家：余震
+  shortName: 余震
   _en:
     name: 'Explorer: Aftershock'
     shortName: Aftershock
 'Explorer: Analyze I':
-  name: 'Explorer: Analyze I'
-  shortName: Analyze I
+  name: 探险家：分析
+  shortName: 分析 I
   _en:
     name: 'Explorer: Analyze I'
     shortName: Analyze I
 'Explorer: Analyze II':
-  name: 'Explorer: Analyze II'
-  shortName: Analyze II
+  name: 探险家：分析
+  shortName: 分析 II
   _en:
     name: 'Explorer: Analyze II'
     shortName: Analyze II
 'Explorer: Analyze III':
-  name: 'Explorer: Analyze III'
-  shortName: Analyze III
+  name: 探险家：分析
+  shortName: 分析 III
   _en:
     name: 'Explorer: Analyze III'
     shortName: Analyze III
 'Explorer: Analyze IV':
-  name: 'Explorer: Analyze IV'
-  shortName: Analyze IV
+  name: 探险家：分析
+  shortName: 分析 IV
   _en:
     name: 'Explorer: Analyze IV'
     shortName: Analyze IV
 'Explorer: Brawny':
-  name: 'Explorer: Brawny'
-  shortName: Brawny
+  name: 探险家：强壮
+  shortName: 强壮
   _en:
     name: 'Explorer: Brawny'
     shortName: Brawny
 'Explorer: Bug Hunter':
-  name: 'Explorer: Bug Hunter'
-  shortName: Bug Hunter
+  name: 探险家：虫猎手
+  shortName: 虫猎手
   _en:
     name: 'Explorer: Bug Hunter'
     shortName: Bug Hunter
 'Explorer: Cave-In':
-  name: 'Explorer: Cave-In'
-  shortName: Cave-In
+  name: 探险家：塌方
+  shortName: 塌方
   _en:
     name: 'Explorer: Cave-In'
     shortName: Cave-In
 'Explorer: Charmed':
-  name: 'Explorer: Charmed'
-  shortName: Charmed
+  name: 探险家：受魅
+  shortName: 受魅
   _en:
     name: 'Explorer: Charmed'
     shortName: Charmed
 'Explorer: Dungeon Delver':
-  name: 'Explorer: Dungeon Delver'
-  description: Become a Dungeon Delver, an expert in dungeon exploration.
-  shortName: Dungeon Delver
+  name: 探险家：地牢探险者
+  description: 成为地牢探险者，地牢探索专家。
+  shortName: 地牢探险者
   _en:
     name: 'Explorer: Dungeon Delver'
     description: Become a Dungeon Delver, an expert in dungeon exploration.
     shortName: Dungeon Delver
 'Explorer: Earthshake I':
-  name: 'Explorer: Earthshake I'
-  shortName: Earthshake I
+  name: 探险家：地动
+  shortName: 地动 I
   _en:
     name: 'Explorer: Earthshake I'
     shortName: Earthshake I
 'Explorer: Earthshake II':
-  name: 'Explorer: Earthshake II'
-  shortName: Earthshake II
+  name: 探险家：地动
+  shortName: 地动 II
   _en:
     name: 'Explorer: Earthshake II'
     shortName: Earthshake II
 'Explorer: Earthshake III':
-  name: 'Explorer: Earthshake III'
-  shortName: Earthshake III
+  name: 探险家：地动
+  shortName: 地动 III
   _en:
     name: 'Explorer: Earthshake III'
     shortName: Earthshake III
 'Explorer: Earthshake IV':
-  name: 'Explorer: Earthshake IV'
-  shortName: Earthshake IV
+  name: 探险家：地动
+  shortName: 地动 IV
   _en:
     name: 'Explorer: Earthshake IV'
     shortName: Earthshake IV
 'Explorer: Earthward':
-  name: 'Explorer: Earthward'
-  shortName: Earthward
+  name: 探险家：抗土结界
+  shortName: 抗土结界
   _en:
     name: 'Explorer: Earthward'
     shortName: Earthward
 'Explorer: Fortunate Finds I':
-  name: 'Explorer: Fortunate Finds I'
-  shortName: Fortunate Finds I
+  name: 探险家：幸运发现
+  shortName: 幸运发现
   _en:
     name: 'Explorer: Fortunate Finds I'
     shortName: Fortunate Finds I
 'Explorer: Fortunate Finds II':
-  name: 'Explorer: Fortunate Finds II'
-  shortName: Fortunate Finds II
+  name: 探险家：幸运发现
+  shortName: 幸运发现
   _en:
     name: 'Explorer: Fortunate Finds II'
     shortName: Fortunate Finds II
 'Explorer: Holy Artificer':
-  name: 'Explorer: Holy Artificer'
-  shortName: Holy Artificer
+  name: 探险家：神圣法器师
+  shortName: 神圣法器师
   _en:
     name: 'Explorer: Holy Artificer'
     shortName: Holy Artificer
 'Explorer: Lady Luck':
-  name: 'Explorer: Lady Luck'
-  shortName: Lady Luck
+  name: 探险家：女士幸运
+  shortName: 幸运女神
   _en:
     name: 'Explorer: Lady Luck'
     shortName: Lady Luck
 'Explorer: Landslide':
-  name: 'Explorer: Landslide'
-  shortName: Landslide
+  name: 探险家：山崩
+  shortName: 山崩
   _en:
     name: 'Explorer: Landslide'
     shortName: Landslide
 'Explorer: Libra':
-  name: 'Explorer: Libra'
-  shortName: Libra
+  name: 探险家：天秤
+  shortName: 天秤
   _en:
     name: 'Explorer: Libra'
     shortName: Libra
 'Explorer: Light Breeze':
-  name: 'Explorer: Light Breeze'
-  shortName: Light Breeze
+  name: 探险家：光微风
+  shortName: 光微风
   _en:
     name: 'Explorer: Light Breeze'
     shortName: Light Breeze
 'Explorer: Lingering Luck':
-  name: 'Explorer: Lingering Luck'
-  shortName: Lingering Luck
+  name: 探险家：萦绕幸运
+  shortName: 萦绕幸运
   _en:
     name: 'Explorer: Lingering Luck'
     shortName: Lingering Luck
 'Explorer: Look for Trouble I':
-  name: 'Explorer: Look for Trouble I'
-  shortName: Look for Trouble I
+  name: 探险家：外观用于麻烦
+  shortName: 外观用于麻烦 I
   _en:
     name: 'Explorer: Look for Trouble I'
     shortName: Look for Trouble I
 'Explorer: Look for Trouble II':
-  name: 'Explorer: Look for Trouble II'
-  shortName: Look for Trouble II
+  name: 探险家：外观用于麻烦
+  shortName: 外观用于麻烦 II
   _en:
     name: 'Explorer: Look for Trouble II'
     shortName: Look for Trouble II
 'Explorer: Loot Goblin I':
-  name: 'Explorer: Loot Goblin I'
-  shortName: Loot Goblin I
+  name: 探险家：战利品哥布林
+  shortName: 战利品哥布林
   _en:
     name: 'Explorer: Loot Goblin I'
     shortName: Loot Goblin I
 'Explorer: Loot Goblin II':
-  name: 'Explorer: Loot Goblin II'
-  shortName: Loot Goblin II
+  name: 探险家：战利品哥布林
+  shortName: 战利品哥布林
   _en:
     name: 'Explorer: Loot Goblin II'
     shortName: Loot Goblin II
 'Explorer: Lucky Charm I':
-  name: 'Explorer: Lucky Charm I'
-  shortName: Lucky Charm I
+  name: 探险家：幸运护符
+  shortName: 幸运护符 I
   _en:
     name: 'Explorer: Lucky Charm I'
     shortName: Lucky Charm I
 'Explorer: Lucky Charm II':
-  name: 'Explorer: Lucky Charm II'
-  shortName: Lucky Charm II
+  name: 探险家：幸运护符
+  shortName: 幸运护符 II
   _en:
     name: 'Explorer: Lucky Charm II'
     shortName: Lucky Charm II
 'Explorer: Lucky Charm III':
-  name: 'Explorer: Lucky Charm III'
-  shortName: Lucky Charm III
+  name: 探险家：幸运护符
+  shortName: 幸运护符 III
   _en:
     name: 'Explorer: Lucky Charm III'
     shortName: Lucky Charm III
 'Explorer: Lucky Winds':
-  name: 'Explorer: Lucky Winds'
-  shortName: Lucky Winds
+  name: 探险家：幸运风
+  shortName: 幸运风
   _en:
     name: 'Explorer: Lucky Winds'
     shortName: Lucky Winds
 'Explorer: Monster Research I':
-  name: 'Explorer: Monster Research I'
-  shortName: Monster Research I
+  name: 探险家：怪物研究
+  shortName: 怪物研究
   _en:
     name: 'Explorer: Monster Research I'
     shortName: Monster Research I
 'Explorer: Monster Research II':
-  name: 'Explorer: Monster Research II'
-  shortName: Monster Research II
+  name: 探险家：怪物研究
+  shortName: 怪物研究
   _en:
     name: 'Explorer: Monster Research II'
     shortName: Monster Research II
@@ -205,918 +205,918 @@
     name: 'Explorer: Nature''s Vigor'
     shortName: Nature's Vigor
 'Explorer: Nimble':
-  name: 'Explorer: Nimble'
-  shortName: Nimble
+  name: 探险家：灵巧
+  shortName: 灵巧
   _en:
     name: 'Explorer: Nimble'
     shortName: Nimble
 'Explorer: Oath of Fortune':
-  name: 'Explorer: Oath of Fortune'
-  shortName: Oath of Fortune
+  name: 探险家：幸运之誓约
+  shortName: 幸运之誓约
   _en:
     name: 'Explorer: Oath of Fortune'
     shortName: Oath of Fortune
 'Explorer: Oath of the Explorer':
-  name: 'Explorer: Oath of the Explorer'
-  shortName: Oath of the Explorer
+  name: 探险家：探险家之誓约
+  shortName: 探险家之誓约
   _en:
     name: 'Explorer: Oath of the Explorer'
     shortName: Oath of the Explorer
 'Explorer: Oath of the Quake':
-  name: 'Explorer: Oath of the Quake'
-  shortName: Oath of the Quake
+  name: 探险家：震击之誓约
+  shortName: 震击之誓约
   _en:
     name: 'Explorer: Oath of the Quake'
     shortName: Oath of the Quake
 'Explorer: Oath of the Scholar':
-  name: 'Explorer: Oath of the Scholar'
-  shortName: Oath of the Scholar
+  name: 探险家：学者之誓约
+  shortName: 学者之誓约
   _en:
     name: 'Explorer: Oath of the Scholar'
     shortName: Oath of the Scholar
 'Explorer: Oath of the Wind':
-  name: 'Explorer: Oath of the Wind'
-  shortName: Oath of the Wind
+  name: 探险家：风之誓约
+  shortName: 风之誓约
   _en:
     name: 'Explorer: Oath of the Wind'
     shortName: Oath of the Wind
 'Explorer: Rejuvenating Gust I':
-  name: 'Explorer: Rejuvenating Gust I'
-  shortName: Rejuvenating Gust I
+  name: 探险家：回春疾风
+  shortName: 回春疾风 I
   _en:
     name: 'Explorer: Rejuvenating Gust I'
     shortName: Rejuvenating Gust I
 'Explorer: Rejuvenating Gust II':
-  name: 'Explorer: Rejuvenating Gust II'
-  shortName: Rejuvenating Gust II
+  name: 探险家：回春疾风
+  shortName: 回春疾风 II
   _en:
     name: 'Explorer: Rejuvenating Gust II'
     shortName: Rejuvenating Gust II
 'Explorer: Slimy Expose':
-  name: 'Explorer: Slimy Expose'
-  shortName: Slimy Expose
+  name: 探险家：黏滑暴露
+  shortName: 黏滑暴露
   _en:
     name: 'Explorer: Slimy Expose'
     shortName: Slimy Expose
 'Explorer: Steadfast':
-  name: 'Explorer: Steadfast'
-  shortName: Steadfast
+  name: 探险家：坚定
+  shortName: 坚定
   _en:
     name: 'Explorer: Steadfast'
     shortName: Steadfast
 'Explorer: Stout':
-  name: 'Explorer: Stout'
-  shortName: Stout
+  name: 探险家：壮硕
+  shortName: 壮硕
   _en:
     name: 'Explorer: Stout'
     shortName: Stout
 'Explorer: Studious':
-  name: 'Explorer: Studious'
-  shortName: Studious
+  name: 探险家：好学
+  shortName: 好学
   _en:
     name: 'Explorer: Studious'
     shortName: Studious
 'Explorer: Tailwind':
-  name: 'Explorer: Tailwind'
-  shortName: Tailwind
+  name: 探险家：顺风
+  shortName: 顺风
   _en:
     name: 'Explorer: Tailwind'
     shortName: Tailwind
 'Explorer: Treasure Hunter':
-  name: 'Explorer: Treasure Hunter'
-  description: Become a Treasure Hunter, not a thief.
-  shortName: Treasure Hunter
+  name: 探险家：宝物猎手
+  description: 成为寻宝者，而不是盗贼。
+  shortName: 寻宝者
   _en:
     name: 'Explorer: Treasure Hunter'
     description: Become a Treasure Hunter, not a thief.
     shortName: Treasure Hunter
 'Explorer: Wall Chicken':
-  name: 'Explorer: Wall Chicken'
-  shortName: Wall Chicken
+  name: 探险家：墙鸡
+  shortName: 墙鸡
   _en:
     name: 'Explorer: Wall Chicken'
     shortName: Wall Chicken
 'Explorer: Zephyr I':
-  name: 'Explorer: Zephyr I'
-  shortName: Zephyr I
+  name: 探险家：和风
+  shortName: 和风 I
   _en:
     name: 'Explorer: Zephyr I'
     shortName: Zephyr I
 'Explorer: Zephyr II':
-  name: 'Explorer: Zephyr II'
-  shortName: Zephyr II
+  name: 探险家：和风
+  shortName: 和风 II
   _en:
     name: 'Explorer: Zephyr II'
     shortName: Zephyr II
 'Healer: Antivenom':
-  name: 'Healer: Antivenom'
-  shortName: Antivenom
+  name: 治疗者：解毒
+  shortName: 解毒
   _en:
     name: 'Healer: Antivenom'
     shortName: Antivenom
 'Healer: Battle Scholar':
-  name: 'Healer: Battle Scholar'
-  shortName: Battle Scholar
+  name: 治疗者：战斗学者
+  shortName: 战斗学者
   _en:
     name: 'Healer: Battle Scholar'
     shortName: Battle Scholar
 'Healer: Bloody Spikes':
-  name: 'Healer: Bloody Spikes'
-  shortName: Bloody Spikes
+  name: 治疗者：血腥尖刺
+  shortName: 血腥尖刺
   _en:
     name: 'Healer: Bloody Spikes'
     shortName: Bloody Spikes
 'Healer: Charmed':
-  name: 'Healer: Charmed'
-  shortName: Charmed
+  name: 治疗者：受魅
+  shortName: 受魅
   _en:
     name: 'Healer: Charmed'
     shortName: Charmed
 'Healer: Cure I':
-  name: 'Healer: Cure I'
-  shortName: Cure I
+  name: 治疗者：治疗
+  shortName: 治疗 I
   _en:
     name: 'Healer: Cure I'
     shortName: Cure I
 'Healer: Cure II':
-  name: 'Healer: Cure II'
-  shortName: Cure II
+  name: 治疗者：治疗
+  shortName: 治疗 II
   _en:
     name: 'Healer: Cure II'
     shortName: Cure II
 'Healer: Cure III':
-  name: 'Healer: Cure III'
-  shortName: Cure III
+  name: 治疗者：治疗
+  shortName: 治疗 III
   _en:
     name: 'Healer: Cure III'
     shortName: Cure III
 'Healer: Cure IV':
-  name: 'Healer: Cure IV'
-  shortName: Cure IV
+  name: 治疗者：治疗
+  shortName: 治疗 IV
   _en:
     name: 'Healer: Cure IV'
     shortName: Cure IV
 'Healer: Demonbane':
-  name: 'Healer: Demonbane'
-  shortName: Demonbane
+  name: 治疗者：屠魔
+  shortName: 屠魔
   _en:
     name: 'Healer: Demonbane'
     shortName: Demonbane
 'Healer: Economical Revival':
-  name: 'Healer: Economical Revival'
-  shortName: Economical Revival
+  name: 治疗者：节俭复苏
+  shortName: 节俭复苏
   _en:
     name: 'Healer: Economical Revival'
     shortName: Economical Revival
 'Healer: Empower I':
-  name: 'Healer: Empower I'
-  shortName: Empower I
+  name: 治疗者：强化
+  shortName: 强化 I
   _en:
     name: 'Healer: Empower I'
     shortName: Empower I
 'Healer: Empower II':
-  name: 'Healer: Empower II'
-  shortName: Empower II
+  name: 治疗者：强化
+  shortName: 强化 II
   _en:
     name: 'Healer: Empower II'
     shortName: Empower II
 'Healer: Focused Eye':
-  name: 'Healer: Focused Eye'
-  shortName: Focused Eye
+  name: 治疗者：专注眼
+  shortName: 专注眼
   _en:
     name: 'Healer: Focused Eye'
     shortName: Focused Eye
 'Healer: Healing Aura I':
-  name: 'Healer: Healing Aura I'
-  shortName: Healing Aura I
+  name: 治疗者：治疗光环
+  shortName: 治疗光环 I
   _en:
     name: 'Healer: Healing Aura I'
     shortName: Healing Aura I
 'Healer: Healing Aura II':
-  name: 'Healer: Healing Aura II'
-  shortName: Healing Aura II
+  name: 治疗者：治疗光环
+  shortName: 治疗光环
   _en:
     name: 'Healer: Healing Aura II'
     shortName: Healing Aura II
 'Healer: Holy Smite I':
-  name: 'Healer: Holy Smite I'
-  shortName: Holy Smite I
+  name: 治疗者：神圣惩戒
+  shortName: 神圣惩戒 I
   _en:
     name: 'Healer: Holy Smite I'
     shortName: Holy Smite I
 'Healer: Holy Smite II':
-  name: 'Healer: Holy Smite II'
-  shortName: Holy Smite II
+  name: 治疗者：神圣惩戒
+  shortName: 神圣惩戒 II
   _en:
     name: 'Healer: Holy Smite II'
     shortName: Holy Smite II
 'Healer: Holy Smite III':
-  name: 'Healer: Holy Smite III'
-  shortName: Holy Smite III
+  name: 治疗者：神圣惩戒
+  shortName: 神圣惩戒 III
   _en:
     name: 'Healer: Holy Smite III'
     shortName: Holy Smite III
 'Healer: Holy Smite IV':
-  name: 'Healer: Holy Smite IV'
-  shortName: Holy Smite IV
+  name: 治疗者：神圣惩戒
+  shortName: 神圣惩戒 IV
   _en:
     name: 'Healer: Holy Smite IV'
     shortName: Holy Smite IV
 'Healer: Invigorate':
-  name: 'Healer: Invigorate'
-  shortName: Invigorate
+  name: 治疗者：鼓舞
+  shortName: 鼓舞
   _en:
     name: 'Healer: Invigorate'
     shortName: Invigorate
 'Healer: Iron Will':
-  name: 'Healer: Iron Will'
-  shortName: Iron Will
+  name: 治疗者：铁意志
+  shortName: 铁意志
   _en:
     name: 'Healer: Iron Will'
     shortName: Iron Will
 'Healer: Judgment':
-  name: 'Healer: Judgment'
-  shortName: Judgment
+  name: 治疗者：裁决
+  shortName: 裁决
   _en:
     name: 'Healer: Judgment'
     shortName: Judgment
 'Healer: Lifegiver':
-  name: 'Healer: Lifegiver'
-  description: Become a Lifegiver, a master restorer.
-  shortName: Lifegiver
+  name: 治疗者：生命赐予者
+  description: 成为生命赐予者，治疗大师。
+  shortName: 生命赐予者
   _en:
     name: 'Healer: Lifegiver'
     description: Become a Lifegiver, a master restorer.
     shortName: Lifegiver
 'Healer: Lifesurge I':
-  name: 'Healer: Lifesurge I'
-  shortName: Lifesurge I
+  name: 治疗者：生命涌流
+  shortName: 生命涌流 I
   _en:
     name: 'Healer: Lifesurge I'
     shortName: Lifesurge I
 'Healer: Lifesurge II':
-  name: 'Healer: Lifesurge II'
-  shortName: Lifesurge II
+  name: 治疗者：生命涌流
+  shortName: 生命涌流 II
   _en:
     name: 'Healer: Lifesurge II'
     shortName: Lifesurge II
 'Healer: Mending Cure':
-  name: 'Healer: Mending Cure'
-  shortName: Mending Cure
+  name: 治疗者：修补治疗
+  shortName: 修补治疗
   _en:
     name: 'Healer: Mending Cure'
     shortName: Mending Cure
 'Healer: Oath of Judgement':
-  name: 'Healer: Oath of Judgement'
-  shortName: Oath of Judgement
+  name: 治疗者：裁决之誓约
+  shortName: 裁决之誓约
   _en:
     name: 'Healer: Oath of Judgement'
     shortName: Oath of Judgement
 'Healer: Oath of Mending':
-  name: 'Healer: Oath of Mending'
-  shortName: Oath of Mending
+  name: 治疗者：修补之誓约
+  shortName: 修补之誓约
   _en:
     name: 'Healer: Oath of Mending'
     shortName: Oath of Mending
 'Healer: Oath of Revival':
-  name: 'Healer: Oath of Revival'
-  shortName: Oath of Revival
+  name: 治疗者：复苏之誓约
+  shortName: 复苏之誓约
   _en:
     name: 'Healer: Oath of Revival'
     shortName: Oath of Revival
 'Healer: Oath of Zeal':
-  name: 'Healer: Oath of Zeal'
-  shortName: Oath of Zeal
+  name: 治疗者：热忱之誓约
+  shortName: 热忱之誓约
   _en:
     name: 'Healer: Oath of Zeal'
     shortName: Oath of Zeal
 'Healer: Oath of the Healer':
-  name: 'Healer: Oath of the Healer'
-  shortName: Oath of the Healer
+  name: 治疗者：治疗者之誓约
+  shortName: 治疗者之誓约
   _en:
     name: 'Healer: Oath of the Healer'
     shortName: Oath of the Healer
 'Healer: Oath of the Mace':
-  name: 'Healer: Oath of the Mace'
-  shortName: Oath of the Mace
+  name: 治疗者：钉锤之誓约
+  shortName: 钉锤之誓约
   _en:
     name: 'Healer: Oath of the Mace'
     shortName: Oath of the Mace
 'Healer: Oath of the Stars':
-  name: 'Healer: Oath of the Stars'
-  shortName: Oath of the Stars
+  name: 治疗者：星辰之誓约
+  shortName: 星辰之誓约
   _en:
     name: 'Healer: Oath of the Stars'
     shortName: Oath of the Stars
 'Healer: Phoenix Soul':
-  name: 'Healer: Phoenix Soul'
-  shortName: Phoenix Soul
+  name: 治疗者：不死鸟魂
+  shortName: 不死鸟之魂
   _en:
     name: 'Healer: Phoenix Soul'
     shortName: Phoenix Soul
 'Healer: Purify Evil I':
-  name: 'Healer: Purify Evil I'
-  shortName: Purify Evil I
+  name: 治疗者：净化邪恶
+  shortName: 净化邪恶 I
   _en:
     name: 'Healer: Purify Evil I'
     shortName: Purify Evil I
 'Healer: Rally':
-  name: 'Healer: Rally'
-  shortName: Rally
+  name: 治疗者：集结
+  shortName: 集结
   _en:
     name: 'Healer: Rally'
     shortName: Rally
 'Healer: Righteous Fury':
-  name: 'Healer: Righteous Fury'
-  shortName: Righteous Fury
+  name: 治疗者：正义狂怒
+  shortName: 正义狂怒
   _en:
     name: 'Healer: Righteous Fury'
     shortName: Righteous Fury
 'Healer: Sacred Flame':
-  name: 'Healer: Sacred Flame'
-  shortName: Sacred Flame
+  name: 治疗者：神圣火焰
+  shortName: 神圣火焰
   _en:
     name: 'Healer: Sacred Flame'
     shortName: Sacred Flame
 'Healer: Sanctified Incantations I':
-  name: 'Healer: Sanctified Incantations I'
-  shortName: Sanctified Incantations I
+  name: 治疗者：圣化咒文
+  shortName: 圣化咒文
   _en:
     name: 'Healer: Sanctified Incantations I'
     shortName: Sanctified Incantations I
 'Healer: Sanctified Incantations II':
-  name: 'Healer: Sanctified Incantations II'
-  shortName: Sanctified Incantations II
+  name: 治疗者：圣化咒文
+  shortName: 圣化咒文
   _en:
     name: 'Healer: Sanctified Incantations II'
     shortName: Sanctified Incantations II
 'Healer: Second Chance':
-  name: 'Healer: Second Chance'
-  shortName: Second Chance
+  name: 治疗者：第二机会
+  shortName: 第二机会
   _en:
     name: 'Healer: Second Chance'
     shortName: Second Chance
 'Healer: Serene':
-  name: 'Healer: Serene'
-  shortName: Serene
+  name: 治疗者：宁静
+  shortName: 宁静
   _en:
     name: 'Healer: Serene'
     shortName: Serene
 'Healer: Skullcracker':
-  name: 'Healer: Skullcracker'
-  shortName: Skullcracker
+  name: 治疗者：碎颅者
+  shortName: 碎颅者
   _en:
     name: 'Healer: Skullcracker'
     shortName: Skullcracker
 'Healer: Spiked Smash I':
-  name: 'Healer: Spiked Smash I'
-  shortName: Spiked Smash I
+  name: 治疗者：尖刺猛砸
+  shortName: 尖刺猛砸 I
   _en:
     name: 'Healer: Spiked Smash I'
     shortName: Spiked Smash I
 'Healer: Spiked Smash II':
-  name: 'Healer: Spiked Smash II'
-  shortName: Spiked Smash II
+  name: 治疗者：尖刺猛砸
+  shortName: 尖刺猛砸 II
   _en:
     name: 'Healer: Spiked Smash II'
     shortName: Spiked Smash II
 'Healer: Starfall':
-  name: 'Healer: Starfall'
-  shortName: Starfall
+  name: 治疗者：星陨
+  shortName: 星陨
   _en:
     name: 'Healer: Starfall'
     shortName: Starfall
 'Healer: Starshine I':
-  name: 'Healer: Starshine I'
-  shortName: Starshine I
+  name: 治疗者：星辉
+  shortName: 星辉 I
   _en:
     name: 'Healer: Starshine I'
     shortName: Starshine I
 'Healer: Starshine II':
-  name: 'Healer: Starshine II'
-  shortName: Starshine II
+  name: 治疗者：星辉
+  shortName: 星辉 II
   _en:
     name: 'Healer: Starshine II'
     shortName: Starshine II
 'Healer: Starshine III':
-  name: 'Healer: Starshine III'
-  shortName: Starshine III
+  name: 治疗者：星辉
+  shortName: 星辉 III
   _en:
     name: 'Healer: Starshine III'
     shortName: Starshine III
 'Healer: Starshine IV':
-  name: 'Healer: Starshine IV'
-  shortName: Starshine IV
+  name: 治疗者：星辉
+  shortName: 星辉 IV
   _en:
     name: 'Healer: Starshine IV'
     shortName: Starshine IV
 'Healer: Starslime Ward':
-  name: 'Healer: Starslime Ward'
-  shortName: Starslime Ward
+  name: 治疗者：星史莱姆护佑
+  shortName: 星史莱姆护佑
   _en:
     name: 'Healer: Starslime Ward'
     shortName: Starslime Ward
 'Healer: Steadfast':
-  name: 'Healer: Steadfast'
-  shortName: Steadfast
+  name: 治疗者：坚定
+  shortName: 坚定
   _en:
     name: 'Healer: Steadfast'
     shortName: Steadfast
 'Healer: Stout':
-  name: 'Healer: Stout'
-  shortName: Stout
+  name: 治疗者：壮硕
+  shortName: 壮硕
   _en:
     name: 'Healer: Stout'
     shortName: Stout
 'Healer: Templar':
-  name: 'Healer: Templar'
-  description: Become a Templar, a warrior of light.
-  shortName: Templar
+  name: 治疗者：圣殿骑士
+  description: 成为圣殿骑士，光明战士。
+  shortName: 圣殿骑士
   _en:
     name: 'Healer: Templar'
     description: Become a Templar, a warrior of light.
     shortName: Templar
 'Healer: Town Favor I':
-  name: 'Healer: Town Favor I'
-  shortName: Town Favor I
+  name: 治疗者：城镇人情
+  shortName: 城镇人情
   _en:
     name: 'Healer: Town Favor I'
     shortName: Town Favor I
 'Healer: Town Favor II':
-  name: 'Healer: Town Favor II'
-  shortName: Town Favor II
+  name: 治疗者：城镇人情
+  shortName: 城镇人情
   _en:
     name: 'Healer: Town Favor II'
     shortName: Town Favor II
 'Healer: Twin Cure':
-  name: 'Healer: Twin Cure'
-  shortName: Twin Cure
+  name: 治疗者：双重治疗
+  shortName: 双重治疗
   _en:
     name: 'Healer: Twin Cure'
     shortName: Twin Cure
 'Healer: Undying Light':
-  name: 'Healer: Undying Light'
-  shortName: Undying Light
+  name: 治疗者：不朽光
+  shortName: 不朽光
   _en:
     name: 'Healer: Undying Light'
     shortName: Undying Light
 'Healer: Waterward':
-  name: 'Healer: Waterward'
-  shortName: Waterward
+  name: 治疗者：抗水结界
+  shortName: 抗水结界
   _en:
     name: 'Healer: Waterward'
     shortName: Waterward
 'Magician: Arcane Drain':
-  name: 'Magician: Arcane Drain'
-  shortName: Arcane Drain
+  name: 魔法师：奥术汲取
+  shortName: 奥术汲取
   _en:
     name: 'Magician: Arcane Drain'
     shortName: Arcane Drain
 'Magician: Arcanist':
-  name: 'Magician: Arcanist'
-  description: Become an Arcanist, a mysticism expert.
-  shortName: Arcanist
+  name: 魔法师：奥术师
+  description: 成为奥术师，神秘学专家。
+  shortName: 奥术师
   _en:
     name: 'Magician: Arcanist'
     description: Become an Arcanist, a mysticism expert.
     shortName: Arcanist
 'Magician: Astral Resonance I':
-  name: 'Magician: Astral Resonance I'
-  shortName: Astral Resonance I
+  name: 魔法师：星界共鸣
+  shortName: 星界共鸣
   _en:
     name: 'Magician: Astral Resonance I'
     shortName: Astral Resonance I
 'Magician: Astral Resonance II':
-  name: 'Magician: Astral Resonance II'
-  shortName: Astral Resonance II
+  name: 魔法师：星界共鸣
+  shortName: 星界共鸣
   _en:
     name: 'Magician: Astral Resonance II'
     shortName: Astral Resonance II
 'Magician: Broil I':
-  name: 'Magician: Broil I'
-  shortName: Broil I
+  name: 魔法师：炙烤
+  shortName: 炙烤 I
   _en:
     name: 'Magician: Broil I'
     shortName: Broil I
 'Magician: Broil II':
-  name: 'Magician: Broil II'
-  shortName: Broil II
+  name: 魔法师：炙烤
+  shortName: 炙烤 II
   _en:
     name: 'Magician: Broil II'
     shortName: Broil II
 'Magician: Candlelit Focus':
-  name: 'Magician: Candlelit Focus'
-  shortName: Candlelit Focus
+  name: 魔法师：烛照专注
+  shortName: 烛照专注
   _en:
     name: 'Magician: Candlelit Focus'
     shortName: Candlelit Focus
 'Magician: Celestar':
-  name: 'Magician: Celestar'
-  description: Become a Celestar, an astral magic expert.
-  shortName: Celestar
+  name: 魔法师：天星
+  description: 成为天星，星界魔法的专家。
+  shortName: 天星
   _en:
     name: 'Magician: Celestar'
     description: Become a Celestar, an astral magic expert.
     shortName: Celestar
 'Magician: Chain Lightning':
-  name: 'Magician: Chain Lightning'
-  shortName: Chain Lightning
+  name: 魔法师：链闪电
+  shortName: 链闪电
   _en:
     name: 'Magician: Chain Lightning'
     shortName: Chain Lightning
 'Magician: Charmed':
-  name: 'Magician: Charmed'
-  shortName: Charmed
+  name: 魔法师：受魅
+  shortName: 受魅
   _en:
     name: 'Magician: Charmed'
     shortName: Charmed
 'Magician: Conflagration':
-  name: 'Magician: Conflagration'
-  shortName: Conflagration
+  name: 魔法师：大火
+  shortName: 大火
   _en:
     name: 'Magician: Conflagration'
     shortName: Conflagration
 'Magician: Dark Clarity':
-  name: 'Magician: Dark Clarity'
-  shortName: Dark Clarity
+  name: 魔法师：黑暗清心
+  shortName: 黑暗清心
   _en:
     name: 'Magician: Dark Clarity'
     shortName: Dark Clarity
 'Magician: Deep Freeze':
-  name: 'Magician: Deep Freeze'
-  shortName: Deep Freeze
+  name: 魔法师：深渊冰冻
+  shortName: 深渊冰冻
   _en:
     name: 'Magician: Deep Freeze'
     shortName: Deep Freeze
 'Magician: Emberskin':
-  name: 'Magician: Emberskin'
-  shortName: Emberskin
+  name: 魔法师：余烬皮
+  shortName: 余烬皮
   _en:
     name: 'Magician: Emberskin'
     shortName: Emberskin
 'Magician: Fireball I':
-  name: 'Magician: Fireball I'
-  shortName: Fireball I
+  name: 魔法师：火球
+  shortName: 火球 I
   _en:
     name: 'Magician: Fireball I'
     shortName: Fireball I
 'Magician: Fireball II':
-  name: 'Magician: Fireball II'
-  shortName: Fireball II
+  name: 魔法师：火球
+  shortName: 火球 II
   _en:
     name: 'Magician: Fireball II'
     shortName: Fireball II
 'Magician: Fireball III':
-  name: 'Magician: Fireball III'
-  shortName: Fireball III
+  name: 魔法师：火球
+  shortName: 火球 III
   _en:
     name: 'Magician: Fireball III'
     shortName: Fireball III
 'Magician: Fireball IV':
-  name: 'Magician: Fireball IV'
-  shortName: Fireball IV
+  name: 魔法师：火球
+  shortName: 火球 IV
   _en:
     name: 'Magician: Fireball IV'
     shortName: Fireball IV
 'Magician: Fireward':
-  name: 'Magician: Fireward'
-  shortName: Fireward
+  name: 魔法师：抗火结界
+  shortName: 抗火结界
   _en:
     name: 'Magician: Fireward'
     shortName: Fireward
 'Magician: Focused Eye':
-  name: 'Magician: Focused Eye'
-  shortName: Focused Eye
+  name: 魔法师：专注眼
+  shortName: 专注眼
   _en:
     name: 'Magician: Focused Eye'
     shortName: Focused Eye
 'Magician: Frostfire Bolt I':
-  name: 'Magician: Frostfire Bolt I'
-  shortName: Frostfire Bolt I
+  name: 魔法师：霜火弩矢
+  shortName: 霜火弩矢 I
   _en:
     name: 'Magician: Frostfire Bolt I'
     shortName: Frostfire Bolt I
 'Magician: Frostfire Bolt II':
-  name: 'Magician: Frostfire Bolt II'
-  shortName: Frostfire Bolt II
+  name: 魔法师：霜火弩矢
+  shortName: 霜火弩矢 II
   _en:
     name: 'Magician: Frostfire Bolt II'
     shortName: Frostfire Bolt II
 'Magician: Frostfire Bolt III':
-  name: 'Magician: Frostfire Bolt III'
-  shortName: Frostfire Bolt III
+  name: 魔法师：霜火弩矢
+  shortName: 霜火弩矢 III
   _en:
     name: 'Magician: Frostfire Bolt III'
     shortName: Frostfire Bolt III
 'Magician: Frozen Angel':
-  name: 'Magician: Frozen Angel'
-  shortName: Frozen Angel
+  name: 魔法师：冰冻天使
+  shortName: 冰封天使
   _en:
     name: 'Magician: Frozen Angel'
     shortName: Frozen Angel
 'Magician: Magma Broil':
-  name: 'Magician: Magma Broil'
-  shortName: Magma Broil
+  name: 魔法师：熔岩炙烤
+  shortName: 熔岩炙烤
   _en:
     name: 'Magician: Magma Broil'
     shortName: Magma Broil
 'Magician: Mystical Insight I':
-  name: 'Magician: Mystical Insight I'
-  shortName: Mystical Insight I
+  name: 魔法师：神秘洞察
+  shortName: 神秘洞察
   _en:
     name: 'Magician: Mystical Insight I'
     shortName: Mystical Insight I
 'Magician: Mystical Insight II':
-  name: 'Magician: Mystical Insight II'
-  shortName: Mystical Insight II
+  name: 魔法师：神秘洞察
+  shortName: 神秘洞察
   _en:
     name: 'Magician: Mystical Insight II'
     shortName: Mystical Insight II
 'Magician: Oath of Embers':
-  name: 'Magician: Oath of Embers'
-  shortName: Oath of Embers
+  name: 魔法师：余烬之誓约
+  shortName: 余烬之誓约
   _en:
     name: 'Magician: Oath of Embers'
     shortName: Oath of Embers
 'Magician: Oath of Flame':
-  name: 'Magician: Oath of Flame'
-  shortName: Oath of Flame
+  name: 魔法师：火焰之誓约
+  shortName: 火焰之誓约
   _en:
     name: 'Magician: Oath of Flame'
     shortName: Oath of Flame
 'Magician: Oath of Frostfire':
-  name: 'Magician: Oath of Frostfire'
-  shortName: Oath of Frostfire
+  name: 魔法师：霜火之誓约
+  shortName: 霜火之誓约
   _en:
     name: 'Magician: Oath of Frostfire'
     shortName: Oath of Frostfire
 'Magician: Oath of Insight':
-  name: 'Magician: Oath of Insight'
-  shortName: Oath of Insight
+  name: 魔法师：洞察之誓约
+  shortName: 洞察之誓约
   _en:
     name: 'Magician: Oath of Insight'
     shortName: Oath of Insight
 'Magician: Oath of Storms':
-  name: 'Magician: Oath of Storms'
-  shortName: Oath of Storms
+  name: 魔法师：风暴之誓约
+  shortName: 风暴之誓约
   _en:
     name: 'Magician: Oath of Storms'
     shortName: Oath of Storms
 'Magician: Oath of the Magician':
-  name: 'Magician: Oath of the Magician'
-  shortName: Oath of the Magician
+  name: 魔法师：魔法师之誓约
+  shortName: 魔法师之誓约
   _en:
     name: 'Magician: Oath of the Magician'
     shortName: Oath of the Magician
 'Magician: Refresh I':
-  name: 'Magician: Refresh I'
-  shortName: Refresh I
+  name: 魔法师：刷新
+  shortName: 刷新 I
   _en:
     name: 'Magician: Refresh I'
     shortName: Refresh I
 'Magician: Refresh II':
-  name: 'Magician: Refresh II'
-  shortName: Refresh II
+  name: 魔法师：刷新
+  shortName: 刷新 II
   _en:
     name: 'Magician: Refresh II'
     shortName: Refresh II
 'Magician: Searing':
-  name: 'Magician: Searing'
-  shortName: Searing
+  name: 魔法师：灼热
+  shortName: 灼热
   _en:
     name: 'Magician: Searing'
     shortName: Searing
 'Magician: Serene':
-  name: 'Magician: Serene'
-  shortName: Serene
+  name: 魔法师：宁静
+  shortName: 宁静
   _en:
     name: 'Magician: Serene'
     shortName: Serene
 'Magician: Shadowfire':
-  name: 'Magician: Shadowfire'
-  shortName: Shadowfire
+  name: 魔法师：影火
+  shortName: 影火
   _en:
     name: 'Magician: Shadowfire'
     shortName: Shadowfire
 'Magician: Slimebane':
-  name: 'Magician: Slimebane'
-  shortName: Slimebane
+  name: 魔法师：史莱姆克星
+  shortName: 史莱姆克星
   _en:
     name: 'Magician: Slimebane'
     shortName: Slimebane
 'Magician: Slow Roast':
-  name: 'Magician: Slow Roast'
-  shortName: Slow Roast
+  name: 魔法师：迟缓烘烤
+  shortName: 迟缓烘烤
   _en:
     name: 'Magician: Slow Roast'
     shortName: Slow Roast
 'Magician: Spellshield I':
-  name: 'Magician: Spellshield I'
-  shortName: Spellshield I
+  name: 魔法师：法术护盾
+  shortName: 法术护盾 I
   _en:
     name: 'Magician: Spellshield I'
     shortName: Spellshield I
 'Magician: Spellshield II':
-  name: 'Magician: Spellshield II'
-  shortName: Spellshield II
+  name: 魔法师：法术护盾
+  shortName: 法术护盾 II
   _en:
     name: 'Magician: Spellshield II'
     shortName: Spellshield II
 'Magician: Spellward':
-  name: 'Magician: Spellward'
-  shortName: Spellward
+  name: 魔法师：法术护盾
+  shortName: 法术护盾
   _en:
     name: 'Magician: Spellward'
     shortName: Spellward
 'Magician: Spirit Bane':
-  name: 'Magician: Spirit Bane'
-  shortName: Spirit Bane
+  name: 魔法师：灵魂克星
+  shortName: 灵魂克星
   _en:
     name: 'Magician: Spirit Bane'
     shortName: Spirit Bane
 'Magician: Spiritual Energy I':
-  name: 'Magician: Spiritual Energy I'
-  shortName: Spiritual Energy I
+  name: 魔法师：灵性能量
+  shortName: 灵性能量 I
   _en:
     name: 'Magician: Spiritual Energy I'
     shortName: Spiritual Energy I
 'Magician: Spiritual Energy II':
-  name: 'Magician: Spiritual Energy II'
-  shortName: Spiritual Energy II
+  name: 魔法师：灵性能量
+  shortName: 灵性能量
   _en:
     name: 'Magician: Spiritual Energy II'
     shortName: Spiritual Energy II
 'Magician: Starbane':
-  name: 'Magician: Starbane'
-  shortName: Starbane
+  name: 魔法师：星之克星
+  shortName: 星之克星
   _en:
     name: 'Magician: Starbane'
     shortName: Starbane
 'Magician: Storm Surge':
-  name: 'Magician: Storm Surge'
-  shortName: Storm Surge
+  name: 魔法师：风暴涌动
+  shortName: 风暴涌动
   _en:
     name: 'Magician: Storm Surge'
     shortName: Storm Surge
 'Magician: Stout':
-  name: 'Magician: Stout'
-  shortName: Stout
+  name: 魔法师：壮硕
+  shortName: 壮硕
   _en:
     name: 'Magician: Stout'
     shortName: Stout
 'Magician: Studious':
-  name: 'Magician: Studious'
-  shortName: Studious
+  name: 魔法师：好学
+  shortName: 好学
   _en:
     name: 'Magician: Studious'
     shortName: Studious
 'Magician: Thunderbolt I':
-  name: 'Magician: Thunderbolt I'
-  shortName: Thunderbolt I
+  name: 魔法师：雷霆
+  shortName: 雷霆 I
   _en:
     name: 'Magician: Thunderbolt I'
     shortName: Thunderbolt I
 'Magician: Thunderbolt II':
-  name: 'Magician: Thunderbolt II'
-  shortName: Thunderbolt II
+  name: 魔法师：雷霆
+  shortName: 雷霆 II
   _en:
     name: 'Magician: Thunderbolt II'
     shortName: Thunderbolt II
 'Magician: Thunderbolt III':
-  name: 'Magician: Thunderbolt III'
-  shortName: Thunderbolt III
+  name: 魔法师：雷霆
+  shortName: 雷霆 III
   _en:
     name: 'Magician: Thunderbolt III'
     shortName: Thunderbolt III
 'Magician: Thunderbolt IV':
-  name: 'Magician: Thunderbolt IV'
-  shortName: Thunderbolt IV
+  name: 魔法师：雷霆
+  shortName: 雷霆 IV
   _en:
     name: 'Magician: Thunderbolt IV'
     shortName: Thunderbolt IV
 'Magician: Thunderstorm':
-  name: 'Magician: Thunderstorm'
-  shortName: Thunderstorm
+  name: 魔法师：雷暴
+  shortName: 雷暴
   _en:
     name: 'Magician: Thunderstorm'
     shortName: Thunderstorm
 'Ranger: Aeroward':
-  name: 'Ranger: Aeroward'
-  shortName: Aeroward
+  name: 游侠：抗风结界
+  shortName: 抗风结界
   _en:
     name: 'Ranger: Aeroward'
     shortName: Aeroward
 'Ranger: Ambush I':
-  name: 'Ranger: Ambush I'
-  shortName: Ambush I
+  name: 游侠：伏击
+  shortName: 伏击
   _en:
     name: 'Ranger: Ambush I'
     shortName: Ambush I
 'Ranger: Ambush II':
-  name: 'Ranger: Ambush II'
-  shortName: Ambush II
+  name: 游侠：伏击
+  shortName: 伏击
   _en:
     name: 'Ranger: Ambush II'
     shortName: Ambush II
 'Ranger: Apex Predator':
-  name: 'Ranger: Apex Predator'
-  shortName: Apex Predator
+  name: 游侠：顶端掠食者
+  shortName: 顶端掠食者
   _en:
     name: 'Ranger: Apex Predator'
     shortName: Apex Predator
 'Ranger: Arrow Rain I':
-  name: 'Ranger: Arrow Rain I'
-  shortName: Arrow Rain I
+  name: 游侠：箭雨
+  shortName: 箭雨 I
   _en:
     name: 'Ranger: Arrow Rain I'
     shortName: Arrow Rain I
 'Ranger: Arrow Rain II':
-  name: 'Ranger: Arrow Rain II'
-  shortName: Arrow Rain II
+  name: 游侠：箭雨
+  shortName: 箭雨 II
   _en:
     name: 'Ranger: Arrow Rain II'
     shortName: Arrow Rain II
 'Ranger: Arrow Rain III':
-  name: 'Ranger: Arrow Rain III'
-  shortName: Arrow Rain III
+  name: 游侠：箭雨
+  shortName: 箭雨 III
   _en:
     name: 'Ranger: Arrow Rain III'
     shortName: Arrow Rain III
 'Ranger: Barbed Shot I':
-  name: 'Ranger: Barbed Shot I'
-  shortName: Barbed Shot I
+  name: 游侠：倒刺射击
+  shortName: 倒刺射击 I
   _en:
     name: 'Ranger: Barbed Shot I'
     shortName: Barbed Shot I
 'Ranger: Barbed Shot II':
-  name: 'Ranger: Barbed Shot II'
-  shortName: Barbed Shot II
+  name: 游侠：倒刺射击
+  shortName: 倒刺射击 II
   _en:
     name: 'Ranger: Barbed Shot II'
     shortName: Barbed Shot II
 'Ranger: Blinding Shot':
-  name: 'Ranger: Blinding Shot'
-  shortName: Blinding Shot
+  name: 游侠：致盲射击
+  shortName: 致盲射击
   _en:
     name: 'Ranger: Blinding Shot'
     shortName: Blinding Shot
 'Ranger: Brawny':
-  name: 'Ranger: Brawny'
-  shortName: Brawny
+  name: 游侠：强壮
+  shortName: 强壮
   _en:
     name: 'Ranger: Brawny'
     shortName: Brawny
 'Ranger: Carrot Eyes':
-  name: 'Ranger: Carrot Eyes'
-  shortName: Carrot Eyes
+  name: 游侠：胡萝卜眼
+  shortName: 胡萝卜眼
   _en:
     name: 'Ranger: Carrot Eyes'
     shortName: Carrot Eyes
 'Ranger: Charmed':
-  name: 'Ranger: Charmed'
-  shortName: Charmed
+  name: 游侠：受魅
+  shortName: 受魅
   _en:
     name: 'Ranger: Charmed'
     shortName: Charmed
 'Ranger: Deadeye':
-  name: 'Ranger: Deadeye'
-  shortName: Deadeye
+  name: 游侠：神射
+  shortName: 神射
   _en:
     name: 'Ranger: Deadeye'
     shortName: Deadeye
 'Ranger: Earthen Power':
-  name: 'Ranger: Earthen Power'
-  shortName: Earthen Power
+  name: 游侠：土之力量
+  shortName: 土之力量
   _en:
     name: 'Ranger: Earthen Power'
     shortName: Earthen Power
 'Ranger: Envenomed Tips':
-  name: 'Ranger: Envenomed Tips'
-  shortName: Envenomed Tips
+  name: 游侠：淬毒尖端
+  shortName: 淬毒尖端
   _en:
     name: 'Ranger: Envenomed Tips'
     shortName: Envenomed Tips
 'Ranger: Fire Arrows':
-  name: 'Ranger: Fire Arrows'
-  shortName: Fire Arrows
+  name: 游侠：火箭
+  shortName: 火箭
   _en:
     name: 'Ranger: Fire Arrows'
     shortName: Fire Arrows
 'Ranger: Focused Eye':
-  name: 'Ranger: Focused Eye'
-  shortName: Focused Eye
+  name: 游侠：专注眼
+  shortName: 专注眼
   _en:
     name: 'Ranger: Focused Eye'
     shortName: Focused Eye
 'Ranger: Focused Gust':
-  name: 'Ranger: Focused Gust'
-  shortName: Focused Gust
+  name: 游侠：专注疾风
+  shortName: 专注疾风
   _en:
     name: 'Ranger: Focused Gust'
     shortName: Focused Gust
 'Ranger: Gale Arrows':
-  name: 'Ranger: Gale Arrows'
-  shortName: Gale Arrows
+  name: 游侠：狂风箭
+  shortName: 狂风箭
   _en:
     name: 'Ranger: Gale Arrows'
     shortName: Gale Arrows
@@ -1127,260 +1127,260 @@
     name: 'Ranger: Hunter''s Mark'
     shortName: Hunter's Mark
 'Ranger: Learned Roots':
-  name: 'Ranger: Learned Roots'
-  shortName: Learned Roots
+  name: 游侠：博学根须
+  shortName: 博学根须
   _en:
     name: 'Ranger: Learned Roots'
     shortName: Learned Roots
 'Ranger: Manhunter':
-  name: 'Ranger: Manhunter'
-  shortName: Manhunter
+  name: 游侠：猎魔者
+  shortName: 猎魔者
   _en:
     name: 'Ranger: Manhunter'
     shortName: Manhunter
 'Ranger: Nature Knowledge':
-  name: 'Ranger: Nature Knowledge'
-  shortName: Nature Knowledge
+  name: 游侠：自然知识
+  shortName: 自然知识
   _en:
     name: 'Ranger: Nature Knowledge'
     shortName: Nature Knowledge
 'Ranger: Nature Lance I':
-  name: 'Ranger: Nature Lance I'
-  shortName: Nature Lance I
+  name: 游侠：自然长枪
+  shortName: 自然长枪 I
   _en:
     name: 'Ranger: Nature Lance I'
     shortName: Nature Lance I
 'Ranger: Nature Lance II':
-  name: 'Ranger: Nature Lance II'
-  shortName: Nature Lance II
+  name: 游侠：自然长枪
+  shortName: 自然长枪 II
   _en:
     name: 'Ranger: Nature Lance II'
     shortName: Nature Lance II
 'Ranger: Nimble':
-  name: 'Ranger: Nimble'
-  shortName: Nimble
+  name: 游侠：灵巧
+  shortName: 灵巧
   _en:
     name: 'Ranger: Nimble'
     shortName: Nimble
 'Ranger: Oath of Renewal':
-  name: 'Ranger: Oath of Renewal'
-  shortName: Oath of Renewal
+  name: 游侠：复兴之誓约
+  shortName: 复兴之誓约
   _en:
     name: 'Ranger: Oath of Renewal'
     shortName: Oath of Renewal
 'Ranger: Oath of the Barb':
-  name: 'Ranger: Oath of the Barb'
-  shortName: Oath of the Barb
+  name: 游侠：倒钩之誓约
+  shortName: 倒钩之誓约
   _en:
     name: 'Ranger: Oath of the Barb'
     shortName: Oath of the Barb
 'Ranger: Oath of the Deadeye':
-  name: 'Ranger: Oath of the Deadeye'
-  shortName: Oath of the Deadeye
+  name: 游侠：神射之誓约
+  shortName: 神射之誓约
   _en:
     name: 'Ranger: Oath of the Deadeye'
     shortName: Oath of the Deadeye
 'Ranger: Oath of the Gale':
-  name: 'Ranger: Oath of the Gale'
-  shortName: Oath of the Gale
+  name: 游侠：狂风之誓约
+  shortName: 狂风之誓约
   _en:
     name: 'Ranger: Oath of the Gale'
     shortName: Oath of the Gale
 'Ranger: Oath of the Ranger':
-  name: 'Ranger: Oath of the Ranger'
-  shortName: Oath of the Ranger
+  name: 游侠：游侠之誓约
+  shortName: 游侠之誓约
   _en:
     name: 'Ranger: Oath of the Ranger'
     shortName: Oath of the Ranger
 'Ranger: Oath of the Storm':
-  name: 'Ranger: Oath of the Storm'
-  shortName: Oath of the Storm
+  name: 游侠：风暴之誓约
+  shortName: 风暴之誓约
   _en:
     name: 'Ranger: Oath of the Storm'
     shortName: Oath of the Storm
 'Ranger: Oath of the Volley':
-  name: 'Ranger: Oath of the Volley'
-  shortName: Oath of the Volley
+  name: 游侠：齐射之誓约
+  shortName: 齐射之誓约
   _en:
     name: 'Ranger: Oath of the Volley'
     shortName: Oath of the Volley
 'Ranger: Pathfinder I':
-  name: 'Ranger: Pathfinder I'
-  shortName: Pathfinder I
+  name: 游侠：寻路者
+  shortName: 寻路者
   _en:
     name: 'Ranger: Pathfinder I'
     shortName: Pathfinder I
 'Ranger: Pathfinder II':
-  name: 'Ranger: Pathfinder II'
-  shortName: Pathfinder II
+  name: 游侠：寻路者
+  shortName: 寻路者
   _en:
     name: 'Ranger: Pathfinder II'
     shortName: Pathfinder II
 'Ranger: Rapidfire I':
-  name: 'Ranger: Rapidfire I'
-  shortName: Rapidfire I
+  name: 游侠：速射
+  shortName: 速射 I
   _en:
     name: 'Ranger: Rapidfire I'
     shortName: Rapidfire I
 'Ranger: Rapidfire II':
-  name: 'Ranger: Rapidfire II'
-  shortName: Rapidfire II
+  name: 游侠：速射
+  shortName: 速射 II
   _en:
     name: 'Ranger: Rapidfire II'
     shortName: Rapidfire II
 'Ranger: Rapidfire III':
-  name: 'Ranger: Rapidfire III'
-  shortName: Rapidfire III
+  name: 游侠：速射
+  shortName: 速射 III
   _en:
     name: 'Ranger: Rapidfire III'
     shortName: Rapidfire III
 'Ranger: Regrowth I':
-  name: 'Ranger: Regrowth I'
-  shortName: Regrowth I
+  name: 游侠：再生
+  shortName: 再生 I
   _en:
     name: 'Ranger: Regrowth I'
     shortName: Regrowth I
 'Ranger: Regrowth II':
-  name: 'Ranger: Regrowth II'
-  shortName: Regrowth II
+  name: 游侠：再生
+  shortName: 再生 II
   _en:
     name: 'Ranger: Regrowth II'
     shortName: Regrowth II
 'Ranger: Safe Passage':
-  name: 'Ranger: Safe Passage'
-  shortName: Safe Passage
+  name: 游侠：安全通行
+  shortName: 安全通行
   _en:
     name: 'Ranger: Safe Passage'
     shortName: Safe Passage
 'Ranger: Scatter Shot':
-  name: 'Ranger: Scatter Shot'
-  shortName: Scatter Shot
+  name: 游侠：散射射击
+  shortName: 散射射击
   _en:
     name: 'Ranger: Scatter Shot'
     shortName: Scatter Shot
 'Ranger: Scavenger I':
-  name: 'Ranger: Scavenger I'
-  shortName: Scavenger I
+  name: 游侠：拾荒者
+  shortName: 拾荒者 I
   _en:
     name: 'Ranger: Scavenger I'
     shortName: Scavenger I
 'Ranger: Scavenger II':
-  name: 'Ranger: Scavenger II'
-  shortName: Scavenger II
+  name: 游侠：拾荒者
+  shortName: 拾荒者
   _en:
     name: 'Ranger: Scavenger II'
     shortName: Scavenger II
 'Ranger: Serene':
-  name: 'Ranger: Serene'
-  shortName: Serene
+  name: 游侠：宁静
+  shortName: 宁静
   _en:
     name: 'Ranger: Serene'
     shortName: Serene
 'Ranger: Serrated Barbs':
-  name: 'Ranger: Serrated Barbs'
-  shortName: Serrated Barbs
+  name: 游侠：锯齿倒钩
+  shortName: 锯齿倒钩
   _en:
     name: 'Ranger: Serrated Barbs'
     shortName: Serrated Barbs
 'Ranger: Snipe I':
-  name: 'Ranger: Snipe I'
-  shortName: Snipe I
+  name: 游侠：狙击
+  shortName: 狙击 I
   _en:
     name: 'Ranger: Snipe I'
     shortName: Snipe I
 'Ranger: Snipe II':
-  name: 'Ranger: Snipe II'
-  shortName: Snipe II
+  name: 游侠：狙击
+  shortName: 狙击 II
   _en:
     name: 'Ranger: Snipe II'
     shortName: Snipe II
 'Ranger: Snipe III':
-  name: 'Ranger: Snipe III'
-  shortName: Snipe III
+  name: 游侠：狙击
+  shortName: 狙击 III
   _en:
     name: 'Ranger: Snipe III'
     shortName: Snipe III
 'Ranger: Snipe IV':
-  name: 'Ranger: Snipe IV'
-  shortName: Snipe IV
+  name: 游侠：狙击
+  shortName: 狙击 IV
   _en:
     name: 'Ranger: Snipe IV'
     shortName: Snipe IV
 'Ranger: Stalker':
-  name: 'Ranger: Stalker'
-  description: Become a Stalker, an expert tracker and hunter.
-  shortName: Stalker
+  name: 游侠：潜行者
+  description: 成为潜行者，追踪与狩猎专家。
+  shortName: 潜行者
   _en:
     name: 'Ranger: Stalker'
     description: Become a Stalker, an expert tracker and hunter.
     shortName: Stalker
 'Ranger: Static Gust I':
-  name: 'Ranger: Static Gust I'
-  shortName: Static Gust I
+  name: 游侠：静电疾风
+  shortName: 静电疾风 I
   _en:
     name: 'Ranger: Static Gust I'
     shortName: Static Gust I
 'Ranger: Steadfast':
-  name: 'Ranger: Steadfast'
-  shortName: Steadfast
+  name: 游侠：坚定
+  shortName: 坚定
   _en:
     name: 'Ranger: Steadfast'
     shortName: Steadfast
 'Ranger: Stout':
-  name: 'Ranger: Stout'
-  shortName: Stout
+  name: 游侠：壮硕
+  shortName: 壮硕
   _en:
     name: 'Ranger: Stout'
     shortName: Stout
 'Ranger: Tempest':
-  name: 'Ranger: Tempest'
-  shortName: Tempest
+  name: 游侠：暴风
+  shortName: 暴风
   _en:
     name: 'Ranger: Tempest'
     shortName: Tempest
 'Ranger: Vanish':
-  name: 'Ranger: Vanish'
-  shortName: Vanish
+  name: 游侠：消失
+  shortName: 消失
   _en:
     name: 'Ranger: Vanish'
     shortName: Vanish
 'Ranger: Wandering Way':
-  name: 'Ranger: Wandering Way'
-  shortName: Wandering Way
+  name: 游侠：游荡道路
+  shortName: 游荡道路
   _en:
     name: 'Ranger: Wandering Way'
     shortName: Wandering Way
 'Ranger: Wayfinder':
-  name: 'Ranger: Wayfinder'
-  description: Become a Wayfinder, an expert of wilderness navigation.
-  shortName: Wayfinder
+  name: 游侠：循路者
+  description: 成为寻路者，荒野导航的专家。
+  shortName: 寻路者
   _en:
     name: 'Ranger: Wayfinder'
     description: Become a Wayfinder, an expert of wilderness navigation.
     shortName: Wayfinder
 'Warrior: Aegis':
-  name: 'Warrior: Aegis'
-  shortName: Aegis
+  name: 战士：神盾
+  shortName: 神盾
   _en:
     name: 'Warrior: Aegis'
     shortName: Aegis
 'Warrior: Anchored Health':
-  name: 'Warrior: Anchored Health'
-  shortName: Anchored Health
+  name: 战士：锚定生命
+  shortName: 锚定生命
   _en:
     name: 'Warrior: Anchored Health'
     shortName: Anchored Health
 'Warrior: Bastion':
-  name: 'Warrior: Bastion'
-  description: Become a Bastion, an expert in defense.
-  shortName: Bastion
+  name: 战士：堡垒
+  description: 成为壁垒，防御的专家。
+  shortName: 壁垒
   _en:
     name: 'Warrior: Bastion'
     description: Become a Bastion, an expert in defense.
     shortName: Bastion
 'Warrior: Blade Dance':
-  name: 'Warrior: Blade Dance'
-  shortName: Blade Dance
+  name: 战士：刃舞
+  shortName: 刃舞
   _en:
     name: 'Warrior: Blade Dance'
     shortName: Blade Dance
@@ -1391,304 +1391,304 @@
     name: 'Warrior: Bull''s Vigor'
     shortName: Bull's Vigor
 'Warrior: Charged Strike I':
-  name: 'Warrior: Charged Strike I'
-  shortName: Charged Strike I
+  name: 战士：充能打击
+  shortName: 充能打击 I
   _en:
     name: 'Warrior: Charged Strike I'
     shortName: Charged Strike I
 'Warrior: Charged Strike II':
-  name: 'Warrior: Charged Strike II'
-  shortName: Charged Strike II
+  name: 战士：充能打击
+  shortName: 充能打击 II
   _en:
     name: 'Warrior: Charged Strike II'
     shortName: Charged Strike II
 'Warrior: Charged Strike III':
-  name: 'Warrior: Charged Strike III'
-  shortName: Charged Strike III
+  name: 战士：充能打击
+  shortName: 充能打击 III
   _en:
     name: 'Warrior: Charged Strike III'
     shortName: Charged Strike III
 'Warrior: Charmed':
-  name: 'Warrior: Charmed'
-  shortName: Charmed
+  name: 战士：受魅
+  shortName: 受魅
   _en:
     name: 'Warrior: Charmed'
     shortName: Charmed
 'Warrior: Concussive Board':
-  name: 'Warrior: Concussive Board'
-  shortName: Concussive Board
+  name: 战士：震荡板
+  shortName: 震荡板
   _en:
     name: 'Warrior: Concussive Board'
     shortName: Concussive Board
 'Warrior: Cover I':
-  name: 'Warrior: Cover I'
-  shortName: Cover I
+  name: 战士：掩护
+  shortName: 掩护
   _en:
     name: 'Warrior: Cover I'
     shortName: Cover I
 'Warrior: Cover II':
-  name: 'Warrior: Cover II'
-  shortName: Cover II
+  name: 战士：掩护
+  shortName: 掩护
   _en:
     name: 'Warrior: Cover II'
     shortName: Cover II
 'Warrior: Defensive Stance I':
-  name: 'Warrior: Defensive Stance I'
-  shortName: Defensive Stance I
+  name: 战士：防御姿态
+  shortName: 防御姿态 I
   _en:
     name: 'Warrior: Defensive Stance I'
     shortName: Defensive Stance I
 'Warrior: Defensive Stance II':
-  name: 'Warrior: Defensive Stance II'
-  shortName: Defensive Stance II
+  name: 战士：防御姿态
+  shortName: 防御姿态 II
   _en:
     name: 'Warrior: Defensive Stance II'
     shortName: Defensive Stance II
 'Warrior: Double Strike I':
-  name: 'Warrior: Double Strike I'
-  shortName: Double Strike I
+  name: 战士：双重打击
+  shortName: 双重打击 I
   _en:
     name: 'Warrior: Double Strike I'
     shortName: Double Strike I
 'Warrior: Double Strike II':
-  name: 'Warrior: Double Strike II'
-  shortName: Double Strike II
+  name: 战士：双重打击
+  shortName: 双重打击 II
   _en:
     name: 'Warrior: Double Strike II'
     shortName: Double Strike II
 'Warrior: Double Strike III':
-  name: 'Warrior: Double Strike III'
-  shortName: Double Strike III
+  name: 战士：双重打击
+  shortName: 双重打击 III
   _en:
     name: 'Warrior: Double Strike III'
     shortName: Double Strike III
 'Warrior: Double Strike IV':
-  name: 'Warrior: Double Strike IV'
-  shortName: Double Strike IV
+  name: 战士：双重打击
+  shortName: 双重打击 IV
   _en:
     name: 'Warrior: Double Strike IV'
     shortName: Double Strike IV
 'Warrior: Follow-up':
-  name: 'Warrior: Follow-up'
-  shortName: Follow-up
+  name: 战士：追击
+  shortName: 追击
   _en:
     name: 'Warrior: Follow-up'
     shortName: Follow-up
 'Warrior: Goading Roar':
-  name: 'Warrior: Goading Roar'
-  shortName: Goading Roar
+  name: 战士：激怒咆哮
+  shortName: 激怒咆哮
   _en:
     name: 'Warrior: Goading Roar'
     shortName: Goading Roar
 'Warrior: Hamstring':
-  name: 'Warrior: Hamstring'
-  shortName: Hamstring
+  name: 战士：断筋
+  shortName: 断筋
   _en:
     name: 'Warrior: Hamstring'
     shortName: Hamstring
 'Warrior: Hardy':
-  name: 'Warrior: Hardy'
-  shortName: Hardy
+  name: 战士：耐劳
+  shortName: 耐劳
   _en:
     name: 'Warrior: Hardy'
     shortName: Hardy
 'Warrior: Heavy Sweep':
-  name: 'Warrior: Heavy Sweep'
-  shortName: Heavy Sweep
+  name: 战士：沉重横扫
+  shortName: 沉重横扫
   _en:
     name: 'Warrior: Heavy Sweep'
     shortName: Heavy Sweep
 'Warrior: Intimidation I':
-  name: 'Warrior: Intimidation I'
-  shortName: Intimidation I
+  name: 战士：威吓
+  shortName: 威吓
   _en:
     name: 'Warrior: Intimidation I'
     shortName: Intimidation I
 'Warrior: Intimidation II':
-  name: 'Warrior: Intimidation II'
-  shortName: Intimidation II
+  name: 战士：威吓
+  shortName: 威吓
   _en:
     name: 'Warrior: Intimidation II'
     shortName: Intimidation II
 'Warrior: Iron Will':
-  name: 'Warrior: Iron Will'
-  shortName: Iron Will
+  name: 战士：铁意志
+  shortName: 铁意志
   _en:
     name: 'Warrior: Iron Will'
     shortName: Iron Will
 'Warrior: Kevlar Skin':
-  name: 'Warrior: Kevlar Skin'
-  shortName: Kevlar Skin
+  name: 战士：凯夫拉皮
+  shortName: 凯夫拉皮
   _en:
     name: 'Warrior: Kevlar Skin'
     shortName: Kevlar Skin
 'Warrior: Light Slashes':
-  name: 'Warrior: Light Slashes'
-  shortName: Light Slashes
+  name: 战士：光斩击
+  shortName: 光斩击
   _en:
     name: 'Warrior: Light Slashes'
     shortName: Light Slashes
 'Warrior: Manhunter':
-  name: 'Warrior: Manhunter'
-  shortName: Manhunter
+  name: 战士：猎魔者
+  shortName: 猎魔者
   _en:
     name: 'Warrior: Manhunter'
     shortName: Manhunter
 'Warrior: Oath of Provocation':
-  name: 'Warrior: Oath of Provocation'
-  shortName: Oath of Provocation
+  name: 战士：挑衅之誓约
+  shortName: 挑衅之誓约
   _en:
     name: 'Warrior: Oath of Provocation'
     shortName: Oath of Provocation
 'Warrior: Oath of the Charge':
-  name: 'Warrior: Oath of the Charge'
-  shortName: Oath of the Charge
+  name: 战士：冲锋之誓约
+  shortName: 冲锋之誓约
   _en:
     name: 'Warrior: Oath of the Charge'
     shortName: Oath of the Charge
 'Warrior: Oath of the Shield':
-  name: 'Warrior: Oath of the Shield'
-  shortName: Oath of the Shield
+  name: 战士：盾之誓约
+  shortName: 盾之誓约
   _en:
     name: 'Warrior: Oath of the Shield'
     shortName: Oath of the Shield
 'Warrior: Oath of the Sweep':
-  name: 'Warrior: Oath of the Sweep'
-  shortName: Oath of the Sweep
+  name: 战士：横扫之誓约
+  shortName: 横扫之誓约
   _en:
     name: 'Warrior: Oath of the Sweep'
     shortName: Oath of the Sweep
 'Warrior: Oath of the Twin Blade':
-  name: 'Warrior: Oath of the Twin Blade'
-  shortName: Oath of the Twin Blade
+  name: 战士：双重刃之誓约
+  shortName: 双重刃之誓约
   _en:
     name: 'Warrior: Oath of the Twin Blade'
     shortName: Oath of the Twin Blade
 'Warrior: Oath of the Warrior':
-  name: 'Warrior: Oath of the Warrior'
-  shortName: Oath of the Warrior
+  name: 战士：战士之誓约
+  shortName: 战士之誓约
   _en:
     name: 'Warrior: Oath of the Warrior'
     shortName: Oath of the Warrior
 'Warrior: Rallying Board':
-  name: 'Warrior: Rallying Board'
-  shortName: Rallying Board
+  name: 战士：鼓舞板
+  shortName: 鼓舞板
   _en:
     name: 'Warrior: Rallying Board'
     shortName: Rallying Board
 'Warrior: Rending Strikes':
-  name: 'Warrior: Rending Strikes'
-  shortName: Rending Strikes
+  name: 战士：撕裂打击
+  shortName: 撕裂打击
   _en:
     name: 'Warrior: Rending Strikes'
     shortName: Rending Strikes
 'Warrior: Smashing Board I':
-  name: 'Warrior: Smashing Board I'
-  shortName: Smashing Board I
+  name: 战士：猛击板
+  shortName: 猛击板 I
   _en:
     name: 'Warrior: Smashing Board I'
     shortName: Smashing Board I
 'Warrior: Smashing Board II':
-  name: 'Warrior: Smashing Board II'
-  shortName: Smashing Board II
+  name: 战士：猛击板
+  shortName: 猛击板 II
   _en:
     name: 'Warrior: Smashing Board II'
     shortName: Smashing Board II
 'Warrior: Smashing Board III':
-  name: 'Warrior: Smashing Board III'
-  shortName: Smashing Board III
+  name: 战士：猛击板
+  shortName: 猛击板 III
   _en:
     name: 'Warrior: Smashing Board III'
     shortName: Smashing Board III
 'Warrior: Spellguard':
-  name: 'Warrior: Spellguard'
-  shortName: Spellguard
+  name: 战士：法术卫士
+  shortName: 法术卫士
   _en:
     name: 'Warrior: Spellguard'
     shortName: Spellguard
 'Warrior: Spiked Armor':
-  name: 'Warrior: Spiked Armor'
-  shortName: Spiked Armor
+  name: 战士：尖刺护甲
+  shortName: 尖刺护甲
   _en:
     name: 'Warrior: Spiked Armor'
     shortName: Spiked Armor
 'Warrior: Stand Firm':
-  name: 'Warrior: Stand Firm'
-  shortName: Stand Firm
+  name: 战士：坚守稳固
+  shortName: 坚守稳固
   _en:
     name: 'Warrior: Stand Firm'
     shortName: Stand Firm
 'Warrior: Steady Charge':
-  name: 'Warrior: Steady Charge'
-  shortName: Steady Charge
+  name: 战士：稳定冲锋
+  shortName: 稳定冲锋
   _en:
     name: 'Warrior: Steady Charge'
     shortName: Steady Charge
 'Warrior: Stout':
-  name: 'Warrior: Stout'
-  shortName: Stout
+  name: 战士：壮硕
+  shortName: 壮硕
   _en:
     name: 'Warrior: Stout'
     shortName: Stout
 'Warrior: Sunder':
-  name: 'Warrior: Sunder'
-  shortName: Sunder
+  name: 战士：裂甲
+  shortName: 裂甲
   _en:
     name: 'Warrior: Sunder'
     shortName: Sunder
 'Warrior: Swashbuckler':
-  name: 'Warrior: Swashbuckler'
-  description: Become a Swashbuckler, a master of combat.
-  shortName: Swashbuckler
+  name: 战士：剑客
+  description: 成为剑客，战斗大师。
+  shortName: 剑客
   _en:
     name: 'Warrior: Swashbuckler'
     description: Become a Swashbuckler, a master of combat.
     shortName: Swashbuckler
 'Warrior: Sweep I':
-  name: 'Warrior: Sweep I'
-  shortName: Sweep I
+  name: 战士：横扫
+  shortName: 横扫 I
   _en:
     name: 'Warrior: Sweep I'
     shortName: Sweep I
 'Warrior: Sweep II':
-  name: 'Warrior: Sweep II'
-  shortName: Sweep II
+  name: 战士：横扫
+  shortName: 横扫 II
   _en:
     name: 'Warrior: Sweep II'
     shortName: Sweep II
 'Warrior: Sweep III':
-  name: 'Warrior: Sweep III'
-  shortName: Sweep III
+  name: 战士：横扫
+  shortName: 横扫 III
   _en:
     name: 'Warrior: Sweep III'
     shortName: Sweep III
 'Warrior: Sweep IV':
-  name: 'Warrior: Sweep IV'
-  shortName: Sweep IV
+  name: 战士：横扫
+  shortName: 横扫 IV
   _en:
     name: 'Warrior: Sweep IV'
     shortName: Sweep IV
 'Warrior: Taunt I':
-  name: 'Warrior: Taunt I'
-  shortName: Taunt I
+  name: 战士：嘲讽
+  shortName: 嘲讽 I
   _en:
     name: 'Warrior: Taunt I'
     shortName: Taunt I
 'Warrior: Third Strike':
-  name: 'Warrior: Third Strike'
-  shortName: Third Strike
+  name: 战士：第三打击
+  shortName: 第三打击
   _en:
     name: 'Warrior: Third Strike'
     shortName: Third Strike
 'Warrior: Trailbreaker I':
-  name: 'Warrior: Trailbreaker I'
-  shortName: Trailbreaker I
+  name: 战士：开路者
+  shortName: 开路者 I
   _en:
     name: 'Warrior: Trailbreaker I'
     shortName: Trailbreaker I
 'Warrior: Trailbreaker II':
-  name: 'Warrior: Trailbreaker II'
-  shortName: Trailbreaker II
+  name: 战士：开路者
+  shortName: 开路者
   _en:
     name: 'Warrior: Trailbreaker II'
     shortName: Trailbreaker II

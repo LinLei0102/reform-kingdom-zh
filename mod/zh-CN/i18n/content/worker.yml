@@ -7,7 +7,7 @@ Darwin Nork:
 Dekar Anten:
   name: 德卡尔安腾
   description: 德卡尔在探索哥布史莱姆神殿时迷失，如今获救，他会去做所有被要求的采集。
-  rescueText: I'm so glad you found me. There were so many slimes...
+  rescueText: 太高兴你找到我了。史莱姆实在太多了……
   _en:
     name: Dekar Anten
     description: Dekar got lost exploring the Gobslime Shrine, but now that he's saved, he'll go do all of the gathering requested of him.
@@ -21,7 +21,7 @@ Elena Jadd:
 Fiore Jadd:
   name: 菲奥蕾·贾德
   description: 一位极为能干的精灵，几乎被献祭于黑暗的恶魔仪式。她永恒的感激将化为为卡琳娜公爵领的采集。
-  rescueText: I had no idea we had demons in the woodland...
+  rescueText: 我完全不知道林地里有恶魔……
   _en:
     name: Fiore Jadd
     description: An extremely capable elf, nearly sacrificed for a dark, demonic ritual. Her eternal gratitude will manifest in gathering for the Duchy of Carrina.
@@ -41,7 +41,7 @@ Sasha Rosago:
 Sefirah Hornacis:
   name: 塞菲拉霍纳西斯
   description: 一位出色的探险家，但和多数人一样，在悲惨泥沼中迷失。她对嶙峋泥沼一带了如指掌。
-  rescueText: I never thought the Mire would get me, too. I'm glad I wasn't a cautionary tale.
+  rescueText: 我从没想过泥沼也会困住我。还好没成反面教材。
   _en:
     name: Sefirah Hornacis
     description: A great explorer, but like most, got lost in the Miserable Mire. She knows her way around the Craggled Mire region.
@@ -49,7 +49,7 @@ Sefirah Hornacis:
 Selan Rose:
   name: 赛兰萝丝
   description: 骨子里的旅行者，体力高得不可思议，行动却非常缓慢。
-  rescueText: I can't believe I let those Akroki catch me. I was almost lizard food!
+  rescueText: 真不敢相信我竟被那些阿克洛基抓住了，差点成了蜥蜴的口粮！
   _en:
     name: Selan Rose
     description: A traveler at heart with impossibly high stamina, but very slow movements.
@@ -63,7 +63,7 @@ Talbot Frore:
 Weaver Welch:
   name: 织者韦尔奇
   description: 韦尔奇曾被困塔中，在采集蛛丝时迷失。别看她笨手笨脚，采集这行她懂不少。
-  rescueText: I was so lost in the tangled maze, I couldn't tell up from down! Thank you!
+  rescueText: 我在那盘绕的迷宫里彻底迷了路，连上下都分不清！谢谢你！
   _en:
     name: Weaver Welch
     description: Welch was once stuck in the tower, lost while gathering spider silk. She knows how to gather a thing or two, despite how clumsy she appears.

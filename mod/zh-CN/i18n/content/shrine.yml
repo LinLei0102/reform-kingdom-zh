@@ -1,12 +1,12 @@
 Shrine of Culcula:
   name: 库尔库拉之神龛
   description: 一座献给探险家库尔库拉的神龛。他们以非凡的机动能力著称。
-  legendName: Legend of the Pioneer
-  levels.0.legend: Culcula walked places no one else could. Others tried to follow, but none were able. Not even the Founder knew where Culcula went, but Culcula always came back with a map and a story.
-  levels.1.legend: No person was simultaneously lost and found as often as Culcula. Some speculated that, where there was no path, Culcula simply made one.
-  levels.2.legend: Everyone needed Culcula's maps. They were carried by Parcilyte's tacticians, Izchak's merchants, and even the Founder.
-  levels.3.legend: When the Sundering happened, Culcula traveled the roads to ensure they went where the maps said they did. This time, they never came back - they were lost to the world.
-  levels.4.legend: Explorers and adventurers pray here in the hopes that they don't meet the same fate as Culcula.
+  legendName: 先驱传说
+  levels.0.legend: 库尔库拉走过别人走不了的地方。有人试过跟随，却无人能及。连创始者也不知道库尔库拉去了何处，但库尔库拉总会带着一张地图和一个故事回来。
+  levels.1.legend: 没有人像库尔库拉那样频繁地既迷失又被寻回。有人推测：没有路的地方，库尔库拉就自己造一条。
+  levels.2.legend: 人人都需要库尔库拉的地图。帕西莱特的谋士、伊兹查克的商人，甚至创始者本人都随身带着。
+  levels.3.legend: 断裂发生时，库尔库拉沿路而行，确认道路确实通向地图标注之处。这一次，库尔库拉再没回来——被世界遗忘了。
+  levels.4.legend: 探险者与冒险家在此祈祷，希望自己不会落得库尔库拉那样的结局。
   _en:
     name: Shrine of Culcula
     description: A shrine dedicated to Culcula, the explorer. They were known for their extraordinary mobility.
@@ -19,12 +19,12 @@ Shrine of Culcula:
 Shrine of Izchak:
   name: 伊兹查克之神龛
   description: 当地商人立起的神龛。据说在此祈祷能增进财富。
-  legendName: Legend of the Magnate
-  levels.0.legend: Izchak was the most trusted merchant in the kingdom. He knew how to value anything with coin - even a promise from the Founder.
-  levels.1.legend: Building the kingdom was no easy task. Izchak made sure the funds were there. No one knows how.
-  levels.2.legend: Folk tales say that Izchak tried to teach economics to the goblins. They just took the coins. Now, every creature in the land has coin.
-  levels.3.legend: The distant lands may have forgotten themselves with the Sundering, but Izchak's ledgers prove they existed. A shame they outlived him.
-  levels.4.legend: Passing merchants leave a coin here for good luck. Mysteriously, there's never too much money at the shrine.
+  legendName: 巨贾的传说
+  levels.0.legend: 伊兹查克是王国里最受信任的商人。他懂得如何用钱币为一切估价——甚至创始者的一个承诺。
+  levels.1.legend: 建立王国绝非易事。伊兹查克确保了资金到位。没人知道他怎么做到的。
+  levels.2.legend: 民间传说伊兹查克曾试图教哥布林经济学。他们只把钱币拿走了。如今，这片土地上的每个生物都握有钱币。
+  levels.3.legend: 遥远的土地或许已随断裂遗忘了自己，但伊兹查克的账簿证明它们曾经存在。可惜它们比他活得更久。
+  levels.4.legend: 路过的商人会在此留下一枚钱币求好运。神秘的是，神龛里的钱从不会太多。
   _en:
     name: Shrine of Izchak
     description: A shrine erected by local merchants. They say that praying here increases your wealth.
@@ -37,12 +37,12 @@ Shrine of Izchak:
 Shrine of Lalal:
   name: 拉拉尔之神龛
   description: 一座献给法器师拉拉尔的神龛。她以巧思与创造力著称。
-  legendName: Legend of the Artificer
-  levels.0.legend: Lalal was a creator adored by those around her. She was known for tinkering with all manner of creation at a young age, and her curiosity and creativity blossomed into a lifetime of invention.
-  levels.1.legend: Lalal was a tinkerer at heart, often lost in her own thoughts for days at a time. She was reclusive, and it's not known how long it was before she was determined to be lost.
-  levels.2.legend: The Founder met Lalal on his travels, and saw many strange and wondrous devices. Lalal's creative genius was unmatched, and the Founder was grateful to have met her.
-  levels.3.legend: Lalal was lost to the Sundering like all of the Founder's companions. Her ingenuity was on full display anywhere she'd been, having left behind a stash of strange devices and creations.
-  levels.4.legend: All who pray to Lalal seek even a shred of her ingenuity. Oftentimes, they seek to leave behind a legacy as strong as hers.
+  legendName: 法器师传说
+  levels.0.legend: 拉拉尔是一位深受身边人爱戴的创造者。她自幼便以摆弄各种造物闻名，好奇心与创造力绽放成终身的发明。
+  levels.1.legend: 拉拉尔骨子里是个工匠，常一连数日沉溺于自己的思绪。她深居简出，没人知道过了多久，人们才判定她已失踪。
+  levels.2.legend: 创始者在旅途中遇见了拉拉尔，见到许多奇异而美妙的装置。拉拉尔的创造天赋无人能及，创始者为遇见她而心怀感激。
+  levels.3.legend: 拉拉尔与其他同伴一样，随断裂而失落。她所到之处都尽显巧思，留下一批奇特的装置与造物。
+  levels.4.legend: 向拉拉尔祈祷的人，都想求得她哪怕一丝巧思。他们往往也想留下与她同样深厚的传承。
   _en:
     name: Shrine of Lalal
     description: A shrine dedicated to Lalal, the artificer. She was known for her ingenuitive and creative mind.
@@ -55,12 +55,12 @@ Shrine of Lalal:
 Shrine of Medina:
   name: 梅迪娜之神龛
   description: 一座献给某位传奇农夫的神龛，据说她能把沙变成土。
-  legendName: Legend of the Grovetender
-  levels.0.legend: What the Founder saw as impossible, Medina saw as a challenge. The desert became a place of life, rather than desolation.
-  levels.1.legend: Where she walked, the sand became soil. The soil became flowers. And thus, the flowers became fruit, food, and beauty.
-  levels.2.legend: Larsia was the center of the kingdom's agriculture, once. Her work was not in vain. She saved many from starvation.
-  levels.3.legend: After the Sundering, her farms forgot. Forgot to grow, forgot to prosper, forgot themselves. Trees turned to stone, life turned to sand.
-  levels.4.legend: The sunflowers won't forget Medina; they grow strongest near her shrine. The sand waits to become soil once again.
+  legendName: 林地看守传说
+  levels.0.legend: 创始者视为不可能之事，梅迪娜视之为挑战。沙漠成了生机之地，而非荒芜之所。
+  levels.1.legend: 她走过之处，沙化为土，土化为花。于是花又化为果实、食物与美。
+  levels.2.legend: 拉尔西亚曾是王国农业的中心。她的付出没有白费，她让许多人免于饥饿。
+  levels.3.legend: 断裂之后，她的农田遗忘了。忘了生长，忘了繁茂，忘了自己。树木化为石头，生命化为沙。
+  levels.4.legend: 向日葵不会忘记梅迪娜，它们在她的神龛附近长得最壮。沙仍在等待再次化为土壤。
   _en:
     name: Shrine of Medina
     description: A shrine dedicated to a legendary farmer who was said to turn sand into soil.
@@ -73,12 +73,12 @@ Shrine of Medina:
 Shrine of Parcilyte:
   name: 帕西莱特之神龛
   description: 一座献给某位战争英雄的神龛，其来历已失于时光。据说兽人会来此祈求战利品。
-  legendName: Legend of the Champion
-  levels.0.legend: Parcilyte led the Founder's army to expand the kingdom's territories. Every battle won was another land to remember.
-  levels.1.legend: She never lost a battle that mattered. Her name was sung in every hall, her victories celebrated everywhere. A win for her was a win for the kingdom.
-  levels.2.legend: The spoils of war were vast, and Parcilyte made sure her troops were well-provisioned. She was a champion, a fair general, and a role model to all who followed her.
-  levels.3.legend: When the Sundering came, Parcilyte marched on the Mire to defend the kingdom. The Mire forgot itself, and in that moment, Parcilyte was lost to time.
-  levels.4.legend: Orcs pray to her shrine not for victory, but for the spoils of war. Her name and her victories both live on in their spirits.
+  legendName: 冠军传说
+  levels.0.legend: 帕西莱特率领创始者的军队扩张王国疆域。每一场胜仗，都是又一片被记住的土地。
+  levels.1.legend: 她从未输过一场重要的战役。每座厅堂都在歌唱她的名字，处处都在庆祝她的胜利。她的胜利，就是王国的胜利。
+  levels.2.legend: 战利品丰厚，帕西莱特确保部队补给充足。她是一位勇士、一位公正的将领，也是所有追随者的榜样。
+  levels.3.legend: 断裂降临时，帕西莱特向泥沼进军以保卫王国。泥沼遗忘了自己，就在那一刻，帕西莱特被时间吞没。
+  levels.4.legend: 兽人向她的神龛祈祷，不求胜利，只求战利品。她的名字与胜利都在他们的精神中延续。
   _en:
     name: Shrine of Parcilyte
     description: A shrine dedicated to a war hero whose origins are lost to time. It's said that orcs come here to pray for battle spoils.
@@ -91,12 +91,12 @@ Shrine of Parcilyte:
 Shrine of the Founder:
   name: 创始者之神龛
   description: 一座献给创始者的神龛。它帮助新老冒险者认识自己的经历，并从中获益更多。
-  legendName: Legend of the Founder
-  levels.0.legend: Before the kingdom, there wasn't anything worth naming. The Founder saw a different world, a different way.
-  levels.1.legend: With the light of the Founding Stone, the second sun, the Founder saw the world as it could be. The world remembered; the Founder could rest easier.
-  levels.2.legend: The Founder brought in those who could help the lands grow. Under their combined leadership, the lands prospered. Their shrines still stand, their wisdom burning bright.
-  levels.3.legend: The cracking of the stone - the Sundering - did not happen all at once. Every crack was another river lost, another path forgotten.
-  levels.4.legend: To this day, none have laid eyes on the Founder. Those who serve the Founder hear the whispers on the wind. For them, this suffices.
+  legendName: 创始者传说
+  levels.0.legend: 王国建立之前，没有值得命名之物。创始者看到了另一个世界，另一条道路。
+  levels.1.legend: 借着奠基石——那第二轮太阳——的光，创始者看见了世界可能成为的样子。世界记住了；创始者终于能安然歇息。
+  levels.2.legend: 创始者招来了能让土地生长之人。在他们的共同引领下，土地繁荣起来。他们的神龛至今矗立，智慧仍燃烧不息。
+  levels.3.legend: 石头的开裂——「断裂」——并非一次成形。每一道裂缝，都是一条河流的遗失、一条道路的遗忘。
+  levels.4.legend: 至今无人亲眼见过创始者。侍奉创始者的人能听见风中的低语。对他们而言，这已足够。
   _en:
     name: Shrine of the Founder
     description: A shrine dedicated to the Founder. It helps new adventurers and old ones alike to recognize their experiences and learn more from them.

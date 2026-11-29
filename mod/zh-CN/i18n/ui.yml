@@ -80,6 +80,8 @@ mods:
   couldNotCheckThat: 无法检查该翻译：{{ errors }}
   notATranslation: "该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。"
   couldNotReadZip: 无法读取该 zip：{{ error }}
+  actions: 操作
+  viewOnModIo: 在 mod.io 查看
 duration:
   shortHours: "{{ count }} 小时"
   shortMinutes: "{{ count }} 分"
@@ -115,6 +117,7 @@ skill:
   extraTargets:
     one: +{{ count }} 个目标
     other: +{{ count }} 个目标
+  kindWithElements: "{{ elements }} {{ kind }}"
   debuffPotency:
     one: +{{ chance }}% 减益几率，+{{ count }} 回合
     other: +{{ chance }}% 减益几率，+{{ count }} 回合
@@ -400,7 +403,7 @@ enum:
     Mace: 钉锤
     Metal Armor: Metal Armor
     Ring: 戒指
-    Shield: 盾牌
+    Shield: 护盾
     Spear: 矛
     Staff: 法杖
     Sword: 剑
@@ -457,6 +460,24 @@ enum:
     Accessory: 饰品
     Artifact: 法器
     Ammo: 弹药
+  skillTechniqueKind:
+    Damage: 伤害
+    Heal: 治疗
+    Restore: 恢复
+    Drain: 汲取
+    Shield: 护盾
+    Buff: 增益
+    Debuff: 减益
+    Effect: 效果
+    Summon: 召唤
+  adventureLogKind:
+    Combat: 战斗
+    Travel: 移动
+    Gather: 采集
+    Craft: 制作
+    Raid: 突袭
+    Achievement: 成就
+    Miscellaneous: 杂项
 badgeSkillPoints:
   sp: "{{ sp }} 技能点"
   spAvailable: 可用 {{ sp }} 技能点
@@ -564,11 +585,13 @@ detailBestiaryMonster:
   analyzeThisFoeIn: 在战斗中分析此敌人，或再击败 {{ analyzeKillsRemaining }} 个，即可了解其属性与技能。
   statsAtLv: 等级 {{ selectedLevel }} 的属性
   skillsAtLv: 等级 {{ selectedLevel }} 的技能
+  lv: 等级 {{ level }}
   noSkills: 没有技能。
   drops: 掉落
   none: 无
 detailItemPreview:
   lv: 等级 {{ levelRequirement }} {{ item }}
+  item: 物品
   noneOfYourHeroes: 你的英雄都无法装备此物。
   attacksDeal: 攻击造成
   damage: "{{ elements }}伤害"
@@ -582,6 +605,8 @@ detailMonsterSummary:
   xp: 经验：{{ xp }}
   source: 来源：{{ sourceNodeNames }}
   locationUnknown: 地点未知
+  lv: 等级 {{ level }}
+  lvRange: 等级 {{ min }}-{{ max }}
 detailSkillPreview:
   cost: 花费
   skillOnlyUsableWith: 仅可与{{ requiredWeaponTypes }}搭配使用的技能
@@ -638,6 +663,12 @@ gamePlayTown:
   lv: 等级 {{ level }} {{ scaleType }}
 gamePlayWorld:
   loadingMap: 正在加载地图…
+  hudZone:
+    buffs: 增益
+    bubbles: 气泡
+    tasks: 任务
+    panel: 节点
+    map: 地图
   tileXY: "{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}"
 labelJob:
   lv: 等级 {{ level }}
@@ -1007,7 +1038,7 @@ panelMapNode:
   lv: 等级 {{ levelLabel }}
   availableInTheFull: 完整版中可用。
   noTradersAreAvailable: 该时段没有可用商人。请稍后再来。
-  travel: 前往
+  travel: 移动
   travelS: 前往（{{ travelSeconds }} 秒）
   visit: 拜访
   youPrayAtThe: 你在神龛前祈祷！
@@ -1147,7 +1178,7 @@ panelOptionsSavefile:
   savefileLogs: 存档与日志
   exportSavefileLogs: 导出存档与日志
   automaticBackups: 自动备份
-  theLastDistinctVersions: The last {{ maxBackups }} distinct versions of your savefile are backed up automatically before it is loaded, imported, or restored. A backup is also taken every {{ periodicBackupMinutes }} minutes of play, keeping the last {{ maxPeriodicBackups }}.
+  theLastDistinctVersions: 存档在加载、导入或恢复前会自动备份最近 {{ maxBackups }} 个不同版本。此外每游玩 {{ periodicBackupMinutes }} 分钟备份一次，保留最近 {{ maxPeriodicBackups }} 个。
   yourSavefileAndIts: 你的存档及其备份也会写入磁盘。
   someBackupsCouldNot: 部分备份无法从存储读取，因此在重置之前无法生成新备份。
   resetUnreadableBackups: 重置不可读的备份
@@ -1156,7 +1187,7 @@ panelOptionsSavefile:
   backedUp: 已备份
   reason: 原因
   playTime: 游玩时间
-  restore: 还原
+  restore: 恢复
   deleteSavefile: 删除存档？
   thisCannotBeUndone: 此操作无法撤销。请务必确认你确实要这么做，你将无法找回它！
   resetUnreadableBackups2: 重置不可读的备份？
@@ -1495,6 +1526,9 @@ rowSkillTechnique:
   to: 对 {{ targeting }}
   chanceToHit: （{{ accuracy }}% 命中率）
   chance: （{{ chance }}% 几率）
+  grants: 赋予
+  inflicts: 施加
+  ep: 能量
 rowTrainerTeaching:
   learned: 已学
   lv: 等级 {{ requiredLevel }}
@@ -1824,6 +1858,8 @@ trade:
   unlockedFor: 你解锁了 {{ goods }}，花费 {{ price }}。
   claimed: 你领取了 {{ goods }}。
   claimedFor: 你领取了 {{ goods }}，花费 {{ price }}。
+  claimedTask: 你领取了 {{ goods }}。
+  claimedTaskFor: 你完成了 {{ price }}，领取了 {{ goods }}。
   promoted: 你晋升了 {{ goods }}。
   promotedFor: 你晋升了 {{ goods }}，花费 {{ price }}。
 astralProjector:
@@ -2139,11 +2175,14 @@ skillPreview:
   onlyIfNoSummon: 仅当没有召唤物在场
   onlyIfUnshielded: 仅当无护盾时
   heroesFirst: 英雄优先
+  onlyIfWounded: 仅在受伤时
+  onlyIfMissingEp: 仅在能量不足时
   unknownEffect: 未知效果
 skillTreeLayout:
   willForgetEverySkill: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。"
   theirRegaliaIsReset: 其徽记「{{ name }}」也会被重置；其他徽记保留原有配置。
   thisUses1Memory: 这将消耗 1 个记忆涌动（你有 {{ fluxOwned }}）。
+  combatOrdersTurnedOff: 使用已遗忘技能的战斗指令将被关闭。
   willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
 museum:
   unmetTrader: 一位尚未遇见的商人
@@ -2278,7 +2317,7 @@ panelModsTranslationCheck:
   unchanged: 与英文相同（{{ count }}）
   was: 原为：{{ text }}
   andMore: ……还有 {{ count }} 项。
-  andMoreInPatch: …and {{ count }} more. Download the patch for the full list.
+  andMoreInPatch: ……还有 {{ count }} 项。下载补丁可查看完整列表。
 _en:
   loading.data: Loading game data...
   loading.art: Loading game art...
@@ -2355,6 +2394,8 @@ _en:
   mods.couldNotCheckThat: 'Could not check that translation: {{ errors }}'
   mods.notATranslation: 'That zip is not a translation mod (mod.yml needs kind: i18n).'
   mods.couldNotReadZip: 'Could not read that zip: {{ error }}'
+  mods.actions: Actions
+  mods.viewOnModIo: View on mod.io
   duration.shortHours: '{{ count }}h'
   duration.shortMinutes: '{{ count }}m'
   duration.shortSeconds: '{{ count }}s'
@@ -2378,6 +2419,7 @@ _en:
   skill.turns.other: '{{ count }} turns'
   skill.extraTargets.one: +{{ count }} target
   skill.extraTargets.other: +{{ count }} targets
+  skill.kindWithElements: '{{ elements }} {{ kind }}'
   skill.debuffPotency.one: +{{ chance }}% debuff chance, +{{ count }} turn
   skill.debuffPotency.other: +{{ chance }}% debuff chance, +{{ count }} turns
   skill.target.self: self
@@ -2666,6 +2708,22 @@ _en:
   enum.equipmentSlot.Accessory: Accessory
   enum.equipmentSlot.Artifact: Artifact
   enum.equipmentSlot.Ammo: Ammo
+  enum.skillTechniqueKind.Damage: Damage
+  enum.skillTechniqueKind.Heal: Heal
+  enum.skillTechniqueKind.Restore: Restore
+  enum.skillTechniqueKind.Drain: Drain
+  enum.skillTechniqueKind.Shield: Shield
+  enum.skillTechniqueKind.Buff: Buff
+  enum.skillTechniqueKind.Debuff: Debuff
+  enum.skillTechniqueKind.Effect: Effect
+  enum.skillTechniqueKind.Summon: Summon
+  enum.adventureLogKind.Combat: Combat
+  enum.adventureLogKind.Travel: Travel
+  enum.adventureLogKind.Gather: Gather
+  enum.adventureLogKind.Craft: Craft
+  enum.adventureLogKind.Raid: Raid
+  enum.adventureLogKind.Achievement: Achievement
+  enum.adventureLogKind.Miscellaneous: Miscellaneous
   badgeSkillPoints.sp: '{{ sp }} SP'
   badgeSkillPoints.spAvailable: '{{ sp }} SP available'
   bannerAnalyticsConsent.helpUsImproveThe: 'Help us improve the game by opting into analytics. Analytics are not tied to your email or any identifying information. What is collected: events related to game progress, discoveries, and in-game actions.'
@@ -2742,10 +2800,12 @@ _en:
   detailBestiaryMonster.analyzeThisFoeIn: Analyze this foe in combat, or defeat {{ analyzeKillsRemaining }} more, to learn its stats and skills.
   detailBestiaryMonster.statsAtLv: Stats at Lv. {{ selectedLevel }}
   detailBestiaryMonster.skillsAtLv: Skills at Lv. {{ selectedLevel }}
+  detailBestiaryMonster.lv: Lv. {{ level }}
   detailBestiaryMonster.noSkills: No skills.
   detailBestiaryMonster.drops: Drops
   detailBestiaryMonster.none: None
   detailItemPreview.lv: Lv. {{ levelRequirement }} {{ item }}
+  detailItemPreview.item: item
   detailItemPreview.noneOfYourHeroes: None of your heroes can equip this.
   detailItemPreview.attacksDeal: Attacks deal
   detailItemPreview.damage: '{{ elements }} damage'
@@ -2757,6 +2817,8 @@ _en:
   detailMonsterSummary.xp: 'XP: {{ xp }}'
   detailMonsterSummary.source: 'Source: {{ sourceNodeNames }}'
   detailMonsterSummary.locationUnknown: Location Unknown
+  detailMonsterSummary.lv: Lv. {{ level }}
+  detailMonsterSummary.lvRange: Lv. {{ min }}-{{ max }}
   detailSkillPreview.cost: Cost
   detailSkillPreview.skillOnlyUsableWith: Skill only usable with {{ requiredWeaponTypes }}
   gamePlayDecree.decree: Decree
@@ -2808,6 +2870,11 @@ _en:
   gamePlayHeroes.optimizeAllOfYour: Optimize all of your heroes' gear. This cannot be done in combat.
   gamePlayTown.lv: Lv. {{ level }} {{ scaleType }}
   gamePlayWorld.loadingMap: Loading map...
+  gamePlayWorld.hudZone.buffs: Buffs
+  gamePlayWorld.hudZone.bubbles: Bubbles
+  gamePlayWorld.hudZone.tasks: Tasks
+  gamePlayWorld.hudZone.panel: Node
+  gamePlayWorld.hudZone.map: Map
   gamePlayWorld.tileXY: '{{ loadedMapLabel }} · Tile {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}'
   labelJob.lv: Lv. {{ level }}
   modalAchievements.achievements: Achievements
@@ -3578,6 +3645,9 @@ _en:
   rowSkillTechnique.to: to {{ targeting }}
   rowSkillTechnique.chanceToHit: ({{ accuracy }}% chance to hit)
   rowSkillTechnique.chance: ({{ chance }}% chance)
+  rowSkillTechnique.grants: Grants
+  rowSkillTechnique.inflicts: Inflicts
+  rowSkillTechnique.ep: EP
   rowTrainerTeaching.learned: Learned
   rowTrainerTeaching.lv: Lv. {{ requiredLevel }}
   rowTrainerTeaching.learn: Learn {{ skill }}
@@ -3849,6 +3919,8 @@ _en:
   trade.unlockedFor: You unlocked {{ goods }} for {{ price }}.
   trade.claimed: You claimed {{ goods }}.
   trade.claimedFor: You claimed {{ goods }} for {{ price }}.
+  trade.claimedTask: You claimed {{ goods }}.
+  trade.claimedTaskFor: You claimed {{ goods }} for completing {{ price }}.
   trade.promoted: You promoted {{ goods }}.
   trade.promotedFor: You promoted {{ goods }} for {{ price }}.
   astralProjector.aNewAstralProjector: 'A new Astral Projector spell has been unlocked: **{{ name }}**.'
@@ -4111,10 +4183,13 @@ _en:
   skillPreview.onlyIfNoSummon: Only if no summon is active
   skillPreview.onlyIfUnshielded: Only if unshielded
   skillPreview.heroesFirst: Heroes first
+  skillPreview.onlyIfWounded: Only if wounded
+  skillPreview.onlyIfMissingEp: Only if missing EP
   skillPreview.unknownEffect: Unknown Effect
   skillTreeLayout.willForgetEverySkill: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned and get all {{ refund }} SP back.'
   skillTreeLayout.theirRegaliaIsReset: Their regalia "{{ name }}" is reset too; other regalias keep their builds.
   skillTreeLayout.thisUses1Memory: This uses 1 Memory Flux (you have {{ fluxOwned }}).
+  skillTreeLayout.combatOrdersTurnedOff: Combat Orders that use a forgotten skill will be turned off.
   skillTreeLayout.willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
   museum.unmetTrader: an unmet trader
   museum.craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})

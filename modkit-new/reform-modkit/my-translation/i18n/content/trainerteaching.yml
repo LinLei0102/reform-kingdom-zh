@@ -1,0 +1,192 @@
+'Burst: Inferno':
+  name: 'Burst: Inferno'
+  _en:
+    name: 'Burst: Inferno'
+'Burst: Landslide':
+  name: 'Burst: Landslide'
+  _en:
+    name: 'Burst: Landslide'
+'Burst: Prismatic Burst I':
+  name: 'Burst: Prismatic Burst I'
+  _en:
+    name: 'Burst: Prismatic Burst I'
+'Burst: Prismatic Burst II':
+  name: 'Burst: Prismatic Burst II'
+  _en:
+    name: 'Burst: Prismatic Burst II'
+'Burst: Prismatic Burst III':
+  name: 'Burst: Prismatic Burst III'
+  _en:
+    name: 'Burst: Prismatic Burst III'
+'Burst: Prismatic Burst IV':
+  name: 'Burst: Prismatic Burst IV'
+  _en:
+    name: 'Burst: Prismatic Burst IV'
+'Burst: Prismatic Burst V':
+  name: 'Burst: Prismatic Burst V'
+  _en:
+    name: 'Burst: Prismatic Burst V'
+'Burst: Tempest':
+  name: 'Burst: Tempest'
+  _en:
+    name: 'Burst: Tempest'
+'Burst: Tidal Grace':
+  name: 'Burst: Tidal Grace'
+  _en:
+    name: 'Burst: Tidal Grace'
+'Combat Stat: Basic Action Repeat':
+  name: 'Combat Stat: Basic Action Repeat'
+  _en:
+    name: 'Combat Stat: Basic Action Repeat'
+'Combat Stat: Basic Damage Reflection':
+  name: 'Combat Stat: Basic Damage Reflection'
+  _en:
+    name: 'Combat Stat: Basic Damage Reflection'
+'Combat Stat: Basic Debuff Resistance':
+  name: 'Combat Stat: Basic Debuff Resistance'
+  _en:
+    name: 'Combat Stat: Basic Debuff Resistance'
+'Combat Stat: Basic Double Strike':
+  name: 'Combat Stat: Basic Double Strike'
+  _en:
+    name: 'Combat Stat: Basic Double Strike'
+'Explorer: Abnormal Parameter Resistance':
+  name: 'Explorer: Abnormal Parameter Resistance'
+  _en:
+    name: 'Explorer: Abnormal Parameter Resistance'
+'Explorer: Basic Health Training':
+  name: 'Explorer: Basic Health Training'
+  _en:
+    name: 'Explorer: Basic Health Training'
+'Explorer: Basic Strength Training':
+  name: 'Explorer: Basic Strength Training'
+  _en:
+    name: 'Explorer: Basic Strength Training'
+'Explorer: Basic Vitality Training':
+  name: 'Explorer: Basic Vitality Training'
+  _en:
+    name: 'Explorer: Basic Vitality Training'
+'Explorer: Fortuitous Training':
+  name: 'Explorer: Fortuitous Training'
+  _en:
+    name: 'Explorer: Fortuitous Training'
+'Explorer: Intense Luck Training':
+  name: 'Explorer: Intense Luck Training'
+  _en:
+    name: 'Explorer: Intense Luck Training'
+'Explorer: Intense Training':
+  name: 'Explorer: Intense Training'
+  _en:
+    name: 'Explorer: Intense Training'
+'Explorer: Luck of the Desert':
+  name: 'Explorer: Luck of the Desert'
+  _en:
+    name: 'Explorer: Luck of the Desert'
+'Healer: Holy Stun Resistance':
+  name: 'Healer: Holy Stun Resistance'
+  _en:
+    name: 'Healer: Holy Stun Resistance'
+'Magical: Basic Intelligence Training':
+  name: 'Magical: Basic Intelligence Training'
+  _en:
+    name: 'Magical: Basic Intelligence Training'
+'Magical: Basic Resistance Training':
+  name: 'Magical: Basic Resistance Training'
+  _en:
+    name: 'Magical: Basic Resistance Training'
+'Magical: Basic Spirit Training':
+  name: 'Magical: Basic Spirit Training'
+  _en:
+    name: 'Magical: Basic Spirit Training'
+'Magical: Desert Survival':
+  name: 'Magical: Desert Survival'
+  _en:
+    name: 'Magical: Desert Survival'
+'Magical: Fortuitous Training':
+  name: 'Magical: Fortuitous Training'
+  _en:
+    name: 'Magical: Fortuitous Training'
+'Magical: Intense Body & Mind Training':
+  name: 'Magical: Intense Body & Mind Training'
+  _en:
+    name: 'Magical: Intense Body & Mind Training'
+'Magical: Intense Training':
+  name: 'Magical: Intense Training'
+  _en:
+    name: 'Magical: Intense Training'
+'Magician: Ancient Fire Resistance':
+  name: 'Magician: Ancient Fire Resistance'
+  _en:
+    name: 'Magician: Ancient Fire Resistance'
+'Physical: Desert Energy':
+  name: 'Physical: Desert Energy'
+  _en:
+    name: 'Physical: Desert Energy'
+'Ranger: Basic Agility Training':
+  name: 'Ranger: Basic Agility Training'
+  _en:
+    name: 'Ranger: Basic Agility Training'
+'Ranger: Basic Constitution Training':
+  name: 'Ranger: Basic Constitution Training'
+  _en:
+    name: 'Ranger: Basic Constitution Training'
+'Ranger: Basic Vitality Training':
+  name: 'Ranger: Basic Vitality Training'
+  _en:
+    name: 'Ranger: Basic Vitality Training'
+'Ranger: Focuseye Accuracy Resistance':
+  name: 'Ranger: Focuseye Accuracy Resistance'
+  _en:
+    name: 'Ranger: Focuseye Accuracy Resistance'
+'Ranger: Fortuitous Training':
+  name: 'Ranger: Fortuitous Training'
+  _en:
+    name: 'Ranger: Fortuitous Training'
+'Ranger: Intense Body & Mind Training':
+  name: 'Ranger: Intense Body & Mind Training'
+  _en:
+    name: 'Ranger: Intense Body & Mind Training'
+'Ranger: Intense Training':
+  name: 'Ranger: Intense Training'
+  _en:
+    name: 'Ranger: Intense Training'
+'Stat: Basic Health':
+  name: 'Stat: Basic Health'
+  _en:
+    name: 'Stat: Basic Health'
+'Stat: Basic Luck':
+  name: 'Stat: Basic Luck'
+  _en:
+    name: 'Stat: Basic Luck'
+'Stat: Goblin Energy':
+  name: 'Stat: Goblin Energy'
+  _en:
+    name: 'Stat: Goblin Energy'
+'Warrior: Basic Constitution Training':
+  name: 'Warrior: Basic Constitution Training'
+  _en:
+    name: 'Warrior: Basic Constitution Training'
+'Warrior: Basic Strength Training':
+  name: 'Warrior: Basic Strength Training'
+  _en:
+    name: 'Warrior: Basic Strength Training'
+'Warrior: Basic Vitality Training':
+  name: 'Warrior: Basic Vitality Training'
+  _en:
+    name: 'Warrior: Basic Vitality Training'
+'Warrior: Fortuitous Training':
+  name: 'Warrior: Fortuitous Training'
+  _en:
+    name: 'Warrior: Fortuitous Training'
+'Warrior: Intense Body & Mind Training':
+  name: 'Warrior: Intense Body & Mind Training'
+  _en:
+    name: 'Warrior: Intense Body & Mind Training'
+'Warrior: Intense Training':
+  name: 'Warrior: Intense Training'
+  _en:
+    name: 'Warrior: Intense Training'
+'Warrior: Steelskin Bleed Resistance':
+  name: 'Warrior: Steelskin Bleed Resistance'
+  _en:
+    name: 'Warrior: Steelskin Bleed Resistance'

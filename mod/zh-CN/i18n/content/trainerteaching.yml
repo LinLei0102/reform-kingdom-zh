@@ -1,192 +1,192 @@
 'Burst: Inferno':
-  name: 'Burst: Inferno'
+  name: 爆发：炼狱
   _en:
     name: 'Burst: Inferno'
 'Burst: Landslide':
-  name: 'Burst: Landslide'
+  name: 爆发：山崩
   _en:
     name: 'Burst: Landslide'
 'Burst: Prismatic Burst I':
-  name: 'Burst: Prismatic Burst I'
+  name: 爆发：棱彩爆发
   _en:
     name: 'Burst: Prismatic Burst I'
 'Burst: Prismatic Burst II':
-  name: 'Burst: Prismatic Burst II'
+  name: 爆发：棱彩爆发
   _en:
     name: 'Burst: Prismatic Burst II'
 'Burst: Prismatic Burst III':
-  name: 'Burst: Prismatic Burst III'
+  name: 爆发：棱彩爆发
   _en:
     name: 'Burst: Prismatic Burst III'
 'Burst: Prismatic Burst IV':
-  name: 'Burst: Prismatic Burst IV'
+  name: 爆发：棱彩爆发
   _en:
     name: 'Burst: Prismatic Burst IV'
 'Burst: Prismatic Burst V':
-  name: 'Burst: Prismatic Burst V'
+  name: 爆发：棱彩爆发
   _en:
     name: 'Burst: Prismatic Burst V'
 'Burst: Tempest':
-  name: 'Burst: Tempest'
+  name: 爆发：暴风
   _en:
     name: 'Burst: Tempest'
 'Burst: Tidal Grace':
-  name: 'Burst: Tidal Grace'
+  name: 爆发：潮涌优雅
   _en:
     name: 'Burst: Tidal Grace'
 'Combat Stat: Basic Action Repeat':
-  name: 'Combat Stat: Basic Action Repeat'
+  name: 战斗属性：基础行动重复
   _en:
     name: 'Combat Stat: Basic Action Repeat'
 'Combat Stat: Basic Damage Reflection':
-  name: 'Combat Stat: Basic Damage Reflection'
+  name: 战斗属性：基础伤害反弹
   _en:
     name: 'Combat Stat: Basic Damage Reflection'
 'Combat Stat: Basic Debuff Resistance':
-  name: 'Combat Stat: Basic Debuff Resistance'
+  name: 战斗属性：基础减益抗性
   _en:
     name: 'Combat Stat: Basic Debuff Resistance'
 'Combat Stat: Basic Double Strike':
-  name: 'Combat Stat: Basic Double Strike'
+  name: 战斗属性：基础双重打击
   _en:
     name: 'Combat Stat: Basic Double Strike'
 'Explorer: Abnormal Parameter Resistance':
-  name: 'Explorer: Abnormal Parameter Resistance'
+  name: 探险家：异常参数抗性
   _en:
     name: 'Explorer: Abnormal Parameter Resistance'
 'Explorer: Basic Health Training':
-  name: 'Explorer: Basic Health Training'
+  name: 探险家：基础生命训练
   _en:
     name: 'Explorer: Basic Health Training'
 'Explorer: Basic Strength Training':
-  name: 'Explorer: Basic Strength Training'
+  name: 探险家：基础力量训练
   _en:
     name: 'Explorer: Basic Strength Training'
 'Explorer: Basic Vitality Training':
-  name: 'Explorer: Basic Vitality Training'
+  name: 探险家：基础体魄训练
   _en:
     name: 'Explorer: Basic Vitality Training'
 'Explorer: Fortuitous Training':
-  name: 'Explorer: Fortuitous Training'
+  name: 探险家：幸运训练
   _en:
     name: 'Explorer: Fortuitous Training'
 'Explorer: Intense Luck Training':
-  name: 'Explorer: Intense Luck Training'
+  name: 探险家：强烈幸运训练
   _en:
     name: 'Explorer: Intense Luck Training'
 'Explorer: Intense Training':
-  name: 'Explorer: Intense Training'
+  name: 探险家：强烈训练
   _en:
     name: 'Explorer: Intense Training'
 'Explorer: Luck of the Desert':
-  name: 'Explorer: Luck of the Desert'
+  name: 探险家：沙漠之幸运
   _en:
     name: 'Explorer: Luck of the Desert'
 'Healer: Holy Stun Resistance':
-  name: 'Healer: Holy Stun Resistance'
+  name: 治疗者：神圣眩晕抗性
   _en:
     name: 'Healer: Holy Stun Resistance'
 'Magical: Basic Intelligence Training':
-  name: 'Magical: Basic Intelligence Training'
+  name: 魔法：基础智力训练
   _en:
     name: 'Magical: Basic Intelligence Training'
 'Magical: Basic Resistance Training':
-  name: 'Magical: Basic Resistance Training'
+  name: 魔法：基础抗性训练
   _en:
     name: 'Magical: Basic Resistance Training'
 'Magical: Basic Spirit Training':
-  name: 'Magical: Basic Spirit Training'
+  name: 魔法：基础灵魂训练
   _en:
     name: 'Magical: Basic Spirit Training'
 'Magical: Desert Survival':
-  name: 'Magical: Desert Survival'
+  name: 魔法：沙漠生存
   _en:
     name: 'Magical: Desert Survival'
 'Magical: Fortuitous Training':
-  name: 'Magical: Fortuitous Training'
+  name: 魔法：幸运训练
   _en:
     name: 'Magical: Fortuitous Training'
 'Magical: Intense Body & Mind Training':
-  name: 'Magical: Intense Body & Mind Training'
+  name: Magical：强烈的身心训练
   _en:
     name: 'Magical: Intense Body & Mind Training'
 'Magical: Intense Training':
-  name: 'Magical: Intense Training'
+  name: 魔法：强烈训练
   _en:
     name: 'Magical: Intense Training'
 'Magician: Ancient Fire Resistance':
-  name: 'Magician: Ancient Fire Resistance'
+  name: 魔法师：远古火抗性
   _en:
     name: 'Magician: Ancient Fire Resistance'
 'Physical: Desert Energy':
-  name: 'Physical: Desert Energy'
+  name: 物理：沙漠能量
   _en:
     name: 'Physical: Desert Energy'
 'Ranger: Basic Agility Training':
-  name: 'Ranger: Basic Agility Training'
+  name: 游侠：基础敏捷训练
   _en:
     name: 'Ranger: Basic Agility Training'
 'Ranger: Basic Constitution Training':
-  name: 'Ranger: Basic Constitution Training'
+  name: 游侠：基础体质训练
   _en:
     name: 'Ranger: Basic Constitution Training'
 'Ranger: Basic Vitality Training':
-  name: 'Ranger: Basic Vitality Training'
+  name: 游侠：基础体魄训练
   _en:
     name: 'Ranger: Basic Vitality Training'
 'Ranger: Focuseye Accuracy Resistance':
-  name: 'Ranger: Focuseye Accuracy Resistance'
+  name: 游侠：聚眼命中抗性
   _en:
     name: 'Ranger: Focuseye Accuracy Resistance'
 'Ranger: Fortuitous Training':
-  name: 'Ranger: Fortuitous Training'
+  name: 游侠：幸运训练
   _en:
     name: 'Ranger: Fortuitous Training'
 'Ranger: Intense Body & Mind Training':
-  name: 'Ranger: Intense Body & Mind Training'
+  name: Ranger：强烈的身心训练
   _en:
     name: 'Ranger: Intense Body & Mind Training'
 'Ranger: Intense Training':
-  name: 'Ranger: Intense Training'
+  name: 游侠：强烈训练
   _en:
     name: 'Ranger: Intense Training'
 'Stat: Basic Health':
-  name: 'Stat: Basic Health'
+  name: 属性：基础生命
   _en:
     name: 'Stat: Basic Health'
 'Stat: Basic Luck':
-  name: 'Stat: Basic Luck'
+  name: 属性：基础幸运
   _en:
     name: 'Stat: Basic Luck'
 'Stat: Goblin Energy':
-  name: 'Stat: Goblin Energy'
+  name: 属性：哥布林能量
   _en:
     name: 'Stat: Goblin Energy'
 'Warrior: Basic Constitution Training':
-  name: 'Warrior: Basic Constitution Training'
+  name: 战士：基础体质训练
   _en:
     name: 'Warrior: Basic Constitution Training'
 'Warrior: Basic Strength Training':
-  name: 'Warrior: Basic Strength Training'
+  name: 战士：基础力量训练
   _en:
     name: 'Warrior: Basic Strength Training'
 'Warrior: Basic Vitality Training':
-  name: 'Warrior: Basic Vitality Training'
+  name: 战士：基础体魄训练
   _en:
     name: 'Warrior: Basic Vitality Training'
 'Warrior: Fortuitous Training':
-  name: 'Warrior: Fortuitous Training'
+  name: 战士：幸运训练
   _en:
     name: 'Warrior: Fortuitous Training'
 'Warrior: Intense Body & Mind Training':
-  name: 'Warrior: Intense Body & Mind Training'
+  name: Warrior：强烈的身心训练
   _en:
     name: 'Warrior: Intense Body & Mind Training'
 'Warrior: Intense Training':
-  name: 'Warrior: Intense Training'
+  name: 战士：强烈训练
   _en:
     name: 'Warrior: Intense Training'
 'Warrior: Steelskin Bleed Resistance':
-  name: 'Warrior: Steelskin Bleed Resistance'
+  name: 战士：钢皮流血抗性
   _en:
     name: 'Warrior: Steelskin Bleed Resistance'

@@ -1,0 +1,252 @@
+- name: Akroki Eye
+  id: 1a69bec4-165c-4bef-a7ca-8fd0afbc779c
+- name: Akroki Muscle
+  id: 342a6777-1e2c-4d91-a729-a75f6a3f265a
+- name: Amber
+  id: 40efeaad-09ea-4ebd-b0c5-e566686148e0
+- name: Azurite
+  id: d7b9b61c-2268-403d-b7fe-6e66d240649d
+- name: Bat Wing
+  id: 0468f598-4053-402b-9cb6-fab63ea484a1
+- name: Beholder Eyeball
+  id: 4480d5fe-2dd1-497f-83a3-6efd76198f97
+- name: Beholder Lens
+  id: 1cfa2e45-28cc-4e68-b4a6-7273cc9ec72e
+- name: Bloodflower
+  id: 6435f89e-8470-47dc-9c2f-acd99e831520
+- name: Brightwisp Core
+  id: 775b8067-e7dd-4168-9d47-4801b99527b8
+- name: Cactspine
+  id: e041f8ec-3da8-4d9b-b0ba-660bba8fc840
+- name: Cimmerian Dust
+  id: d8795c3a-56d8-4918-9e3d-ea2dcf0ae428
+- name: Cimmerian Fire Charm
+  id: 5660902c-513e-4b4f-b141-95dd85c446ed
+- name: Cimmerian Holy Charm
+  id: bfaf595a-dda5-4253-8869-3fcef4b78cd7
+- name: Cimmerian Lightning Charm
+  id: 97119f71-91d8-4f4c-bd4d-484289ef1ff7
+- name: Cimmerian Skull Charm
+  id: b0a228fa-62dd-4df1-a1b2-ffb0a27e84c3
+- name: Cimmerian Water Charm
+  id: 87ac56ad-32d1-4dc3-aad6-0eede3e06514
+- name: Copper Ingot
+  id: 0d5a25d4-b10b-42bf-aa6d-3c5c856e1fd0
+- name: Copper Ore
+  id: f251e6ea-bfc1-4562-b31a-492ec04d3c9f
+- name: Corewood Slivers
+  id: 87577874-6b6e-470f-b82a-b5eebc021094
+- name: Craggled Mossweed
+  id: 712b38e2-4f42-4844-8034-f704a3e12efc
+- name: Crimson Ingot
+  id: e6ad7119-5e83-4534-9983-d1875894c833
+- name: Crimson Lucre
+  id: b598a008-a538-4089-ab60-a7382bd0d795
+- name: Crimson Ore
+  id: 47c4ae43-de49-4962-8bb1-525e6d4c8765
+- name: Crimson Ruby
+  id: eeded5f5-5b74-441d-9342-369a2cc904b2
+- name: Crimson Ruby Shard
+  id: 155fa9b6-75b9-4225-93cd-efb095627d3b
+- name: Crystalfrost Scales
+  id: b4a91401-1ceb-4895-bd8f-3e43936ab2f1
+- name: Deathchill Cloth
+  id: 07756351-2ced-4307-8bed-c5a4de9503a5
+- name: Demon Horn
+  id: 2f09811f-a4db-4ba0-aef4-903639d8fa85
+- name: Demon-slaying Nail
+  id: 8b875a1d-dade-48bf-baf0-850de8c0473b
+- name: Demonic Armor Shard
+  id: 23354d84-d3ac-4dea-9aaf-b1f5ba0b976e
+- name: Demonic Crimson Ingot
+  id: 5a6a8d26-59b7-4228-b9a8-b10a97e91472
+- name: Dewsilk
+  id: 3ee29565-57d6-4d0c-88ad-df4222b6e3b9
+- name: Diamond
+  id: 75a970da-5b2c-4b12-b698-8b6d2776c5e0
+- name: Diamond Dust
+  id: 9b301d49-400e-4e2e-a425-5b41d0ef7c38
+- name: Duskhall Flux
+  id: 7dd1f364-c9ed-49d8-b2b9-79a9936ff6c7
+- name: Ectopowder
+  id: b83b6bda-0ff4-4985-ac30-3f1ae0d9a68c
+- name: Elfsilk
+  id: f52c52cc-6b9f-4664-94f7-ef697a5446ee
+- name: Elven Corewood
+  id: 795f1fe0-351e-443f-9e5e-951950fc9994
+- name: Elven Purity Water
+  id: 74cc6186-4601-4f04-a0ae-3a818783a3c7
+- name: Elven Wood
+  id: 028c4780-6c63-46e8-8ce1-ff1abc2ccbfc
+- name: Fel Copper Ingot
+  id: 3caca94b-bd89-4bc8-bdd1-084a2ac63b4c
+- name: Fel Energy Core
+  id: 9272e1f8-0fcd-4737-bcc7-233b873dd759
+- name: Fel Essence
+  id: 082489a5-c3e3-49f1-8982-6e27d0b8aa83
+- name: Fel Fiber
+  id: 61d283a5-eff2-4cbb-8130-12740e3b4a2b
+- name: Fel Flux
+  id: 681ac71f-07c9-4a3c-94b1-b1280b964af0
+- name: Fel Iron Ingot
+  id: f3e5372d-f800-4c46-a644-bb975d03c986
+- name: Fel Steel Ingot
+  id: 33ad018f-3e59-488f-8539-96136e2560ad
+- name: Fel-infused Scale
+  id: 5be57aff-98f7-48c2-a158-1e0a0d7c2a68
+- name: Felfrost
+  id: 24dac2fb-e9ea-498f-821d-40a7409f1f02
+- name: Felrock
+  id: 6fcb2ead-849c-415a-bbc9-0aac95b539d4
+- name: Felwood
+  id: d06c46e1-7ac6-42f0-86d3-c56d1f9275e7
+- name: Felwood Rod
+  id: faef7b9e-01c5-4a64-90ae-15b430228646
+- name: Firmwater
+  id: 6f9e8f02-9fdd-4a5f-a8f5-ada952a4f092
+- name: Flax Flower
+  id: 35bdf2c2-d436-46bc-bc49-46ed2f4e22e3
+- name: Frostcore
+  id: cc916873-2736-4302-a240-f50f2c167816
+- name: Frostneedle
+  id: 4e013ee9-ec9f-4099-a7e2-eb97ecce436c
+- name: Frostpearl
+  id: 4a632151-1d8e-4b71-8157-6687e6145695
+- name: Frostskin
+  id: bda450a9-e96d-4dde-a994-945000d9f801
+- name: Frostsoul
+  id: ade83411-f726-46fd-a9f7-8d3d6f02cffc
+- name: Frostwood
+  id: f97a77c6-4687-4569-a82e-43684f1fba4e
+- name: Frozen Felrock
+  id: 3a7f5f33-f0e6-47d0-8c3a-69fafaab68c1
+- name: Ghost Peridot
+  id: b55b4f94-7f55-42f0-8a39-c4a824f85917
+- name: Ghostcopper Dust
+  id: e563402b-49f1-4691-ba5c-29a5012355d7
+- name: Ghostwood
+  id: e55a81a9-dfa8-4f33-b9eb-0b8794ce11bc
+- name: Goblin Nail
+  id: a74034d6-579a-4222-9dec-79be631e67db
+- name: Goblin Teeth
+  id: c5750557-d8b8-4034-92d1-cfbacdad726c
+- name: Gobslime Tongue
+  id: 76d0d5cc-39ed-4f0b-b6a4-3ebac400b963
+- name: Gold Coin
+  id: a48a78f9-f52f-4285-a868-4f60a732640d
+- name: Gold Ingot
+  id: d7d285a3-3812-4866-86c6-bd24cd2384a7
+- name: Gold Ore
+  id: 0c02cbea-7fa0-4e0c-b44e-eff66d2a9d3f
+- name: Green Slime Core
+  id: a772f99a-b19f-44c6-af97-823ed8dabc64
+- name: Green Slime Crystal
+  id: 1d09e4a6-d3f8-4d5b-b88e-0aa3b9c57120
+- name: Hawk Feather
+  id: 5bd71230-ee06-48eb-8565-cdd66d1ea981
+- name: Hexdust
+  id: bc773a40-9a94-4463-bcea-ad96ece216d8
+- name: Knight Belltag
+  id: 0238eac7-8a18-4780-a8a7-06b56c3ee53f
+- name: Koralin Shadowcard
+  id: 5732f335-f609-48a7-9ba2-daacb9629015
+- name: Linen Thread
+  id: 596a45ef-6150-40a4-a902-eb3489029ac0
+- name: Malachite
+  id: 56d1dbf4-be0a-4f90-9fd6-4f3975f979d4
+- name: Memory Flux
+  id: 42df9fc0-9859-4001-9d63-1221a1702534
+- name: Merchant's Lucky Coin
+  id: e2faa6a3-bede-4c6e-9512-5a0b79d0f5c4
+- name: Miremetal Ingot
+  id: 0ffaf413-5dbb-40d5-8c04-a69b3f2ea6c0
+- name: Miremetal Ore
+  id: 0f9f2730-f4e9-4de4-896a-22367eb71ec4
+- name: Mirethread
+  id: 5a538dff-3d9d-4be0-8462-b1312110096e
+- name: Mireweed
+  id: 15f7a76a-e809-45d5-9a81-1694adfad632
+- name: Mirewood
+  id: d05ba042-6eef-46b0-aaea-47a69ddbc52b
+- name: Morganite
+  id: fe01feca-82e5-489f-812d-b096ef58ee73
+- name: Mourning Flower
+  id: e9d4daa7-350c-4ed3-8f01-e77e50ecd554
+- name: Oozehide
+  id: 7b029f6c-58f4-4f09-b68f-07fbb29034af
+- name: Opaque Glass
+  id: 2dba9f05-f82e-495d-af8c-0316958c34ca
+- name: Orc Bone
+  id: c4a260f5-267f-46be-929a-b9d81afb59b4
+- name: Peridot
+  id: 056e9c68-87cd-490f-995d-9a7b21d6e207
+- name: Petrifiwood
+  id: 1786218d-4821-4862-8b26-64bd0f3b0a33
+- name: Pixie Claw
+  id: faf7d945-dadf-4a33-90fd-54a4644f0f07
+- name: Pixie Dust
+  id: 3f5218fa-ef5c-473c-97d5-ddb07f5549fb
+- name: Preserved Bloodmoth
+  id: 8120aa0d-3975-4808-855a-df3262feb2a8
+- name: Pumpkin Gem
+  id: 89411847-06a3-4e1f-8082-b6a87478c7c8
+- name: Purple Slime Core
+  id: a1d7d9e4-c1e1-41ab-95ed-0beebea4cacc
+- name: Purple Slime Crystal
+  id: 7bf8d99d-090b-4648-91c6-b915211acf0c
+- name: Recipe Backdrop
+  id: 5ba5970c-3edf-4b04-ba98-79ee6aae7918
+- name: Red Slime Core
+  id: 877798fc-a346-4576-9be5-870299388440
+- name: Red Slime Crystal
+  id: 017d6658-2f8e-45aa-a9ec-85d1573d64a1
+- name: Refined Frostcore
+  id: 904b59ae-5e58-4736-9bbd-fc4021ed829e
+- name: Rumor
+  id: c30ee15f-12b1-4c79-9864-733a30252c8f
+- name: Silk Spool
+  id: bde4843a-afa9-4c48-a202-9da0a6a33aa7
+- name: Small Asura Tendon
+  id: e2c121b8-a5e3-4945-9208-03b7aa057488
+- name: Small Goblin Bone
+  id: 9278a72b-44b8-4a15-b1d5-ef61accfc2d0
+- name: Spellthread
+  id: a9abbda5-3b50-4ca3-ab4e-c2267104f8c9
+- name: Spirit Flesh
+  id: e97f5fc7-6ca3-4974-936c-ff4e64f4bafd
+- name: Spirit Gear
+  id: bf3afa26-347f-4573-879a-36c9b2ba6135
+- name: Star Fragment
+  id: 50f4b0d1-c186-4547-b0b3-c04a511410e9
+- name: Steelthread
+  id: 18f7b783-a911-4798-96af-0468642c9957
+- name: Steelwood Core
+  id: 0105223d-02d0-47a0-9c7d-c7bf78cf5940
+- name: Strong Spider Silk
+  id: 5fea89ba-17fd-43b3-95e4-f924b3a11d59
+- name: Strongreed
+  id: 818d0d35-0b3f-4b12-8cee-576e1f7c98bd
+- name: Sunfire Onyx
+  id: 32941892-b863-489d-9cf9-1d17dcbd7c74
+- name: Tattered Hide
+  id: 96868f4d-e8ea-4d48-b8a2-93880506ed49
+- name: Timberfuzz
+  id: e9e91cf9-11ea-4619-af08-a2846ced365d
+- name: Toadstring
+  id: d26b2dad-9f6a-491c-bda8-665fb1461079
+- name: Trader Scrip
+  id: b59b89fa-063a-49d6-b3c4-6a6cd9a05d92
+- name: Trislime Core
+  id: bd37836d-6890-4c90-8635-c6db310daf2e
+- name: Weak Spider Silk
+  id: e342c641-e459-4a62-a7dd-278e39c0213b
+- name: Wergen Stick
+  id: 8ff1e698-7070-40f1-8a54-5670bfd97cac
+- name: Wergen Wood
+  id: fa4ea514-ec64-4828-a127-f56401a433d7
+- name: Wolf Pelt
+  id: 897f2762-8a76-4191-9f23-d6a0fa024863
+- name: Wooden Scales
+  id: 66e0413d-86dc-4563-8794-7371dda7fb93
+- name: Woodwolf Teeth
+  id: cd8da49b-892f-43a5-bff4-8da7058ab188
