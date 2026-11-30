@@ -65,6 +65,11 @@
   var UNIT = { XP: "经验", HP: "生命", EP: "能量", EXP: "经验", items: "件物品", recipes: "个配方", discovered: "项已发现", Rewards: "项奖励", monsters: "只怪物", Encounters: "场遭遇", Monsters: "只怪物" };
 
   var RULES = [
+    // 交易确认：Buy Linen Hat for 188g? / Sell ... for ...?
+    { re: /^Buy (.+?) for ([\d,.]+)g\?$/, to: function (m, w, g) { return "购买 " + (translate(w, 1) || w) + "，花费 " + g + " 金币？"; } },
+    { re: /^Sell (.+?) for ([\d,.]+)g\?$/, to: function (m, w, g) { return "出售 " + (translate(w, 1) || w) + "，获得 " + g + " 金币？"; } },
+    { re: /^Buy (.+?) for (\d+) Gold\?$/, to: function (m, w, g) { return "购买 " + (translate(w, 1) || w) + "，花费 " + g + " 金币？"; } },
+    { re: /^Sell (.+?) for (\d+) Gold\?$/, to: function (m, w, g) { return "出售 " + (translate(w, 1) || w) + "，获得 " + g + " 金币？"; } },
     { re: /^(.+?) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2}), (\d{4})$/i, to: function (m, pre, mon, day, year) { var M = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 }; var k = mon.charAt(0).toUpperCase() + mon.slice(1).toLowerCase(); return pre + " " + year + " \u5e74 " + M[k] + " \u6708 " + day + " \u65e5"; } },
     { re: /^\u5f00\u59cb\u4e8e (.+)$/, to: function (m, d) { return "开始于 " + (translate(d, 1) || d); } },
     { re: /^此存档开始于 (.+?)\.?$/, to: function (m, d) { return "此存档开始于 " + (translate(d, 1) || d); } },
