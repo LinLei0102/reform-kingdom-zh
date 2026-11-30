@@ -2405,8 +2405,8 @@ panelModsTranslationCheck:
   downloadPatchTip: 只含缺失与过期行的 zip，保留英文原文及其 _en 参考。每个文件与键名都对应你的 i18n/ 目录；把行合并回去并翻译即可。
   close: 关闭
   problems: 问题（{{ count }}）
-  files: 文件（{{ count }}）
-  fileCoverage: "{{ covered }}/{{ total }}"
+  files: 文件 ({{ count }})
+  fileCoverage: "{{ covered }} / {{ total }}"
   missing: 缺失（{{ count }}）
   outdated: 英文已变更（{{ count }}）
   unchanged: 与英文相同（{{ count }}）
@@ -4370,7 +4370,6 @@ _en:
   skillTreeLayout.thisUses1Memory: This uses 1 Memory Flux (you have {{ fluxOwned }}).
   skillTreeLayout.combatOrdersTurnedOff: Combat Orders that use a forgotten skill will be turned off.
   skillTreeLayout.willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
-  museum.unmetTrader: an unmet {{ category }} trader
   museum.craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})
   museum.unknownTradeskill: Unknown
   museum.unknownSource: Unknown

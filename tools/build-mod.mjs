@@ -57,6 +57,9 @@ const uiOut = uiLines.map((ln) => {
   // 顶层 _en: 段是英文原文快照，必须原样保留——游戏用它判断「哪些键需要翻译」
   if (/^_en:\s*$/.test(ln)) { uiInEn = true; return ln; }
   if (/^\S/.test(ln)) uiInEn = false;
+  // _en 快照里的 museum.unmetTrader 同样丢弃：主段已不输出该键，
+  // 留着会被 Check Translation 扫到并报占位符不一致。
+  if (/^\s+museum\.unmetTrader:/.test(ln)) return null;
   if (uiInEn) return ln;
   const m = ln.match(/^(\s+)([A-Za-z0-9_.\- ]+):\s?(.*)$/);
   if (!m) return ln;
@@ -138,7 +141,7 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
   "id: reform-kingdom-zh",
   "name: 简体中文 (Simplified Chinese)",
-  "version: 1.0.3",
+  "version: 1.0.4",
   "kind: i18n",
   "author: LinLei0102",
   "description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。",
