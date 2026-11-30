@@ -239,8 +239,8 @@
     name: 'Ammo: Mirewood Arrow'
     shortName: Mirewood Arrow
 'Ammo: Slayer''s Arrow':
-  name: 'Ammo: Slayer''s Arrow'
-  shortName: Slayer's Arrow
+  name: 弹药：屠戮者之箭
+  shortName: 屠戮者之箭
   _en:
     name: 'Ammo: Slayer''s Arrow'
     shortName: Slayer's Arrow
@@ -881,8 +881,8 @@
     name: 'Material: Malachite'
     shortName: Malachite
 'Material: Merchant''s Lucky Coin':
-  name: 'Material: Merchant''s Lucky Coin'
-  shortName: Merchant's Lucky Coin
+  name: 材料：商人的幸运币
+  shortName: 商人的幸运币
   _en:
     name: 'Material: Merchant''s Lucky Coin'
     shortName: Merchant's Lucky Coin

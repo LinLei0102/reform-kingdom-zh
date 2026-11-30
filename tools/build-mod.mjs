@@ -58,7 +58,7 @@ const uiOut = uiLines.map((ln) => {
   if (/^_en:\s*$/.test(ln)) { uiInEn = true; return ln; }
   if (/^\S/.test(ln)) uiInEn = false;
   if (uiInEn) return ln;
-  const m = ln.match(/^(\s+)([A-Za-z0-9_. ]+):\s?(.*)$/);
+  const m = ln.match(/^(\s+)([A-Za-z0-9_.\- ]+):\s?(.*)$/);
   if (!m) return ln;
   const [, ind, key, rawVal] = m;
   const val = rawVal.replace(/^["']|["']$/g, "");
@@ -105,14 +105,14 @@ for (const file of fs.readdirSync(contentDir)) {
   const out = [];
   let curName = null, inEn = false;
   for (const ln of lines) {
-    const top = ln.match(/^('([^']*)'|"([^"]*)"|[^\s#][^:]*):\s*$/);
-    if (top) { curName = top[1].replace(/^['"]|['"]$/g, '').trim(); inEn = false; out.push(ln); stat.content++; continue; }
+    const top = ln.match(/^('(?:[^']|'')*'|"(?:[^"]|"")*"|[^\s#][^:]*):\s*$/);
+    if (top) { curName = top[1].replace(/^['"]|['"]$/g, '').replace(/''/g, "'").trim(); inEn = false; out.push(ln); stat.content++; continue; }
     if (/^\s+_en:\s*$/.test(ln)) { inEn = true; out.push(ln); continue; }
     if (inEn) { out.push(ln); continue; }
     const f = ln.match(/^(\s{2})([A-Za-z0-9_.]+):\s?(.*)$/);
     if (f && curName) {
       const [, ind, field, rawVal] = f;
-      const val = rawVal.replace(/^["\']|["\']$/g, "");
+      const val = rawVal.replace(/^["\']|["\']$/g, "").replace(/''/g, "'");
       let t = val;
       const meta = nameToId[curName];
       const byId = meta ? DATA[meta.kind + "|" + meta.id + "|" + field] : null;

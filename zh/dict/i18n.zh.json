@@ -778,5 +778,17 @@
  "Whip": "鞭",
  "Accessory": "饰品",
  "Artifact": "法器",
- "an unmet trader": "一位未遇见的商人"
+ "an unmet trader": "一位未遇见的商人",
+ "Equipped gear cannot be reforged during combat.": "战斗中无法重铸已装备的物品。",
+ "That item cannot be reforged.": "该物品无法重铸。",
+ "Ammo: Slayer's Arrow": "弹药：屠戮者之箭",
+ "Slayer's Arrow": "屠戮者之箭",
+ "Material: Merchant's Lucky Coin": "材料：商人的幸运币",
+ "Merchant's Lucky Coin": "商人的幸运币",
+ "Explorer: Nature's Vigor": "探险家：自然之力",
+ "Nature's Vigor": "自然之力",
+ "Ranger: Hunter's Mark": "游侠：猎人印记",
+ "Hunter's Mark": "猎人印记",
+ "Warrior: Bull's Vigor": "战士：蛮牛之力",
+ "Bull's Vigor": "蛮牛之力"
 }

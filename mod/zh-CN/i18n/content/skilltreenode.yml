@@ -199,8 +199,8 @@
     name: 'Explorer: Monster Research II'
     shortName: Monster Research II
 'Explorer: Nature''s Vigor':
-  name: 'Explorer: Nature''s Vigor'
-  shortName: Nature's Vigor
+  name: 探险家：自然之力
+  shortName: 自然之力
   _en:
     name: 'Explorer: Nature''s Vigor'
     shortName: Nature's Vigor
@@ -1121,8 +1121,8 @@
     name: 'Ranger: Gale Arrows'
     shortName: Gale Arrows
 'Ranger: Hunter''s Mark':
-  name: 'Ranger: Hunter''s Mark'
-  shortName: Hunter's Mark
+  name: 游侠：猎人印记
+  shortName: 猎人印记
   _en:
     name: 'Ranger: Hunter''s Mark'
     shortName: Hunter's Mark
@@ -1385,8 +1385,8 @@
     name: 'Warrior: Blade Dance'
     shortName: Blade Dance
 'Warrior: Bull''s Vigor':
-  name: 'Warrior: Bull''s Vigor'
-  shortName: Bull's Vigor
+  name: 战士：蛮牛之力
+  shortName: 蛮牛之力
   _en:
     name: 'Warrior: Bull''s Vigor'
     shortName: Bull's Vigor

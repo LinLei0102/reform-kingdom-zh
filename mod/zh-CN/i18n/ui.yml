@@ -1936,8 +1936,8 @@ reforge:
   error:
     missing: 那件物品已不在你身上。
     unaffordable: 你付不起重铸该物品。
-    in-combat: Equipped gear cannot be reforged during combat.
-    not-reforgeable: That item cannot be reforged.
+    in-combat: 战斗中无法重铸已装备的物品。
+    not-reforgeable: 该物品无法重铸。
 trade:
   failure:
     armoryFull: 你的军械库已满。
