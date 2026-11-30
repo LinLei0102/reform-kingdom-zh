@@ -128,7 +128,7 @@ for (const file of fs.readdirSync(contentDir)) {
 // 4. mod.yml 与 language.yml
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
-  "id: reform-kingdom-zh-cn",
+  "id: reform-kingdom-zh",
   "name: 简体中文 (Simplified Chinese)",
   "version: 1.0.1",
   "kind: i18n",
