@@ -63,8 +63,6 @@ const uiOut = uiLines.map((ln) => {
   const [, ind, key, rawVal] = m;
   const val = rawVal.replace(/^["']|["']$/g, "");
   if (!val) return ln;
-  // 随机英雄名池保留英文：西方奇幻名音译后失去辨识度，玩家通常也认原文
-  if (key === "defaults") return ln;
   stat.ui++;
   const t = tr(val);
   if (t !== val) stat.uiHit++;
@@ -137,7 +135,7 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
   "id: reform-kingdom-zhcn",
   "name: 简体中文 (Simplified Chinese)",
-  "version: 1.0.6",
+  "version: 1.0.7",
   "kind: i18n",
   "author: LinLei0102",
   "description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。",

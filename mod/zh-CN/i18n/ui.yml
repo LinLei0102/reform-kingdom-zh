@@ -1715,7 +1715,7 @@ numberPopup:
 gamePlay:
   paused: 已暂停
 heroNames:
-  defaults: Jala, Spoorle, Jacks, Pertil, Matango, Chaed, Loen, Feysac, Guy, Artea, Cecil, Talinar, Koss, Regas, Drevigo, Ashur, Klein, Spoodles, Leon, Laeticia, Sophia, Moore, Wendel, Gaur, Jad
+  defaults: 贾拉, 斯普尔, 杰克斯, 珀蒂尔, 马坦戈, 凯德, 洛恩, 费萨克, 盖伊, 阿缇娅, 塞西尔, 塔利纳, 科斯, 雷加斯, 德雷维戈, 阿舒尔, 克莱因, 斯普德尔, 里昂, 莱蒂西娅, 索菲娅, 摩尔, 温德尔, 高尔, 贾德
 gameSetupWorld:
   createYourHeroParty: 创建你的英雄队伍
   randomize: 随机
