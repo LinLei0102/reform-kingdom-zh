@@ -2274,7 +2274,7 @@ skillTreeLayout:
   combatOrdersTurnedOff: 使用已遗忘技能的战斗指令将被关闭。
   willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
 museum:
-  unmetTrader: 一位未遇见的商人
+  unmetTrader: 一位未遇见的 {{ category }} 商人
   craftingSource: 制作（{{ tradeskill }} Lv. {{ level }}）
   unknownTradeskill: 未知
   unknownSource: 未知
