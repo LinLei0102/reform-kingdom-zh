@@ -722,7 +722,6 @@
  "Reward": "奖励",
  "Stats": "属性",
  "Not the chosen burst skill.": "不是选定的爆发技能。",
- "an unmet {{ category }} trader": "一位未遇见的 {{ category }} 商人",
  "Goblem": "哥布林",
  "Lizard": "蜥蜴",
  "Could not save this run to your Legacy, so it was not ended.": "无法将本轮保存到传承，因此未结束。",
@@ -790,5 +789,6 @@
  "Ranger: Hunter's Mark": "游侠：猎人印记",
  "Hunter's Mark": "猎人印记",
  "Warrior: Bull's Vigor": "战士：蛮牛之力",
- "Bull's Vigor": "蛮牛之力"
+ "Bull's Vigor": "蛮牛之力",
+ "an unmet {{ category }} trader": "一位未遇见的商人"
 }
