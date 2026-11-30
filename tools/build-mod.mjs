@@ -53,7 +53,7 @@ let stat = { ui: 0, uiHit: 0, nodes: 0, nodesHit: 0, content: 0, nameHit: 0, des
 // 1. ui.yml：两空格缩进的 key: value
 const uiLines = fs.readFileSync(path.join(MODKIT, "i18n/ui.yml"), "utf8").split("\n");
 const uiOut = uiLines.map((ln) => {
-  const m = ln.match(/^(\s+)([A-Za-z0-9_]+):\s?(.*)$/);
+  const m = ln.match(/^(\s+)([A-Za-z0-9_. ]+):\s?(.*)$/);
   if (!m) return ln;
   const [, ind, key, rawVal] = m;
   const val = rawVal.replace(/^["']|["']$/g, "");

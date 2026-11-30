@@ -1019,7 +1019,7 @@
           }
           if (!n) return;
           try {
-            try { var k = "_zh_miss"; var old = JSON.parse(localStorage.getItem(k) || "{}"); batch.forEach(function (x) { old[x] = 1; }); localStorage.setItem(k, JSON.stringify(old)); } catch (e) {}
+            fetch("/_zh/miss", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(batch) });
           } catch (e) {}
         }, 4000);
 
