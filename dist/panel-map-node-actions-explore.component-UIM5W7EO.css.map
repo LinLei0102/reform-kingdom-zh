@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/panel-map-node-actions-explore/panel-map-node-actions-explore.component.scss", "src/app/components/panel-map-node-actions-explore/panel-map-node-actions-explore.component.scss"],
-  "sourcesContent": [":host {\n  display: contents;\n}\n", ":host {\n  display: contents;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvcGFuZWwtbWFwLW5vZGUtYWN0aW9ucy1leHBsb3JlL3BhbmVsLW1hcC1ub2RlLWFjdGlvbnMtZXhwbG9yZS5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFIiwic291cmNlc0NvbnRlbnQiOlsiOmhvc3Qge1xuICBkaXNwbGF5OiBjb250ZW50cztcbn1cbiJdfQ== */"],
-  "mappings": "AAAA,MACE,QAAA,QCCF",
-  "names": []
-}

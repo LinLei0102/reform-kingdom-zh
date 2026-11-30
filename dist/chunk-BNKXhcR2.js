@@ -1,4 +1,0 @@
-import{Kr as hg,Qi as sT,Xr as iH,_i as mg,q as Gw,ti as kC}from"./chunk-Du2CFeli.js";import{n as F}from"./chunk-CrFXFAT32.js";var d=class s{dimension=iH.required();key=iH.required();size=iH(`stat`);icon=kC(()=>this.dimension().icon[this.key()]);color=kC(()=>this.dimension().color?.[this.key()]??``);static ɵfac=function(e){return new(e||s)};static ɵcmp=sT({type:s,selectors:[[`app-icon-dimension`]],inputs:{dimension:[1,`dimension`],key:[1,`key`],size:[1,`size`]},decls:1,vars:4,consts:[[3,`size`,`name`]],template:function(e,i){e&1&&hg(0,`app-icon`,0),e&2&&(Gw(i.color()),mg(`size`,i.size())(`name`,i.icon()))},dependencies:[F],styles:[`[_nghost-%COMP%]{display:inline-flex;align-items:center;justify-content:center}
-/*# sourceMappingURL=icon-dimension.component-YX3EHXDI.css.map */`]})};export{d as t};
-//# debugId=ee5eaed1-d89a-5cf6-be21-95d4a9b8ff9b
-//# sourceMappingURL=chunk-BNKXhcR2.js.map

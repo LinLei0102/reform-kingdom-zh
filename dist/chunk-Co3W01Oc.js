@@ -1,3 +1,0 @@
-import{Hi as rC,Qi as sT,Xr as iH,Zt as SC,_n as Vg,in as TC}from"./chunk-Du2CFeli.js";import{l as Ln}from"./chunk-NB3DXgaC.js";import{n as Fo}from"./chunk-a4NdmrfX2.js";var l=class n{value=iH.required();format=iH(`1.0-0`);animate=iH(!0);displayValue=Fo(()=>this.value(),()=>this.animate());static ɵfac=function(e){return new(e||n)};static ɵcmp=sT({type:n,selectors:[[`app-text-number-tween`]],hostAttrs:[1,`tabular-nums`],inputs:{value:[1,`value`],format:[1,`format`],animate:[1,`animate`]},decls:2,vars:4,template:function(e,a){e&1&&(rC(0),TC(1,`number`)),e&2&&Vg(SC(1,1,a.displayValue(),a.format()))},dependencies:[Ln],encapsulation:2})};export{l as t};
-//# debugId=db8731cd-c447-583c-98e8-f13288f81083
-//# sourceMappingURL=chunk-Co3W01Oc.js.map

@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/play-kingdom-armory/%3Cno source%3E", "src/app/components/play-kingdom-armory/play-kingdom-armory.component.scss", "src/app/components/play-kingdom-armory/play-kingdom-armory.component.scss"],
-  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block h-full;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block h-full;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvcGxheS1raW5nZG9tLWFybW9yeS9wbGF5LWtpbmdkb20tYXJtb3J5LmNvbXBvbmVudC5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0FBRUE7RUFDRSIsInNvdXJjZXNDb250ZW50IjpbIkByZWZlcmVuY2UgJ3RhaWx3aW5kY3NzJztcblxuOmhvc3Qge1xuICBAYXBwbHkgYmxvY2sgaC1mdWxsO1xufVxuIl19 */"],
-  "mappings": "ACEA,MACE,QAAA,MAAA,OAAA,ICAD",
-  "names": []
-}

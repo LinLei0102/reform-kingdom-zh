@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/play-kingdom-bestiary/%3Cno source%3E", "src/app/components/play-kingdom-bestiary/play-kingdom-bestiary.component.scss", "src/app/components/play-kingdom-bestiary/play-kingdom-bestiary.component.scss"],
-  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block h-full;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block h-full;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvcGxheS1raW5nZG9tLWJlc3RpYXJ5L3BsYXkta2luZ2RvbS1iZXN0aWFyeS5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtBQUVBO0VBQ0UiLCJzb3VyY2VzQ29udGVudCI6WyJAcmVmZXJlbmNlICd0YWlsd2luZGNzcyc7XG5cbjpob3N0IHtcbiAgQGFwcGx5IGJsb2NrIGgtZnVsbDtcbn1cbiJdfQ== */"],
-  "mappings": "ACEA,MACE,QAAA,MAAA,OAAA,ICAD",
-  "names": []
-}

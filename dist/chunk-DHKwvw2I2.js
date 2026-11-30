@@ -1,3 +1,0 @@
-import{Cr as ep,Xr as iH,cn as To,nr as b,vr as dT}from"./chunk-Du2CFeli.js";import{n as F}from"./chunk--NdAr6K6.js";import{r as x}from"./chunk-Xk9hL0rI.js";var d=class o{host=b(To).nativeElement;row=b(x,{optional:!0});ffInput=b(F);ffPadAction=iH.required();ffPadLabel=iH(``);constructor(){let e=this.host,t=this.row?.element??e;ep(l=>{l(this.ffInput.register(this.ffPadAction(),()=>e.click(),{element:t,enabled:()=>!e.disabled&&t.contains(document.activeElement),label:this.ffPadLabel()}))})}static ɵfac=function(t){return new(t||o)};static ɵdir=dT({type:o,selectors:[[`input`,`ffPadAction`,``]],inputs:{ffPadAction:[1,`ffPadAction`],ffPadLabel:[1,`ffPadLabel`]}})};export{d as t};
-//# debugId=864a1627-f21d-5e5e-8058-755a89a27972
-//# sourceMappingURL=chunk-DHKwvw2I2.js.map

@@ -1,4 +1,0 @@
-import{Ut as Um,Vt as TT,hn as ZD,r as $m,rt as LC,ui as sj}from"./chunk-DPr5EWiO.js";import{n as F}from"./chunk-CiqvvaE92.js";var d=class s{dimension=sj.required();key=sj.required();size=sj(`stat`);icon=TT(()=>this.dimension().icon[this.key()]);color=TT(()=>this.dimension().color?.[this.key()]??``);static ɵfac=function(e){return new(e||s)};static ɵcmp=ZD({type:s,selectors:[[`app-icon-dimension`]],inputs:{dimension:[1,`dimension`],key:[1,`key`],size:[1,`size`]},decls:1,vars:4,consts:[[3,`size`,`name`]],template:function(e,i){e&1&&Um(0,`app-icon`,0),e&2&&(LC(i.color()),$m(`size`,i.size())(`name`,i.icon()))},dependencies:[F],styles:[`[_nghost-%COMP%]{display:inline-flex;align-items:center;justify-content:center}
-/*# sourceMappingURL=icon-dimension.component-YX3EHXDI.css.map */`]})};export{d as t};
-//# debugId=45e01813-6523-570a-a1de-27f4745b104e
-//# sourceMappingURL=chunk-DNaKDBdn.js.map

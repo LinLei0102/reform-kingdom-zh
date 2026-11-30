@@ -1,23 +1,17 @@
-# 上游镜像（可用 tools/mirror.mjs 重新拉取，不入库）
+# 构建产物
+/dist/
 /site/
-/site-old/
-/site-backup/
+/modkit-new/
 
-# 本地缓存与临时产物
+# 外部 clone
+/reform-kingdom-src/
+
+# 缓存与临时
 .cache/
-node_modules/
 *.log
 
-# 系统文件
-.DS_Store
-Thumbs.db
-# 逆向与镜像产物（可重新生成，体积大）
-/mapdata/
-/maps/
-/src/
-ANALYSIS.md
 # 官方 modkit（可重新下载，体积大）
 /modkit/
 
-# 官方源码仓库（外部 clone）
-/reform-kingdom-src/
+# 归档里不提交旧构建（79 MB，见 README 说明从 git 历史取）
+/archive/dom-layer/dist/

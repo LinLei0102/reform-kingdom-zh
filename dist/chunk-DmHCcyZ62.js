@@ -1,3 +1,0 @@
-import{An as b,Ji as yj,Wn as eb,dr as ih,nn as Wr,ui as sj}from"./chunk-DPr5EWiO.js";var u=class n{buttonGlowActive=sj(!0);constructor(){let e=b(Wr).nativeElement;yj(()=>{this.buttonGlowActive()&&e.getAnimations().filter(t=>t instanceof CSSAnimation&&t.animationName===`app-button-glow-pulse`).forEach(t=>t.startTime=0)})}static ɵfac=function(t){return new(t||n)};static ɵdir=eb({type:n,selectors:[[``,`appButtonGlow`,``]],hostVars:2,hostBindings:function(t,l){t&2&&ih(`button-glow-active`,l.buttonGlowActive())},inputs:{buttonGlowActive:[1,`buttonGlowActive`]}})};export{u as t};
-//# debugId=7ad311cb-6676-508f-926b-0227be16041b
-//# sourceMappingURL=chunk-DmHCcyZ62.js.map

@@ -1,3 +1,0 @@
-import{Gt as Df,Lf as aV,Ph as gN,Qn as Ft,Tm as dt,ed as Y,fr as Ge,jt as Cr,xo as Ns,xs as QM,zC as xi}from"./chunk-Cb4T1-nt.js";function c(o){return!!Ft(o)||!!Cr(o)}function l(){let o=QM();if(o){let e=Ge(o);if(e&&c(e))return e}return Df()}function I(){let o=dt(),e=l();return!!o&&!!e&&o.nodeName===e.nodeName}function p(o){let e=Y()[o];return!e||e.firstVisitedAtTick===void 0?!1:xi(o)>=2}function O(o){let e=Ft(o);return e?p(e.id):Cr(o)?Ns(o.nodeName)&&aV(o.nodeName):!1}function W(o){if(!o)return;let e=Ge(o);if(!(!e||!c(e)))return o}export{l as i,O as n,W as r,I as t};
-//# debugId=a9944f1e-83b5-5e1e-a984-c6bbe866b728
-//# sourceMappingURL=chunk-Be4hBwmj.js.map

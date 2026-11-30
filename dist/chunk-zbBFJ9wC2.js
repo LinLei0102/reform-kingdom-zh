@@ -1,3 +1,0 @@
-import{Kr as hg,Qi as sT}from"./chunk-Du2CFeli.js";import{vs as h}from"./main-JIRGMCON.js";var p=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=sT({type:n,selectors:[[`app-page-blank`]],decls:1,vars:0,consts:[[`heightProfile`,`full`]],template:function(e,m){e&1&&hg(0,`app-card-page`,0)},dependencies:[h],encapsulation:2})};export{p as t};
-//# debugId=dc0e109d-f88d-57d6-a4e3-4db4ab7ffacb
-//# sourceMappingURL=chunk-zbBFJ9wC2.js.map

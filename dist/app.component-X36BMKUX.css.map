@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/app.component.scss", "src/app/app.component.scss"],
-  "sourcesContent": ["// Transparent so full-screen art shows through; the navbar paints the visible strip under it.\n.titlebar-drag {\n  position: fixed;\n  top: 0;\n  left: env(titlebar-area-x, 0);\n  width: env(titlebar-area-width, 0);\n  height: var(--titlebar-height);\n  -webkit-app-region: drag;\n}\n", ".titlebar-drag {\n  position: fixed;\n  top: 0;\n  left: env(titlebar-area-x, 0);\n  width: env(titlebar-area-width, 0);\n  height: var(--titlebar-height);\n  -webkit-app-region: drag;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2FwcC5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFDQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi8vIFRyYW5zcGFyZW50IHNvIGZ1bGwtc2NyZWVuIGFydCBzaG93cyB0aHJvdWdoOyB0aGUgbmF2YmFyIHBhaW50cyB0aGUgdmlzaWJsZSBzdHJpcCB1bmRlciBpdC5cbi50aXRsZWJhci1kcmFnIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICB0b3A6IDA7XG4gIGxlZnQ6IGVudih0aXRsZWJhci1hcmVhLXgsIDApO1xuICB3aWR0aDogZW52KHRpdGxlYmFyLWFyZWEtd2lkdGgsIDApO1xuICBoZWlnaHQ6IHZhcigtLXRpdGxlYmFyLWhlaWdodCk7XG4gIC13ZWJraXQtYXBwLXJlZ2lvbjogZHJhZztcbn1cbiJdfQ== */"],
-  "mappings": "AACA,CAAA,cACE,SAAA,MACA,IAAA,EACA,KAAA,IAAA,eAAA,CAAA,GACA,MAAA,IAAA,mBAAA,CAAA,GACA,OAAA,IAAA,mBACA,mBAAA,ICAF",
-  "names": []
-}

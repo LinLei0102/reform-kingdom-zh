@@ -1,3 +1,0 @@
-import{cn as To,nr as b,vr as dT}from"./chunk-Du2CFeli.js";import{a as be,i as Pe}from"./chunk--NdAr6K6.js";import{T as Wt}from"./chunk-NB3DXgaC.js";var f=class r{constructor(){let t=b(be,{optional:!0}),e=b(To).nativeElement;t&&Pe(`confirm`,()=>{t(e.getBoundingClientRect())},{element:e,enabled:()=>document.activeElement===e,label:Wt(`gamepad.type`)})}static ɵfac=function(e){return new(e||r)};static ɵdir=dT({type:r,selectors:[[`input`,`ffKeyboard`,``],[`textarea`,`ffKeyboard`,``]]})};export{f as t};
-//# debugId=51c224c7-2502-5823-8323-a82b44671ac0
-//# sourceMappingURL=chunk-DPdUUh3I.js.map

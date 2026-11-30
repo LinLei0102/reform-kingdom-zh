@@ -1,3 +1,0 @@
-import{A as Z,h as Jt,o as Dr,u as H}from"./chunk-D0aoawqy.js";function w(t,i){let e=t.toLowerCase();return Z([...i].reverse().filter(n=>e.includes(n)),n=>n.length).at(-1)}function d(t,i,e){Dr(t)?t.forEach(n=>{H(n)&&R(n,i,e)}):H(t)&&R(t,i,e)}function R(t,i,e){Object.keys(t).forEach(n=>{let r=t[n],o=w(n,i);if(!o){d(r,i,e);return}if(n.toLowerCase().includes(`id`)){Dr(r)?t[n]=r.map(f=>e(f,o)):r!==`Any`&&(t[n]=e(r,o));return}if(Dr(r)&&Jt(r[0])){t[n]=r.map(f=>e(f,o));return}d(r,i,e)})}function a(t,i){let e=[];return R(structuredClone(t),i,(n,r)=>(e.push({folder:r,name:n}),n)),e}export{a as n,R as t};
-//# debugId=0f1c96dd-52be-5726-87ff-6d394ad9ea4f
-//# sourceMappingURL=chunk-B5_Ye3NZ2.js.map

@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/button-quit/%3Cno source%3E", "src/app/components/button-quit/button-quit.component.scss", "src/app/components/button-quit/button-quit.component.scss"],
-  "sourcesContent": [null, ":host {\n  @apply w-full;\n}\n", ":host {\n  @apply w-full;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvYnV0dG9uLXF1aXQvYnV0dG9uLXF1aXQuY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRSIsInNvdXJjZXNDb250ZW50IjpbIjpob3N0IHtcbiAgQGFwcGx5IHctZnVsbDtcbn1cbiJdfQ== */"],
-  "mappings": "ACAA,MACE,MAAA,ICCD",
-  "names": []
-}

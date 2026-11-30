@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/slot-equipment/%3Cno source%3E", "src/app/components/slot-equipment/slot-equipment.component.scss", "src/app/components/slot-equipment/slot-equipment.component.scss"],
-  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc2xvdC1lcXVpcG1lbnQvc2xvdC1lcXVpcG1lbnQuY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFFQTtFQUNFIiwic291cmNlc0NvbnRlbnQiOlsiQHJlZmVyZW5jZSAndGFpbHdpbmRjc3MnO1xuXG46aG9zdCB7XG4gIEBhcHBseSBibG9jaztcbn1cbiJdfQ== */"],
-  "mappings": "ACEA,MACE,QAAA,KCAD",
-  "names": []
-}

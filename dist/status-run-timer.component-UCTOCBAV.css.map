@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/status-run-timer/status-run-timer.component.scss", "src/app/components/status-run-timer/status-run-timer.component.scss"],
-  "sourcesContent": ["// Hard on/off steps, like an alarm clock that lost power, rather than a soft pulse.\n.run-timer-paused {\n  animation: run-timer-blink 2s steps(1, end) infinite;\n}\n\n@keyframes run-timer-blink {\n  0% {\n    opacity: 1;\n  }\n  75% {\n    opacity: 0;\n  }\n}\n", ".run-timer-paused {\n  animation: run-timer-blink 2s steps(1, end) infinite;\n}\n\n@keyframes run-timer-blink {\n  0% {\n    opacity: 1;\n  }\n  75% {\n    opacity: 0;\n  }\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvc3RhdHVzLXJ1bi10aW1lci9zdGF0dXMtcnVuLXRpbWVyLmNvbXBvbmVudC5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUNBO0VBQ0U7OztBQUdGO0VBQ0U7SUFDRTs7RUFFRjtJQUNFIiwic291cmNlc0NvbnRlbnQiOlsiLy8gSGFyZCBvbi9vZmYgc3RlcHMsIGxpa2UgYW4gYWxhcm0gY2xvY2sgdGhhdCBsb3N0IHBvd2VyLCByYXRoZXIgdGhhbiBhIHNvZnQgcHVsc2UuXG4ucnVuLXRpbWVyLXBhdXNlZCB7XG4gIGFuaW1hdGlvbjogcnVuLXRpbWVyLWJsaW5rIDJzIHN0ZXBzKDEsIGVuZCkgaW5maW5pdGU7XG59XG5cbkBrZXlmcmFtZXMgcnVuLXRpbWVyLWJsaW5rIHtcbiAgMCUge1xuICAgIG9wYWNpdHk6IDE7XG4gIH1cbiAgNzUlIHtcbiAgICBvcGFjaXR5OiAwO1xuICB9XG59XG4iXX0= */"],
-  "mappings": "AACA,CAAA,iBACE,UAAA,gBAAA,GAAA,MAAA,CAAA,CAAA,KAAA,QCAF,CDGA,WAHE,gBAIA,GACE,QAAA,CCAF,CDEA,IACE,QAAA,CCAF,CACF",
-  "names": []
-}

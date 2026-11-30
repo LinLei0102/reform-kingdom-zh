@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/card-status-crafting/%3Cno source%3E", "src/app/components/card-status-crafting/card-status-crafting.component.scss", "src/app/components/card-status-crafting/card-status-crafting.component.scss"],
-  "sourcesContent": [null, "@reference 'tailwindcss';\n\n:host {\n  @apply block pointer-events-auto;\n}\n", "@reference 'tailwindcss';\n:host {\n  @apply block pointer-events-auto;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvY2FyZC1zdGF0dXMtY3JhZnRpbmcvY2FyZC1zdGF0dXMtY3JhZnRpbmcuY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFFQTtFQUNFIiwic291cmNlc0NvbnRlbnQiOlsiQHJlZmVyZW5jZSAndGFpbHdpbmRjc3MnO1xuXG46aG9zdCB7XG4gIEBhcHBseSBibG9jayBwb2ludGVyLWV2ZW50cy1hdXRvO1xufVxuIl19 */"],
-  "mappings": "ACEA,MACE,eAAA,KAAA,QAAA,KCAD",
-  "names": []
-}

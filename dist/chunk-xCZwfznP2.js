@@ -1,3 +1,0 @@
-import{Ut as Um,Vt as TT,hn as ZD,r as $m,ui as sj}from"./chunk-DPr5EWiO.js";import{o as Ji}from"./chunk-8Ol7U0jQ.js";import{f as Te}from"./chunk-Da7hflsv.js";var r=class n{name=sj.required();src=TT(()=>Te(this.name()));static ɵfac=function(e){return new(e||n)};static ɵcmp=ZD({type:n,selectors:[[`app-icon-kingdom`]],inputs:{name:[1,`name`]},decls:1,vars:1,consts:[[`width`,`64`,`height`,`64`,`alt`,``,3,`ngSrc`]],template:function(e,d){e&1&&Um(0,`img`,0),e&2&&$m(`ngSrc`,d.src())},dependencies:[Ji],encapsulation:2})};export{r as t};
-//# debugId=b1422026-06b2-5099-864d-3436441afe14
-//# sourceMappingURL=chunk-xCZwfznP2.js.map

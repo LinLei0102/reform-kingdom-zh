@@ -15,7 +15,8 @@ fs.writeFileSync(path.join(OUT, "en.json"), JSON.stringify(en));
 // 加载翻译引擎
 const DICT = JSON.parse(fs.readFileSync("zh/dict/dom.zh.json", "utf8"));
 const I18N = fs.existsSync("zh/dict/i18n.zh.json") ? JSON.parse(fs.readFileSync("zh/dict/i18n.zh.json", "utf8")) : {};
-const layerSrc = fs.readFileSync("zh/layer.js", "utf8");
+const LAYER = fs.existsSync("zh/layer.js") ? "zh/layer.js" : "archive/dom-layer/src/runtime/layer.js";
+const layerSrc = fs.readFileSync(LAYER, "utf8");
 const seg = layerSrc.slice(layerSrc.indexOf("var MON ="), layerSrc.indexOf("function translate"));
 let RULES = [];
 function tr(v, dep) {

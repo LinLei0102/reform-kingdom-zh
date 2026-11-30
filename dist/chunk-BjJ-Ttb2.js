@@ -1,3 +1,0 @@
-import{Xt as Um,Y as Ki,jt as Rl,wt as QD}from"./chunk-eUAjBGCm.js";import{t as p}from"./chunk-CQVi5J6i.js";import{n as F}from"./chunk-J0ayvtRl.js";var m=class e{static ɵfac=function(n){return new(n||e)};static ɵcmp=QD({type:e,selectors:[[`app-icon-unknown`]],decls:2,vars:0,consts:[[`name`,`gameHelp`,`size`,`nav`,1,`opacity-50`]],template:function(n,r){n&1&&(Ki(0,`app-slot-icon-blank`),Um(1,`app-icon`,0),Rl())},dependencies:[p,F],encapsulation:2})};export{m as t};
-//# debugId=b03f7534-b4ec-513a-91ee-be25b120cabf
-//# sourceMappingURL=chunk-BjJ-Ttb2.js.map

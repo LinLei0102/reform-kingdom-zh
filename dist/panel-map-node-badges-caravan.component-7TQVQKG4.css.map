@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/components/panel-map-node-badges-caravan/panel-map-node-badges-caravan.component.scss", "src/app/components/panel-map-node-badges-caravan/panel-map-node-badges-caravan.component.scss"],
-  "sourcesContent": [":host {\n  display: contents;\n}\n", ":host {\n  display: contents;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyJmaWxlOi8vL29wdC9idWlsZGhvbWUvcmVwby9zcmMvYXBwL2NvbXBvbmVudHMvcGFuZWwtbWFwLW5vZGUtYmFkZ2VzLWNhcmF2YW4vcGFuZWwtbWFwLW5vZGUtYmFkZ2VzLWNhcmF2YW4uY29tcG9uZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRSIsInNvdXJjZXNDb250ZW50IjpbIjpob3N0IHtcbiAgZGlzcGxheTogY29udGVudHM7XG59XG4iXX0= */"],
-  "mappings": "AAAA,MACE,QAAA,QCCF",
-  "names": []
-}

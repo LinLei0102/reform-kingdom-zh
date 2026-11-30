@@ -1,89 +1,144 @@
-# re:Form Kingdom 简体中文汉化
+# re:Form Kingdom 简体中文
 
-> 网页游戏 [re:Form Kingdom](https://reformkingdom.felfhenor.com/game) 的非官方简体中文汉化层。
-> 已获原作者 Felfhenor 授权发布。
+[re:Form Kingdom](https://reformkingdom.felfhenor.com/) 的简体中文翻译，以**官方 i18n 模组**形式发布。
 
-**在线试玩**：https://linlei0102.github.io/reform-kingdom-zh/
+游戏的文本系统在 v0.18 改为 i18n 键驱动，本项目随之从「运行时 DOM 覆盖层」切换到官方模组体系。
+旧方案已归档在 [`archive/dom-layer/`](archive/dom-layer/)。
 
-## 功能
+---
 
-| 层 | 内容 | 覆盖率 |
-| --- | --- | --- |
-| 数据层 | 物品、技能、区域、遭遇等长文本 | 100% |
-| 界面层 | 页面全部显示文本（DOM 运行时替换） | 100% |
-| 地图标签 | WebGL 画布上的地名与状态（字形动态渲染） | 100% |
-| 更新日志 | 33 个版本 735 条记录 | 100% |
+## 安装
 
-词条规模：界面 **5,500+** 条、数据 **1,436** 条、句式规则 **400+** 条。
+1. 下载 **[reform-kingdom-zh-cn.zip](https://github.com/LinLei0102/reform-kingdom-zh/raw/master/dist-mod/reform-kingdom-zh-cn.zip)**
+2. 游戏主页 → **Mods** → **Import Mod**，选择该 zip
+3. **选项** → 语言改为「简体中文」
 
-## 特性
+模组作为语言生效，不需要加入某一轮游戏，**不影响存档**。
 
-- **运行时汉化层**：不改动游戏逻辑，跟版成本低
-- **中文搜索**：冒险日志、图鉴、配方搜索支持直接输入中文（内部反查英文原文）
-- **装备名合成**：程序生成的复合名（`Golden Miremetal Pristine Ring`）按词块拼装，335/335 全覆盖
-- **中文英雄名**：输入框已适配，附带字符安全过滤，不影响存档读取
-- **增量跟版**：游戏更新后四步重建，只补新增词条
+## 在线版
 
-## 部署
+<https://linlei0102.github.io/reform-kingdom-zh/>
 
-`dist/` 是完整的静态站点，可直接托管：
+浏览器直接玩，打开即中文。（该版本由 i18n 语言包驱动，与本地模组互不影响。）
+
+---
+
+## 翻译覆盖
+
+```
+ui        2036 / 2044   界面文本（余下 8 条为 {{ }} 纯占位模板与品牌名）
+nodes      132 / 132    地图节点名
+content   4758 字段     内容文本（36 个类型）
+```
+
+游戏内的 **Mods → Check Translation** 可以自行核对：
+
+| 检查项 | 结果 |
+| --- | --- |
+| Missing（缺失） | **0** |
+| Out of date（英文已变更） | **0** |
+| Same as English | **8**（有意保留） |
+
+保留英文的 8 条：
+
+```
+equipment.affixedName            {{ prefixes }} {{ base }} {{ suffixes }}
+skill.kindWithElements           {{ elements }} {{ kind }}
+log.itemDrop.one / .other        {{ count }}x {{ item }}
+combatOrder.withCondition        {{ action }} {{ condition }}
+jobAbility.descriptionWithStacking  {{ description }} {{ stacking }}
+enum.elementCombination.Steam    Steam
+buttonConnect.discord            Discord
+```
+
+这些是拼接模板和品牌名，翻译会破坏组合逻辑。
+
+---
+
+## 仓库结构
+
+```
+mod/zh-CN/              生成的翻译模组（可直接压缩上传 mod.io）
+  mod.yml               id / version / kind: i18n
+  i18n/language.yml     locale: zh-CN
+  i18n/ui.yml           界面文本
+  i18n/nodes.yml        地图节点
+  i18n/content/*.yml    内容文本（36 个类型）
+
+zh/dict/                翻译数据源
+  i18n.zh.json          模板译文（英文 -> 中文）
+  data.zh.json          内容字段译文（kind|id|field）
+  dom.zh.json           UI 词条（旧覆盖层沿用，模组构建时也会读取）
+  changelog.zh.json     更新日志译文
+
+tools/                  构建脚本
+  mirror.mjs            镜像上游静态资源 -> site/
+  build-lang.mjs        生成静态站语言包 -> site/json/i18n/
+  build-i18n-content.mjs  合成 content / nodes 段
+  build-mod.mjs         生成 mod/zh-CN/
+  build-static.mjs      生成可部署静态站 -> dist/
+  check-translation.mjs 本地版 Check Translation
+  import-i18n.mjs       官方语言文件回灌到字典
+
+modkit/                 官方 modkit（构建模组时的模板来源）
+archive/dom-layer/      已退役的 DOM 覆盖层（归档）
+dist-mod/               发布用的模组 zip
+```
+
+---
+
+## 维护流程
+
+游戏更新时：
 
 ```bash
-# 本地预览
-node tools/serve-static.mjs dist 8099
-# 打开 http://127.0.0.1:8099
+# 1. 拉上游最新资源与 modkit
+node tools/mirror.mjs
+curl -L -o modkit.zip https://github.com/felfhenor/reform-kingdom/releases/latest/download/reform-modkit.zip
+# 解压覆盖 modkit/
+
+# 2. 对比新模板，补齐新增/变更的键
+node tools/build-mod.mjs          # 会打印覆盖率
+node tools/check-translation.mjs  # 本地版 Check Translation
+
+# 3. 补齐缺失译文后重建
+node tools/build-mod.mjs
+node tools/build-lang.mjs .cache/en.json
+node tools/build-static.mjs
 ```
 
-### GitHub Pages
+### 覆盖率怎么看
 
-推送后在仓库 Settings → Pages 选择分支根目录即可。`dist/index.html` 已使用相对路径 `base href="./"`，子路径部署无需额外配置；路由为 hash 模式，亦无需 SPA fallback。
-
-### Cloudflare Pages / Netlify
-
-构建命令留空，输出目录填 `dist`。
-
-## 目录结构
+`build-mod.mjs` 输出：
 
 ```
-dist/            可直接部署的静态站点（含汉化）
-zh/
-  layer.js       运行时汉化层（DOM + 规则引擎 + 画布钩子）
-  dict/
-    dom.zh.json      界面词条
-    data.zh.json     数据层词条
-    changelog.zh.json 更新日志词条
-tools/
-  mirror.mjs     全量镜像上游静态资源 → site/
-  reapply.mjs    重新注入翻译钩子到 bundle（chunk 名会变）
-  sync.mjs       抽取候选文本并对齐词条
-  build-static.mjs  生成 dist/
-  changelog.mjs  生成中文更新日志
-  serve-static.mjs  本地静态预览
-server/          本地开发代理（可选，用于回源与未命中收集）
+ui.yml       2036/2044 已译
+nodes.yml    132/132 已译
+content      2135 条，name 0，description 4758
 ```
 
-## 跟版流程
+`ui.yml` 的分母是模板总键数，分子是命中译文的键数。差距通常意味着新版本加了键。
 
-```bash
-node tools/mirror.mjs      # 1. 拉取上游最新资源
-node tools/reapply.mjs     # 2. 重新注入 bundle 钩子
-node tools/sync.mjs        # 3. 对齐词条（列出新增待译）
-node tools/build-static.mjs # 4. 生成可部署的 dist/
-```
+`check-translation.mjs` 输出与游戏内 Check Translation 一致的三类问题：缺失、英文已变更、仍为英文。
 
-注入点靠**内容特征**定位，不写死文件名（chunk 带内容 hash，每次构建都会变）。同一逻辑可能被打进多个 chunk，脚本会遍历全部副本。
+---
 
 ## 已知限制
 
-- mod.io 远端返回的模组描述由服务器提供，无法汉化
-- 玩家自制模组的文本不翻译
-- 品牌名（`re:Form Kingdom`）保留原文
+| 限制 | 原因 |
+| --- | --- |
+| 搜索框需输入英文 | 搜索谓词比对数据里的 `name`，模组无法改代码。搜索框占位文本已注明「按英文名称…搜索」 |
+| 已写入日志的文本不回溯 | 冒险日志的字符串在写入那一刻翻译，中途切换语言不会重译（引擎行为） |
+| mod.io 远端描述不译 | 模组在 mod.io 上的介绍由平台返回，不在 i18n 范围内 |
+
+中文搜索在归档的 DOM 层方案里有实现，见 [`archive/dom-layer/docs/SEARCH.md`](archive/dom-layer/docs/SEARCH.md)。
+
+---
 
 ## 致谢
 
-- 游戏作者 **Felfhenor**：允许发布本地化版本
-- 译者：本项目贡献者
+翻译、构建脚本与仓库维护：[LinLei0102](https://github.com/LinLei0102)。
 
-## 许可
+游戏与其 i18n 体系：[felfhenor](https://github.com/felfhenor/reform-kingdom)。作者在 v0.18 系列里持续配合修正模板问题。
 
-汉化层代码与译文采用 MIT 许可。游戏本体版权归原作者所有，本仓库不分发游戏源文件。
+游戏内容版权归 Felfhenor 所有；本仓库仅包含翻译数据与构建脚本，不含游戏原始资源。

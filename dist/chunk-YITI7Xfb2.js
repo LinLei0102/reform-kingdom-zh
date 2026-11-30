@@ -1,3 +1,0 @@
-import{An as b,Wn as eb,nn as Wr}from"./chunk-DPr5EWiO.js";import{a as be,i as Pe}from"./chunk-wOHPLQIV.js";var f=class o{constructor(){let t=b(be,{optional:!0}),e=b(Wr).nativeElement;t&&Pe(`confirm`,()=>{t(e.getBoundingClientRect())},{element:e,enabled:()=>document.activeElement===e,label:`Type`})}static ɵfac=function(e){return new(e||o)};static ɵdir=eb({type:o,selectors:[[`input`,`ffKeyboard`,``],[`textarea`,`ffKeyboard`,``]]})};export{f as t};
-//# debugId=434cc887-1c7a-5a5a-96ac-b0c61832e26e
-//# sourceMappingURL=chunk-YITI7Xfb2.js.map
