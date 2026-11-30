@@ -1,0 +1,3 @@
+import{a as F,h as U}from"./chunk-CC04AV9_.js";var f={};function m(r,o,n){let t=2166136261;for(let e=0;e<o;e++)t^=r[e].uid,t=Math.imul(t,16777619),t>>>=0;return f[t]||l(r,o,t,n)}function l(r,o,n,t){let e={},i=0;for(let u=0;u<t;u++){let d=u<o?r[u]:F.EMPTY.source;e[i++]=d.source,e[i++]=d.style}let c=new U(e);return f[n]=c,c}export{m as t};
+//# debugId=95215b86-97a1-50fa-9ea0-e35071b8e117
+//# sourceMappingURL=chunk-DRf3Sves2.js.map

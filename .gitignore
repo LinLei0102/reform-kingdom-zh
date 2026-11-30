@@ -1,7 +1,5 @@
-# 构建产物
-/dist/
+# 上游镜像（可重新拉取）
 /site/
-/modkit-new/
 
 # 外部 clone
 /reform-kingdom-src/

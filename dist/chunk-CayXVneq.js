@@ -1,0 +1,3 @@
+import{L as Ay,Lc as YN,_o as Ri,ag as vi,c_ as yr,g_ as zN,jo as SP}from"./chunk-DtF9QpJm.js";import{Xt as b,a as Ao,xt as U}from"./chunk-txcNcFMC.js";import{t as E}from"./chunk-Bnyit0Nd.js";function c(o){return!!vi(o)||!!Ri(o)}function l(){let o=zN();if(o){let e=yr(o);if(e&&c(e))return e}return SP()}function I(){let o=b(),e=l();return!!o&&!!e&&o.nodeName===e.nodeName}function p(o){let e=YN()[o];return!e||e.firstVisitedAtTick===void 0?!1:U(o)>=2}function O(o){let e=vi(o);return e?p(e.id):Ri(o)?E(o.nodeName)&&Ao(o.nodeName):!1}function W(o){if(!o)return;let e=yr(o);if(!(!e||!c(e)))return o}export{l as i,O as n,W as r,I as t};
+//# debugId=eda2e019-e5f7-5cb7-a554-622bde8fc62b
+//# sourceMappingURL=chunk-CayXVneq.js.map
