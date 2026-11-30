@@ -61,6 +61,9 @@ const uiOut = uiLines.map((ln) => {
   const m = ln.match(/^(\s+)([A-Za-z0-9_.\- ]+):\s?(.*)$/);
   if (!m) return ln;
   const [, ind, key, rawVal] = m;
+  // museum.unmetTrader：模板(`an unmet {{ category }} trader`) 与运行时英文(`an unmet trader`) 占位符不一致，
+  // 任何一侧翻译都会触发占位符校验 error 而导致整包失效，故该条不输出、回退游戏英文。
+  if (key === "unmetTrader") return null;
   const val = rawVal.replace(/^["']|["']$/g, "");
   if (!val) return ln;
   stat.ui++;
@@ -69,7 +72,7 @@ const uiOut = uiLines.map((ln) => {
   return ind + key + ": " + yq(t);
 });
 fs.mkdirSync(path.join(OUT, "i18n/content"), { recursive: true });
-fs.writeFileSync(path.join(OUT, "i18n/ui.yml"), uiOut.join("\n"));
+fs.writeFileSync(path.join(OUT, "i18n/ui.yml"), uiOut.filter((l) => l !== null).join("\n"));
 
 // 2. nodes.yml：平坦 key: value
 const nodeLines = fs.readFileSync(path.join(MODKIT, "i18n/nodes.yml"), "utf8").split("\n");
