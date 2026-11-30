@@ -81,7 +81,7 @@ Healing:
     name: Healing
     description: The party is recovering from a difficult battle.
 Idle:
-  name: 闲置
+  name: 空闲
   description: 英雄们闲置休息，缓慢恢复生命与能量。
   _en:
     name: Idle

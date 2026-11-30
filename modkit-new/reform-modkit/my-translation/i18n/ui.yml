@@ -63,11 +63,11 @@ mods:
   noModsInstalledYet: No mods installed yet.
   addThisModTo: Add This Mod to Your Run?
   yourCurrentRunWill: Your current run will need this mod from now on. It can be updated later, but cannot be removed from this run.
-  yesAddIt: Yes, add it
-  noCancel: No, cancel
+  yesAddIt: Yes, Add It
+  noCancel: No, Cancel
   removeThisMod: Remove This Mod?
   anySavefileThatUses: Any savefile that uses it won't load until it's installed again.
-  yesRemoveIt: Yes, remove it
+  yesRemoveIt: Yes, Remove It
   couldNotInstallThat: Could not install that mod. {{ errors }}
   modInstalled: Mod installed.
   couldNotAddThat: Could not add that mod. {{ failures }}
@@ -82,6 +82,7 @@ mods:
   couldNotReadZip: 'Could not read that zip: {{ error }}'
   actions: Actions
   viewOnModIo: View on mod.io
+  noKeepIt: No, Keep It
 duration:
   shortHours: '{{ count }}h'
   shortMinutes: '{{ count }}m'
@@ -478,6 +479,32 @@ enum:
     Raid: Raid
     Achievement: Achievement
     Miscellaneous: Miscellaneous
+  desktopNotificationKind:
+    Alerts: Alerts
+    Raids: Raids
+    Progress: Progress
+    Achievements: Achievements
+  monsterType:
+    Humanoid: Humanoid
+    Demon: Demon
+    Amalgamation: Amalgamation
+    Insect: Insect
+    Beast: Beast
+    Spirit: Spirit
+    Forgetter: Forgetter
+  affixPosition:
+    Prefix: Prefix
+    Suffix: Suffix
+  remembranceCategory:
+    Collectibles: Collectibles
+    Materials: Materials
+    Equipment: Equipment
+    Bestiary: Bestiary
+    Workers Rescued: Workers Rescued
+    Shrine Development: Shrine Development
+    Outpost Development: Outpost Development
+    Gather Location Development: Gather Location Development
+    Tasks: Tasks
 badgeSkillPoints:
   sp: '{{ sp }} SP'
   spAvailable: '{{ sp }} SP available'
@@ -500,20 +527,20 @@ buttonQuit:
   quit: Quit
   quitReFormKingdom: Quit re:Form Kingdom?
   booWillMissYou: Boo will miss you!
-  yesQuitGame: Yes, quit game
-  noCancel: No, cancel
+  yesQuitGame: Yes, Quit Game
+  noCancel: No, Cancel
 buttonRunEnd:
   finishThisRun: Finish This Run
   endRun: End Run
-  noKeepPlaying: No, keep playing
+  noKeepPlaying: No, Keep Playing
   finishRun: Finish Run
   abandonRun: Abandon Run
   finishThisRun2: Finish This Run?
   abandonThisRun: Abandon This Run?
   thisRunIsAdded: This run is added to your Legacy as completed, and your savefile is reset so you can start a new one.
   thisRunIsAdded2: This run is added to your Legacy as abandoned, and your savefile is reset. This cannot be undone.
-  yesFinishRun: Yes, finish run
-  yesAbandonRun: Yes, abandon run
+  yesFinishRun: Yes, Finish Run
+  yesAbandonRun: Yes, Abandon Run
 buttonSavefileExport:
   export: Export
 buttonSavefileImport:
@@ -535,7 +562,10 @@ buttonWishlist:
   wishlistOnSteam: Wishlist on Steam
 buttonWorldNodeDevelop:
   develop: Develop
-  thisIsFullyDeveloped: This {{ subject }} is fully developed
+  fullyDeveloped:
+    location: This location is fully developed
+    shrine: This shrine is fully developed
+    outpost: This outpost is fully developed
   currentlyDeveloping: Currently developing ({{ remaining }})
   developFor: Develop for
 cardAchievement:
@@ -558,6 +588,12 @@ cardRunLost:
   endTheRunTo: End the run to add it to your Legacy.
 cardStatusCombatant:
   lv: Lv.
+  miss: Miss
+  block: Block
+  ep: '{{ amount }} EP'
+  exp: +{{ amount }} EXP
+  weak: WEAK
+  resist: RESIST
 cardStatusCrafting:
   remaining: remaining
 cardStatusTutorialUnlock:
@@ -565,6 +601,7 @@ cardStatusTutorialUnlock:
 cardStatusWorkerIdle:
   atTheDuchy: At the Duchy
   waitingForMaterials: Waiting for Materials
+  idle: Idle
 cardStatusWorkerLevelup:
   readyToLevelUp: Ready to Level Up
   needGold: Need {{ cost }} gold
@@ -633,8 +670,8 @@ gamePlayDecree:
   pinnedToTheTop: Pinned to the top until the party leaves.
   returnHomeAndHeal: Return home ({{ homeDisplayName }}) and heal
   removeThisClause: Remove This Clause?
-  yesRemoveIt: Yes, remove it
-  noKeepIt: No, keep it
+  yesRemoveIt: Yes, Remove It
+  noKeepIt: No, Keep It
   theDuchy: the Duchy
   gatherMaterial: Gather Material
   gatherFromLocation: Gather from Location
@@ -744,11 +781,15 @@ modalPlayKingdomReclass:
   reclassAllChangedHeroes: Reclass All Changed Heroes?
   reclassAllWarning: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold.
   reclassAllWarningUnsavedRegalia: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold. Some heroes have unsaved regalia changes.
+  yesReclassThem: Yes, Reclass Them
+  noCancel: No, Cancel
 modalRaidDefense:
   requestedDefenses: Requested Defenses
   noTownsCurrentlyNeed: No towns currently need defending.
   lv: Lv. {{ level }}
   youAreHere: You Are Here
+  assaulters: Assaulters
+  defenders: Defenders
 modalRemembrance:
   remembrance: Remembrance
   allThatTheKingdom: All that the kingdom has yet to remember.
@@ -773,14 +814,23 @@ modalTownMaterialSale:
   youBought: You bought {{ name }}{{ qtyLabel }}!
   town: Town
 modalTradeQuantity:
-  'yes': 'Yes'
   cancel: Cancel
   confirm: Confirm
   andTraderScrip: '{{ gold }} and {{ scrip }} Trader Scrip'
-  howManyWouldYou: How many {{ name }} would you like to {{ verb }}? ({{ price }} each)
+  howManyBuy: How many {{ name }} would you like to buy? ({{ price }} each)
+  howManySell: How many {{ name }} would you like to sell? ({{ price }} each)
+  buyOneFor: Buy {{ name }} for {{ price }}?
+  sellOneFor: Sell {{ name }} for {{ price }}?
+  buyMax: Buy Max ({{ count }})
+  sellMax: Sell Max ({{ count }})
+  gold: '{{ gold }}g'
+  yesBuyIt: Yes, Buy It
+  yesSellIt: Yes, Sell It
+  noCancel: No, Cancel
 modalTrainerVisit:
   train: Train
   thisTrainerDoesnT: This trainer doesn't teach {{ selectedJobName }} heroes.
+  hero: hero
   trainer: Trainer
 navbar:
   world1: World [1]
@@ -806,8 +856,8 @@ navbar:
   goBackQ: Go Back [Q]
   openMenuEsc: Open Menu [ESC]
   goBackToMain: Go Back to Main Menu?
-  yesGoBack: Yes, go back
-  noStayHere: No, stay here
+  yesGoBack: Yes, Go Back
+  noStayHere: No, Stay Here
   gamePaused: Game Paused
   resume: Resume
   quitToMainMenu: Quit to Main Menu
@@ -825,8 +875,8 @@ overlayCombatOrders:
   previouslyUsedSkillsHave: Previously-used skills have a unique highlight color. Press enter to choose it again. If the previously-selected target doesn't exist, a new one will be chosen automatically.
   fleeThisFight: Flee This Fight?
   yourHeroesSkipThe: Your heroes skip the rest of this round and try to escape after it. If they all fall before then, it'll be game over.
-  yesFlee: Yes, flee
-  noKeepFighting: No, keep fighting
+  yesFlee: Yes, Flee
+  noKeepFighting: No, Keep Fighting
 pagePagedGrid:
   previousPage: Previous Page
   page: Page
@@ -846,6 +896,8 @@ panelCombatScene:
   combatOver: Combat Over
   thePartyEscaped: The party escaped.
   theGameIsPaused: The game is paused.
+  weak: WEAK
+  resist: RESIST
 panelEquipmentPicker:
   heroes: Heroes
   armory: Armory
@@ -881,8 +933,8 @@ panelHeroCombatOrders:
   remove: Remove
   orders: Orders
   removeThisClause: Remove This Clause?
-  yesRemoveIt: Yes, remove it
-  noKeepIt: No, keep it
+  yesRemoveIt: Yes, Remove It
+  noKeepIt: No, Keep It
   always: Always
   myHealth: My Health %
   myEnergy: My Energy %
@@ -920,14 +972,14 @@ panelHeroEquipment:
   regalias: Regalias
   updateThisRegalia: Update This Regalia?
   itWillBeOverwritten: It will be overwritten with this hero's current gear, combat orders and burst skill.
-  yesUpdateIt: Yes, update it
-  cancel: Cancel
+  yesUpdateIt: Yes, Update It
   someOfThisRegalia: Some of this regalia's gear is unavailable.
   currentRegalia: Current regalia.
   promoteAHeroTo: Promote a hero to be higher in the party order. This must be done at the Duchy.
   demoteAHeroTo: Demote a hero to be lower in the party order. This must be done at the Duchy.
   optimizeThisHerosGear: Optimize this hero's gear. This cannot be done in combat.
   changeTheBurstSkill: Change the burst skill for this hero. This cannot be done in combat.
+  noCancel: No, Cancel
 panelHeroEquipmentEquipment:
   gear: Gear
   unequip: Unequip
@@ -970,6 +1022,7 @@ panelKingdomNav:
   kingdom: Kingdom
   lvItemsCraftingRemaining: '{{ label }} Lv. {{ level }} ({{ units }} items crafting, {{ remaining }} remaining)'
   idleWorkers: '{{ label }} ({{ idle }} idle)'
+  lvIdle: '{{ label }} Lv. {{ level }} (idle)'
 panelKingdomWorkersAssignmentCraft:
   crafting: Crafting
   onReturn: On Return
@@ -1012,13 +1065,13 @@ panelKingdomWorkshopInfuse:
   noInfusableMaterialsOwned: No infusable materials owned.
   thisItemHasNo: This item has no infusion slots.
   infuseThisSlot: Infuse This Slot?
-  yesInfuseIt: Yes, infuse it
-  cancel: Cancel
+  yesInfuseIt: Yes, Infuse It
   thisSlotIsAlready: '{{ base }} This slot is already infused - doing this will replace it, and the existing items will not be refunded.'
   equippedGearCannotBe: Equipped gear cannot be infused in combat.
   selectASlotTo: Select a slot to choose what to infuse into it.
   infuseForCost: Infuse {{ material }} for {{ cost }}g?
   thisMaterial: this material
+  noCancel: No, Cancel
 panelKingdomWorkshopReforge:
   reforge: Reforge
   affixes: Affixes
@@ -1027,11 +1080,11 @@ panelKingdomWorkshopReforge:
   reforgingMayDestroyGems: Reforging may destroy gems in sockets added by affixes.
   youCannotAffordThis: You cannot afford this reforge.
   reforgeThisItem: Reforge This Item?
-  yesReforgeIt: Yes, reforge it
-  cancel: Cancel
+  yesReforgeIt: Yes, Reforge It
   equippedGearCannotBe: Equipped gear cannot be reforged in combat.
   rerollDestroysGems: Its affixes will be rerolled and the current ones lost. Gems in sockets added by affixes may be destroyed; other infusions are kept.
   rerollKeepsInfusions: Its affixes will be rerolled and the current ones lost. Infusions are kept.
+  noCancel: No, Cancel
 panelMapNode:
   continuouslyFarmThisLocation: Continuously farm this location until your party leaves.
   autoFarm: Auto Farm
@@ -1192,7 +1245,6 @@ panelOptionsSavefile:
   thisCannotBeUndone: This cannot be undone. You really want to make sure you want to do this. You will not be able to get this back!
   resetUnreadableBackups2: Reset Unreadable Backups?
   backupsThatCanT: Backups that can't be read will be permanently cleared so new ones can be made. Backups that can still be read are kept.
-  reset: Reset
   restoreBackup: Restore Backup?
   yourCurrentSavefileWill: Your current savefile will be backed up first, then replaced with this backup.
   couldNotOpenThe: Could not open the logs folder.
@@ -1203,6 +1255,11 @@ panelOptionsSavefile:
   beforeRestoring: Before Restoring
   duringPlay: During Play
   beforeModChanges: Before Mod Changes
+  yesDeleteIt: Yes, Delete It
+  noKeepIt: No, Keep It
+  yesResetThem: Yes, Reset Them
+  yesRestoreIt: Yes, Restore It
+  noCancel: No, Cancel
 panelOptionsUi:
   gameplay: Gameplay
   runInBackground: Run in Background
@@ -1216,6 +1273,7 @@ panelOptionsUi:
   stopsTheReminderThat: Stops the reminder that appears after your party loses several fights in a row.
   adventureLogOverlay: Adventure Log Overlay
   messages: '{{ kind }} Messages'
+  fps: '{{ fps }} FPS'
   display: Display
   displayMode: Display Mode
   f11OrAltEnter: F11 or Alt+Enter also toggles fullscreen.
@@ -1258,8 +1316,8 @@ panelPlayKingdomTradeskill:
   noRecipesAvailableYet: No recipes available yet.
   removeFromQueue: Remove from Queue?
   thisWillRemoveThe: This will remove the item from the queue. Unused materials will be refunded.
-  yesRemoveIt: Yes, remove it
-  noKeepIt: No, keep it
+  yesRemoveIt: Yes, Remove It
+  noKeepIt: No, Keep It
   notConsumed: '{{ name }} (not consumed)'
   chanceToGainTradeskill: '{{ xpChanceTier }} - {{ xpChance }}% chance to gain tradeskill XP. This will reduce in probability as your tradeskill level gets higher.'
   youCanTCraft: You can't craft this until {{ tradeskill }} Lv. {{ minTradeskillLevel }}.
@@ -1281,6 +1339,8 @@ panelTownRaid:
   noRaidIsCurrently: No raid is currently threatening this town.
   couldNotMitigateThe: Could not mitigate the raid on {{ name }}.
   couldNotEngageThe: Could not engage the raid on {{ name }}.
+  assaulters: Assaulters
+  defenders: Defenders
 panelTownShop:
   shop: Shop
   materials: Materials
@@ -1318,16 +1378,18 @@ playHeroesRegalia:
   renameRegalia: Rename Regalia
   cancel: Cancel
   replaceThisSkillTree: Replace This Skill Tree?
-  equipAnyway: Equip Anyway
   removeThisRegalia: Remove This Regalia?
   gearTheHeroIs: Gear the hero is wearing stays equipped. Stored gear only this regalia uses returns to the armory.
-  yesRemoveIt: Yes, remove it
+  yesRemoveIt: Yes, Remove It
   sCurrentSkillTree: '{{ name }}''s current skill tree isn''t saved in any regalia. Equipping "{{ name2 }}" replaces it, and rebuilding it later would cost a Memory Flux.'
   someOfThisRegalia: Some of this regalia's gear is unavailable.
   setThisRegaliaAs: Set this regalia as active. This cannot be done in combat.
   itemGone: This item is no longer available. It may have been sold or otherwise destroyed.
   itemUnequippable: This hero can no longer equip this item.
   itemDisplaced: Conflicts with another item in this regalia.
+  noKeepIt: No, Keep It
+  yesEquipAnyway: Yes, Equip Anyway
+  noCancel: No, Cancel
 playHeroesSkillTree:
   skillTree: Skill Tree
   confirm: Confirm
@@ -1343,10 +1405,10 @@ playHeroesSkillTree:
   saveChanges: Save Changes
   discardChanges: Discard Changes
   keepEditing: Keep Editing
-  yesResetIt: Yes, reset it
-  cancel: Cancel
+  yesResetIt: Yes, Reset It
   resetSSkillTree: Reset {{ name }}'s {{ name2 }} skill tree?
   thereIsNothingTo: There is nothing to reset.
+  noCancel: No, Cancel
 playKingdomArmory:
   armory: Armory
   sell: Sell
@@ -1360,16 +1422,22 @@ playKingdomArmory:
   equipThese: Equip These
   noHeroCouldEquip: No hero could equip any of those items.
   thisCannotBeDone: This cannot be done in combat.
+  searchByNameOr: Search by name or description...
+  noEquipmentFound: No equipment found.
+  sellConfirm: Are you sure you want to sell {{ count }} items for {{ gold }} gold?
+  yesSellThem: Yes, Sell Them
+  noCancel: No, Cancel
 playKingdomAstralprojector:
+  undiscoveredMaterial: A material yet to be discovered.
   astralProjector: Astral Projector
   cast: Cast
   noSpellsHaveBeen: No spells have been unlocked yet.
   overwriteActiveSpell: Overwrite Active Spell?
-  yesCastIt: Yes, cast it
-  cancel: Cancel
+  yesCastIt: Yes, Cast It
   youVeCast: You've cast {{ spell }}!
   castingThisWillEnd: Casting this will end {{ spell }}. Continue?
   theActiveSpell: the active spell
+  noCancel: No, Cancel
 playKingdomBestiary:
   bestiary: Bestiary
   searchByNameDrop: Search by name, drop, or location...
@@ -1425,6 +1493,15 @@ playKingdomColosseum:
   wins: Wins
   stalemates: Stalemates
   simulateCount: Simulate {{ count }}
+  chooseHowManyFights: Choose how many fights to simulate
+  fightButton: Fight
+  chooseHowToFight: Choose how to fight
+  jobLevel: Lv. {{ level }}
+  chosen: Chosen
+  equipped: Equipped
+  onOwner: On {{ owner }}
+  noEquippableItemsAvailable: No equippable items available for this slot.
+  spRemaining: '{{ treeSp }} SP remaining'
 playKingdomCommissions:
   commissions: Commissions
   nextCommissionsIn: Next Commissions in {{ resetLabel }}
@@ -1468,8 +1545,17 @@ playKingdomMuseum:
   equipment: Equipment
   notEnoughTraderScrips: Not enough Trader Scrips to unlock this recipe.
   recipeUnlocked: Recipe "{{ name }}" unlocked!
+  searchByNameDescription: Search by name, description, or location...
+  noCollectiblesFound: No collectibles found.
+  museum: Museum
+  searchByNameOr: Search by name or location...
+  noRecipesFound: No recipes found.
+  noMaterialsFound: No materials found.
+  noEquipmentFound: No equipment found.
 playKingdomStorage:
   storage: Storage
+  searchByNameOr: Search by name or description...
+  noMaterialsFound: No materials found.
 playKingdomWorkers:
   quartermasterSAnnex: Quartermaster's Annex
   busy: '{{ busyCount }}/{{ total }} busy'
@@ -1501,7 +1587,8 @@ playKingdomWorkshop:
   reforge: Reforge
 rowCombatOrderClause:
   thisHeroNoLonger: This hero no longer knows this skill family.
-  notUsableWithThe: Not usable with the equipped weapon, or not the chosen burst skill.
+  notUsableWithThe: Not the chosen burst skill.
+  needsWeapon: Needs {{ weapons }} equipped to use this skill.
   dependsOnEquippedGear: Depends on equipped gear.
   thisSkillCanNever: This skill can never hit a valid target with this targeting.
   toggle: Toggle
@@ -1514,8 +1601,8 @@ rowDecreeClause:
   edit: Edit
   remove: Remove
   removeThisClause: Remove This Clause?
-  yesRemoveIt: Yes, remove it
-  noKeepIt: No, keep it
+  yesRemoveIt: Yes, Remove It
+  noKeepIt: No, Keep It
 rowEquipmentSellValue:
   sellValue: 'Sell value:'
 rowGatherYieldBonuses:
@@ -1627,6 +1714,8 @@ numberPopup:
   done: Done
 gamePlay:
   paused: Paused
+heroNames:
+  defaults: Jala, Spoorle, Jacks, Pertil, Matango, Chaed, Loen, Feysac, Guy, Artea, Cecil, Talinar, Koss, Regas, Drevigo, Ashur, Klein, Spoodles, Leon, Laeticia, Sophia, Moore, Wendel, Gaur, Jad
 gameSetupWorld:
   createYourHeroParty: Create Your Hero Party
   randomize: Randomize
@@ -1660,11 +1749,11 @@ home:
   analyticsOn: 'Analytics: On'
   analyticsOff: 'Analytics: Off'
   resetYourGame: Reset Your Game?
-  yesResetGame: Yes, reset game
-  noCancel: No, cancel
+  yesResetGame: Yes, Reset Game
+  noCancel: No, Cancel
   replaceYourSavefile: Replace Your Savefile?
   yourExistingSavefileCouldn: Your existing savefile couldn't be loaded. Starting a new game will overwrite it - try Recover Savefile first.
-  yesStartANew: Yes, start a new game
+  yesStartANew: Yes, Start a New Game
 icons:
   iconCatalog: Icon Catalog
   combatStats: Combat Stats
@@ -1700,7 +1789,8 @@ runSummary:
   thisRunBeganBefore2: This run began before seals were tracked, so only regions sealed in the last
   ofPlayCount: of play count.
   sealedAt: Sealed at
-  par: '{{ over }} par'
+  underPar: under par
+  overPar: over par
   notSealed: Not Sealed
   killedFel: Killed Fel
   baseScore: Base Score
@@ -1733,6 +1823,7 @@ colosseumRun:
 combatAnalyze:
   learnedTheStrengthsAnd: '**{{ caster }}** learned the strengths and weaknesses of **{{ target }}**!'
 combatDamage:
+  criticalHit: '**Critical hit (2x)!**'
   dodgesS: '**{{ target }}** dodges **{{ combatant }}**''s **{{ name }}**!'
   tookDamageInRetaliation: '**{{ combatant }}** took {{ damage }} damage in retaliation {{ combatant2 }}!'
   hasBeenDefeated: '**{{ target }}** has been defeated!'
@@ -1754,6 +1845,7 @@ combatManual:
   coolingDown: Cooling Down
   unavailable: Unavailable
   noValidTargets: No Valid Targets
+  needsWeapon: Needs {{ weapons }}
   theirSkill: their skill
   self: Self
   pickedWhenItFires: Picked when it fires
@@ -1874,6 +1966,7 @@ founderWhisper:
 modNewgame:
   yourEnabledModsCould: Your enabled mods could not be applied. This run will start without them. {{ errors }}
 savefileLoad:
+  demoOnlyImportsDemo: The demo can only import savefiles made in the demo.
   itHasNotBeen: '{{ reason }} It has not been overwritten - open Settings > Savefile to recover a backup.'
   couldNotBackUp: Could not back up your savefile before loading it. If this keeps happening, reset unreadable backups in Settings > Savefile.
   couldNotRestoreThe: 'Could not restore the backup from {{ backup }}: {{ failures }}'
@@ -2070,10 +2163,6 @@ worldNodeType:
     TeleportNode: Teleports
     CollectibleGate: Gates
 remembrance:
-  developmentName:
-    shrine: Shrine Development
-    outpost: Outpost Development
-    gathering: Gather Location Development
   overall: Overall
 kingdomNav:
   storage: Storage
@@ -2185,7 +2274,7 @@ skillTreeLayout:
   combatOrdersTurnedOff: Combat Orders that use a forgotten skill will be turned off.
   willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
 museum:
-  unmetTrader: an unmet trader
+  unmetTrader: an unmet {{ category }} trader
   craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})
   unknownTradeskill: Unknown
   unknownSource: Unknown
@@ -2193,6 +2282,7 @@ rumor:
   wordOfSomethingHidden: Word of something hidden in {{ name }}.
   sourceUnknown: Source Unknown
   fromUnmetTrader: 'From: an unmet trader in {{ regions }}'
+  fromTraders: 'From: {{ names }}'
   wordOfSomethingHiddenNowhere: Word of something hidden.
 savefileMods:
   missingMod: 'Missing mod: {{ ref }}'
@@ -2201,6 +2291,10 @@ savefileMods:
 savefileValidate:
   theSavefileIsNot: The savefile is not a game state.
   partyDataIsCorrupt: Party data is corrupt.
+  metadataMissing: Savefile metadata is missing.
+  gameIdMissing: Game id is missing.
+  clockMissing: Game clock is missing or corrupt.
+  worldMissing: World data is missing.
 taskClaim:
   claimedTheRewardFor: Claimed the reward for {{ name }}!
   claimedTheRewardsFor: Claimed the rewards for {{ count }} tasks!
@@ -2377,11 +2471,11 @@ _en:
   mods.noModsInstalledYet: No mods installed yet.
   mods.addThisModTo: Add This Mod to Your Run?
   mods.yourCurrentRunWill: Your current run will need this mod from now on. It can be updated later, but cannot be removed from this run.
-  mods.yesAddIt: Yes, add it
-  mods.noCancel: No, cancel
+  mods.yesAddIt: Yes, Add It
+  mods.noCancel: No, Cancel
   mods.removeThisMod: Remove This Mod?
   mods.anySavefileThatUses: Any savefile that uses it won't load until it's installed again.
-  mods.yesRemoveIt: Yes, remove it
+  mods.yesRemoveIt: Yes, Remove It
   mods.couldNotInstallThat: Could not install that mod. {{ errors }}
   mods.modInstalled: Mod installed.
   mods.couldNotAddThat: Could not add that mod. {{ failures }}
@@ -2396,6 +2490,7 @@ _en:
   mods.couldNotReadZip: 'Could not read that zip: {{ error }}'
   mods.actions: Actions
   mods.viewOnModIo: View on mod.io
+  mods.noKeepIt: No, Keep It
   duration.shortHours: '{{ count }}h'
   duration.shortMinutes: '{{ count }}m'
   duration.shortSeconds: '{{ count }}s'
@@ -2724,6 +2819,28 @@ _en:
   enum.adventureLogKind.Raid: Raid
   enum.adventureLogKind.Achievement: Achievement
   enum.adventureLogKind.Miscellaneous: Miscellaneous
+  enum.desktopNotificationKind.Alerts: Alerts
+  enum.desktopNotificationKind.Raids: Raids
+  enum.desktopNotificationKind.Progress: Progress
+  enum.desktopNotificationKind.Achievements: Achievements
+  enum.monsterType.Humanoid: Humanoid
+  enum.monsterType.Demon: Demon
+  enum.monsterType.Amalgamation: Amalgamation
+  enum.monsterType.Insect: Insect
+  enum.monsterType.Beast: Beast
+  enum.monsterType.Spirit: Spirit
+  enum.monsterType.Forgetter: Forgetter
+  enum.affixPosition.Prefix: Prefix
+  enum.affixPosition.Suffix: Suffix
+  enum.remembranceCategory.Collectibles: Collectibles
+  enum.remembranceCategory.Materials: Materials
+  enum.remembranceCategory.Equipment: Equipment
+  enum.remembranceCategory.Bestiary: Bestiary
+  enum.remembranceCategory.Workers Rescued: Workers Rescued
+  enum.remembranceCategory.Shrine Development: Shrine Development
+  enum.remembranceCategory.Outpost Development: Outpost Development
+  enum.remembranceCategory.Gather Location Development: Gather Location Development
+  enum.remembranceCategory.Tasks: Tasks
   badgeSkillPoints.sp: '{{ sp }} SP'
   badgeSkillPoints.spAvailable: '{{ sp }} SP available'
   bannerAnalyticsConsent.helpUsImproveThe: 'Help us improve the game by opting into analytics. Analytics are not tied to your email or any identifying information. What is collected: events related to game progress, discoveries, and in-game actions.'
@@ -2737,19 +2854,19 @@ _en:
   buttonQuit.quit: Quit
   buttonQuit.quitReFormKingdom: Quit re:Form Kingdom?
   buttonQuit.booWillMissYou: Boo will miss you!
-  buttonQuit.yesQuitGame: Yes, quit game
-  buttonQuit.noCancel: No, cancel
+  buttonQuit.yesQuitGame: Yes, Quit Game
+  buttonQuit.noCancel: No, Cancel
   buttonRunEnd.finishThisRun: Finish This Run
   buttonRunEnd.endRun: End Run
-  buttonRunEnd.noKeepPlaying: No, keep playing
+  buttonRunEnd.noKeepPlaying: No, Keep Playing
   buttonRunEnd.finishRun: Finish Run
   buttonRunEnd.abandonRun: Abandon Run
   buttonRunEnd.finishThisRun2: Finish This Run?
   buttonRunEnd.abandonThisRun: Abandon This Run?
   buttonRunEnd.thisRunIsAdded: This run is added to your Legacy as completed, and your savefile is reset so you can start a new one.
   buttonRunEnd.thisRunIsAdded2: This run is added to your Legacy as abandoned, and your savefile is reset. This cannot be undone.
-  buttonRunEnd.yesFinishRun: Yes, finish run
-  buttonRunEnd.yesAbandonRun: Yes, abandon run
+  buttonRunEnd.yesFinishRun: Yes, Finish Run
+  buttonRunEnd.yesAbandonRun: Yes, Abandon Run
   buttonSavefileExport.export: Export
   buttonSavefileImport.import: Import
   buttonSavefileImport.couldNotReadThat: Could not read that file.
@@ -2762,7 +2879,9 @@ _en:
   buttonUpdate.updateAvailable: Update Available ({{ meta }})
   buttonWishlist.wishlistOnSteam: Wishlist on Steam
   buttonWorldNodeDevelop.develop: Develop
-  buttonWorldNodeDevelop.thisIsFullyDeveloped: This {{ subject }} is fully developed
+  buttonWorldNodeDevelop.fullyDeveloped.location: This location is fully developed
+  buttonWorldNodeDevelop.fullyDeveloped.shrine: This shrine is fully developed
+  buttonWorldNodeDevelop.fullyDeveloped.outpost: This outpost is fully developed
   buttonWorldNodeDevelop.currentlyDeveloping: Currently developing ({{ remaining }})
   buttonWorldNodeDevelop.developFor: Develop for
   cardAchievement.achievementsUnlocked: '{{ count }} achievements unlocked'
@@ -2780,10 +2899,17 @@ _en:
   cardRunLost.underTheEdictOf: Under the Edict of Iron Blood, as decreed by the Founder, there is no returning home. New heroes will rise in your place.
   cardRunLost.endTheRunTo: End the run to add it to your Legacy.
   cardStatusCombatant.lv: Lv.
+  cardStatusCombatant.miss: Miss
+  cardStatusCombatant.block: Block
+  cardStatusCombatant.ep: '{{ amount }} EP'
+  cardStatusCombatant.exp: +{{ amount }} EXP
+  cardStatusCombatant.weak: WEAK
+  cardStatusCombatant.resist: RESIST
   cardStatusCrafting.remaining: remaining
   cardStatusTutorialUnlock.newFeatureUnlocked: New Feature Unlocked
   cardStatusWorkerIdle.atTheDuchy: At the Duchy
   cardStatusWorkerIdle.waitingForMaterials: Waiting for Materials
+  cardStatusWorkerIdle.idle: Idle
   cardStatusWorkerLevelup.readyToLevelUp: Ready to Level Up
   cardStatusWorkerLevelup.needGold: Need {{ cost }} gold
   cardStatusWorkerLevelup.level: Lv. {{ level }}
@@ -2843,8 +2969,8 @@ _en:
   gamePlayDecree.pinnedToTheTop: Pinned to the top until the party leaves.
   gamePlayDecree.returnHomeAndHeal: Return home ({{ homeDisplayName }}) and heal
   gamePlayDecree.removeThisClause: Remove This Clause?
-  gamePlayDecree.yesRemoveIt: Yes, remove it
-  gamePlayDecree.noKeepIt: No, keep it
+  gamePlayDecree.yesRemoveIt: Yes, Remove It
+  gamePlayDecree.noKeepIt: No, Keep It
   gamePlayDecree.theDuchy: the Duchy
   gamePlayDecree.gatherMaterial: Gather Material
   gamePlayDecree.gatherFromLocation: Gather from Location
@@ -2937,10 +3063,14 @@ _en:
   modalPlayKingdomReclass.reclassAllChangedHeroes: Reclass All Changed Heroes?
   modalPlayKingdomReclass.reclassAllWarning: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold.
   modalPlayKingdomReclass.reclassAllWarningUnsavedRegalia: Any hero whose class you changed will be reclassed and their equipment will be unequipped. This action will cost {{ cost }} gold. Some heroes have unsaved regalia changes.
+  modalPlayKingdomReclass.yesReclassThem: Yes, Reclass Them
+  modalPlayKingdomReclass.noCancel: No, Cancel
   modalRaidDefense.requestedDefenses: Requested Defenses
   modalRaidDefense.noTownsCurrentlyNeed: No towns currently need defending.
   modalRaidDefense.lv: Lv. {{ level }}
   modalRaidDefense.youAreHere: You Are Here
+  modalRaidDefense.assaulters: Assaulters
+  modalRaidDefense.defenders: Defenders
   modalRemembrance.remembrance: Remembrance
   modalRemembrance.allThatTheKingdom: All that the kingdom has yet to remember.
   modalRemembrance.overall: Overall
@@ -2960,13 +3090,22 @@ _en:
   modalTownMaterialSale.thisTownHasNothing: This town has nothing to sell right now.
   modalTownMaterialSale.youBought: You bought {{ name }}{{ qtyLabel }}!
   modalTownMaterialSale.town: Town
-  modalTradeQuantity.yes: 'Yes'
   modalTradeQuantity.cancel: Cancel
   modalTradeQuantity.confirm: Confirm
   modalTradeQuantity.andTraderScrip: '{{ gold }} and {{ scrip }} Trader Scrip'
-  modalTradeQuantity.howManyWouldYou: How many {{ name }} would you like to {{ verb }}? ({{ price }} each)
+  modalTradeQuantity.howManyBuy: How many {{ name }} would you like to buy? ({{ price }} each)
+  modalTradeQuantity.howManySell: How many {{ name }} would you like to sell? ({{ price }} each)
+  modalTradeQuantity.buyOneFor: Buy {{ name }} for {{ price }}?
+  modalTradeQuantity.sellOneFor: Sell {{ name }} for {{ price }}?
+  modalTradeQuantity.buyMax: Buy Max ({{ count }})
+  modalTradeQuantity.sellMax: Sell Max ({{ count }})
+  modalTradeQuantity.gold: '{{ gold }}g'
+  modalTradeQuantity.yesBuyIt: Yes, Buy It
+  modalTradeQuantity.yesSellIt: Yes, Sell It
+  modalTradeQuantity.noCancel: No, Cancel
   modalTrainerVisit.train: Train
   modalTrainerVisit.thisTrainerDoesnT: This trainer doesn't teach {{ selectedJobName }} heroes.
+  modalTrainerVisit.hero: hero
   modalTrainerVisit.trainer: Trainer
   navbar.world1: World [1]
   navbar.world: World
@@ -2991,8 +3130,8 @@ _en:
   navbar.goBackQ: Go Back [Q]
   navbar.openMenuEsc: Open Menu [ESC]
   navbar.goBackToMain: Go Back to Main Menu?
-  navbar.yesGoBack: Yes, go back
-  navbar.noStayHere: No, stay here
+  navbar.yesGoBack: Yes, Go Back
+  navbar.noStayHere: No, Stay Here
   navbar.gamePaused: Game Paused
   navbar.resume: Resume
   navbar.quitToMainMenu: Quit to Main Menu
@@ -3008,8 +3147,8 @@ _en:
   overlayCombatOrders.previouslyUsedSkillsHave: Previously-used skills have a unique highlight color. Press enter to choose it again. If the previously-selected target doesn't exist, a new one will be chosen automatically.
   overlayCombatOrders.fleeThisFight: Flee This Fight?
   overlayCombatOrders.yourHeroesSkipThe: Your heroes skip the rest of this round and try to escape after it. If they all fall before then, it'll be game over.
-  overlayCombatOrders.yesFlee: Yes, flee
-  overlayCombatOrders.noKeepFighting: No, keep fighting
+  overlayCombatOrders.yesFlee: Yes, Flee
+  overlayCombatOrders.noKeepFighting: No, Keep Fighting
   pagePagedGrid.previousPage: Previous Page
   pagePagedGrid.page: Page
   pagePagedGrid.page2: Page {{ page }} / {{ totalPages }}
@@ -3027,6 +3166,8 @@ _en:
   panelCombatScene.combatOver: Combat Over
   panelCombatScene.thePartyEscaped: The party escaped.
   panelCombatScene.theGameIsPaused: The game is paused.
+  panelCombatScene.weak: WEAK
+  panelCombatScene.resist: RESIST
   panelEquipmentPicker.heroes: Heroes
   panelEquipmentPicker.armory: Armory
   panelEquipmentPicker.unequippedGear: Unequipped Gear
@@ -3059,8 +3200,8 @@ _en:
   panelHeroCombatOrders.remove: Remove
   panelHeroCombatOrders.orders: Orders
   panelHeroCombatOrders.removeThisClause: Remove This Clause?
-  panelHeroCombatOrders.yesRemoveIt: Yes, remove it
-  panelHeroCombatOrders.noKeepIt: No, keep it
+  panelHeroCombatOrders.yesRemoveIt: Yes, Remove It
+  panelHeroCombatOrders.noKeepIt: No, Keep It
   panelHeroCombatOrders.always: Always
   panelHeroCombatOrders.myHealth: My Health %
   panelHeroCombatOrders.myEnergy: My Energy %
@@ -3097,14 +3238,14 @@ _en:
   panelHeroEquipment.regalias: Regalias
   panelHeroEquipment.updateThisRegalia: Update This Regalia?
   panelHeroEquipment.itWillBeOverwritten: It will be overwritten with this hero's current gear, combat orders and burst skill.
-  panelHeroEquipment.yesUpdateIt: Yes, update it
-  panelHeroEquipment.cancel: Cancel
+  panelHeroEquipment.yesUpdateIt: Yes, Update It
   panelHeroEquipment.someOfThisRegalia: Some of this regalia's gear is unavailable.
   panelHeroEquipment.currentRegalia: Current regalia.
   panelHeroEquipment.promoteAHeroTo: Promote a hero to be higher in the party order. This must be done at the Duchy.
   panelHeroEquipment.demoteAHeroTo: Demote a hero to be lower in the party order. This must be done at the Duchy.
   panelHeroEquipment.optimizeThisHerosGear: Optimize this hero's gear. This cannot be done in combat.
   panelHeroEquipment.changeTheBurstSkill: Change the burst skill for this hero. This cannot be done in combat.
+  panelHeroEquipment.noCancel: No, Cancel
   panelHeroEquipmentEquipment.gear: Gear
   panelHeroEquipmentEquipment.unequip: Unequip
   panelHeroEquipmentEquipment.noEquippableItemsAvailable: No equippable items available for this slot.
@@ -3141,6 +3282,7 @@ _en:
   panelKingdomNav.kingdom: Kingdom
   panelKingdomNav.lvItemsCraftingRemaining: '{{ label }} Lv. {{ level }} ({{ units }} items crafting, {{ remaining }} remaining)'
   panelKingdomNav.idleWorkers: '{{ label }} ({{ idle }} idle)'
+  panelKingdomNav.lvIdle: '{{ label }} Lv. {{ level }} (idle)'
   panelKingdomWorkersAssignmentCraft.crafting: Crafting
   panelKingdomWorkersAssignmentCraft.onReturn: On Return
   panelKingdomWorkersAssignmentCraft.active: Active
@@ -3180,13 +3322,13 @@ _en:
   panelKingdomWorkshopInfuse.noInfusableMaterialsOwned: No infusable materials owned.
   panelKingdomWorkshopInfuse.thisItemHasNo: This item has no infusion slots.
   panelKingdomWorkshopInfuse.infuseThisSlot: Infuse This Slot?
-  panelKingdomWorkshopInfuse.yesInfuseIt: Yes, infuse it
-  panelKingdomWorkshopInfuse.cancel: Cancel
+  panelKingdomWorkshopInfuse.yesInfuseIt: Yes, Infuse It
   panelKingdomWorkshopInfuse.thisSlotIsAlready: '{{ base }} This slot is already infused - doing this will replace it, and the existing items will not be refunded.'
   panelKingdomWorkshopInfuse.equippedGearCannotBe: Equipped gear cannot be infused in combat.
   panelKingdomWorkshopInfuse.selectASlotTo: Select a slot to choose what to infuse into it.
   panelKingdomWorkshopInfuse.infuseForCost: Infuse {{ material }} for {{ cost }}g?
   panelKingdomWorkshopInfuse.thisMaterial: this material
+  panelKingdomWorkshopInfuse.noCancel: No, Cancel
   panelKingdomWorkshopReforge.reforge: Reforge
   panelKingdomWorkshopReforge.affixes: Affixes
   panelKingdomWorkshopReforge.noAffixesRolled: No affixes rolled.
@@ -3194,11 +3336,11 @@ _en:
   panelKingdomWorkshopReforge.reforgingMayDestroyGems: Reforging may destroy gems in sockets added by affixes.
   panelKingdomWorkshopReforge.youCannotAffordThis: You cannot afford this reforge.
   panelKingdomWorkshopReforge.reforgeThisItem: Reforge This Item?
-  panelKingdomWorkshopReforge.yesReforgeIt: Yes, reforge it
-  panelKingdomWorkshopReforge.cancel: Cancel
+  panelKingdomWorkshopReforge.yesReforgeIt: Yes, Reforge It
   panelKingdomWorkshopReforge.equippedGearCannotBe: Equipped gear cannot be reforged in combat.
   panelKingdomWorkshopReforge.rerollDestroysGems: Its affixes will be rerolled and the current ones lost. Gems in sockets added by affixes may be destroyed; other infusions are kept.
   panelKingdomWorkshopReforge.rerollKeepsInfusions: Its affixes will be rerolled and the current ones lost. Infusions are kept.
+  panelKingdomWorkshopReforge.noCancel: No, Cancel
   panelMapNode.continuouslyFarmThisLocation: Continuously farm this location until your party leaves.
   panelMapNode.autoFarm: Auto Farm
   panelMapNode.lv: Lv. {{ levelLabel }}
@@ -3339,7 +3481,6 @@ _en:
   panelOptionsSavefile.thisCannotBeUndone: This cannot be undone. You really want to make sure you want to do this. You will not be able to get this back!
   panelOptionsSavefile.resetUnreadableBackups2: Reset Unreadable Backups?
   panelOptionsSavefile.backupsThatCanT: Backups that can't be read will be permanently cleared so new ones can be made. Backups that can still be read are kept.
-  panelOptionsSavefile.reset: Reset
   panelOptionsSavefile.restoreBackup: Restore Backup?
   panelOptionsSavefile.yourCurrentSavefileWill: Your current savefile will be backed up first, then replaced with this backup.
   panelOptionsSavefile.couldNotOpenThe: Could not open the logs folder.
@@ -3350,6 +3491,11 @@ _en:
   panelOptionsSavefile.beforeRestoring: Before Restoring
   panelOptionsSavefile.duringPlay: During Play
   panelOptionsSavefile.beforeModChanges: Before Mod Changes
+  panelOptionsSavefile.yesDeleteIt: Yes, Delete It
+  panelOptionsSavefile.noKeepIt: No, Keep It
+  panelOptionsSavefile.yesResetThem: Yes, Reset Them
+  panelOptionsSavefile.yesRestoreIt: Yes, Restore It
+  panelOptionsSavefile.noCancel: No, Cancel
   panelOptionsUi.gameplay: Gameplay
   panelOptionsUi.runInBackground: Run in Background
   panelOptionsUi.keepsTheGameRunning: Keeps the game running while it is minimized or in another tab.
@@ -3362,6 +3508,7 @@ _en:
   panelOptionsUi.stopsTheReminderThat: Stops the reminder that appears after your party loses several fights in a row.
   panelOptionsUi.adventureLogOverlay: Adventure Log Overlay
   panelOptionsUi.messages: '{{ kind }} Messages'
+  panelOptionsUi.fps: '{{ fps }} FPS'
   panelOptionsUi.display: Display
   panelOptionsUi.displayMode: Display Mode
   panelOptionsUi.f11OrAltEnter: F11 or Alt+Enter also toggles fullscreen.
@@ -3403,8 +3550,8 @@ _en:
   panelPlayKingdomTradeskill.noRecipesAvailableYet: No recipes available yet.
   panelPlayKingdomTradeskill.removeFromQueue: Remove from Queue?
   panelPlayKingdomTradeskill.thisWillRemoveThe: This will remove the item from the queue. Unused materials will be refunded.
-  panelPlayKingdomTradeskill.yesRemoveIt: Yes, remove it
-  panelPlayKingdomTradeskill.noKeepIt: No, keep it
+  panelPlayKingdomTradeskill.yesRemoveIt: Yes, Remove It
+  panelPlayKingdomTradeskill.noKeepIt: No, Keep It
   panelPlayKingdomTradeskill.notConsumed: '{{ name }} (not consumed)'
   panelPlayKingdomTradeskill.chanceToGainTradeskill: '{{ xpChanceTier }} - {{ xpChance }}% chance to gain tradeskill XP. This will reduce in probability as your tradeskill level gets higher.'
   panelPlayKingdomTradeskill.youCanTCraft: You can't craft this until {{ tradeskill }} Lv. {{ minTradeskillLevel }}.
@@ -3423,6 +3570,8 @@ _en:
   panelTownRaid.noRaidIsCurrently: No raid is currently threatening this town.
   panelTownRaid.couldNotMitigateThe: Could not mitigate the raid on {{ name }}.
   panelTownRaid.couldNotEngageThe: Could not engage the raid on {{ name }}.
+  panelTownRaid.assaulters: Assaulters
+  panelTownRaid.defenders: Defenders
   panelTownShop.shop: Shop
   panelTownShop.materials: Materials
   panelTownShop.townShopsSellNo: Town shops sell no equipment under the Edict of the Heated Forge.
@@ -3456,16 +3605,18 @@ _en:
   playHeroesRegalia.renameRegalia: Rename Regalia
   playHeroesRegalia.cancel: Cancel
   playHeroesRegalia.replaceThisSkillTree: Replace This Skill Tree?
-  playHeroesRegalia.equipAnyway: Equip Anyway
   playHeroesRegalia.removeThisRegalia: Remove This Regalia?
   playHeroesRegalia.gearTheHeroIs: Gear the hero is wearing stays equipped. Stored gear only this regalia uses returns to the armory.
-  playHeroesRegalia.yesRemoveIt: Yes, remove it
+  playHeroesRegalia.yesRemoveIt: Yes, Remove It
   playHeroesRegalia.sCurrentSkillTree: '{{ name }}''s current skill tree isn''t saved in any regalia. Equipping "{{ name2 }}" replaces it, and rebuilding it later would cost a Memory Flux.'
   playHeroesRegalia.someOfThisRegalia: Some of this regalia's gear is unavailable.
   playHeroesRegalia.setThisRegaliaAs: Set this regalia as active. This cannot be done in combat.
   playHeroesRegalia.itemGone: This item is no longer available. It may have been sold or otherwise destroyed.
   playHeroesRegalia.itemUnequippable: This hero can no longer equip this item.
   playHeroesRegalia.itemDisplaced: Conflicts with another item in this regalia.
+  playHeroesRegalia.noKeepIt: No, Keep It
+  playHeroesRegalia.yesEquipAnyway: Yes, Equip Anyway
+  playHeroesRegalia.noCancel: No, Cancel
   playHeroesSkillTree.skillTree: Skill Tree
   playHeroesSkillTree.confirm: Confirm
   playHeroesSkillTree.discard: Discard
@@ -3480,10 +3631,10 @@ _en:
   playHeroesSkillTree.saveChanges: Save Changes
   playHeroesSkillTree.discardChanges: Discard Changes
   playHeroesSkillTree.keepEditing: Keep Editing
-  playHeroesSkillTree.yesResetIt: Yes, reset it
-  playHeroesSkillTree.cancel: Cancel
+  playHeroesSkillTree.yesResetIt: Yes, Reset It
   playHeroesSkillTree.resetSSkillTree: Reset {{ name }}'s {{ name2 }} skill tree?
   playHeroesSkillTree.thereIsNothingTo: There is nothing to reset.
+  playHeroesSkillTree.noCancel: No, Cancel
   playKingdomArmory.armory: Armory
   playKingdomArmory.sell: Sell
   playKingdomArmory.cancel: Cancel
@@ -3496,15 +3647,21 @@ _en:
   playKingdomArmory.equipThese: Equip These
   playKingdomArmory.noHeroCouldEquip: No hero could equip any of those items.
   playKingdomArmory.thisCannotBeDone: This cannot be done in combat.
+  playKingdomArmory.searchByNameOr: Search by name or description...
+  playKingdomArmory.noEquipmentFound: No equipment found.
+  playKingdomArmory.sellConfirm: Are you sure you want to sell {{ count }} items for {{ gold }} gold?
+  playKingdomArmory.yesSellThem: Yes, Sell Them
+  playKingdomArmory.noCancel: No, Cancel
+  playKingdomAstralprojector.undiscoveredMaterial: A material yet to be discovered.
   playKingdomAstralprojector.astralProjector: Astral Projector
   playKingdomAstralprojector.cast: Cast
   playKingdomAstralprojector.noSpellsHaveBeen: No spells have been unlocked yet.
   playKingdomAstralprojector.overwriteActiveSpell: Overwrite Active Spell?
-  playKingdomAstralprojector.yesCastIt: Yes, cast it
-  playKingdomAstralprojector.cancel: Cancel
+  playKingdomAstralprojector.yesCastIt: Yes, Cast It
   playKingdomAstralprojector.youVeCast: You've cast {{ spell }}!
   playKingdomAstralprojector.castingThisWillEnd: Casting this will end {{ spell }}. Continue?
   playKingdomAstralprojector.theActiveSpell: the active spell
+  playKingdomAstralprojector.noCancel: No, Cancel
   playKingdomBestiary.bestiary: Bestiary
   playKingdomBestiary.searchByNameDrop: Search by name, drop, or location...
   playKingdomBestiary.youAnalyzedThisFoe: You analyzed this foe!
@@ -3557,6 +3714,15 @@ _en:
   playKingdomColosseum.wins: Wins
   playKingdomColosseum.stalemates: Stalemates
   playKingdomColosseum.simulateCount: Simulate {{ count }}
+  playKingdomColosseum.chooseHowManyFights: Choose how many fights to simulate
+  playKingdomColosseum.fightButton: Fight
+  playKingdomColosseum.chooseHowToFight: Choose how to fight
+  playKingdomColosseum.jobLevel: Lv. {{ level }}
+  playKingdomColosseum.chosen: Chosen
+  playKingdomColosseum.equipped: Equipped
+  playKingdomColosseum.onOwner: On {{ owner }}
+  playKingdomColosseum.noEquippableItemsAvailable: No equippable items available for this slot.
+  playKingdomColosseum.spRemaining: '{{ treeSp }} SP remaining'
   playKingdomCommissions.commissions: Commissions
   playKingdomCommissions.nextCommissionsIn: Next Commissions in {{ resetLabel }}
   playKingdomCommissions.caravans: Caravans
@@ -3596,7 +3762,16 @@ _en:
   playKingdomMuseum.equipment: Equipment
   playKingdomMuseum.notEnoughTraderScrips: Not enough Trader Scrips to unlock this recipe.
   playKingdomMuseum.recipeUnlocked: Recipe "{{ name }}" unlocked!
+  playKingdomMuseum.searchByNameDescription: Search by name, description, or location...
+  playKingdomMuseum.noCollectiblesFound: No collectibles found.
+  playKingdomMuseum.museum: Museum
+  playKingdomMuseum.searchByNameOr: Search by name or location...
+  playKingdomMuseum.noRecipesFound: No recipes found.
+  playKingdomMuseum.noMaterialsFound: No materials found.
+  playKingdomMuseum.noEquipmentFound: No equipment found.
   playKingdomStorage.storage: Storage
+  playKingdomStorage.searchByNameOr: Search by name or description...
+  playKingdomStorage.noMaterialsFound: No materials found.
   playKingdomWorkers.quartermasterSAnnex: Quartermaster's Annex
   playKingdomWorkers.busy: '{{ busyCount }}/{{ total }} busy'
   playKingdomWorkers.thisWorkerIsReady: This worker is ready to level up!
@@ -3625,7 +3800,8 @@ _en:
   playKingdomWorkshop.infuse: Infuse
   playKingdomWorkshop.reforge: Reforge
   rowCombatOrderClause.thisHeroNoLonger: This hero no longer knows this skill family.
-  rowCombatOrderClause.notUsableWithThe: Not usable with the equipped weapon, or not the chosen burst skill.
+  rowCombatOrderClause.notUsableWithThe: Not the chosen burst skill.
+  rowCombatOrderClause.needsWeapon: Needs {{ weapons }} equipped to use this skill.
   rowCombatOrderClause.dependsOnEquippedGear: Depends on equipped gear.
   rowCombatOrderClause.thisSkillCanNever: This skill can never hit a valid target with this targeting.
   rowCombatOrderClause.toggle: Toggle
@@ -3637,8 +3813,8 @@ _en:
   rowDecreeClause.edit: Edit
   rowDecreeClause.remove: Remove
   rowDecreeClause.removeThisClause: Remove This Clause?
-  rowDecreeClause.yesRemoveIt: Yes, remove it
-  rowDecreeClause.noKeepIt: No, keep it
+  rowDecreeClause.yesRemoveIt: Yes, Remove It
+  rowDecreeClause.noKeepIt: No, Keep It
   rowEquipmentSellValue.sellValue: 'Sell value:'
   rowGatherYieldBonuses.materialGatherYield: '{{ tradeskillName }} Material Gather Yield +{{ value }}'
   rowInfusedMaterials.emptyInfusionSlot: Empty Infusion Slot
@@ -3720,6 +3896,7 @@ _en:
   tutorialOverlay.skip: Skip
   numberPopup.done: Done
   gamePlay.paused: Paused
+  heroNames.defaults: Jala, Spoorle, Jacks, Pertil, Matango, Chaed, Loen, Feysac, Guy, Artea, Cecil, Talinar, Koss, Regas, Drevigo, Ashur, Klein, Spoodles, Leon, Laeticia, Sophia, Moore, Wendel, Gaur, Jad
   gameSetupWorld.createYourHeroParty: Create Your Hero Party
   gameSetupWorld.randomize: Randomize
   gameSetupWorld.heroName: Hero Name
@@ -3751,11 +3928,11 @@ _en:
   home.analyticsOn: 'Analytics: On'
   home.analyticsOff: 'Analytics: Off'
   home.resetYourGame: Reset Your Game?
-  home.yesResetGame: Yes, reset game
-  home.noCancel: No, cancel
+  home.yesResetGame: Yes, Reset Game
+  home.noCancel: No, Cancel
   home.replaceYourSavefile: Replace Your Savefile?
   home.yourExistingSavefileCouldn: Your existing savefile couldn't be loaded. Starting a new game will overwrite it - try Recover Savefile first.
-  home.yesStartANew: Yes, start a new game
+  home.yesStartANew: Yes, Start a New Game
   icons.iconCatalog: Icon Catalog
   icons.combatStats: Combat Stats
   icons.monsterTypes: Monster Types
@@ -3789,7 +3966,8 @@ _en:
   runSummary.thisRunBeganBefore2: This run began before seals were tracked, so only regions sealed in the last
   runSummary.ofPlayCount: of play count.
   runSummary.sealedAt: Sealed at
-  runSummary.par: '{{ over }} par'
+  runSummary.underPar: under par
+  runSummary.overPar: over par
   runSummary.notSealed: Not Sealed
   runSummary.killedFel: Killed Fel
   runSummary.baseScore: Base Score
@@ -3818,6 +3996,7 @@ _en:
   colosseumRun.theHeroesHaveFallen: The heroes have fallen.
   colosseumRun.heroesWereNotAble: Heroes were not able to finish the fight.
   combatAnalyze.learnedTheStrengthsAnd: '**{{ caster }}** learned the strengths and weaknesses of **{{ target }}**!'
+  combatDamage.criticalHit: '**Critical hit (2x)!**'
   combatDamage.dodgesS: '**{{ target }}** dodges **{{ combatant }}**''s **{{ name }}**!'
   combatDamage.tookDamageInRetaliation: '**{{ combatant }}** took {{ damage }} damage in retaliation {{ combatant2 }}!'
   combatDamage.hasBeenDefeated: '**{{ target }}** has been defeated!'
@@ -3837,6 +4016,7 @@ _en:
   combatManual.coolingDown: Cooling Down
   combatManual.unavailable: Unavailable
   combatManual.noValidTargets: No Valid Targets
+  combatManual.needsWeapon: Needs {{ weapons }}
   combatManual.theirSkill: their skill
   combatManual.self: Self
   combatManual.pickedWhenItFires: Picked when it fires
@@ -3931,6 +4111,7 @@ _en:
   astralProjector.spellUnlocked: Spell Unlocked
   founderWhisper.theFounderWhispers: '*The Founder whispers: "{{ text }}"*'
   modNewgame.yourEnabledModsCould: Your enabled mods could not be applied. This run will start without them. {{ errors }}
+  savefileLoad.demoOnlyImportsDemo: The demo can only import savefiles made in the demo.
   savefileLoad.itHasNotBeen: '{{ reason }} It has not been overwritten - open Settings > Savefile to recover a backup.'
   savefileLoad.couldNotBackUp: Could not back up your savefile before loading it. If this keeps happening, reset unreadable backups in Settings > Savefile.
   savefileLoad.couldNotRestoreThe: 'Could not restore the backup from {{ backup }}: {{ failures }}'
@@ -4088,9 +4269,6 @@ _en:
   worldNodeType.pluralLabel.ExchangeNode: Exchanges
   worldNodeType.pluralLabel.TeleportNode: Teleports
   worldNodeType.pluralLabel.CollectibleGate: Gates
-  remembrance.developmentName.shrine: Shrine Development
-  remembrance.developmentName.outpost: Outpost Development
-  remembrance.developmentName.gathering: Gather Location Development
   remembrance.overall: Overall
   kingdomNav.storage: Storage
   kingdomNav.armory: Armory
@@ -4191,19 +4369,24 @@ _en:
   skillTreeLayout.thisUses1Memory: This uses 1 Memory Flux (you have {{ fluxOwned }}).
   skillTreeLayout.combatOrdersTurnedOff: Combat Orders that use a forgotten skill will be turned off.
   skillTreeLayout.willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
-  museum.unmetTrader: an unmet trader
+  museum.unmetTrader: an unmet {{ category }} trader
   museum.craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})
   museum.unknownTradeskill: Unknown
   museum.unknownSource: Unknown
   rumor.wordOfSomethingHidden: Word of something hidden in {{ name }}.
   rumor.sourceUnknown: Source Unknown
   rumor.fromUnmetTrader: 'From: an unmet trader in {{ regions }}'
+  rumor.fromTraders: 'From: {{ names }}'
   rumor.wordOfSomethingHiddenNowhere: Word of something hidden.
   savefileMods.missingMod: 'Missing mod: {{ ref }}'
   savefileMods.notInstalledOrIt: '{{ id }}: not installed, or it has errors.'
   savefileMods.demoCannotLoadMods: The demo cannot load modded savefiles.
   savefileValidate.theSavefileIsNot: The savefile is not a game state.
   savefileValidate.partyDataIsCorrupt: Party data is corrupt.
+  savefileValidate.metadataMissing: Savefile metadata is missing.
+  savefileValidate.gameIdMissing: Game id is missing.
+  savefileValidate.clockMissing: Game clock is missing or corrupt.
+  savefileValidate.worldMissing: World data is missing.
   taskClaim.claimedTheRewardFor: Claimed the reward for {{ name }}!
   taskClaim.claimedTheRewardsFor: Claimed the rewards for {{ count }} tasks!
   task.youMustBeIn: You must be in {{ mapName }} to locate this location.
