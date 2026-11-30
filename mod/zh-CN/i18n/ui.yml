@@ -1816,7 +1816,7 @@ achievementAnnounce:
   youHaveEarned: 你已获得：{{ name }}
   achievements: 成就
 colosseumRun:
-  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
   thePartyEscaped: 队伍逃走了！
   theHeroesHaveFallen: 英雄们倒下了。
   heroesWereNotAble: 英雄们没能打完这场战斗。
@@ -1898,9 +1898,9 @@ tradeskill:
 encounterAutoWin:
   intimidatedTheEnemiesAt: "**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！"
 encounterRandomCombat:
-  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
 encounter:
-  encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
 discord:
   discordInviteCopiedPaste: 已复制 Discord 邀请！粘贴到新标签页即可加入。
   couldnTCopyThe: 无法复制 Discord 邀请。请访问 {{ url }} 加入。
@@ -3991,7 +3991,7 @@ _en:
   achievementAnnounce.achievementUnlocked2: 成就解锁
   achievementAnnounce.youHaveEarned: 你已获得：{{ name }}
   achievementAnnounce.achievements: 成就
-  colosseumRun.encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  colosseumRun.encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
   colosseumRun.thePartyEscaped: 队伍逃走了！
   colosseumRun.theHeroesHaveFallen: 英雄们倒下了。
   colosseumRun.heroesWereNotAble: 英雄们没能打完这场战斗。
@@ -4059,8 +4059,8 @@ _en:
   craftingQueue.craftedEquipmentAutoSold: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。"
   tradeskill.reachedLevel: "**{{ tradeskill }}** 达到等级 {{ newLevel }}！"
   encounterAutoWin.intimidatedTheEnemiesAt: "**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！"
-  encounterRandomCombat.encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
-  encounter.encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
+  encounterRandomCombat.encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
+  encounter.encounteringMonsterGroup: "遭遇怪物群 #{{ fightIndex }}……"
   discord.discordInviteCopiedPaste: 已复制 Discord 邀请！粘贴到新标签页即可加入。
   discord.couldnTCopyThe: 无法复制 Discord 邀请。请访问 {{ url }} 加入。
   exchange.became: "{{ action }}：「{{ oldName }}」变为「{{ newName }}」。"
