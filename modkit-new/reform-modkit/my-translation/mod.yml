@@ -1,0 +1,10 @@
+# id: lowercase letters, numbers and dashes. Savefiles use this to find your mod - do not change it!
+# version: bump it for every release. Savefiles use this to update your mod.
+# gameVersion: the game version you built against. The mod manager in-game will warn players if there's a mismatch.
+id: 'my-translation'
+name: 'My Translation'
+version: '1.0.0'
+kind: 'i18n'
+author: 'Your Name'
+description: 'Translates the game into your language.'
+gameVersion: '0.18.7'

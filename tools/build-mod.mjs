@@ -138,7 +138,7 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
   "id: reform-kingdom-zh",
   "name: 简体中文 (Simplified Chinese)",
-  "version: 1.0.2",
+  "version: 1.0.3",
   "kind: i18n",
   "author: LinLei0102",
   "description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。",

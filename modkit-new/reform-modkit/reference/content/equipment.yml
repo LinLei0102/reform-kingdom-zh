@@ -1,0 +1,670 @@
+- name: Ace of Spades
+  id: 49e2b537-0501-4255-9813-bff11afef4d5
+- name: Aegis of the Founding Stone
+  id: d1ab2623-48ee-4120-8cd2-6c5900614416
+- name: Ancestral Aimer
+  id: 2512c853-9bac-455c-9dbf-8cf5f13c6368
+- name: Ancestral Crossbow
+  id: 77c6562d-0e50-4f93-82d8-0684f7221fef
+- name: Ancestral Greatshield
+  id: 73f9f9f6-beff-446d-b843-5725ca32a23c
+- name: Ancestral Kukri
+  id: 5cdf05a3-7a6a-4fb8-9091-9b0b62ad3458
+- name: Ancestral Longclub
+  id: d13e1917-3927-4133-adb0-05344c8a785e
+- name: Ancestral Staff
+  id: c3a2de54-26f0-40d3-926a-fccf63d9012d
+- name: Ancestral Whip
+  id: 8a221cb2-54d7-4042-868e-b4968d8da1b5
+- name: Angelf Bracer
+  id: cb556b72-0452-45ce-a98b-b236fc0e94e8
+- name: Angelf Buckler
+  id: e584f86a-16de-422d-b69a-8c168132de0b
+- name: Angelf Crossbow
+  id: fe5d30b0-4ca6-410f-a80d-a869cfa5a253
+- name: Angelf Earrings
+  id: cfbef018-d4b4-43a5-ba8a-903f87917c49
+- name: Angelf Hunting Spear
+  id: edb3cfcb-1e0f-4821-a826-d4740e146fcb
+- name: Angelf Magiclub
+  id: 56b4bcae-091c-49ed-9eda-5cbbf674a434
+- name: Angelf Pike
+  id: 660c6dc2-a44e-49f2-9d23-e645173b1879
+- name: Angelf Spellaimer
+  id: d4d84b80-838d-4f46-9cfa-2eaa600016c3
+- name: Angelf Staff
+  id: 61635db7-790c-4963-a68e-2cdbbe81d2b2
+- name: Animalistic Conglomeration
+  id: 66642e56-b702-437d-a30d-4f1666698181
+- name: Antigonus Artifact
+  id: 98a8abec-ec40-4170-875c-efeae641833b
+- name: Arrows of Fiore
+  id: 56bd3f8b-1a36-49ef-a83a-b09c3c5d1fa4
+- name: Ascetic's Prayer Beads
+  id: bddf19eb-46c0-43b2-9361-772de1592cc4
+- name: Baselard of Izchak
+  id: a63c6571-9455-4692-90da-fe0608fb6924
+- name: Berserker's Brand
+  id: 5dbde46a-ae5b-4bc8-b1e7-7e3b3435c1a8
+- name: Bone-Hewn Cloak
+  id: 24c9a991-d792-4296-9900-1b3d89a9af69
+- name: Chillcloth Cap
+  id: c79acee1-749e-4b7a-a85f-b016fc4b57e3
+- name: Chillcloth Coat
+  id: ae0aacf0-1997-4a28-a376-59a100459a23
+- name: Cimmerian Bangle
+  id: dcd28145-2664-46a8-a784-f70076bd89ca
+- name: Cimmerian Bow
+  id: 802585c2-a264-4123-b04a-d96c5a2669f5
+- name: Cimmerian Bracer
+  id: 082063f9-59d0-4a57-8e29-e14a195def01
+- name: Cimmerian Cloak
+  id: 4094575a-2ef9-4844-b86f-816f58f913b2
+- name: Cimmerian Darkhat
+  id: 670438a0-0d5b-4c63-b7c7-5f6d65127eb8
+- name: Cimmerian Ring
+  id: 6fbb85ba-8029-48ea-8774-d44f15111696
+- name: Cloak of Adventuring
+  id: cdd6110a-4b5f-42d8-9603-450492fabca1
+- name: Copper Bangle
+  id: d6beebf6-956b-4b41-81cf-554f37267bd1
+- name: Copper Breastplate
+  id: cb772fa4-fdd1-469e-ac39-7f322522b76f
+- name: Copper Crossbow
+  id: 240d379b-0cbb-4758-97ac-e496ea6f4e8e
+- name: Copper Dagger
+  id: d63f372b-50bb-4faf-98d3-51ab3413d7f6
+- name: Copper Dirk
+  id: d40e1e92-8f01-417e-97f4-64009555c68d
+- name: Copper Gear
+  id: d268bda6-93b5-41c1-a491-2217a04ba765
+- name: Copper Greatmace
+  id: bee7634d-3f06-40c7-b58d-8aecafebff19
+- name: Copper Helm
+  id: a65a81d0-1be8-4ae4-8547-8b5008dbd407
+- name: Copper Mace
+  id: 2db40cd8-0c8a-4b6e-9e4f-dd9148e9c461
+- name: Copper Ring
+  id: 33244cfd-375e-493c-ac4a-33a122d75b35
+- name: Copper Shield
+  id: f9047d17-6d05-4ff2-b4da-188f91e83450
+- name: Copper Spear
+  id: 94e2b0f8-9c16-40d1-8c14-5253a3c53ab1
+- name: Copper Sword
+  id: bc27523a-2ccc-4552-b77b-ebc917d76a0f
+- name: Copper Whip
+  id: 31c7cac4-5120-4681-ab60-0cf8e5aa5b05
+- name: Copperbone Mace
+  id: 8dba0ff4-6d19-4881-bb4d-a1d5697008f7
+- name: Coppergob Dagger
+  id: 7a8a044a-0f3a-47b0-a864-6c685938d481
+- name: Coppergob Dirk
+  id: 87aa63a9-4bd2-4fa4-8d19-48dc37e70062
+- name: Coppersilk Breastplate
+  id: 5fb070f8-c521-4452-8105-3ca3ace2c75b
+- name: Coppersilk Robe
+  id: 39658362-29fc-47fb-8170-69d2229153bc
+- name: Copperslime Amulet
+  id: 1fed3886-8fc9-48f0-8ae2-658fb2b0ee40
+- name: Copperslime Breastplate
+  id: 7fa997c0-62f0-494a-b91f-ae2aa26c9175
+- name: Copperslime Dagger
+  id: 7136236a-75d8-424a-8769-822d9b9c9038
+- name: Copperslime Mace
+  id: 8b6573b3-251e-435f-ae35-a1d140eab407
+- name: Copperslime Shield
+  id: 98a3127c-98fb-42e2-be4c-9734070159e5
+- name: Copperslime Sword
+  id: 0d97622a-3cb8-4254-b5d7-cb0f146db20f
+- name: Copperslime Whip
+  id: e216b0ba-83df-43f1-a1b4-e63ac0fcae9a
+- name: Copperspun Chain
+  id: 4059ebf0-bd38-4d1d-aa26-40d53fe17d31
+- name: Cowl of Gaius
+  id: 8fac1783-bd3c-475b-955c-82464cc00a97
+- name: Crimgold Gauntlets
+  id: c68a0ecb-0473-4c11-a629-2fa98404a57a
+- name: Crimgold Greatmace
+  id: b30a480c-7ee0-4c6b-8c99-3e9099152ce7
+- name: Crimgold Helm
+  id: d9a63417-3113-4799-93f4-ac22a1b126e4
+- name: Crimgold Platemail
+  id: 429f6bdc-6e77-4d35-9972-75bebee43f1f
+- name: Crimgold Whip
+  id: e8003eae-aab8-46ed-a54e-337b23454662
+- name: Crimsilk Cap
+  id: 2cc05e7d-87d8-4968-b199-4d9b12683649
+- name: Crimsilk Cloak
+  id: da7ccd97-613a-4fd3-ae54-1b6dcbeae98a
+- name: Crimsilk Hat
+  id: 09505a4c-d4fe-434a-9134-d4ee03e3f86c
+- name: Crimsilk Shroud
+  id: 54c6d5bc-c4f3-4d88-a27c-c97f982ab2f4
+- name: Crimson Bangle
+  id: ad44fc7e-ad54-480d-8405-466852132602
+- name: Crimson Baselard
+  id: 4bd8513a-1040-497b-bc43-de8e73c2d68c
+- name: Crimson Bastard Sword
+  id: da75711c-6822-4a71-93d2-d1eecf88ab8e
+- name: Crimson Bracer
+  id: fbad43f1-7966-4674-9eb3-92d66ba4b371
+- name: Crimson Breastplate
+  id: 852f6203-63bc-4a63-8506-635486803d35
+- name: Crimson Course
+  id: 3324af3c-8840-4a61-953c-f6e0a8d5d646
+- name: Crimson Dagger
+  id: b2a894d9-539c-415e-8035-29c5c9de03b6
+- name: Crimson Dirk
+  id: 2dbe1f4d-c52c-4f2b-a15d-4b001cca45eb
+- name: Crimson Helm
+  id: c932b40f-5bc5-4c45-b1a7-5e973206949c
+- name: Crimson Ring
+  id: 49528a0a-bf9c-47b5-a7dc-3dd57ccef4c7
+- name: Crimson Shank
+  id: 8af8ef2e-8041-43fb-bcbb-b94aa3d3b4bf
+- name: Crimson Shield
+  id: 98731fca-4409-4199-9380-b492067b2954
+- name: Crimson Spellaimer
+  id: e62c5285-bf87-4dc7-9444-f098b57daeb8
+- name: Crimson Staff
+  id: 87e8d1c7-55d5-4de9-b95e-1f89aa23c7b5
+- name: Crimson Sword
+  id: 15797c92-3a58-460f-80d0-4817184a965c
+- name: Crimson Whip
+  id: c91b6c7f-ba0a-4ad8-b768-700d1d08643c
+- name: Crimson-tipped Arrow
+  id: b52ff635-1add-4efd-a97d-e970317cfae3
+- name: Crimwood Bow
+  id: 5999bf1d-bab6-45e6-883f-9f7953945eed
+- name: Crown of the Larsian King
+  id: 44b726f0-fac7-420e-a84a-e336dffb5794
+- name: Crude Copper Breastplate
+  id: 567b64d1-5c83-4ab4-bc28-66399bff7005
+- name: Crude Copper Helm
+  id: 18057267-ded3-44c0-87cc-885c2b4143c2
+- name: Crystalfrost Bulwark
+  id: 3085cb2a-6804-4772-8fe4-7282cfe079b0
+- name: Deathchill Bulwark
+  id: 528708b9-3bd4-46fa-8179-c50166600cd4
+- name: Deathchill Mantle
+  id: aee214ee-18ed-4a3d-b5d7-78419a63cd35
+- name: Demongold Chainscythe
+  id: 07507fae-4ef8-4e24-b9a5-e181eb545294
+- name: Demongold Cleaver
+  id: 51c5a826-1715-4677-b01d-94eee9d20129
+- name: Demongold Defender
+  id: db841c8a-da28-41bd-990f-298c39fbae9a
+- name: Demongold Flyssa
+  id: 1f027164-4dc3-482f-a278-df06a00a52c8
+- name: Demongold Gauntlets
+  id: 9a480edc-7b72-4928-a531-302e52467bc0
+- name: Demongold Hammer
+  id: d9131796-ac15-4c0b-9369-c2c2782baaca
+- name: Demongold Orbstaff
+  id: 7518bea1-ade5-46e0-a4e4-786da2f16830
+- name: Demongold Plate
+  id: b22b9526-f5b4-4dba-ba76-c0ecc0e3ae1b
+- name: Demongold Protector
+  id: 376e6137-dbd5-4c7b-a31c-cf7631673b47
+- name: Demongold Stiletto
+  id: 9a778b55-eb75-4f72-a823-ca6e1d582164
+- name: Demongold Trident
+  id: 779a96ad-9365-452e-8d72-be56551b493a
+- name: Demonic Arrow
+  id: 981ece26-bff9-4df7-a79c-8baec42e8f26
+- name: Demonic Bow
+  id: 7ef7b0be-159e-427a-a08a-a151616109e7
+- name: Demonic Dagger
+  id: b55982e1-68da-4667-b8c7-cd4b7929c1f0
+- name: Demonic Helm
+  id: 54ca704b-ea0f-408e-bae5-4f7ff50aad0e
+- name: Demonic Mace
+  id: f8530556-cd45-4d6f-b623-317d27ad899f
+- name: Demonic Platemail
+  id: 39ae7592-a7dd-4f6d-baa0-49bc3a6c2a61
+- name: Demonic Shield
+  id: b72e9786-ba36-4d8b-9a71-018337a35c65
+- name: Demonic Spear
+  id: a46f80cd-7274-4ab1-bc79-7800deffafe5
+- name: Demonic Staff
+  id: 2b73dee6-9d4c-49a4-8bb8-61a63aea718c
+- name: Demonic Stiletto
+  id: 4c4d7aca-9fc8-4120-8208-f826ecec264b
+- name: Demonic Sword
+  id: 8784548c-3df5-4ef1-a9de-381ce5b2572e
+- name: Demonic Tophat
+  id: 770ef6a2-03e2-4376-bbf1-024e20b286dc
+- name: Demonic Tunic
+  id: 9161322e-7f33-4893-860f-feed24e237cb
+- name: Demonic Whip
+  id: 436a65a4-b6af-41bc-8df9-21b2e849451b
+- name: Desert Bangle
+  id: 6c56c2b5-7e87-4d43-a25f-870a6adba420
+- name: Desert Heatcharm
+  id: 8fa9341d-fa92-448c-a5fe-539e711cfd75
+- name: Desert Ring
+  id: 323a760e-a3fc-41a3-b4d9-9bfa84eb1937
+- name: Desert Sandals
+  id: e4c66567-6124-469b-b01d-d21eeaf2f4c7
+- name: Diamond Band
+  id: d123e038-c6eb-4693-a685-e5c22a9ab504
+- name: Earrings of Elena
+  id: 1b0bf4de-86f6-43ed-b6ba-409328e72774
+- name: Elfsilk Hat
+  id: 5fbab4b9-bf4a-4a25-801f-223bde934442
+- name: Elfsilk Shirt
+  id: e5e2be3a-87e9-4365-a0ec-b9a83fd761ba
+- name: Elven Aiming Artifact
+  id: 0dd6637c-cc4f-454d-b297-3f8d7d6a7ada
+- name: Elven Shield Copycat
+  id: 93721a1a-dc56-416d-bfe8-3b4cffe48886
+- name: Elvenwood Arrow
+  id: d9b54850-4cc5-4e98-a9e3-266f3d048304
+- name: Elvenwood Axe
+  id: 53105ffc-709e-4f62-9369-dc76eac96d27
+- name: Elvenwood Azurite Ring
+  id: 5b3b3299-ff6c-464c-ab70-11f46d022e21
+- name: Elvenwood Bow
+  id: cf201970-47ee-4417-9c64-9b357963cf8f
+- name: Elvenwood Broom
+  id: c26b2b63-43e4-498b-b9f7-31b4fea0bb3d
+- name: Elvenwood Dagger
+  id: 76b4f41c-6ee1-42bc-8d38-bde9b07a00cf
+- name: Elvenwood Harpoon
+  id: d59e9ce7-4012-4454-97ad-be31ad12e543
+- name: Elvenwood Mace
+  id: 915abf06-ecb7-4bfa-889b-7e83a8d21f9a
+- name: Elvenwood Malachite Ring
+  id: 5df80b1c-4072-4978-a4ea-f0d614a0c528
+- name: Elvenwood Spear
+  id: 1ca45cc0-343b-431c-bc48-60847d40aab6
+- name: Elvenwood Staff
+  id: 5db42c67-f619-40a5-a003-3053019aff1a
+- name: Elvenwood Sword
+  id: a9b8b3a2-bdaf-4257-983a-1cf965a17906
+- name: Elvenwood Whip
+  id: e7ed917f-f215-4ee7-9c34-2b944d7600c1
+- name: Fel Arrow
+  id: dd5c2cab-d754-4f09-bad7-21be6f3499e3
+- name: Fel Casting Gloves
+  id: 2f5529e5-3ec0-4bc4-9555-467c34ab1b2b
+- name: Fel Earrings
+  id: bde54738-2a5c-4402-9f11-9a1319b1dea1
+- name: Fel Energy Loop
+  id: c8c7e48f-0609-4eef-9457-975f5b01bdd5
+- name: Fel Infantry Sword
+  id: 8c966b05-5e13-4a73-9bc6-93b0c343baee
+- name: Fel Luckgem
+  id: b27ba265-7122-4a07-a676-bd9266439206
+- name: Fel Morganite Brooch
+  id: 7b9c49bf-b22d-4efb-9867-19e1a9937e79
+- name: Fel Puzzle Box
+  id: 3a61e3ca-3f78-4e39-94ce-0beb4a34bb0a
+- name: Fel Roguish Dirk
+  id: d8d19ec2-e31c-4ab2-9989-a4b357bc869c
+- name: Fel Spear
+  id: 2d3e2fc4-0c2b-47ff-a454-ae1e0e7aced7
+- name: Fel Speedboots
+  id: d63f6ce9-a3b8-4668-9b69-c7ad1c359808
+- name: Fel Taming Chain
+  id: 2b1c1d80-a918-4cd2-9d1f-47b369afeda8
+- name: Fel Villager Armor
+  id: 4b17b8fb-19f1-4760-be0f-3c029492fb0c
+- name: Fel Villager Cloak
+  id: 86a32b6e-464c-494b-8e57-324498211c00
+- name: Fel Villager Hat
+  id: 9c4c440e-7c8d-4bc4-9127-6dcd190c9046
+- name: Fel Villager Helm
+  id: 1cb9d8c5-5225-47f9-83c2-a169e81321de
+- name: Felforged Armor
+  id: 997976a0-4cfc-4f9f-ae26-39210e42ba44
+- name: Felforged Blocker
+  id: 84b990c4-7f1e-4ffb-b300-1ee2b6c0a5cf
+- name: Felforged Bracers
+  id: 41c4db89-5adf-42fe-aae8-492d21c44c0a
+- name: Felforged Chain
+  id: b0d4bcc7-864d-4a99-b5a2-70142706c7e6
+- name: Felforged Diamondtip
+  id: aa9b9be2-2340-4d70-8abc-df3727817589
+- name: Felforged Dodger
+  id: 38bfb1b4-014e-4a49-8e76-788f650e9459
+- name: Felforged Protector
+  id: 5dbffc0a-eed5-4546-956e-a78b8512f9db
+- name: Felforged Slicer
+  id: deb77fed-9e1a-44bb-b12b-6a203cb2450c
+- name: Felforged Smasher
+  id: 747d0066-a7c9-4e7b-8937-0a291d4a8ef9
+- name: Felforged Snow Boots
+  id: 8a827b5d-f9fc-4866-ad21-210326309385
+- name: Felforged Spellglove
+  id: 9dba4aac-6d89-45c3-94b2-eb3b6c500942
+- name: Felshaped Animal Doll
+  id: 448c9b5a-6e59-405a-a455-276609ddf017
+- name: Felshaped Bracers
+  id: 7759c83a-51d9-4e64-a702-054b9a67d6f8
+- name: Felshaped Crown
+  id: 19eaadac-c120-4bd9-82f5-13450e801d09
+- name: Felshaped Gatherer's Gloves
+  id: 1cf15722-4b19-4120-b127-68b462c85383
+- name: Felshaped Morganite Band
+  id: 19d81afe-23dc-4394-afbb-11be8ce5affe
+- name: Forgetter's Amulet
+  id: d63bf11b-b0ec-4e2f-a9e6-86f2f405302e
+- name: Frigid Bolt
+  id: 1cfebd7f-624f-4203-9bc4-886734878efe
+- name: Frigid Energizer
+  id: 8c07b9d7-f34b-4e43-bbf2-69d964915efb
+- name: Frigid Whip
+  id: adf6296b-777d-4abd-91ae-5011e52dd322
+- name: Frostbitten Bolt
+  id: 75be8288-3c82-49c4-8939-0a4ec4fb7ce0
+- name: Frostbitten Longbow
+  id: 30b3d7b4-b8da-456c-bba4-c9d4bddb8b89
+- name: Frostbitten Multifocus
+  id: 930e1e48-ef41-4d60-b2a6-f62ecfa6e1ee
+- name: Frostbitten Trident
+  id: 5eae4551-834c-4818-842b-b97c855b9d38
+- name: Frostbitten Whip
+  id: 53fc6d87-1ade-4b6b-af61-201388b0ad95
+- name: Frostpearl Band
+  id: 8237e30f-0e20-4986-9fca-4a0997ece8d9
+- name: Frostskin Legwings
+  id: f128bfab-ad29-4791-b168-cb80cea9d990
+- name: Frostsoul Earrings
+  id: 5dbac7d7-d8df-49d5-be29-b39560e77a63
+- name: Frostsoul Pendant
+  id: 7f9e27b2-6331-4461-a09c-ab9a7e8f76d3
+- name: Frostsoul Ring
+  id: 1e704a13-0bf8-4193-b1a0-b618848ebf2d
+- name: Froststeel Club
+  id: 9081c686-fe72-4351-ba66-6dd11009c582
+- name: Froststeel Cutter
+  id: e823f465-0e28-43cb-8849-b4faed2dc6d1
+- name: Froststeel Diamondtip
+  id: 8424a81e-3268-4c82-9164-ed89470059ce
+- name: Froststeel Dodger
+  id: 0878bb26-1acc-4438-8466-4f04163e9282
+- name: Froststeel Helm
+  id: 73a950d9-4352-4b63-be72-ba9bf10429e9
+- name: Froststeel Plate
+  id: 63db2fdd-5661-4f16-aae0-b7367d3938fe
+- name: Froststeel Recurve
+  id: dab9238b-d57b-4308-bf5e-8feaf9daf0a6
+- name: Froststeel Tip
+  id: 0df10ec6-de2a-41ea-8c02-5b61d8bb1fe3
+- name: Froststeel Tomb
+  id: 2b5aec8c-822c-4c8b-b8f2-10ef5f6be25f
+- name: Froststrung Bolt
+  id: 0b3fccfc-5568-43f8-941c-1345cbb6b484
+- name: Frostwalker Boots
+  id: d8097958-53f5-47f5-b4ca-97e86f162e0f
+- name: Frostweave Cap
+  id: b2cd276d-8751-46d0-9f97-4d1ee6d3fa88
+- name: Frostweave Coat
+  id: b1c0e9b3-c625-4f4f-817c-286df7f1e4a9
+- name: Ghostcopper Chain
+  id: ef60ca7a-3ea4-4808-b68d-6c6441f00c8d
+- name: Ghostcopper Dirk
+  id: ce5f2296-d1d3-413d-af70-e28801c651f3
+- name: Ghostcopper Gear
+  id: f03637bf-933c-49d7-8052-b242c2e6442f
+- name: Ghostcopper Spear
+  id: f8ef32ea-78d2-4b94-98f3-3524c303f896
+- name: Ghostly Scroll
+  id: 270a7d10-d9ae-4ee1-a829-ab1fa05c7ac3
+- name: Ghostwood Arrow
+  id: 3296eea5-9d27-49bb-b7db-dd0a6ec673c1
+- name: Ghostwood Bow
+  id: 4b9d7e65-bcd4-424a-b363-c71803e26a4b
+- name: Ghostwood Dagger
+  id: b303a684-ec9d-419c-9981-6f38d8767db3
+- name: Ghostwood Shield
+  id: 931df41a-c230-40af-a2a3-5e63effeab6f
+- name: Gloves of Maxim
+  id: 2ee4702d-4023-417f-b7a1-692066935603
+- name: Goblin Skull
+  id: 3ecb1928-a75f-48c5-ba31-bc07c9426bb2
+- name: Gobskull Charm
+  id: 9d33ba1e-13cf-4d9a-b318-f3a9de1b68ae
+- name: Gold-tipped Arrow
+  id: c6e3c1dc-c067-423c-a37a-e76dc968db61
+- name: Golden Miremetal Ghost Peridot Ring
+  id: a63ac9fe-29f3-4cf9-9b80-12c288803f57
+- name: Golden Miremetal Peridot Ring
+  id: 49c95b1d-5971-4f7b-9ae0-599db8bc1edc
+- name: Golden Miremetal Pristine Ring
+  id: d06ff7bc-49a3-4780-b99e-98d188edc16a
+- name: Gravekeeper's Boon
+  id: 28c5c0a5-f929-4641-a041-8dcfaf06bf52
+- name: Greatbow of Sefirah
+  id: 123312f4-140d-4e3f-8c2e-e5865078d8c7
+- name: Green Copperslime Ring
+  id: 2fcace4d-840a-456f-872e-0b434c6215ed
+- name: Hat of Adventuring
+  id: 194e9fc1-1df6-431d-ab53-26ffe6fa8249
+- name: Hauberk of Dekar
+  id: 7aefa7d5-5698-4c7e-8067-6a6d2d41152f
+- name: Hawk Charm
+  id: 4b7457ea-312d-4a37-9d30-8a46bd8dae52
+- name: Jelly Dirk
+  id: 2683d850-8bb6-40ef-aa95-29689fe4a4ff
+- name: Larsian Arrow
+  id: 150ab269-3e16-4534-8898-8ff0e3335f5f
+- name: Larsian Boots
+  id: 1451bdd4-0b36-4005-bb1d-fea4e9007f43
+- name: Larsian Bow
+  id: 403684e2-d777-42ab-bcb1-5f26a16cae6b
+- name: Larsian Breastplate
+  id: 5678d150-8c04-46dd-93e3-095887179be3
+- name: Larsian Cloak
+  id: fbb8172a-296d-4360-9e3e-5c9c02ba0b02
+- name: Larsian Dagger
+  id: c45ad63f-2b0a-45c6-bc71-fd68235e4c42
+- name: Larsian Dirk
+  id: 1c20e326-28f8-4baa-8af6-f185a60d5b47
+- name: Larsian Greatmace
+  id: c97a5567-53f6-41ff-86c6-6aa19ceab149
+- name: Larsian Helm
+  id: 0fcfead9-790e-4a13-8fef-3c5e02f78585
+- name: Larsian Ring
+  id: 65106d9e-0ba9-4c85-abc0-8991ff052c05
+- name: Larsian Spear
+  id: 6320cb81-eb3c-4093-ae1a-3d5951e679ed
+- name: Larsian Staff
+  id: 699a8b9e-07eb-4404-ae8c-b7945c7a15c1
+- name: Larsian Sunhat
+  id: 67e77f5e-9a7d-4ea0-8b59-8f5ce2f37e98
+- name: Larsian Sword
+  id: 40f78cb5-a779-4bc4-a247-561e7b94629c
+- name: Larsian Tower Shield
+  id: 6ea2fa68-c605-427b-913d-37704da89ca6
+- name: Larsian Whip
+  id: a8ee1466-50db-4b29-b1f2-d895898da556
+- name: Leaf Charm
+  id: e8950490-3ac6-41de-8245-2abf4bc99d55
+- name: Leather Bag
+  id: 16422821-5bb0-4f51-8c3a-ff5a798f479b
+- name: Legwings of Selan Rose
+  id: 9cfa614d-ebb7-4197-bb29-671dca53eea7
+- name: Linen Hat
+  id: ef3e9776-0b2b-4937-814f-1ed7092104ee
+- name: Linen Shirt
+  id: ef2d43fe-2377-4963-8837-065b16ceb9ca
+- name: Mace of Medina
+  id: 6ad14a8a-6002-42ff-986e-2dffecb35cc4
+- name: Miremetal Amulet
+  id: 52f455db-43e8-4f32-80fe-be917f70d1a9
+- name: Miremetal Bracer
+  id: 8955ed40-6956-4682-9c90-2a47e5af1f3d
+- name: Miremetal Breastplate
+  id: 5b9d8540-30fc-4436-b625-b079f0fdbc36
+- name: Miremetal Brooch
+  id: 45b0a60b-ffcd-44ed-bb63-c33b3d1737b4
+- name: Miremetal Crown
+  id: d356c0c9-adab-4f9e-97b8-51e9133e3d38
+- name: Miremetal Cutlass
+  id: 0c452080-ee10-4d91-82c2-49ce5fe61dff
+- name: Miremetal Dagger
+  id: 59dffcff-c535-4af1-8f6b-f544822647d9
+- name: Miremetal Dirk
+  id: f2f885cf-3f15-4bdc-b8c3-3061e1e2daae
+- name: Miremetal Earrings
+  id: 0e877bb8-4221-44e9-b6b1-ff2e2709a6e8
+- name: Miremetal Helm
+  id: 300e9062-1b98-4b7b-900e-f9702592d0ee
+- name: Miremetal Mace
+  id: 4580fcd9-759b-4f94-a748-b04f1dfc3d54
+- name: Miremetal Shield
+  id: bce27fae-21d6-43e1-8228-4f59b213e565
+- name: Miremetal Sword
+  id: 2ba7e540-a3e3-4dbd-9e4d-91c6f50b5927
+- name: Miremetal Whip
+  id: eff6be58-41c3-47ce-9e64-37c8b85b9f93
+- name: Miremirror Shield
+  id: a4097535-fbe0-43c2-89b0-91f86f4e903a
+- name: Miresewn Cloak
+  id: ac42e5bf-2d80-4bc1-9f72-e47e2f14c120
+- name: Miresewn Gloves
+  id: 9df4d947-91d4-4a3e-af9a-128447b8b5d9
+- name: Miresewn Hat
+  id: 3cc3ada3-7e43-4db0-afef-6961ab00ec06
+- name: Mireweed Arrow
+  id: b638ff50-9780-463d-97de-5d9926a3816f
+- name: Mirewood Arrow
+  id: cb35e344-761b-43f5-b06f-cd4c2fba2de1
+- name: Mirewood Clogs
+  id: 568c362d-c361-4797-b727-dc76bd5229f1
+- name: Mirewood Crossbow
+  id: 83867870-4f21-4d1a-a751-9b2775d8a9b5
+- name: Mirewood Spear
+  id: 92966e34-2774-42e1-9243-9904ae11b99f
+- name: Mirewood Staff
+  id: becdc5ac-3f0f-4301-b4ff-d4403e1ef36b
+- name: Mysterious Die
+  id: 9d9f3fee-1752-4419-a44a-b7243b7dd6d5
+- name: Ooze Parchment
+  id: 62e85e72-949d-430e-b655-5476dbb37a1d
+- name: Oozemire Hat
+  id: b9e91a4b-deb5-4a25-ae15-65084f48094f
+- name: Oozemire Plate
+  id: c9aa435b-cb74-4767-8ee6-f1519c493308
+- name: Oozemire Rod
+  id: 9d086cef-5cce-4eb3-aa24-5cc9da7d3b6f
+- name: Oozemire Tunic
+  id: e11fda67-ea1d-4b48-9a31-a371eb5a3f0e
+- name: Orcish Helm
+  id: b33cc8b5-1c34-4a81-bde4-7aa2227d8bdc
+- name: Orcish Mace
+  id: 15c4b338-6fd2-4a5a-8503-7be418bd666d
+- name: Orcish Whip
+  id: 8bf52fce-570a-445f-804d-868c685561f3
+- name: Ornate Frost Gloves
+  id: 60288d7f-7b37-4ea0-bea9-b33df4311c31
+- name: Pan Board
+  id: 0fe28377-3c4d-4256-8a12-d4959ed9cc2f
+- name: Pendant of Bairan
+  id: 58bebde6-538d-4075-8716-e072d16c1879
+- name: Plumes of Harmony
+  id: a34fe094-6964-485b-ba10-23fa8f088284
+- name: Purified Baselard
+  id: e835a543-3e97-4bbe-b553-a5d21da6dd21
+- name: Purified Defender
+  id: 63c8fe20-b121-439e-af7a-1443588663c0
+- name: Purified Epee
+  id: 8dcf5c3b-4cf0-4ceb-b4be-0fdebd60ee7c
+- name: Purified Greatbow
+  id: fbd41fa5-0b0d-44bd-9d91-574f19580174
+- name: Purified Helm
+  id: 5eb12fbd-f067-4406-80f8-346e4b392712
+- name: Purified Piercer
+  id: 88e540db-c0dc-4742-91a3-4fb20922f0bc
+- name: Purified Pike
+  id: f63be698-f654-4cea-b4e1-55a8ebe1abbb
+- name: Purified Platehat
+  id: 877f0839-1b13-4d7c-b935-ba7abf4dd3b6
+- name: Purified Platemail
+  id: 4c5d22f5-f7e6-49c6-bb7f-067e6b488579
+- name: Purified Plateshirt
+  id: 4dcc7e76-dc97-4075-b7a2-af290f983f15
+- name: Purified Slashslicer
+  id: d5e491bd-6d8a-48be-9190-ff024287c58e
+- name: Purified Smasher
+  id: 21708435-2add-4690-80c6-9406e192fa2d
+- name: Purified Spellfocus
+  id: aad5a526-3aa2-4b4d-aa6a-942d29df3c7a
+- name: Purified Stiletto
+  id: 03337d2c-db19-4c03-ab9d-177f30ed27fe
+- name: Purple Copperslime Ring
+  id: d2a0b4ee-e346-4860-b223-6b3fa8b4af4d
+- name: Quartermaster's Ledger
+  id: e29245b2-3161-4be9-a385-c9f9e48c765c
+- name: Red Copperslime Ring
+  id: 2576f193-3816-4d6e-89da-a7e956064ecf
+- name: Refined Copperslime Ring
+  id: f30136ae-a542-44f1-8c46-d8099356dd19
+- name: Ring of Renaud
+  id: 37334288-4a41-486b-9ddf-6c36d45c836d
+- name: Ruby Ring
+  id: 4deb4bed-3397-4f47-88ee-7c9265a3bcb2
+- name: Ruby Ruby Ring
+  id: 69493205-4781-4bac-a268-e8e2eb9961bc
+- name: Scarred Copper Helm
+  id: 4d779293-471c-439f-97ef-8b2c95a77990
+- name: Shroud of Lalal
+  id: 7f0104ad-0f13-45af-b4a4-7b3d44f47cad
+- name: Silkslime Gloves
+  id: 3b3f794e-32aa-4acc-b916-81254d69b9ea
+- name: Silkslime Hat
+  id: 84f8a792-08e9-41ab-a69b-b1cde4d1eac6
+- name: Silkslime Shirt
+  id: 41805abc-dc1c-439d-a6ea-b264d3bb3b24
+- name: Silkstrong Copper Shield
+  id: a72069c4-107f-4e1b-8ee9-1e06f33ae5af
+- name: Slayer's Arrow
+  id: f5e375c6-b81c-4deb-8155-1f9c6490bf8c
+- name: Slimepopper
+  id: bfa36b1b-cc59-4350-b2b9-80dc78b27f86
+- name: Soulshield Talisman
+  id: 50ff3f76-aab8-49e6-bf62-b539847090dd
+- name: Spear of Parcilyte
+  id: ce648dde-77ab-4f92-846c-cd52679e51b1
+- name: Staff of the Cimmerians
+  id: 8728bbbc-d6e8-4a7a-86eb-b6faf8d3c345
+- name: Star Charm
+  id: 0aadfec2-925f-42b9-8886-9788141717e3
+- name: Stiletto of Culcula
+  id: 9d6a596a-5ded-43cf-8d9f-afbd7b4b9753
+- name: Sword of the Founder
+  id: fb71c5ce-1782-48f8-a0ac-899a006f0867
+- name: Tailored Ruby Bracelet
+  id: 5335eaac-adbf-4397-a2c5-1f2270bfd466
+- name: Talons of Conflict
+  id: 559195fd-0449-4320-ae7b-663b6a7ff93f
+- name: Templar's Ghostbane
+  id: 1eb09329-3016-43d7-a6cc-8380a4a8c489
+- name: Tollkeeper's Maul
+  id: 60567788-7425-4e3f-a155-8b90765e9ed4
+- name: Triumvir's Crown
+  id: 4032094b-9715-4f70-9ab5-bc2cc9e745e1
+- name: Wergen Bow
+  id: 57940423-fe65-4bdc-86a1-1608d9f49f4d
+- name: Wergen Staff
+  id: 8830ffe2-2ac5-4138-8814-a55b8ff16a3c
+- name: Wergenslime Arrow
+  id: c4d8024e-9180-4043-b0b7-31697d744055
+- name: Wergenslime Bag
+  id: 03613b82-57f3-47bb-8cbd-d855ca9fa2d3
+- name: Wergenslime Bow
+  id: 95dbd70d-7649-44a5-99a9-af301226005c
+- name: Wergenslime Spear
+  id: 94d45b7c-1989-4900-8bb1-362382d87f57
+- name: Wergenslime Staff
+  id: 977a418f-3197-4281-a625-27a97cefd9d2
+- name: Whip of Welch
+  id: d1ae3d64-f40d-483f-bb34-395a13a3c358
+- name: Wooden Arrow
+  id: d627b388-7247-445c-9360-b72c935a6f02
+- name: Wooden Arrow (Sharp)
+  id: 9634c558-f662-4482-b8e2-fb978646c33a
+- name: Zelk-bone Circlet
+  id: c9e1e7bd-cc60-48bf-b9d5-43f3ef1b5a2a

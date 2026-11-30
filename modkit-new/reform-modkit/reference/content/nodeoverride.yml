@@ -1,0 +1,38 @@
+- name: Carrina Cave
+  id: b936d34d-de57-4a54-a52b-095aba6f6589
+- name: Carrina Chronoport
+  id: fdca9cf8-3cb7-483c-8d50-14ab5b9557b7
+- name: Carrina Path
+  id: 290f772d-af55-4915-9d12-9119ecaf106e
+- name: Carrina Support Portal
+  id: fa9c3f7e-9b26-40e2-8500-1ba1ee3f94bf
+- name: Chronoport
+  id: a58e4c40-f70a-465b-b0e2-5d5c0d52a5d4
+- name: Craggled Cave
+  id: 685c435d-d572-43b7-ab46-3597893787d6
+- name: Duchy of Carrina
+  id: 803d7a72-ca44-4f66-8105-ffdeb9a54891
+- name: Elfway Entrance
+  id: 87914c7b-614c-4852-8aad-84f9997fe509
+- name: Elfway Exit
+  id: 07a664f1-597b-4861-90d2-1f0ec395d79c
+- name: Felway Path
+  id: 458a1ee7-080e-4463-a247-c297d079b16e
+- name: Frostway Entrance
+  id: 0f8bb1bc-065a-4993-8df3-a528429b6472
+- name: Frostway Exit
+  id: 60a5440c-91da-43cf-be45-9bd2dfa4a435
+- name: Larsia Support Portal
+  id: 47443724-f86c-4d8c-a481-d9d38251343a
+- name: Larsian Traverse
+  id: 21755fe5-4c56-4967-9b9e-9eec98768250
+- name: Mire Traverse
+  id: 7efeae55-bb93-41bf-8cad-d3fd7c333cf0
+- name: Mysterious Boat
+  id: 964d1345-8ac2-49c8-99b2-e8178cc1deda
+- name: Observatory Chronoport
+  id: bb008d41-a80f-401a-81b7-a0f91b8657af
+- name: Templar's Exit
+  id: f43cbdc1-d635-4448-9906-80bc91cce184
+- name: Templar's Pathway
+  id: fef0e00a-9047-4356-ab1e-3a84943397b1

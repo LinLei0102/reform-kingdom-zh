@@ -1,0 +1,238 @@
+- name: Artistically-crafted Miremetal Ring
+  id: e62f1776-3f5a-4de7-ae45-b860f74a3d90
+- name: Blank Playing Card
+  id: 9b4d466a-6041-4bb5-9ceb-f61d004113ee
+- name: Blank Templar Scroll
+  id: 542bd345-9cf0-4527-8d12-32e120ece7cf
+- name: Broken Zelk Doll
+  id: 57ded4db-52cd-482e-8045-4300f7ca950e
+- name: Brother Figurine
+  id: e997a21f-72c5-46da-a70e-9521a7a833f2
+- name: Cane of Etheria
+  id: 4dc20183-9530-4765-9f7d-1502aa0c4024
+- name: Chillspikes
+  id: b78f629a-e2e4-4053-889b-381f23894d2c
+- name: Copper Catcher
+  id: f1f9898f-9bde-43a3-8645-1e10190d7358
+- name: Copper Pickaxe
+  id: 1afafc1d-480f-46a7-a565-575bb9c471db
+- name: Craggle Pebble
+  id: aa56310d-bc6d-4dd7-a5eb-1db1421da48d
+- name: Crude Treasure Map
+  id: 13f09532-3ceb-426c-ae0f-62da7cf2b8da
+- name: Cyclops Skull
+  id: ad16c486-0b93-4146-89cf-230c8d46c4f0
+- name: Darkway Torch
+  id: 256c0b78-f2bd-4b98-9e74-1ea93cd7ecb2
+- name: Deadwoods Sunflower
+  id: f3596c4f-2150-4458-a603-9af14f9d9da5
+- name: Demon Supply Pouch
+  id: f47373db-bab4-4667-b05c-2d9c7e3f0c79
+- name: Desertcrab Claw
+  id: cb641233-5e9c-436e-b90c-ad0affed1ec4
+- name: Elven Dowsing Bangle
+  id: 9945c3ba-0403-4a23-a026-835ddab17f28
+- name: Elven Leaf
+  id: 967ae7ce-7b54-4b81-9e8e-3141cb9594fc
+- name: Elven Satchel
+  id: 45ca2ac3-d748-4976-8676-cb0d29192934
+- name: Elven Staffrune Book
+  id: a2c511ac-e1d8-4e33-bf95-9bc570b5566e
+- name: Elvish Boomerang
+  id: 3f5e6244-3721-475b-83b1-856b32bd29f6
+- name: Failed Frostcores
+  id: 84caa11b-306d-4663-9d1b-864028c09231
+- name: Fel Ancient Magic Helm
+  id: 894b5048-50e8-4ce5-ba68-dc8706a4d209
+- name: Fel Crown
+  id: 03373f3f-1e62-4578-ab71-2ef4ea8f9704
+- name: Fel Demon Feather
+  id: 28517507-04e5-452d-81b0-c909d67ebd6d
+- name: Fel Knightcrest Shield
+  id: 0cf0b77a-ad9a-414b-9b75-74ed73a712c0
+- name: Fel Sewing Gloves
+  id: 6121ce7d-d9ae-4354-ad23-61cce6ab1383
+- name: Fel Sword Prototype
+  id: 614a6bdb-05c3-41fd-97a4-9df251e0d860
+- name: Finely-made Sharp Star
+  id: 9f96d75b-00ca-40e3-93bb-f8166e016009
+- name: Fluff-filled Plushy Creature
+  id: b76062ca-4ba6-48c4-9e7a-4cdc177f5faa
+- name: Food-eating Prototype
+  id: 0c2232ed-3146-477a-af08-e39f653b3fa1
+- name: Founder's Thoughts
+  id: d14279d8-e358-4e52-af5f-c4e80fd6ba17
+- name: Founding Stone
+  id: aa484669-6c9e-4b4d-b2f4-2c086eb5669a
+- name: Ghost Orbs
+  id: 443d1ae8-d3d1-4d8c-9009-fc64a7af7bff
+- name: Goblin Ruby
+  id: 71a497ce-f70b-44f4-a47b-9638a44fc37d
+- name: Gobslime Flower
+  id: cfe5aa1b-b5c3-4fa4-892f-946f938d9bf7
+- name: Gobsweet
+  id: ee3a674f-7043-45ea-958d-f69feed9ac18
+- name: Gobweb
+  id: 8c6193c1-760f-466f-b658-12769b937f30
+- name: Golden Orc Skull
+  id: 4053cf47-58df-4aec-b216-a2c27bc3dd8d
+- name: Griffin Feather
+  id: 8ac6b409-bf7a-452f-8f25-06c32edb82bc
+- name: Jelly Flower
+  id: 6a67b594-4bf3-4345-a09b-9798a7abc460
+- name: Larsian House Model
+  id: b320452a-557a-4caa-b91f-b417f4a6b493
+- name: Memory of the Akroki
+  id: ead9dd76-6309-4301-95ac-9846307c3cb4
+- name: Memory of the Cimmerians
+  id: 0d7427ca-17d3-4068-b3b0-b15a18c9b786
+- name: Memory of the Fallen
+  id: 50606c8d-af2d-4de6-9602-2b0c9e44c122
+- name: Memory of the Fel
+  id: d222c03c-8bfa-41d8-a4c4-78e165f3c74a
+- name: Memory of the Forgetter
+  id: 78a7e3a8-2f6c-46d9-8f9c-f4d212ecdb4a
+- name: Memory of the Guardians
+  id: 2c6932b9-aa0d-46e3-b7e1-4aeb8a2a7334
+- name: Memory of the Hungry
+  id: a769abad-65d9-495f-8b30-a2d494b60b0c
+- name: Memory of the Hunters
+  id: 503dd877-ccd9-4a3e-bb55-a969b05a3151
+- name: Memory of the Land
+  id: 6bab521d-0423-48fc-acac-c0642e2817fe
+- name: Memory of the Lost Rulers
+  id: 0a0b8c93-5495-458c-bfc2-ac43aadefc98
+- name: Memory of the Makers
+  id: 594280c4-1067-4111-97e7-c7e9f4c2f98f
+- name: Memory of the Ritualists
+  id: 00652973-1b92-4682-9be8-6a82e9e7808e
+- name: Minor Artificing Effigy
+  id: 90c617ed-d2a6-403a-a29f-530936a5ea56
+- name: Minor Blacksmithing Effigy
+  id: 4689e641-6114-414a-ad4d-1f81d98b7c9a
+- name: Minor Jewelcrafting Effigy
+  id: 1ca5dd27-c8ef-4407-b9a9-0a647df2a852
+- name: Minor Tailoring Effigy
+  id: 0eb807a5-78ad-4fe0-b40b-d1532f59b1bc
+- name: Minor Woodworking Effigy
+  id: d1d17c88-1947-4330-9e6e-44de14e73590
+- name: Mirefrog Tongue
+  id: a0a05ad6-e4eb-4a67-b008-24571eedfd18
+- name: Mystical Mirror
+  id: 492db028-b34f-4347-9cdc-7bfc7c6b5d18
+- name: Ooze-coated Miremetal
+  id: f856940a-c54a-452d-a762-4d859729d6e9
+- name: Ooze-filled Drawing Tool
+  id: edfb45db-8a41-4ab2-8d02-e4e74e0e90f1
+- name: Outlaw Flag
+  id: 103bc0ba-24b1-4cc5-a7dd-26dd07e6ada5
+- name: Purple Lotus
+  id: 44139d48-aebc-4dca-9bf7-55ccbc3abc5d
+- name: Ritual Crown
+  id: fd1cdfb2-393f-4a24-a90c-10a343af0b1a
+- name: Ritualistic Fel Tines
+  id: ec6212bd-2573-4b90-bb3f-1739aa08d574
+- name: Safety Float
+  id: eab7f1b8-8f82-40ec-aac6-87a64ebc8996
+- name: Salt Barrel
+  id: 7da75143-2511-46ed-8fd5-79384b50afd5
+- name: Sandslime Kataclump
+  id: 76392933-b0cc-4732-be75-296d5108d37e
+- name: Shiny Hat
+  id: 8863a523-4cb2-420e-a4cf-3934220eb2e2
+- name: Sister Figurine
+  id: ebcc384d-4c93-48d6-8093-b9628e2c4904
+- name: Slime Chunks
+  id: 1f38356d-89b7-4ba7-be26-4d927e307a56
+- name: Slime Eggs
+  id: 8f06f3bd-f947-4b44-86a9-5cf4c21bb2c5
+- name: Smuggler's Knapsack
+  id: 1574e470-1161-402d-9fda-6adad584973c
+- name: Smuggler's Pouch
+  id: 91b1f457-f6f2-47f6-93a6-269d2eacaaec
+- name: Soul Cubes
+  id: f608d0b9-754f-4d5d-8d45-4f40aea7e1b2
+- name: Soul Totem
+  id: 727bc02a-8ef2-457f-bd89-8813b909202e
+- name: Stuffed Panda Bear Plushie
+  id: 62cd98ab-1f96-4c37-8cc5-e64d4dd55597
+- name: Swamp Clam
+  id: 3c14460d-839e-4475-aa69-ad6d8b50fa25
+- name: Templar Summoning Scroll
+  id: 17b8cd00-2443-43dc-856c-924dfec40087
+- name: Three-Leaf Clover
+  id: 4565aa30-8fc3-44d8-92c6-d7627b94b6a5
+- name: Trained Hawk Feathers
+  id: 65f6ccda-b075-4361-88f6-512a753c6d62
+- name: Venom Orb
+  id: f534cc92-e391-42fc-86c7-8ffc0fee3d24
+- name: Vow of Artificial Scarcity
+  id: 8224c747-6fad-4777-baca-a164f93f7d75
+- name: Vow of Astral Abatement
+  id: e6fceeb3-b7b2-47e2-8315-1c04f575f7a4
+- name: Vow of Calm Nature
+  id: b7b847f0-605f-441d-8b8d-fac353577974
+- name: Vow of Cold Steel
+  id: ea46f8b8-bbfa-435b-b01d-911860170b5f
+- name: Vow of Craven Frailty
+  id: 74ad5201-d0ab-4ee8-af7b-7c2876204a24
+- name: Vow of Esurient Poverty
+  id: 67885102-61de-4f0d-bf70-0c90aa15e17c
+- name: Vow of Eternal Blessings
+  id: b0a098fc-18af-40f0-ba51-fbc08c67d728
+- name: Vow of Exogenous Support
+  id: b1116a5a-288e-41c1-a988-0075bdb45b7a
+- name: Vow of Fickle Curses
+  id: b0f3a071-abe1-44ed-908d-f6cecfad0a9a
+- name: Vow of Fleet Feet
+  id: 8902164a-8354-427f-830a-e7e53cb2f643
+- name: Vow of Golden Monopoly
+  id: fb3512a9-2f39-4ed2-8687-c1b306cf5eee
+- name: Vow of Hasty Hammers
+  id: 10184cb9-2c86-43f8-ac6c-8308786f7d85
+- name: Vow of Heroic Might
+  id: 14797fb3-7c86-4173-ac46-ffea7d5e35c8
+- name: Vow of Impeccable Foresight
+  id: a373705b-de8a-49f1-9e28-0dbb6dc3f6b0
+- name: Vow of Iron Blood
+  id: 56f50070-aae2-4823-9903-b65f135b7381
+- name: Vow of Magic Wilds
+  id: eba4362f-8741-4658-86b4-b24c5e773ac8
+- name: Vow of Nature's Wrath
+  id: 6e79e710-0772-43d7-a0cc-0d4514a692bc
+- name: Vow of Nomadic Departure
+  id: a196ca65-8b03-44ae-859b-9042341260bc
+- name: Vow of Reflective Mirrors
+  id: ec723c79-03e3-47e5-b644-c895437655b2
+- name: Vow of Scavenging Crows
+  id: f05c61a6-523c-47e4-9464-b992d0d4d3c4
+- name: Vow of Sharp Unionization
+  id: a5e7edf5-b83a-4a13-bcb1-41ff5eab0520
+- name: Vow of Skillful Humility
+  id: 315a3ef4-79e6-4f69-b407-6350c8ff6419
+- name: Vow of Speed Running
+  id: ec2b4f0f-9d61-4e44-801f-fa7e460d845b
+- name: Vow of Spontaneous Memory
+  id: f0b9cd3d-5268-43d9-805b-8b74a4255ade
+- name: Vow of Storied Development
+  id: fc5b7dcc-8b07-431c-b93f-2d821f541750
+- name: Vow of Swift Mending
+  id: 370b58ec-4401-428c-8778-7775da41db1d
+- name: Vow of the Blessed Cornucopia
+  id: b65f4c26-38c4-4450-97a1-690f104f1031
+- name: Vow of the Heated Forge
+  id: 60cbb0d9-0ba3-447d-a0e1-0cae739ea2f2
+- name: Vow of the Mercantile Winds
+  id: 2020aa6a-6462-4b62-98f9-c5a60682cb14
+- name: Vow of the Starry Sky
+  id: d20dcdb8-adef-481d-abff-a3e64748d4b8
+- name: Vow of the Taskmaster's Intervention
+  id: 64912578-de2d-4715-8863-630c3b8dc262
+- name: Vow of the Warren Hunt
+  id: 56b352fa-b9d4-409c-89f4-62ce0a8a7732
+- name: Vow of True Devotion
+  id: eeceb218-cbf2-48e8-95bb-4370c0d0e2e5
+- name: Weapon Claim Tag
+  id: 43ba9fed-f7f5-466b-903c-8dc490ee361b
+- name: Woodwolf Skull
+  id: 4d85742d-d12c-49f0-8004-a10a1df4459b

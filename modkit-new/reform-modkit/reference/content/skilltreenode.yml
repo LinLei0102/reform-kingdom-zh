@@ -1,0 +1,558 @@
+- name: 'Explorer: Aftershock'
+  id: 6ce22127-4c8d-41c4-977c-619315e66ea4
+- name: 'Explorer: Analyze I'
+  id: 7fc58f11-1a0d-4ed9-bb82-f985651ca39c
+- name: 'Explorer: Analyze II'
+  id: 62e9c48f-5806-4c50-a469-6e70dc256233
+- name: 'Explorer: Analyze III'
+  id: 6ada76cc-90d9-4d95-935a-bb58728ef274
+- name: 'Explorer: Analyze IV'
+  id: 6e4c358a-8f14-4e00-9a43-e7b6bec8337e
+- name: 'Explorer: Brawny'
+  id: 0c8eea12-6978-4e79-98d2-b50c8503c475
+- name: 'Explorer: Bug Hunter'
+  id: b75ed738-7d31-4dae-a6a3-d02815220ae0
+- name: 'Explorer: Cave-In'
+  id: 415fe1f1-3079-4f03-93bc-b90485152477
+- name: 'Explorer: Charmed'
+  id: ff546a6c-9204-4004-a795-21fb2833d469
+- name: 'Explorer: Dungeon Delver'
+  id: 73a19faf-42ac-4bb5-b73c-422523953fb3
+- name: 'Explorer: Earthshake I'
+  id: c0d7f3e2-8ee3-415e-95f4-b332c72f1f4d
+- name: 'Explorer: Earthshake II'
+  id: 649875cc-ad0f-43c7-afa6-b57a23dbdb67
+- name: 'Explorer: Earthshake III'
+  id: b926916d-8470-4611-945f-cd68472e072b
+- name: 'Explorer: Earthshake IV'
+  id: 0fd14805-1807-4529-bb43-d6957d39ceb3
+- name: 'Explorer: Earthward'
+  id: 8993d680-ded1-4da3-9cf0-be137f2a3d6b
+- name: 'Explorer: Fortunate Finds I'
+  id: d3718fae-1476-4933-80a9-00e141ed45e6
+- name: 'Explorer: Fortunate Finds II'
+  id: 8c0c96b1-55ac-4b1d-8036-7fa5a5dc3963
+- name: 'Explorer: Holy Artificer'
+  id: 1e4d0eac-5244-4207-ac88-7b89add63058
+- name: 'Explorer: Lady Luck'
+  id: 5fe5b34f-07a9-42ba-be85-217166458961
+- name: 'Explorer: Landslide'
+  id: a3a76057-a988-4a29-8989-1127ec1b5110
+- name: 'Explorer: Libra'
+  id: 592f5baa-364d-44e7-a352-98246ee0cb10
+- name: 'Explorer: Light Breeze'
+  id: a3182209-aa7f-4bf1-98e7-7515684898d0
+- name: 'Explorer: Lingering Luck'
+  id: 848fc9ff-23f1-47bd-bff1-059164a8172d
+- name: 'Explorer: Look for Trouble I'
+  id: ad8ff676-75dd-422b-8a6e-80cd2b961472
+- name: 'Explorer: Look for Trouble II'
+  id: 0a716553-4885-4596-bf45-3d8107a7200a
+- name: 'Explorer: Loot Goblin I'
+  id: e8311b10-152c-4af9-97a4-df0545aff647
+- name: 'Explorer: Loot Goblin II'
+  id: 84818e9f-bc28-4de6-998a-1a21fe2f3d4b
+- name: 'Explorer: Lucky Charm I'
+  id: 163c8ae0-dbb1-41a1-9491-a25c77039ab9
+- name: 'Explorer: Lucky Charm II'
+  id: f87de27b-9969-420c-a9af-d41d73fbd14e
+- name: 'Explorer: Lucky Charm III'
+  id: 8db1484b-cf70-496a-ada0-e859e6515757
+- name: 'Explorer: Lucky Winds'
+  id: a78cbd6a-eca1-4bd7-9f81-2c8bb43cc6b1
+- name: 'Explorer: Monster Research I'
+  id: 57cf32e1-d128-401f-9a53-bde40a3c3b9d
+- name: 'Explorer: Monster Research II'
+  id: c4e441fe-d1e2-42e5-98c3-c6757b66162e
+- name: 'Explorer: Nature''s Vigor'
+  id: 8689f977-f1df-4f30-ba0d-84a5ebfb5bb2
+- name: 'Explorer: Nimble'
+  id: 96faef6b-f96d-4fc4-82d6-afd049f0ee4d
+- name: 'Explorer: Oath of Fortune'
+  id: 5a765771-5c27-45f8-9dda-92720c493b8b
+- name: 'Explorer: Oath of the Explorer'
+  id: d2397c26-8c1f-4af5-b9ec-165754528708
+- name: 'Explorer: Oath of the Quake'
+  id: 05164737-39af-4d24-ae15-c167971ec64e
+- name: 'Explorer: Oath of the Scholar'
+  id: b7e86df0-87c0-4e20-b9ce-99b79d6e513b
+- name: 'Explorer: Oath of the Wind'
+  id: 6f907802-0b00-476f-b763-4d8701987313
+- name: 'Explorer: Rejuvenating Gust I'
+  id: bde0ebc6-d683-4324-b249-613128f6ef57
+- name: 'Explorer: Rejuvenating Gust II'
+  id: 0b316e24-7816-4b83-9c0f-dc530ba8cdac
+- name: 'Explorer: Slimy Expose'
+  id: 53e2f75a-c1eb-4701-bef2-42e91ced47ec
+- name: 'Explorer: Steadfast'
+  id: f63a6cd8-54aa-4dd5-a7f7-391e11a73090
+- name: 'Explorer: Stout'
+  id: 7ebfcbf3-0861-411e-900d-286db73edbe9
+- name: 'Explorer: Studious'
+  id: 47611049-8b93-49cf-9482-6cce6c83cd85
+- name: 'Explorer: Tailwind'
+  id: c1056bd4-33db-44ef-a303-4992f622ffbd
+- name: 'Explorer: Treasure Hunter'
+  id: c97ee7ae-aef7-4057-9f63-c146e1954093
+- name: 'Explorer: Wall Chicken'
+  id: dcff32c1-9a08-4e96-ac1a-a67001ef9c61
+- name: 'Explorer: Zephyr I'
+  id: 875f4171-abd8-4c18-98dc-da215cfc7dcd
+- name: 'Explorer: Zephyr II'
+  id: 05007e5b-fddf-4c27-8c3d-03acee1170b3
+- name: 'Healer: Antivenom'
+  id: 07c4e12a-a269-442b-9d00-ee9c28368545
+- name: 'Healer: Battle Scholar'
+  id: 0cfe1cda-7679-45ba-a3d3-2c2c74773b19
+- name: 'Healer: Bloody Spikes'
+  id: 98eb4103-4429-462d-ae1a-c78c7aba211b
+- name: 'Healer: Charmed'
+  id: 3c726f2e-4784-4ed5-9dd4-65eb24852c08
+- name: 'Healer: Cure I'
+  id: d12da260-40f7-42fd-9e5e-29a69b163b80
+- name: 'Healer: Cure II'
+  id: 7ac31109-a5dd-4fa2-9268-57fe4cb068c5
+- name: 'Healer: Cure III'
+  id: 73568bc8-acbe-41b3-813f-96f63784d8cc
+- name: 'Healer: Cure IV'
+  id: 15ee3ef7-6108-4e6b-9a5b-7275e432c7d0
+- name: 'Healer: Demonbane'
+  id: 83db2f03-32db-4e06-9f30-6b9eae5c8177
+- name: 'Healer: Economical Revival'
+  id: aa0cd1a2-1930-40b9-96d2-ee2cad52be32
+- name: 'Healer: Empower I'
+  id: 0c060c7b-0408-49c6-8d41-514bfb5e559b
+- name: 'Healer: Empower II'
+  id: e868aa18-6207-407c-99a7-ec332df195f5
+- name: 'Healer: Focused Eye'
+  id: bf2e7073-b747-4cac-b6b3-a5d2c8fc0865
+- name: 'Healer: Healing Aura I'
+  id: df883512-741b-48ab-a053-a03b4c2058e1
+- name: 'Healer: Healing Aura II'
+  id: 7001ec70-83de-409c-b50d-60f557bc2a15
+- name: 'Healer: Holy Smite I'
+  id: abd31de8-aa03-40a2-8048-99b8fe40e0b3
+- name: 'Healer: Holy Smite II'
+  id: fadb4a51-e397-4abe-b2a6-005220db9b78
+- name: 'Healer: Holy Smite III'
+  id: 2e293734-0ea9-4fcf-96cf-4c766448079f
+- name: 'Healer: Holy Smite IV'
+  id: b901a096-b748-4336-b954-75f09069c3e7
+- name: 'Healer: Invigorate'
+  id: 31ec2f7d-a3f4-46e4-b6d8-ade3dd3b541d
+- name: 'Healer: Iron Will'
+  id: ef1a14e0-4428-4fd4-aee3-41b6cdb47f8a
+- name: 'Healer: Judgment'
+  id: c9653531-4861-41ad-9ef3-47e32bd56ac5
+- name: 'Healer: Lifegiver'
+  id: 361815c3-ddf7-4ab8-9d8d-631936d4ae02
+- name: 'Healer: Lifesurge I'
+  id: 7f57600b-1292-40c3-b36c-5e76a1372cda
+- name: 'Healer: Lifesurge II'
+  id: f3649769-42bd-474e-b722-607753cb3293
+- name: 'Healer: Mending Cure'
+  id: 1dcb17ec-42aa-4cf1-ae27-b4b6362f588f
+- name: 'Healer: Oath of Judgement'
+  id: 106a2e18-4d0b-4c7a-8fcd-50a400b89b1f
+- name: 'Healer: Oath of Mending'
+  id: 9c6ab3f1-0264-4a57-bc23-bcf4e192c6ee
+- name: 'Healer: Oath of Revival'
+  id: 676f3909-8731-4b21-87a1-ae409fc1c39a
+- name: 'Healer: Oath of the Healer'
+  id: 1147cb27-d2f0-48ac-a051-e1716e340380
+- name: 'Healer: Oath of the Mace'
+  id: ac563d19-e91f-46c8-aebe-a8be283f3ef4
+- name: 'Healer: Oath of the Stars'
+  id: 27fb3785-d001-41af-890f-3dd6fb91a221
+- name: 'Healer: Oath of Zeal'
+  id: 210e6118-4756-4afb-b325-a30ec9b1be72
+- name: 'Healer: Phoenix Soul'
+  id: 181c3476-5e24-4a59-9c98-5c536ade6515
+- name: 'Healer: Purify Evil I'
+  id: ccf69404-0aba-415d-8174-7770b6605a7f
+- name: 'Healer: Rally'
+  id: 99256e07-4293-4544-9ccd-0b6ff8098823
+- name: 'Healer: Righteous Fury'
+  id: 36da8430-50de-4258-98e1-30dfb956bc96
+- name: 'Healer: Sacred Flame'
+  id: c09a8197-2456-4d83-8fa2-c8413d8c593f
+- name: 'Healer: Sanctified Incantations I'
+  id: 5f856e1a-d3ec-4c28-b574-d3f30bb39eb4
+- name: 'Healer: Sanctified Incantations II'
+  id: 70c99293-32c0-4a55-8806-a80f2cc4ffd4
+- name: 'Healer: Second Chance'
+  id: 2f04fe2f-9243-4ee4-9d3e-3f23143c1eb7
+- name: 'Healer: Serene'
+  id: 34237cb1-1adb-4558-abf5-8e65bcde169d
+- name: 'Healer: Skullcracker'
+  id: c00c49ae-8383-4479-a203-5923cb67a1d4
+- name: 'Healer: Spiked Smash I'
+  id: 2d34033d-8413-405a-a727-3e46574ead71
+- name: 'Healer: Spiked Smash II'
+  id: 3b14b548-c5a5-42c3-876f-4e27dc8fb04f
+- name: 'Healer: Starfall'
+  id: 98e04a0a-8bf3-4cf2-b9ca-ce50e67d12b2
+- name: 'Healer: Starshine I'
+  id: 46600a6d-0d9f-459a-ac60-1e234f3e51fb
+- name: 'Healer: Starshine II'
+  id: b5d46b4d-5eaf-4e49-ad90-672c638dd0eb
+- name: 'Healer: Starshine III'
+  id: b988ca81-0e2b-4d61-88d9-38249fb50d69
+- name: 'Healer: Starshine IV'
+  id: 67ed6037-0635-4c4e-997a-991284d0c113
+- name: 'Healer: Starslime Ward'
+  id: 365d1a7d-3b1b-489a-b939-a903c05fe7d9
+- name: 'Healer: Steadfast'
+  id: 43ec9cf0-8206-445c-8e3f-4cc7d4f5e663
+- name: 'Healer: Stout'
+  id: 95b2af21-5753-4371-b211-f1b6bbd6e20d
+- name: 'Healer: Templar'
+  id: 908133c7-917f-4ed6-a989-b2efa8ec487b
+- name: 'Healer: Town Favor I'
+  id: 8775de13-9dfc-4c17-8eeb-5b23218deb81
+- name: 'Healer: Town Favor II'
+  id: 803ee039-e1ed-40eb-ad9d-eec07e19b046
+- name: 'Healer: Twin Cure'
+  id: 648dae74-fa35-4307-9303-420483bb9d2e
+- name: 'Healer: Undying Light'
+  id: c9a9d333-9fea-472f-9345-66d34ba5edab
+- name: 'Healer: Waterward'
+  id: eddf3d99-7d38-40ad-aeda-2bf9642db073
+- name: 'Magician: Arcane Drain'
+  id: 9950855a-04a7-4bab-a79d-25f477a51005
+- name: 'Magician: Arcanist'
+  id: 586f3c02-0e5e-4c4e-9393-0d17faf44abb
+- name: 'Magician: Astral Resonance I'
+  id: 98d83a9d-69c0-496e-8b79-10203bafbbe0
+- name: 'Magician: Astral Resonance II'
+  id: a7144d97-90ed-4199-899c-957fe20056e4
+- name: 'Magician: Broil I'
+  id: d7e4228a-af4d-4aaf-96d3-3a564fc6ab87
+- name: 'Magician: Broil II'
+  id: 53ac1811-c36e-40ca-8cac-725305c183fb
+- name: 'Magician: Candlelit Focus'
+  id: f87ad505-e2d2-4187-b8d7-236228c1d734
+- name: 'Magician: Celestar'
+  id: 28021991-7ee4-4677-995a-500327942fd0
+- name: 'Magician: Chain Lightning'
+  id: 737a3323-6aa9-4eb1-b4d7-bc9284885f44
+- name: 'Magician: Charmed'
+  id: 4cc353bd-9fc7-4099-9a65-896723070cd8
+- name: 'Magician: Conflagration'
+  id: ab2382f6-c79d-4821-9808-ada1e802c2ba
+- name: 'Magician: Dark Clarity'
+  id: 1c223a15-8d44-4dff-834b-fb838fcef7be
+- name: 'Magician: Deep Freeze'
+  id: 15a11803-ab26-49eb-83d5-bcc2515039fb
+- name: 'Magician: Emberskin'
+  id: 49bb8c3f-812a-4de2-ad99-7ac29c5ed1e6
+- name: 'Magician: Fireball I'
+  id: ecd879bd-a6fd-4a02-9ace-30f728e90fba
+- name: 'Magician: Fireball II'
+  id: 63689025-1b2c-4b0b-9404-717eed90ea80
+- name: 'Magician: Fireball III'
+  id: a24e8aa9-41f2-4e0f-a6ac-b155124ca909
+- name: 'Magician: Fireball IV'
+  id: 9d9a80ff-07d8-4999-a866-dbdc2c9e70f3
+- name: 'Magician: Fireward'
+  id: b7b41672-5176-45fa-b481-098ff0fc0f3c
+- name: 'Magician: Focused Eye'
+  id: e0fe5657-7867-4959-90cf-dee57f43ee6f
+- name: 'Magician: Frostfire Bolt I'
+  id: 168d8149-cda5-476d-82ae-839a9da2acb7
+- name: 'Magician: Frostfire Bolt II'
+  id: d49e576b-6c70-434d-b01e-6a7a981a898a
+- name: 'Magician: Frostfire Bolt III'
+  id: cc024165-5797-4d54-8aa0-4443c2a80525
+- name: 'Magician: Frozen Angel'
+  id: 388eb2a2-62eb-4b58-8f91-21a6f33cf256
+- name: 'Magician: Magma Broil'
+  id: 68137a99-443c-41d8-a03a-66bf45dcbf2f
+- name: 'Magician: Mystical Insight I'
+  id: 38047a77-8ead-4ee2-bc1d-1e817f48b271
+- name: 'Magician: Mystical Insight II'
+  id: b606dc81-b8bd-4948-aa19-4dddbfec6b9f
+- name: 'Magician: Oath of Embers'
+  id: b1ea332d-cb07-4cfa-91e2-49610e7a717f
+- name: 'Magician: Oath of Flame'
+  id: 6b8ed2ee-c59b-41ec-910a-1dd2dedc179d
+- name: 'Magician: Oath of Frostfire'
+  id: e2775690-b5af-415f-8ee3-d4d936423e21
+- name: 'Magician: Oath of Insight'
+  id: 79113073-270f-4f73-bdf7-4bfa3e6995ca
+- name: 'Magician: Oath of Storms'
+  id: a2902967-c782-49a0-9db6-d28121c411b3
+- name: 'Magician: Oath of the Magician'
+  id: 32736968-bafe-4ee9-b997-cdeb9a5c1b67
+- name: 'Magician: Refresh I'
+  id: e47c726a-b03d-4873-bccb-3b8d2d58cb15
+- name: 'Magician: Refresh II'
+  id: 1800d21d-f6f1-434e-aac3-d8acb85fc520
+- name: 'Magician: Searing'
+  id: a975db62-688b-4a59-808d-ef048b82cf56
+- name: 'Magician: Serene'
+  id: a0c0bd46-237e-4014-840a-e9f6adad6e5f
+- name: 'Magician: Shadowfire'
+  id: de487d50-f2c4-4150-9204-efe8381a2e9b
+- name: 'Magician: Slimebane'
+  id: a5bdc64d-ef26-4973-84d2-61dc61fd9c2e
+- name: 'Magician: Slow Roast'
+  id: 11346235-e4f5-41a0-98b1-4f863647668d
+- name: 'Magician: Spellshield I'
+  id: 470b7120-9795-4f39-92cb-f756717391c9
+- name: 'Magician: Spellshield II'
+  id: abc63d40-4f67-4b6e-a490-580154944edf
+- name: 'Magician: Spellward'
+  id: 79293c62-b240-4008-8754-19f457f9d360
+- name: 'Magician: Spirit Bane'
+  id: 820e82d7-7a1d-42f3-8e5a-709653d9bc57
+- name: 'Magician: Spiritual Energy I'
+  id: 70f4cb3b-f2f4-4922-bfdc-8af7ecf64c88
+- name: 'Magician: Spiritual Energy II'
+  id: cbf7b29e-9c25-45de-acf2-a0ce8e022bac
+- name: 'Magician: Starbane'
+  id: 11528838-39c1-4656-a12d-eff1979270aa
+- name: 'Magician: Storm Surge'
+  id: 35efad25-b97b-4a7c-afc9-9cd8e87bf5f6
+- name: 'Magician: Stout'
+  id: 931891c4-9160-4a64-a525-4dd7e5359d45
+- name: 'Magician: Studious'
+  id: d4d6d020-84ef-4fa4-bda9-8fbb57f8048c
+- name: 'Magician: Thunderbolt I'
+  id: 3803fa2a-717d-4a57-9ed8-eb25c52b7205
+- name: 'Magician: Thunderbolt II'
+  id: fcaa241b-e59e-429e-871c-2beae9f31c3b
+- name: 'Magician: Thunderbolt III'
+  id: 713ecf9a-69c7-4549-bc5e-447f5d02fb4f
+- name: 'Magician: Thunderbolt IV'
+  id: 87892efb-7b8a-4066-a880-bbf51b6d9aad
+- name: 'Magician: Thunderstorm'
+  id: 43444336-7599-4111-b0fc-dac3bd90d192
+- name: 'Ranger: Aeroward'
+  id: 20d87cf5-c0d1-4089-8790-6ff157ba4dff
+- name: 'Ranger: Ambush I'
+  id: 6c5903fe-64ee-493c-9863-caa06a3432fc
+- name: 'Ranger: Ambush II'
+  id: 8ca17598-67a9-4c59-990e-0be156512ec1
+- name: 'Ranger: Apex Predator'
+  id: efab3837-38cc-497e-9fa0-bf5d978b3a0f
+- name: 'Ranger: Arrow Rain I'
+  id: 20f50f74-a1f9-4ce4-a909-c0006e19a185
+- name: 'Ranger: Arrow Rain II'
+  id: 17c933f8-3443-47a7-a62b-15f6134364ca
+- name: 'Ranger: Arrow Rain III'
+  id: 8a7585aa-0eac-4309-9e82-9685a45e0a97
+- name: 'Ranger: Barbed Shot I'
+  id: 61198039-de4b-4a05-a3d3-eb07c99f4889
+- name: 'Ranger: Barbed Shot II'
+  id: 0ccf1e17-da38-413d-98de-f42688fdeaf3
+- name: 'Ranger: Blinding Shot'
+  id: cdae6a6d-7129-44ca-b7d2-ba9dca1e9871
+- name: 'Ranger: Brawny'
+  id: 4f2797e1-b249-48c5-af68-77c6b3986c48
+- name: 'Ranger: Carrot Eyes'
+  id: cd515bb3-a075-445a-af05-a865d542c04c
+- name: 'Ranger: Charmed'
+  id: d470933a-10cb-464a-84af-8e3c6c45a727
+- name: 'Ranger: Deadeye'
+  id: 6cda208d-aed9-4e14-be53-c53664ade61f
+- name: 'Ranger: Earthen Power'
+  id: d110e188-2ebf-44b9-ab63-bc855ecee381
+- name: 'Ranger: Envenomed Tips'
+  id: 8b7b96f1-49cb-4059-9621-078258afa161
+- name: 'Ranger: Fire Arrows'
+  id: 908e8b59-267a-4681-bbdb-77f4343f830c
+- name: 'Ranger: Focused Eye'
+  id: 0f705d88-21f9-49f7-baa4-8fbdd07e0eb0
+- name: 'Ranger: Focused Gust'
+  id: 7c6d4f9c-7c5c-422d-9b74-cb84ee87e8ab
+- name: 'Ranger: Gale Arrows'
+  id: dbf3bca0-e47f-4a32-a9bd-5e271c4fe600
+- name: 'Ranger: Hunter''s Mark'
+  id: 2794d119-0c12-40b9-88eb-179d42198e4c
+- name: 'Ranger: Learned Roots'
+  id: 50fbc145-8961-4bda-baa0-e6ca780abf20
+- name: 'Ranger: Manhunter'
+  id: f33cea9c-a08b-45c8-a427-9d247f1c0658
+- name: 'Ranger: Nature Knowledge'
+  id: 6cfb4bda-1559-4f26-951b-2d6d16bbaa76
+- name: 'Ranger: Nature Lance I'
+  id: 7dc69841-734a-43b3-a337-bc41c562fe87
+- name: 'Ranger: Nature Lance II'
+  id: d7a8bdab-1e15-4c84-a3ef-45a1ae8471c5
+- name: 'Ranger: Nimble'
+  id: 48cb70a2-50e1-4192-af9f-abbc9c35ffd3
+- name: 'Ranger: Oath of Renewal'
+  id: 947173de-8bba-473f-8bd5-3e8b0710015d
+- name: 'Ranger: Oath of the Barb'
+  id: d7e8db75-d193-44ca-9f99-c46542f45a1b
+- name: 'Ranger: Oath of the Deadeye'
+  id: 013e24b5-4b3f-4c1b-ad8d-7a39cf7c4368
+- name: 'Ranger: Oath of the Gale'
+  id: 374298b4-f7a8-4e38-91b5-519e5782f71a
+- name: 'Ranger: Oath of the Ranger'
+  id: cec9d1f5-ac23-490a-becf-01e9e242b9c2
+- name: 'Ranger: Oath of the Storm'
+  id: 9dcd9fa3-673d-4210-97cb-4ab455523054
+- name: 'Ranger: Oath of the Volley'
+  id: 4fae9abd-b186-4334-a76e-e626b5f2440b
+- name: 'Ranger: Pathfinder I'
+  id: 4e896423-5879-4651-871c-ab25f25c18ac
+- name: 'Ranger: Pathfinder II'
+  id: 39e34b1e-2524-4385-a9ae-d801534b1eb6
+- name: 'Ranger: Rapidfire I'
+  id: ce15c30e-9ce8-4846-9469-f0e35a90f314
+- name: 'Ranger: Rapidfire II'
+  id: f190e900-e1a4-4417-9ff1-f7afd5475d4d
+- name: 'Ranger: Rapidfire III'
+  id: e1c5163b-f401-480d-9735-439723eff737
+- name: 'Ranger: Regrowth I'
+  id: 1beb2fe3-3f52-4613-952e-14ad01fe4f9a
+- name: 'Ranger: Regrowth II'
+  id: b0b33ce7-0229-4fa5-a82e-a4835b1f70fb
+- name: 'Ranger: Safe Passage'
+  id: 658ff722-2d8d-4f41-821d-52fd71e152ac
+- name: 'Ranger: Scatter Shot'
+  id: e9c5b5fc-3a27-4dd8-9f2e-e4ed7d3aba90
+- name: 'Ranger: Scavenger I'
+  id: a4ff7990-6219-4c0c-84cc-dd9d04e06797
+- name: 'Ranger: Scavenger II'
+  id: c4cf0909-5001-4d18-b681-f5b3fb851ca7
+- name: 'Ranger: Serene'
+  id: 70c70507-b318-41bc-a5bc-8162172a6156
+- name: 'Ranger: Serrated Barbs'
+  id: c713a36e-6410-49ae-ba01-0002a1320b36
+- name: 'Ranger: Snipe I'
+  id: 7ee6ef6d-e83a-4305-bc70-72912a325d84
+- name: 'Ranger: Snipe II'
+  id: 8533e548-dd26-435b-a657-982d77ae74ec
+- name: 'Ranger: Snipe III'
+  id: 160ee79e-ce9a-49d7-8a57-fb27e7e024b6
+- name: 'Ranger: Snipe IV'
+  id: 1c8d16b1-87bd-4e90-8ce6-e6dbf367688d
+- name: 'Ranger: Stalker'
+  id: bf16b2f1-bea2-4c90-a79c-d5803efc90f5
+- name: 'Ranger: Static Gust I'
+  id: 07a8fc98-11a5-44b3-bbdb-a92f121b1515
+- name: 'Ranger: Steadfast'
+  id: 858d0b90-af37-46f6-9d08-f93bc1f08871
+- name: 'Ranger: Stout'
+  id: 6ac9afe9-92fc-45ec-af5f-e0c7b2946780
+- name: 'Ranger: Tempest'
+  id: e2f4882b-ccca-4f2f-8d65-2833c5a5d43a
+- name: 'Ranger: Vanish'
+  id: 29d44cdb-e5df-430c-a547-24bfc89bc338
+- name: 'Ranger: Wandering Way'
+  id: 5262450b-6cc4-4806-9500-3c51538f0aec
+- name: 'Ranger: Wayfinder'
+  id: 106d068a-7e1e-45e4-8877-5dab9538195a
+- name: 'Warrior: Aegis'
+  id: 526c1e98-563b-4724-9911-1864bcfa9cae
+- name: 'Warrior: Anchored Health'
+  id: 73f32c97-a3f7-4ccd-8809-f3809a3e42c2
+- name: 'Warrior: Bastion'
+  id: 08ef6b16-d580-41bc-a96c-e3764b32b634
+- name: 'Warrior: Blade Dance'
+  id: a4cbb75b-be38-461a-b034-387bc04d5271
+- name: 'Warrior: Bull''s Vigor'
+  id: 3ecf599b-a994-4616-9352-f615b95d185f
+- name: 'Warrior: Charged Strike I'
+  id: a9562edb-1231-4fc7-8be5-712f3d5a0b2b
+- name: 'Warrior: Charged Strike II'
+  id: 6c14b4b1-edea-4a4d-9285-a987676d4f75
+- name: 'Warrior: Charged Strike III'
+  id: 97f2fb06-9704-475a-a128-4c44fd5a5123
+- name: 'Warrior: Charmed'
+  id: 57702846-f0cb-471b-89f7-73b2a9a5d633
+- name: 'Warrior: Concussive Board'
+  id: 0466b715-a0a3-4b55-ad01-38fcb8554d05
+- name: 'Warrior: Cover I'
+  id: 71885e23-cb29-43f5-885a-670daaf6fae2
+- name: 'Warrior: Cover II'
+  id: 1cf5f8d2-580d-4cf3-871b-bb13afb4653c
+- name: 'Warrior: Defensive Stance I'
+  id: 8bf0c098-399b-4676-95ca-940b4dfccf6c
+- name: 'Warrior: Defensive Stance II'
+  id: 0cfc6420-4264-4846-a231-c572f92951f1
+- name: 'Warrior: Double Strike I'
+  id: 3d5f7345-4963-414e-9f7b-cf66f5a1dbcc
+- name: 'Warrior: Double Strike II'
+  id: 853247b9-75c1-4b81-834f-f3e1b7f3b25f
+- name: 'Warrior: Double Strike III'
+  id: 0a093cbd-4730-4063-a044-90afbb0dc4a6
+- name: 'Warrior: Double Strike IV'
+  id: b8f4a489-baeb-4154-aead-43b792532db5
+- name: 'Warrior: Follow-up'
+  id: 76acebc4-d3bb-482c-8c88-7397f9052e89
+- name: 'Warrior: Goading Roar'
+  id: c8e86159-1db9-461d-a93b-7cfc57e4ffbc
+- name: 'Warrior: Hamstring'
+  id: 51b4a1a3-257b-4720-a80a-24f1ede2c925
+- name: 'Warrior: Hardy'
+  id: 92029ad9-2bce-4739-b1e6-09a808f33210
+- name: 'Warrior: Heavy Sweep'
+  id: d5a2079e-2384-47d9-aba7-070aefbfe87a
+- name: 'Warrior: Intimidation I'
+  id: 96dc1fe8-3ee6-4899-8388-eb606939c74b
+- name: 'Warrior: Intimidation II'
+  id: 27bf4461-505f-4003-9691-d777ca582ce4
+- name: 'Warrior: Iron Will'
+  id: 1aacc221-96fe-40e6-ae73-fcca75fca097
+- name: 'Warrior: Kevlar Skin'
+  id: e1d893fe-16b8-4115-964f-9c6328b91b5a
+- name: 'Warrior: Light Slashes'
+  id: e96067f7-5e2f-4082-8efb-0687159916d9
+- name: 'Warrior: Manhunter'
+  id: 9dc8572e-8295-461b-8b55-e13f9fa111a2
+- name: 'Warrior: Oath of Provocation'
+  id: cb476729-967c-4ed1-bd52-6f652e501c5c
+- name: 'Warrior: Oath of the Charge'
+  id: cc8171f3-54dd-4fa0-b74a-4af5fb59c092
+- name: 'Warrior: Oath of the Shield'
+  id: e028e47f-fbdc-4ae3-9a52-cd61b78c9f8d
+- name: 'Warrior: Oath of the Sweep'
+  id: 620d7f9d-e8f6-482f-a004-da1cc7c388ec
+- name: 'Warrior: Oath of the Twin Blade'
+  id: fc44c5b6-f614-48f4-bddd-ada0b9cfdc62
+- name: 'Warrior: Oath of the Warrior'
+  id: 3128df2b-361e-4943-b8ba-93d705f74bce
+- name: 'Warrior: Rallying Board'
+  id: b29bb0a2-6896-42bb-8239-8fdc15251e92
+- name: 'Warrior: Rending Strikes'
+  id: 28324d9d-4344-40fe-9d4e-cf44a534920e
+- name: 'Warrior: Smashing Board I'
+  id: 06b9748e-ebd0-4bd1-9c96-c526c0937bc8
+- name: 'Warrior: Smashing Board II'
+  id: c464f3cf-3646-4fe4-bb1e-0d2ef509ddb9
+- name: 'Warrior: Smashing Board III'
+  id: d4341855-50a0-4e98-8a2f-66b7aa6da0fa
+- name: 'Warrior: Spellguard'
+  id: a5d530eb-2200-46cd-8252-802ff4b0f084
+- name: 'Warrior: Spiked Armor'
+  id: 938e045b-8f0a-4284-8c33-fe0f479ba2fb
+- name: 'Warrior: Stand Firm'
+  id: 26f841cb-bc0a-468b-bbd4-07aca1b9be8e
+- name: 'Warrior: Steady Charge'
+  id: d01886c6-b04c-4194-a38f-b45dbc3d7190
+- name: 'Warrior: Stout'
+  id: d1ed9b71-8bfc-44f7-9d3b-441c5cba7744
+- name: 'Warrior: Sunder'
+  id: 13a243b6-5990-4f55-9a46-d6df30770923
+- name: 'Warrior: Swashbuckler'
+  id: 870a427d-1539-4697-a657-9fc462b25b40
+- name: 'Warrior: Sweep I'
+  id: fdd29deb-3933-4102-a210-4cb369bdc94c
+- name: 'Warrior: Sweep II'
+  id: 1e46fbd5-bdb6-4ed5-9638-a33598f552d4
+- name: 'Warrior: Sweep III'
+  id: b8e81d21-0741-4dbb-99fb-cd3d65be0591
+- name: 'Warrior: Sweep IV'
+  id: 23dce1c6-4b24-4d4e-82d0-80a4bd37b39d
+- name: 'Warrior: Taunt I'
+  id: 71ebde36-163d-4d88-b764-b987deb37a04
+- name: 'Warrior: Third Strike'
+  id: c0aefbb6-f7f6-427d-b6c4-68e798ed7f94
+- name: 'Warrior: Trailbreaker I'
+  id: 707418b2-49d8-49f5-93a3-225f2bbb1be6
+- name: 'Warrior: Trailbreaker II'
+  id: f7ad068f-1371-4538-bccd-8a63e8572b50

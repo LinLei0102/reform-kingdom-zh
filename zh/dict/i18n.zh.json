@@ -788,5 +788,6 @@
  "Ranger: Hunter's Mark": "游侠：猎人印记",
  "Hunter's Mark": "猎人印记",
  "Warrior: Bull's Vigor": "战士：蛮牛之力",
- "Bull's Vigor": "蛮牛之力"
+ "Bull's Vigor": "蛮牛之力",
+ "Files ({{ count }})": "文件（{{ count }}）"
 }

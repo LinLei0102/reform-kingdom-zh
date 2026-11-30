@@ -1,0 +1,218 @@
+- name: Acquire the Ghost Orbs
+  id: 281395c0-8664-4468-b1cb-b1cb14ee4075
+- name: Acquire the Goblin Ruby
+  id: 8145fd37-d9d0-42ba-bed0-cf7a3920b028
+- name: Analyze 10 Foes
+  id: 4d600282-75a0-469d-8ddd-399cbb07e921
+- name: Analyze 15 Foes
+  id: 96142e47-df5c-4271-ae86-8c38ac4545c0
+- name: Analyze 25 Foes
+  id: e22c14a8-bb45-417a-8bcc-1cde6daea253
+- name: Analyze 5 Foes
+  id: e2a303c8-5b0a-4390-9a0f-07f2fcd3e503
+- name: Analyze 50 Foes
+  id: d844bff7-4b5c-439b-a4da-33a715f5007c
+- name: Become Honored in Larsia
+  id: 5cdc874a-4e6c-41a7-8170-aff1829c7477
+- name: Cast Fortitude of the Warden
+  id: f4dbc374-58e6-4b34-bc27-3d7845429106
+- name: Cast Magic of the Cimmerians
+  id: 751b0706-1eb2-4de5-8819-b10233387d33
+- name: Cast Strength of the Duchy
+  id: 210f1d0e-1d82-4a09-94bd-c9fc9f33f768
+- name: Clear Copperorc Retreat
+  id: 584911eb-7c95-4b0f-8285-25200e95662f
+- name: Clear Craggleorc Bluff
+  id: 4ad83639-4c88-4480-a836-2937312d7663
+- name: Clear Forgetter's Fane
+  id: 25858f63-6fe2-4dbf-9bb3-08edd9023a48
+- name: Clear Gobsilk Forest
+  id: c7885e54-e6d0-4881-affb-27d08d80af29
+- name: Clear Jelly Fields
+  id: 7ab5ef89-0fc5-425e-b5a1-0800f454cbd7
+- name: Clear Koralin
+  id: afed70bc-b628-4678-9bc5-bd3840827f15
+- name: Clear Sharitsa
+  id: 6b766f0e-e8e5-48f0-bb28-2bf3290a7c2b
+- name: Clear Spiderwolf Forest
+  id: c0a9bb1e-facb-4191-a1dd-6bc626c47149
+- name: Clear the Cimmerian Temple
+  id: 9fbf204a-1cfc-48bf-8f34-37475fb9e3b8
+- name: Clear the Demon Foray
+  id: f45c1eda-8ad3-44e7-892f-9652af83c1e5
+- name: Clear the Elven River Camp
+  id: 516816c1-f019-44d9-b577-ef57b7c4ced4
+- name: Clear the Forest Ruins
+  id: 8a2d3500-f2e0-4bf8-8a78-683b6b235999
+- name: Clear the Frostcore Refinery
+  id: f3ab7c6f-a085-4a96-b1cf-ce6be2d7ed7a
+- name: Clear the Ghostmirage Wreck
+  id: 4d4351eb-41af-40c8-84c6-0d5db1f5ae5a
+- name: Clear the Mired Ruins
+  id: 94a595ce-1afb-4405-a227-9434501f50e9
+- name: Craft a Copper Ingot
+  id: b2089603-5e42-4d01-b418-f79e1f1ff928
+- name: Craft a Finely-made Sharp Star
+  id: be9854b5-7e69-4a05-88b6-a6a4999431ab
+- name: Craft a Minor Blacksmithing Effigy
+  id: 2a257934-4bc9-4be2-9b25-1a3fc2ddea11
+- name: Defeat 25 Angry Spirits
+  id: 0e0a4066-ecc7-4714-99ec-d8e95e022059
+- name: Defeat 25 Goblins
+  id: 7ec4cd0b-57f3-4bde-a2a9-310656822529
+- name: Defeat 25 Toxic Toads
+  id: 53c33e60-c85b-4076-b6e4-24d2df98fd6c
+- name: Defeat 25 Woodwolves
+  id: 12dda465-2cf5-4f1d-87fa-eff43a86128d
+- name: Defeat 30 Akroki Vanguards
+  id: f9b36974-36d3-450b-b027-5bf7501cc77a
+- name: Defeat 30 Beholders
+  id: aa04ba1f-e3f0-420e-a8c4-f7e3962b2bb4
+- name: Defeat 30 Demon Knights
+  id: 07d035ce-c847-4f1d-86ef-a69d06376f23
+- name: Defeat 30 Frost Golems
+  id: ee2c5c7c-62f3-44bc-8454-26881c49eb42
+- name: Defeat 30 Frost Toads
+  id: e2924d77-fc99-4d8a-87ee-854e12d65a01
+- name: Defeat 30 Pixies
+  id: f79589f8-b3bc-4f6a-930f-d6578525ef7c
+- name: Defeat 30 Vengeful Spirits
+  id: 11158ce2-b96e-4a22-ae8f-344573cec72c
+- name: Earn the Respect of Larsia
+  id: 9cd83551-0455-4bba-8693-ac64a3b33f78
+- name: Earn Your First Trader Scrip
+  id: 883535da-f8a5-4d93-a0ef-78b238a5a14c
+- name: Find the Elven Satchel
+  id: ec0094e8-859b-4b3e-bac6-1786b9347f6f
+- name: Gather 15 Flax Flowers
+  id: cf616a33-bb6b-4457-b90b-ef48f3f123e0
+- name: Gather 25 Crimson Ore
+  id: 0be50d27-99f7-4e81-8115-9ec78c0571e7
+- name: Gather 25 Felfrost
+  id: f6acd3e4-7964-4b77-b428-8397be716692
+- name: Gather 25 Felrock
+  id: 1258af94-171a-4bf5-80ba-07b78c0d409b
+- name: Gather 25 Frozen Felrock
+  id: 75b0006f-18f2-4e62-92ca-22f01c487b6b
+- name: Gather 25 Miremetal Ore
+  id: 98caeb6a-55f1-4565-8aa2-7e874943324b
+- name: Gather 25 Timberfuzz
+  id: df440f08-e595-4b96-a341-a7b5a698402b
+- name: Gather 5 Copper Ore
+  id: 7a5fe5a5-05f9-432b-93e8-81fab89c6207
+- name: Gather 5 Wergen Sticks
+  id: 5671c1ac-eab2-4f1a-a676-4439f66a9c92
+- name: Gather 50 Cactspine
+  id: bbecb33f-a0b5-4c10-b0a5-758f91739905
+- name: Gather 50 Mireweed
+  id: 51752971-87c2-475b-bbd9-4cc03fd42585
+- name: Infuse Your Equipment
+  id: ffa82301-bd37-4d72-87b9-fdf0ca484bfc
+- name: Issue 3 Combat Orders
+  id: 3f1b7c2e-9a4d-4e8b-b6c1-2d7e5f8a9c03
+- name: Issue 4 Combat Orders
+  id: 8d2e4a61-5c3b-4f7a-9e0d-1b6c7a3f2e54
+- name: Reach Artificing Level 10
+  id: e9f86b4e-61e3-42b6-9329-d14fa16064f2
+- name: Reach Artificing Level 15
+  id: 75f61153-84ad-454a-87ea-08e7d71d276d
+- name: Reach Artificing Level 20
+  id: 87cf77b4-e9c1-4d37-beed-3e4f5c3b7565
+- name: Reach Artificing Level 25
+  id: a1ec1ec6-9b8f-4840-865f-38b65517e61d
+- name: Reach Artificing Level 5
+  id: 43c956f2-0e2a-430a-aeab-2f306d4d80e1
+- name: Reach Blacksmithing Level 10
+  id: b3139f3b-8b83-45f5-95cb-ee47c3f3cd3c
+- name: Reach Blacksmithing Level 15
+  id: 6cebb582-9a4a-45d7-835e-983c3d8a8ee6
+- name: Reach Blacksmithing Level 20
+  id: 5c6c2ce4-613b-4801-8b9b-c4cacf7a8f5e
+- name: Reach Blacksmithing Level 25
+  id: a6069f65-aefd-4852-8074-0a4b73fc74a9
+- name: Reach Blacksmithing Level 5
+  id: 7fd35377-1083-46ef-9b4e-3f05779e124f
+- name: Reach Jewelcrafting Level 10
+  id: c77c7c58-9278-4902-b2ce-423ab753cd9c
+- name: Reach Jewelcrafting Level 15
+  id: a2cd36a6-0c7f-4689-90aa-c79799a02476
+- name: Reach Jewelcrafting Level 20
+  id: fe499810-cef8-47aa-a41c-064d44b64c5b
+- name: Reach Jewelcrafting Level 25
+  id: 1b7f7df1-a936-41d5-9bee-203080d6444e
+- name: Reach Jewelcrafting Level 5
+  id: 5a5952c0-b03c-48b5-816e-e441da42644f
+- name: Reach Level 10
+  id: da3649a0-5fc9-454b-b7a7-56865d5fd28f
+- name: Reach Level 15
+  id: 5c2c439c-bd79-4e5a-8c17-3e0a7e10c0b4
+- name: Reach Level 20
+  id: 2a69de63-0b51-4ff0-9de3-1ffa886ef853
+- name: Reach Level 25
+  id: 426673a0-b8f6-4ac1-adc5-719ce0956543
+- name: Reach Level 3
+  id: e02c1d53-de57-4fa3-9014-3a06a43725b2
+- name: Reach Level 30
+  id: 8c85121b-465a-4e8a-bfa2-4d3a32bc2253
+- name: Reach Level 35
+  id: 613d6128-d9b0-47b6-9cdd-72ec6a368959
+- name: Reach Level 40
+  id: 82c5d10a-5ce1-4da6-b15f-771f4cf2850c
+- name: Reach Level 45
+  id: 3b018829-ae73-4c58-8146-64b7d9530676
+- name: Reach Level 5
+  id: 31fd3210-22ee-4143-b513-c25cc577a47a
+- name: Reach Level 50
+  id: 3cc7b288-9f3b-4607-b545-d4076ae51eb5
+- name: Reach Level 55
+  id: 37ac25b0-c296-43ab-8978-54c83c078a40
+- name: Reach Level 60
+  id: 74fb0ea3-3401-42dd-a102-e1f4b3f8f0cd
+- name: Reach Tailoring Level 10
+  id: 6b896c57-9b90-4152-8792-bea47a55f761
+- name: Reach Tailoring Level 15
+  id: a2cd7f3f-3c35-4a7d-9a50-69a507215cf2
+- name: Reach Tailoring Level 20
+  id: e1168718-30b9-47f6-a6ad-2fee8102af07
+- name: Reach Tailoring Level 25
+  id: 8b570840-ecba-4f7b-b5b2-c86490926a8f
+- name: Reach Tailoring Level 5
+  id: de52abad-2f73-4ee4-b4af-180109c1193e
+- name: Reach Woodworking Level 10
+  id: 36352784-ee2c-4ff1-a2ac-5c24f4b37c09
+- name: Reach Woodworking Level 15
+  id: 8e826d98-ae82-4a84-bc7d-fb470c1ffb53
+- name: Reach Woodworking Level 20
+  id: 90d68426-637f-412f-9dea-a3859c9d77b3
+- name: Reach Woodworking Level 25
+  id: 8fb89c68-7756-4a66-937a-6043475d31d0
+- name: Reach Woodworking Level 5
+  id: 4cf75da2-bd07-48ba-bbe6-d2a540e78e0b
+- name: Rescue Dekar Anten
+  id: 04646d29-e5d6-4f31-a724-c1a1c87411ed
+- name: Rescue Sefirah Hornacis
+  id: c5e9753a-b7a7-450d-8c57-f37c4ee5ca1c
+- name: Rescue Selan Rose
+  id: 84998488-d177-4eb6-8f2b-e80d6090148d
+- name: Rescue Weaver Welch
+  id: 1cebb314-0bf9-43ff-ad03-9d74287826d6
+- name: Train with Elfen Ledi
+  id: 4f4dd276-f156-49bd-9b00-e346ef392d00
+- name: Train with Maxim Tasnica
+  id: 031b5227-4c8e-4e53-b604-4925db632a89
+- name: Train with Reyn Astra
+  id: 62ff0ee5-fe27-44a0-8138-6aeb6a5b6fdb
+- name: Train with Stona Lowe
+  id: 3ec17ee6-be08-4118-8d66-fe3708c85425
+- name: Upgrade the Shrine of Culcula
+  id: e83cdc90-f449-4e59-9a49-1b39e5b8b5d2
+- name: Upgrade the Shrine of Medina
+  id: 6123abae-0362-4726-aae0-b681b46bc6e2
+- name: Upgrade the Shrine of Parcilyte
+  id: b8ebde24-8742-4f4d-aaed-84ed98b137ee
+- name: Upgrade the Shrine of the Founder
+  id: 5f6105b3-3e3a-4b7d-92c2-25e0c4bf6d4d
+- name: Visit Elfheim
+  id: e74f748c-e2a0-456b-8856-544937dfab0e
+- name: Visit Larsia
+  id: 0f6a82b2-f809-494c-bbbf-91306ae053a8

@@ -1,0 +1,50 @@
+Alerian Exchange:
+  name: Alerian Exchange
+  description: A place where those of Carrina go to exchange with visitors from lands far and near. Here, they exchange the various resources they have for things more esoteric.
+  emptyText: You do not have anything that can be exchanged here.
+  actionLabel: Exchange
+  _en:
+    name: Alerian Exchange
+    description: A place where those of Carrina go to exchange with visitors from lands far and near. Here, they exchange the various resources they have for things more esoteric.
+    emptyText: You do not have anything that can be exchanged here.
+    actionLabel: Exchange
+Astral Purifier:
+  name: Astral Purifier
+  description: An elven font of holy water. It can purify some demonic items and bring them new power.
+  emptyText: You do not have anything that can be purified.
+  actionLabel: Purify
+  _en:
+    name: Astral Purifier
+    description: An elven font of holy water. It can purify some demonic items and bring them new power.
+    emptyText: You do not have anything that can be purified.
+    actionLabel: Purify
+Crimson Stones:
+  name: Crimson Stones
+  description: A demonic ritual altar containing the power to corrupt and add crimson under the Crimson Moon. This is heavily utilized by demons who wish to infiltrate the elven way of life.
+  emptyText: You do not have anything that can be converted.
+  actionLabel: Convert
+  _en:
+    name: Crimson Stones
+    description: A demonic ritual altar containing the power to corrupt and add crimson under the Crimson Moon. This is heavily utilized by demons who wish to infiltrate the elven way of life.
+    emptyText: You do not have anything that can be converted.
+    actionLabel: Convert
+Dies Irae:
+  name: Dies Irae
+  description: A dedication to those the Founder never wants to forget. Powerful gear can be traded with the memories of the Lost to acquire their unique items.
+  emptyText: You do not have anything the well can remember.
+  actionLabel: Remember
+  _en:
+    name: Dies Irae
+    description: A dedication to those the Founder never wants to forget. Powerful gear can be traded with the memories of the Lost to acquire their unique items.
+    emptyText: You do not have anything the well can remember.
+    actionLabel: Remember
+Pond of Memories:
+  name: Pond of Memories
+  description: A reflective pond, glistening in the sunlight. It holds your memories, and asks of you what you wish to recall.
+  emptyText: The pond reflects nothing more.
+  actionLabel: Recall
+  _en:
+    name: Pond of Memories
+    description: A reflective pond, glistening in the sunlight. It holds your memories, and asks of you what you wish to recall.
+    emptyText: The pond reflects nothing more.
+    actionLabel: Recall

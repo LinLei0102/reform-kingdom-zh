@@ -1,0 +1,596 @@
+- name: 'Accessory: Angelf Bracer'
+  id: 8426d07c-1665-4238-bd9f-99955dbb8130
+- name: 'Accessory: Angelf Earrings'
+  id: 14f1d472-9f9b-4cc8-a3a9-98bad63a1564
+- name: 'Accessory: Cimmerian Bracer'
+  id: 88952cbe-231e-429c-ad32-f163ffa847ce
+- name: 'Accessory: Copper Gear'
+  id: f263a82e-f55b-4127-b8bd-7edec524d66d
+- name: 'Accessory: Copperslime Amulet'
+  id: 770e287b-57b1-4b47-8c7f-f9723c73fcbc
+- name: 'Accessory: Copperspun Chain'
+  id: b9553069-af0c-43b6-83fe-38d57779cd5d
+- name: 'Accessory: Crimgold Gauntlets'
+  id: 3d685602-7da0-499a-9262-0306d959701d
+- name: 'Accessory: Crimson Bracer'
+  id: 28bf1080-ed05-41c3-b0e5-b5510261e3d9
+- name: 'Accessory: Crimson Course'
+  id: 28cad978-bd7b-4119-9fdc-12d39bbe2bc3
+- name: 'Accessory: Desert Heatcharm'
+  id: df3d5009-a248-45f3-b5e4-3285c42d22db
+- name: 'Accessory: Desert Sandals'
+  id: d175f4a3-092f-4464-878c-c26ecdffed8c
+- name: 'Accessory: Elvenwood Broom'
+  id: 07a04938-a898-4ed6-8316-908a854aaf64
+- name: 'Accessory: Fel Earrings'
+  id: 2cba6a41-b976-4ed7-8c02-88b1e7c7a240
+- name: 'Accessory: Fel Luckgem'
+  id: b7034904-c0a2-400f-8d73-ea53b8cc0be3
+- name: 'Accessory: Fel Speedboots'
+  id: 617ccb64-0915-4af9-9b39-6fe240d11bc5
+- name: 'Accessory: Fel Taming Chain'
+  id: 5c40bdbf-4ee4-47ff-a3d7-862ad5403e47
+- name: 'Accessory: Felforged Chain'
+  id: 6d4e9313-efa1-4f7f-8090-bdb91ab7718c
+- name: 'Accessory: Felforged Snow Boots'
+  id: 7539e87a-852c-4011-9ba2-7d12e60efdf6
+- name: 'Accessory: Frostskin Legwings'
+  id: 20a4c66a-ff7e-4325-9a1e-562e12c96b6e
+- name: 'Accessory: Ghostcopper Gear'
+  id: f27f5085-96c1-4e35-b2fd-260473f9ed4f
+- name: 'Accessory: Miremetal Amulet'
+  id: a6cba0cb-1b6e-46db-b55d-de585a4265d3
+- name: 'Accessory: Miremetal Bracer'
+  id: 13374ed9-731a-4eb7-a49a-57ac51477dad
+- name: 'Accessory: Miremetal Brooch'
+  id: 494da1a0-2620-4cca-882c-5917f777fba0
+- name: 'Accessory: Miremetal Earrings'
+  id: 8eb26eb6-f5a5-4bf3-a52a-6ab1e3d079ed
+- name: 'Accessory: Miresewn Gloves'
+  id: 10866863-e3c2-4b86-8087-bda8cb9a9172
+- name: 'Accessory: Mirewood Clogs'
+  id: d4b24792-4d71-4e32-9830-83d6ddd48d84
+- name: 'Accessory: Ornate Frost Gloves'
+  id: 972faf54-0c10-4083-90d1-d07f60efa4d5
+- name: 'Accessory: Silkslime Gloves'
+  id: 9e847d23-28e6-46e3-b48b-1ec64989fe7b
+- name: 'Accessory: Wergenslime Bag'
+  id: e6aa55d6-921e-48b8-b0d5-9abf9dc342c0
+- name: 'Ammo: Crimson-tipped Arrow'
+  id: fde2f773-b5b5-40db-bf6a-33d73841dde7
+- name: 'Ammo: Demonic Arrow'
+  id: c086ca3d-ddf2-477a-820e-c20c769d0d18
+- name: 'Ammo: Elvenwood Arrow'
+  id: 71be6bc8-6b2a-4e6f-8f7a-4e8122eb49ed
+- name: 'Ammo: Fel Arrow'
+  id: 7f8113c0-ad55-4375-ad39-74f78387e333
+- name: 'Ammo: Frigid Bolt'
+  id: 904eef8e-23cd-4a54-99e9-a326932df9e0
+- name: 'Ammo: Frostbitten Bolt'
+  id: f32a15b4-4134-4f08-97a5-f88d81758f67
+- name: 'Ammo: Froststrung Bolt'
+  id: 9d1c86f6-cd63-4036-8856-f20d5684acf5
+- name: 'Ammo: Ghostwood Arrow'
+  id: 5349222b-0a76-4316-9044-7c4e4b3b94c0
+- name: 'Ammo: Gold-tipped Arrow'
+  id: 652e958a-cd54-449e-98f4-8448ccf72315
+- name: 'Ammo: Larsian Arrow'
+  id: 58723ccf-1dda-4fe1-b306-55c4a7ffdcad
+- name: 'Ammo: Mirewood Arrow'
+  id: a7c7827f-83ab-4fb3-ab69-88e8977ad25d
+- name: 'Ammo: Slayer''s Arrow'
+  id: 58aad5d7-fe3d-49d3-99c6-7f159e189228
+- name: 'Ammo: Wergenslime Arrow'
+  id: 87fd5052-e5c0-460f-a0e0-6b8d68135bda
+- name: 'Ammo: Wooden Arrow'
+  id: 6436437a-3331-4915-a88d-009eda5baf95
+- name: 'Ammo: Wooden Arrow (Sharp)'
+  id: 1a9ffc55-456d-4cc8-afab-5710705570e6
+- name: 'Armor: Bone-Hewn Cloak'
+  id: bbcf8a4f-4b7a-4d9e-8607-deab34ac53dd
+- name: 'Armor: Chillcloth Coat'
+  id: c6427d57-e228-4a5a-b01c-d7bd6f60a4c5
+- name: 'Armor: Cimmerian Cloak'
+  id: 3ea3de9e-cfaf-421c-8154-fac6a9f29017
+- name: 'Armor: Coppersilk Breastplate'
+  id: 6db852f8-54b5-40d2-ad87-e3a66ac86653
+- name: 'Armor: Coppersilk Robe'
+  id: bb1911ff-2619-4ec1-8380-16aa51323023
+- name: 'Armor: Copperslime Breastplate'
+  id: 229b59c9-7aa8-40d6-9253-f0d9cdb52e5a
+- name: 'Armor: Crimgold Platemail'
+  id: 15e2923e-0808-4d92-af87-84fdcf804f6f
+- name: 'Armor: Crimsilk Cloak'
+  id: 33ce25e6-5969-4273-a5f7-35bce8494e15
+- name: 'Armor: Crimsilk Shroud'
+  id: 83fc902b-c901-4f7e-ace9-91203e83578a
+- name: 'Armor: Crimson Breastplate'
+  id: ad89aecb-d289-4b2e-8617-c038f5509c99
+- name: 'Armor: Deathchill Mantle'
+  id: 8614dc5f-abf0-4e2d-879d-207d611019a7
+- name: 'Armor: Demonic Platemail'
+  id: a9067456d-8912-40f5-bb7e-d49efcc8e2cc
+- name: 'Armor: Demonic Tunic'
+  id: 5c5cb3cf-64f6-4064-b6fc-8738b91092e9
+- name: 'Armor: Fel Villager Armor'
+  id: 77a29a2f-6a77-4882-8f7b-b3e7282b2ff6
+- name: 'Armor: Fel Villager Cloak'
+  id: 9b57802b-28fd-4c9a-966d-137b9b71ce8f
+- name: 'Armor: Felforged Armor'
+  id: 2ece302e-fcca-4558-bd08-61f88087b55a
+- name: 'Armor: Froststeel Plate'
+  id: 14ad956f-3360-4c70-b43a-cf6bd0467599
+- name: 'Armor: Frostweave Coat'
+  id: 63c0e289-e6fd-4d07-a6d2-0278c5b952e9
+- name: 'Armor: Larsian Breastplate'
+  id: d9ebeb88-6c16-4318-8ce6-1ede4bfff283
+- name: 'Armor: Larsian Cloak'
+  id: 7964d5f1-d753-4b85-bae3-9d14824bddaa
+- name: 'Armor: Linen Shirt'
+  id: 91ab444c-21c5-4979-96a9-3f32896215e4
+- name: 'Armor: Miremetal Breastplate'
+  id: bcceb1e0-3c03-40a1-a4b2-dffc4ffbab26
+- name: 'Armor: Miresewn Cloak'
+  id: 5912f4ff-6ce8-45e5-9f31-c0c699a6a4c2
+- name: 'Armor: Oozemire Plate'
+  id: 74a1bd30-1cb4-43b7-b664-95466840d347
+- name: 'Armor: Oozemire Tunic'
+  id: a38e9bb8-2c66-4f28-b1c4-aefca3f81689
+- name: 'Armor: Silkslime Shirt'
+  id: 955b9df0-32e2-4c06-a059-7ee228397700
+- name: 'Artifact: Ancestral Aimer'
+  id: 4b05c9d1-7b06-4150-9a17-7af746201174
+- name: 'Artifact: Angelf Spellaimer'
+  id: 5517b5a4-5b7d-4e16-9163-e9b6e2fc1b6f
+- name: 'Artifact: Animalistic Conglomeration'
+  id: eeaa9c7d-df52-4ab2-ad80-489c96da363e
+- name: 'Artifact: Crimson Spellaimer'
+  id: 9f1f6330-0bdc-40cf-a3ec-35971a5834f7
+- name: 'Artifact: Fel Puzzle Box'
+  id: 130ad8d5-fead-4813-9c71-ff58aa3508c5
+- name: 'Artifact: Felforged Spellglove'
+  id: c80ef453-4ee2-499c-a2d0-eaf6696e96c7
+- name: 'Artifact: Frostsoul Earrings'
+  id: 2b1fb838-69c5-4a55-9f33-a4ab6f9f8ad8
+- name: 'Artifact: Ghostcopper Chain'
+  id: 68dc3706-c1cf-45b7-ad64-918bfd35f75b
+- name: 'Artifact: Larsian Boots'
+  id: ece94284-9446-4a95-a57d-1f9345163e19
+- name: 'Artifact: Ooze Parchment'
+  id: 0ce428d5-2d3f-4cdd-87f1-6f8ca3fac0a2
+- name: 'Collectible: Artistically-crafted Miremetal Ring'
+  id: 5589be60-8ccf-408e-8f73-76584d9369cc
+- name: 'Collectible: Finely-made Sharp Star'
+  id: 893b615b-0558-4696-97ef-5ccba3efa7ae
+- name: 'Collectible: Fluff-filled Plushy Creature'
+  id: 781d8c3d-a849-45d0-9c10-b47a987cb2bb
+- name: 'Collectible: Minor Artificing Effigy'
+  id: 7f0b6be1-138b-415f-91be-3041e423de8d
+- name: 'Collectible: Minor Blacksmithing Effigy'
+  id: f42a7755-461f-47ec-870c-af4d766e272c
+- name: 'Collectible: Minor Jewelcrafting Effigy'
+  id: 6df29d50-54e8-47c3-a3c6-337070993e0d
+- name: 'Collectible: Minor Tailoring Effigy'
+  id: 0318d0cc-f5b3-448c-af06-3991c72ffefc
+- name: 'Collectible: Minor Woodworking Effigy'
+  id: 1db4b438-930c-4d4a-af53-904932ab7ef5
+- name: 'Collectible: Ooze-coated Miremetal'
+  id: 318a19a9-d26e-4488-97f0-2e1d128ffd1b
+- name: 'Collectible: Ooze-filled Drawing Tool'
+  id: 36297106-a2d7-405b-b791-96fc475190d0
+- name: 'Headgear: Chillcloth Cap'
+  id: 918c5eb7-83fc-4a1e-8782-9b064f1a636b
+- name: 'Headgear: Cimmerian Darkhat'
+  id: 69c1b412-45f5-436b-bb36-693bd2e43e31
+- name: 'Headgear: Crimgold Helm'
+  id: 26f90c7b-5441-41b2-9317-4d4541203e16
+- name: 'Headgear: Crimsilk Cap'
+  id: 1e8ba115-e7ac-41ab-afca-cc77418ceeb8
+- name: 'Headgear: Crimsilk Hat'
+  id: 3f0ec24e-7415-442b-94c9-b5b45fe29bcd
+- name: 'Headgear: Crimson Helm'
+  id: e7ba5181-b2c4-4f3a-9d7b-6a20df12ee6d
+- name: 'Headgear: Demonic Helm'
+  id: abe87a7f-556a-49c6-ba9b-4b8a7593c8f3
+- name: 'Headgear: Demonic Tophat'
+  id: 3449d8e2-f79f-4201-b1dd-1926648a3acf
+- name: 'Headgear: Fel Villager Hat'
+  id: 97dfa950-ca6a-413e-98c7-2419f9fb9464
+- name: 'Headgear: Fel Villager Helm'
+  id: c1fef029-0df0-4e7d-a0d0-a3855e193125
+- name: 'Headgear: Felforged Protector'
+  id: c06cf441-4974-45a8-b4c4-83abd9a96d8f
+- name: 'Headgear: Froststeel Helm'
+  id: ed78d9be-bca0-4919-bf10-fec48a58cdee
+- name: 'Headgear: Frostweave Cap'
+  id: 44ddd5bd-83ac-4429-9f68-cf5794808067
+- name: 'Headgear: Larsian Helm'
+  id: a85142cb-ad84-4be7-a6ba-22f45cfcf4c6
+- name: 'Headgear: Larsian Sunhat'
+  id: 121ef529-977b-45d8-85fa-8c9d115747cb
+- name: 'Headgear: Linen Hat'
+  id: 8a5ab06a-1ccf-4e74-aaeb-ff04480f3c3c
+- name: 'Headgear: Miremetal Crown'
+  id: 8b369743-0add-4c23-88ec-0e41b8950b8f
+- name: 'Headgear: Miremetal Helm'
+  id: cf740590-0b93-4943-a331-09ea3dc632d3
+- name: 'Headgear: Miresewn Hat'
+  id: 8311e468-362a-45aa-9afe-e07f93f7157a
+- name: 'Headgear: Oozemire Hat'
+  id: a6c58313-f9c7-4000-9dfb-d5ebb99cdc5b
+- name: 'Headgear: Silkslime Hat'
+  id: ff67ae72-22d1-46c8-8b53-af90d9a8ad99
+- name: 'Material: Amber'
+  id: e2fb007c-ddfa-4538-a5a0-61d67899979b
+- name: 'Material: Azurite'
+  id: 40473b28-3b17-4eef-b2f7-cc6d4077e3f2
+- name: 'Material: Cimmerian Fire Charm'
+  id: 5176e79b-cb3a-4e22-bd29-4194c0026e66
+- name: 'Material: Cimmerian Holy Charm'
+  id: d9dff21e-eb8b-4aaf-a006-deb35b4feb5d
+- name: 'Material: Cimmerian Lightning Charm'
+  id: ac97212c-e924-4ba3-8004-9edfa2c042d3
+- name: 'Material: Cimmerian Skull Charm'
+  id: 17a52941-821f-454a-b433-1485aa54710d
+- name: 'Material: Cimmerian Water Charm'
+  id: e9cb3a68-dd8b-41f1-81da-06a5942a1bf6
+- name: 'Material: Copper Ingot'
+  id: 33ec8d52-916e-4402-9321-aea50b98b10c
+- name: 'Material: Copper Ore'
+  id: 24bbff4b-7e8f-4272-9c32-ddb3405c1086
+- name: 'Material: Corewood Slivers'
+  id: 948852a8-b1ec-4537-8200-f18775427711
+- name: 'Material: Crimson Ingot'
+  id: 80c01e6d-5a2d-4441-9201-74fa8b854d3f
+- name: 'Material: Crimson Lucre'
+  id: 171b403e-d663-4f8a-a5e4-0534040edf74
+- name: 'Material: Crimson Lucre Forgery'
+  id: 9be164ae-9119-467d-926e-3e90806a4b8d
+- name: 'Material: Crimson Ruby'
+  id: e0d60835-b520-429b-8b09-7bb554623336
+- name: 'Material: Crimson Ruby Shard'
+  id: 09c01c60-65ad-4687-808c-3ac0389e6845
+- name: 'Material: Dewsilk'
+  id: 088820b7-83fe-47c6-8fd5-30099301101a
+- name: 'Material: Diamond'
+  id: 4b414e0f-9510-4583-b8ef-536c50bad6ac
+- name: 'Material: Diamond Dust'
+  id: d563f03c-1ed5-46ab-b12a-a47e838d1e81
+- name: 'Material: Elfsilk'
+  id: e28c93b1-483c-4993-9161-0d7a07268ed7
+- name: 'Material: Elven Corewood'
+  id: 9be27fb0-326b-4e0a-834a-339783717abc
+- name: 'Material: Elven Purity Water'
+  id: 3ab76fa8-8094-43b9-8794-39afdda043e7
+- name: 'Material: Fel Copper Ingot'
+  id: ca4f1531-028c-4509-bd8c-29cb6264af3b
+- name: 'Material: Fel Fiber'
+  id: 877650c1-6468-414e-a281-bc802e3ead2c
+- name: 'Material: Fel Flux'
+  id: 85990da7-c627-4ec6-9fd6-237a4c594cf2
+- name: 'Material: Fel Iron Ingot'
+  id: 0d99465a-3a35-4126-b401-7c6bdba6f9b5
+- name: 'Material: Fel Steel Ingot'
+  id: f70bb8f8-e0a1-4cdf-bc53-90c85e32e89c
+- name: 'Material: Felwood Rod'
+  id: 439284dc-e7be-4d11-911c-50ecdbe47c5e
+- name: 'Material: Frozen Felrock'
+  id: b8a335ee-eb06-49b8-8443-27f8ed0bee5a
+- name: 'Material: Ghost Peridot'
+  id: 6b7daa9d-1933-46f6-910e-fa808dd82909
+- name: 'Material: Ghostcopper Dust'
+  id: 2dec6c8a-95c0-4435-8544-e386bfeb94a9
+- name: 'Material: Ghostwood'
+  id: 7c7273bb-cae7-4fb5-a25a-410c50c214c5
+- name: 'Material: Gold Ingot'
+  id: 55f81843-73e6-46be-b21b-98903b93391b
+- name: 'Material: Gold Ingot Forgery'
+  id: f7f131ec-1fa0-490c-a137-024fde692436
+- name: 'Material: Green Slime Crystal'
+  id: 07df2dae-b5b9-4866-97e1-5e238bb29aa7
+- name: 'Material: Linen Thread'
+  id: 76741f9d-a1e8-4604-8526-67e993739c62
+- name: 'Material: Malachite'
+  id: ecf584b5-38a7-4318-b011-1ea7439a961e
+- name: 'Material: Merchant''s Lucky Coin'
+  id: 1f551c51-527e-4f7f-a728-64026499d128
+- name: 'Material: Miremetal Ingot'
+  id: 855372d4-556e-42c5-b5bb-b3815c7fab66
+- name: 'Material: Miremetal Ore'
+  id: c5abea18-8a36-4124-9008-2f0c42ec57ba
+- name: 'Material: Mirethread'
+  id: 2bbdcb11-f3e6-4316-ad77-bcf1053e6384
+- name: 'Material: Morganite'
+  id: 06c647a6-c8b4-4d1f-8286-e088c24bfb28
+- name: 'Material: Peridot'
+  id: 8c848f8d-9eda-4db9-8f2d-4b08187943e4
+- name: 'Material: Purple Slime Crystal'
+  id: 6f9f1649-c22c-4a75-8efe-dbc6486ce2ef
+- name: 'Material: Red Slime Crystal'
+  id: 5081fc45-26a3-40a4-9bef-c3d226360bb4
+- name: 'Material: Refined Frostcore'
+  id: 5566ad32-9f5f-418c-97ff-8255d6fcca4c
+- name: 'Material: Silk Spool'
+  id: 2da4ec85-c699-4953-a75f-27fd841a364c
+- name: 'Material: Spellthread'
+  id: d2e74247-0482-43fc-a060-df7e1ef55673
+- name: 'Material: Steelthread'
+  id: 985e2314-cec8-429e-958e-4fca82fc926f
+- name: 'Material: Strong Spider Silk'
+  id: 5d163f35-f60c-43f7-bbd4-2c55c555a6ac
+- name: 'Material: Sunfire Onyx'
+  id: 5471d63f-f83a-4922-b809-76ca40dfa6f7
+- name: 'Material: Trislime Core'
+  id: 4f9fafae-62b8-4e28-a825-75a714ad8906
+- name: 'Material: Wergen Stick'
+  id: 196f575e-0535-42d7-afa9-7da24b49620f
+- name: 'Offhand: Ancestral Greatshield'
+  id: 5ff6703d-3d07-4293-9651-d9ee886db722
+- name: 'Offhand: Angelf Buckler'
+  id: 433efa70-1948-4bab-9e78-d2603db3334d
+- name: 'Offhand: Cimmerian Bangle'
+  id: de32a9e3-897b-420a-8830-6ae646858bcf
+- name: 'Offhand: Copper Dirk'
+  id: ef512ec9-393d-4944-940a-2b5dffd7ce3a
+- name: 'Offhand: Copper Shield'
+  id: 62f920bf-4086-44d0-8c86-359de5d90481
+- name: 'Offhand: Copperslime Shield'
+  id: 1593fde0-5aef-4830-aceb-2de345c828cf
+- name: 'Offhand: Crimson Bangle'
+  id: d985b38f-b7f0-4d0f-8973-0ca59bd81182
+- name: 'Offhand: Crimson Dirk'
+  id: e996ccb3-a9b6-4655-a0d4-054846455f5e
+- name: 'Offhand: Crimson Shank'
+  id: d95b3d0c-5961-4a38-8f20-3ee9bb75f52b
+- name: 'Offhand: Crimson Shield'
+  id: 00462590-afad-448f-96c0-a05580ae3c08
+- name: 'Offhand: Crystalfrost Bulwark'
+  id: 07a45146-3084-44d6-a860-dc93586d18bb
+- name: 'Offhand: Demonic Shield'
+  id: 3cd8ac24-709a-459d-b4af-be12ad657f96
+- name: 'Offhand: Demonic Stiletto'
+  id: bc933d20-981e-44ec-88df-187023a2f0d5
+- name: 'Offhand: Desert Bangle'
+  id: 8bab043b-e17b-47e7-8d52-2a368ecdac28
+- name: 'Offhand: Elven Shield Copycat'
+  id: fbf16543-a173-43c8-94ea-5d04b6697b72
+- name: 'Offhand: Fel Casting Gloves'
+  id: b2859cb0-9b2d-45be-afdd-d057a12b6546
+- name: 'Offhand: Fel Morganite Brooch'
+  id: 78787d45-cae0-4eef-86b4-d8857f2b4545
+- name: 'Offhand: Fel Roguish Dirk'
+  id: f6f7dec6-5eba-4f2f-9f59-2fcac28a386f
+- name: 'Offhand: Felforged Blocker'
+  id: 7d6d8c91-1679-4078-98b7-756f4b63b4db
+- name: 'Offhand: Felforged Bracers'
+  id: b613433a-336f-4c72-8937-026594adef3e
+- name: 'Offhand: Felforged Dodger'
+  id: 709cbeea-b1c4-4687-aaa4-714e0ef2ddf0
+- name: 'Offhand: Frostsoul Pendant'
+  id: 756980ec-9ef0-4541-81d0-1a07d6f66c8c
+- name: 'Offhand: Froststeel Dodger'
+  id: f400d79e-622d-4e1b-918a-442ec90aab44
+- name: 'Offhand: Froststeel Tomb'
+  id: 22d8462c-c0a2-45ce-8b49-3851f44bd2fb
+- name: 'Offhand: Ghostcopper Dirk'
+  id: fe8c5916-4480-4592-bc8b-1334650b12e4
+- name: 'Offhand: Ghostly Scroll'
+  id: 6f0cbac1-5178-412d-8a55-9332a2c21b4a
+- name: 'Offhand: Ghostwood Shield'
+  id: 2c3a625b-6f4a-4f90-ac60-b11b0b041532
+- name: 'Offhand: Jelly Dirk'
+  id: 1ac14207-792a-4b60-af76-ace676c7ddde
+- name: 'Offhand: Larsian Dirk'
+  id: 35f4b607-db60-4350-acbc-efc7243696ff
+- name: 'Offhand: Larsian Tower Shield'
+  id: fb578f8f-faed-482c-8e73-da68025f4637
+- name: 'Offhand: Leaf Charm'
+  id: 513d14ed-be77-40c9-93fe-e5ebf47a4e9f
+- name: 'Offhand: Miremetal Dirk'
+  id: 3d92ba50-fba8-4364-b80c-a94687114538
+- name: 'Offhand: Miremetal Shield'
+  id: 190e5bd3-a013-411d-a134-ae1b3e8bd28c
+- name: 'Offhand: Miremirror Shield'
+  id: c3f7b43d-570e-408e-8490-0eac7e176b77
+- name: 'Offhand: Star Charm'
+  id: a62a5151-d96e-424c-9e9d-ec61e7871175
+- name: 'Offhand: Tailored Ruby Bracelet'
+  id: 7061fcd6-70ed-4b17-8ec1-1189d1f49b49
+- name: 'Ring: Cimmerian Ring'
+  id: 1a3a9e24-ab7c-437d-a597-2741151a565d
+- name: 'Ring: Copper Bangle'
+  id: 8a4d4e21-7c89-4dd0-86ae-b41c643c7b99
+- name: 'Ring: Copper Ring'
+  id: cea072ef-6365-4b30-b5d6-fd9f205ab676
+- name: 'Ring: Crimson Ring'
+  id: bb7ea093-0267-4e4f-be69-f5121ab9b86e
+- name: 'Ring: Desert Ring'
+  id: 994eed7f-9050-4ed1-8879-80d14f82fc63
+- name: 'Ring: Diamond Band'
+  id: c4a628f8-3da0-40ab-a3be-756dc3c5e7a5
+- name: 'Ring: Elvenwood Azurite Ring'
+  id: af80ad1c-eda6-4e23-ae04-1bb540ffd39a
+- name: 'Ring: Elvenwood Malachite Ring'
+  id: 44aff973-9974-4823-b3ca-d6b2e2e6d12f
+- name: 'Ring: Fel Energy Loop'
+  id: c1a94b0c-9d7c-416c-87ce-6ff0973c79f2
+- name: 'Ring: Frostpearl Band'
+  id: 267d4884-23c4-440b-b8c5-159cdb476c47
+- name: 'Ring: Frostsoul Ring'
+  id: 23546309-ac4d-4e62-b195-0810926a6602
+- name: 'Ring: Golden Miremetal Ghost Peridot Ring'
+  id: c0429042-1e94-484f-a761-483c0a6bae3a
+- name: 'Ring: Golden Miremetal Peridot Ring'
+  id: f2c994d5-39fe-4003-b7fe-bdf6a6ef815f
+- name: 'Ring: Golden Miremetal Pristine Ring'
+  id: 5cdc1987-d5e7-4de3-99ee-17ee9cda40d5
+- name: 'Ring: Green Copperslime Ring'
+  id: 7039c0f1-8f2c-4da8-80eb-993c6baf35f9
+- name: 'Ring: Larsian Ring'
+  id: ceafd168-1ea9-41f9-99af-0b079823236c
+- name: 'Ring: Purple Copperslime Ring'
+  id: 461dfeb1-7fbf-44c5-bba4-b4703fe630e6
+- name: 'Ring: Red Copperslime Ring'
+  id: 21fd4996-7fe0-44e0-bf63-5e499bb2e2d2
+- name: 'Ring: Refined Copperslime Ring'
+  id: 69bdc98e-bfb4-4840-a3cb-c8e24c19c266
+- name: 'Ring: Ruby Ring'
+  id: 3e4547cb-5677-4ed2-a9e4-281b8043a5a1
+- name: 'Ring: Ruby Ruby Ring'
+  id: 158d8754-a03b-4b07-900e-9128290cb550
+- name: 'Weapon: Ancestral Crossbow'
+  id: 1cd8d6f4-4874-4db1-afbb-70f1f8d961fa
+- name: 'Weapon: Ancestral Kukri'
+  id: 9fc56baf-b0bd-4d85-9401-b34334ef475c
+- name: 'Weapon: Ancestral Longclub'
+  id: b249e8f1-6036-4349-b621-3c775382b2d8
+- name: 'Weapon: Ancestral Staff'
+  id: ed615233-6c95-4bbc-a135-1b0f05693ff2
+- name: 'Weapon: Ancestral Whip'
+  id: 3e1ca241-3ed0-46e4-89e3-a72603bb6bea
+- name: 'Weapon: Angelf Crossbow'
+  id: 612b9981-d2e4-4cd2-9dec-c6adcda65fe7
+- name: 'Weapon: Angelf Hunting Spear'
+  id: 2d18747c-e066-4871-b2fa-656777c2504b
+- name: 'Weapon: Angelf Magiclub'
+  id: 081ba31d-d20e-432e-b64f-ee7709312759
+- name: 'Weapon: Angelf Pike'
+  id: b17bbf7b-07b4-4cdf-a361-399d5956bfb6
+- name: 'Weapon: Angelf Staff'
+  id: 34dd33c0-168e-42ce-9ffa-afbb8dfb130b
+- name: 'Weapon: Cimmerian Bow'
+  id: ade3d3e6-fb90-4a8f-a6a3-994931f0f607
+- name: 'Weapon: Copper Dagger'
+  id: 56654f67-a1c0-4086-9f11-51e94fb74a69
+- name: 'Weapon: Copper Mace'
+  id: 4e099da6-9f4b-4cab-b678-6bb1b2844638
+- name: 'Weapon: Copper Spear'
+  id: 66d36d4b-ca4a-48b1-aad0-d85eca6ecbf4
+- name: 'Weapon: Copper Sword'
+  id: 99f675b1-bf00-49f9-997e-cfbbb984ac26
+- name: 'Weapon: Copper Whip'
+  id: 7192e104-0ae9-4f5b-904e-7f6ea9ff7aaa
+- name: 'Weapon: Copperbone Mace'
+  id: 93e7bd4f-0ef4-4dfb-bde2-613609773db0
+- name: 'Weapon: Copperslime Dagger'
+  id: d38b786f-67a1-4ea4-ac37-253d48c1bded
+- name: 'Weapon: Copperslime Mace'
+  id: dcc9d33e-079a-4205-a4d8-1b5b4fb0ce74
+- name: 'Weapon: Copperslime Sword'
+  id: a6b18666-fdb2-4b23-9ff9-2a6bcc373148
+- name: 'Weapon: Copperslime Whip'
+  id: 3ac8811e-6614-4c83-9f6c-82e01e31aca9
+- name: 'Weapon: Crimgold Greatmace'
+  id: e04b97dc-1f70-4a41-b0e6-10a7eef81021
+- name: 'Weapon: Crimgold Whip'
+  id: b646ddcf-b43a-4493-babd-a7267e0d2861
+- name: 'Weapon: Crimson Baselard'
+  id: 05c12be4-0d8e-4724-876c-e41bd4d1c3c1
+- name: 'Weapon: Crimson Bastard Sword'
+  id: b2403e70-dc15-473f-9baa-2c360b7f61c8
+- name: 'Weapon: Crimson Dagger'
+  id: b18f0068-1536-437a-b55d-7a104fce4492
+- name: 'Weapon: Crimson Staff'
+  id: 9497cf19-5d89-4c26-a3ef-605b3c0e111d
+- name: 'Weapon: Crimson Sword'
+  id: 5d712b43-080c-41ef-8520-7332f2c6a56a
+- name: 'Weapon: Crimson Whip'
+  id: 2506e6fb-2140-4cd2-82cc-402c79d29251
+- name: 'Weapon: Crimwood Bow'
+  id: db39ce09-e8fe-4198-90fd-5088648d5bc9
+- name: 'Weapon: Demonic Bow'
+  id: 692b4b29-38ee-4cc3-a9c3-678ba021ee5f
+- name: 'Weapon: Demonic Dagger'
+  id: 2552dde7-272d-4d51-99b8-94efc29d62d5
+- name: 'Weapon: Demonic Mace'
+  id: f89e63e0-60c9-4abc-a34c-10d1d54c0081
+- name: 'Weapon: Demonic Spear'
+  id: b79d513b-3bb6-423c-8851-425169da2916
+- name: 'Weapon: Demonic Staff'
+  id: a0dd7a52-dba6-418d-a306-e3e3e4c52997
+- name: 'Weapon: Demonic Sword'
+  id: 4b8e80af-dcae-4fe8-a190-20ef4bde8f86
+- name: 'Weapon: Demonic Whip'
+  id: 08a43472-4dde-4868-9acd-2c7f9f1d7698
+- name: 'Weapon: Elvenwood Whip'
+  id: 190d4385-9a73-4e41-8d90-41b1eae21950
+- name: 'Weapon: Fel Infantry Sword'
+  id: 95291a28-a554-44d8-ac90-fa3a8ad9247a
+- name: 'Weapon: Fel Spear'
+  id: 929cb505-4cf6-4b11-b678-a94f907469fa
+- name: 'Weapon: Felforged Diamondtip'
+  id: 8e949fa6-a329-452f-b2cc-2e08c8c7508a
+- name: 'Weapon: Felforged Slicer'
+  id: 0a945fe0-b1e8-44f7-85d8-8ba3d1f0f75c
+- name: 'Weapon: Felforged Smasher'
+  id: 79e45e79-0b04-4900-ae5c-c0a763c76e53
+- name: 'Weapon: Frigid Energizer'
+  id: e55c6c53-fda4-4095-a1f8-dd9fe81565bf
+- name: 'Weapon: Frigid Whip'
+  id: f30150c2-a249-45f9-80ea-e71233f73e81
+- name: 'Weapon: Frostbitten Longbow'
+  id: db4a7760-c7f3-4d95-831c-9351aa1666a7
+- name: 'Weapon: Frostbitten Multifocus'
+  id: d216383b-a0ff-4a7e-b05f-e94590019663
+- name: 'Weapon: Frostbitten Trident'
+  id: a7cbc8ca-7421-47af-a39f-18c0e0c86d22
+- name: 'Weapon: Frostbitten Whip'
+  id: 908ad859-8691-46e8-b82d-5bcfb8a441de
+- name: 'Weapon: Froststeel Club'
+  id: c8bbfbe0-449f-41a8-9c65-737c7ef81be5
+- name: 'Weapon: Froststeel Cutter'
+  id: 13ec5bb4-c829-42d7-93d7-3119c1e9a469
+- name: 'Weapon: Froststeel Diamondtip'
+  id: 81442277-8561-495e-ac43-7f43405ea79e
+- name: 'Weapon: Froststeel Recurve'
+  id: 29b31e4d-192d-4f13-94f6-557a585033c4
+- name: 'Weapon: Froststeel Tip'
+  id: ab13a8c5-f315-4a67-8a47-0891b77fbf5f
+- name: 'Weapon: Ghostcopper Spear'
+  id: de558cad-ac40-4e69-a3f1-2adb13f51027
+- name: 'Weapon: Ghostwood Bow'
+  id: 760761df-6376-4188-92e3-74649e6c12b4
+- name: 'Weapon: Ghostwood Dagger'
+  id: 7da4d46f-0080-4256-b0b3-e7b1fa90bfcd
+- name: 'Weapon: Larsian Bow'
+  id: dddaaa81-e773-4997-bb92-6cfad8416f5a
+- name: 'Weapon: Larsian Dagger'
+  id: e9c859f1-aa1c-4fcb-9fc6-086bc52a2153
+- name: 'Weapon: Larsian Greatmace'
+  id: b7b493c6-dd61-4a17-9f13-ce761c57a7bc
+- name: 'Weapon: Larsian Spear'
+  id: b9c000ad-e253-4d5e-96e5-636c9ce2caaf
+- name: 'Weapon: Larsian Staff'
+  id: bb561545-7570-4099-a216-f12148e68e45
+- name: 'Weapon: Larsian Sword'
+  id: 72d9670a-b5b2-41c7-aa01-e7925ad2acab
+- name: 'Weapon: Larsian Whip'
+  id: 59c27449-598e-49a6-b04c-6b1913897848
+- name: 'Weapon: Miremetal Cutlass'
+  id: 5a9a0509-db7e-4db9-a26e-fabb238e0086
+- name: 'Weapon: Miremetal Dagger'
+  id: 9e704415-9b34-40df-82ab-c972a13c5017
+- name: 'Weapon: Miremetal Mace'
+  id: ac659723-a0ec-4965-a562-59227dbf6db4
+- name: 'Weapon: Miremetal Sword'
+  id: 8f19fe15-e6b5-45e3-85eb-fd824f5d6800
+- name: 'Weapon: Miremetal Whip'
+  id: 2adb8ece-b5e7-4385-9f4d-6ae136c9a619
+- name: 'Weapon: Mirewood Crossbow'
+  id: d584195a-b1e8-47da-81ed-e94c8030ac14
+- name: 'Weapon: Mirewood Spear'
+  id: e64c0116-8ef2-4446-810e-6e4ee59b21d1
+- name: 'Weapon: Mirewood Staff'
+  id: 1482302b-1ed5-4085-aada-6349c94b1f1f
+- name: 'Weapon: Oozemire Rod'
+  id: df0d0420-ac43-4888-9193-eb02df7dedd3
+- name: 'Weapon: Wergen Bow'
+  id: 551c54bf-37d0-4a6b-bb5d-a47190c54804
+- name: 'Weapon: Wergen Staff'
+  id: 12b22ccb-844f-40ea-a5cf-e5d0c104d1a8
+- name: 'Weapon: Wergenslime Bow'
+  id: 9886460b-d58c-4f39-9c0a-6e57b34c9b25
+- name: 'Weapon: Wergenslime Spear'
+  id: 2c7bd1ab-f493-45ce-b19b-346bfda940ce
+- name: 'Weapon: Wergenslime Staff'
+  id: 5dd9b7eb-d971-478e-a973-eeb35ce998e8

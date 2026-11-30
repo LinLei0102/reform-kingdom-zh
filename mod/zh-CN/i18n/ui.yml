@@ -2405,6 +2405,8 @@ panelModsTranslationCheck:
   downloadPatchTip: 只含缺失与过期行的 zip，保留英文原文及其 _en 参考。每个文件与键名都对应你的 i18n/ 目录；把行合并回去并翻译即可。
   close: 关闭
   problems: 问题（{{ count }}）
+  files: 文件（{{ count }}）
+  fileCoverage: "{{ covered }}/{{ total }}"
   missing: 缺失（{{ count }}）
   outdated: 英文已变更（{{ count }}）
   unchanged: 与英文相同（{{ count }}）
@@ -4466,6 +4468,8 @@ _en:
   panelModsTranslationCheck.downloadPatchTip: A zip with only the missing and out-of-date lines, in English with their _en source. Each file and key matches your i18n/ folder; merge the lines into place and translate them.
   panelModsTranslationCheck.close: Close
   panelModsTranslationCheck.problems: Problems ({{ count }})
+  panelModsTranslationCheck.files: Files ({{ count }})
+  panelModsTranslationCheck.fileCoverage: '{{ covered }}/{{ total }}'
   panelModsTranslationCheck.missing: Missing ({{ count }})
   panelModsTranslationCheck.outdated: English Changed ({{ count }})
   panelModsTranslationCheck.unchanged: Same as English ({{ count }})

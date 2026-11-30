@@ -1,0 +1,306 @@
+- name: Aegis
+  id: 2499cd1c-f83c-4e1b-8f25-ba307eed594e
+- name: Analyze I
+  id: 6d24b4d1-544a-48e6-90a5-967cee3fe653
+- name: Analyze II
+  id: d957cdd4-28c8-4f90-90b5-3a6bf83fad1f
+- name: Analyze III
+  id: 77319f61-ffb4-4524-b066-8aa547631776
+- name: Analyze IV
+  id: bc6e75ce-e1d2-430d-b2bf-3ab2140f14e8
+- name: Arcane Drain
+  id: 3136d6f9-44aa-4a43-a3ac-93bd52e3fe41
+- name: Arrow Rain I
+  id: 50e17fdc-4eb6-46f5-b16c-8bfbca419253
+- name: Arrow Rain II
+  id: 9d674f44-9924-438e-b233-675e10562c05
+- name: Arrow Rain III
+  id: 931fdb56-41e9-4051-9598-5b2e947d5fd6
+- name: Attack
+  id: 43282cd2-96e8-4590-b539-ff02f6db7ebf
+- name: Barbed Shot I
+  id: 5872b64a-1d8e-4197-9eed-c292a3f27624
+- name: Barbed Shot II
+  id: beb8da82-9ccb-46a5-b55f-eab82a85eecc
+- name: Blade Dance
+  id: 7da30ad5-7617-49bd-9c54-53b7e0dadb22
+- name: Broil I
+  id: 4995ad60-7a52-4a5b-b94f-06a9593a3e4f
+- name: Broil II
+  id: 0d033f69-83a7-42d3-8cc4-c0bcf7219188
+- name: Brood Frenzy
+  id: 708c919b-987a-4e90-aba4-554c82ca7f20
+- name: Burrowing Fang
+  id: ec0054d2-bb4d-40f7-a3cf-b27f46e8e700
+- name: Call the Hawks
+  id: 0c1ded25-5367-4378-b772-1c76073543cc
+- name: Cave-In
+  id: d6442074-f2af-4f68-9fef-d4b0073c9cf6
+- name: Charged Strike I
+  id: 35d8cb55-6f8c-485a-9721-c4987903d3f1
+- name: Charged Strike II
+  id: e62f4b5f-8e84-4b6d-850a-351c8eca9879
+- name: Charged Strike III
+  id: cf22f057-4b5f-40f1-bb1e-a0628f791ee9
+- name: Chilling Touch I
+  id: 07c04cff-c671-4a5c-b646-81dcb08c899c
+- name: Chilling Touch II
+  id: e4b5bc1d-b79e-4e3c-bfce-e9481306ec02
+- name: Cure I
+  id: ed42f2b8-1722-4af2-b36b-7d40318fa725
+- name: Cure II
+  id: a97db916-2710-43af-821d-cfffa5306884
+- name: Cure III
+  id: 7b6adafe-df5a-453b-bc17-eecd1503565f
+- name: Cure IV
+  id: d36b4301-479a-43c7-9b00-dadcd67084a5
+- name: Defensive Stance I
+  id: e397a59c-ab74-4240-a737-1737643b3626
+- name: Defensive Stance II
+  id: cfe84acc-7063-4a02-b648-7d11ce861564
+- name: Double Strike I
+  id: ed8793ef-0182-4522-9190-fbed192079e5
+- name: Double Strike II
+  id: 94483e46-4a41-49f8-a2b2-29270ad0fde4
+- name: Double Strike III
+  id: 2234554d-373b-49b4-a290-37fafcd885c6
+- name: Double Strike IV
+  id: 62714dc0-1f4f-43d2-9dde-ee1c66cd5695
+- name: Earthshake I
+  id: 22228b9e-bf15-465c-b894-f8c39b34e34e
+- name: Earthshake II
+  id: eb3a5011-8df8-4b72-9587-306e1f173807
+- name: Earthshake III
+  id: efe273da-1fc3-44a8-bee7-46a9aec6a72c
+- name: Earthshake IV
+  id: 39a62331-8317-427e-9e87-fbb555873c8c
+- name: Empower I
+  id: 2653ab27-8bd6-4feb-85a5-595ab200b921
+- name: Empower II
+  id: 0c98606d-0bbc-45b1-882a-0e89467e1ac3
+- name: Enslime
+  id: 448c145b-e099-40f9-871a-94bceec46098
+- name: Fireball I
+  id: 2ca859ea-df62-43b5-9961-4a4644b094a4
+- name: Fireball II
+  id: fbd7b6f8-5efe-417b-b45e-efbf715da8d3
+- name: Fireball III
+  id: a939d2e6-74b8-46d0-8e95-dff99a754567
+- name: Fireball IV
+  id: d6d3c453-9a96-48a8-80f7-e32bc49dc9cd
+- name: Flash I
+  id: 651c06b9-bfad-4d4e-a09d-a5f4b95fe27d
+- name: Forgetter's Caress
+  id: 5d94ec1c-d4ae-4ca7-ba42-c0b44562d409
+- name: Fortify I
+  id: e64e3114-0fd0-41b8-845e-74c5c377eea0
+- name: Frostfire Bolt I
+  id: a539673b-138a-4ec3-ae60-1576ef28acb6
+- name: Frostfire Bolt II
+  id: bdac8f1a-bd99-4994-9653-4d449652f3bf
+- name: Frostfire Bolt III
+  id: 7509c07d-4357-46cb-9435-5e6d953a5d39
+- name: Frozen Angel
+  id: 928014c3-6ade-4c2b-bf4f-5fdd6f45d26c
+- name: Gale Volley
+  id: c52dfe27-f9d5-465b-8643-5d8fc5687235
+- name: Gnash I
+  id: a46e873b-bdcf-493c-93b8-d9a8c8677ad8
+- name: Gust Grab
+  id: 515b1e30-b8e5-48d6-90a4-f619c2b4c051
+- name: Hex I
+  id: 60745a4c-c647-4111-aafd-89798d806ac7
+- name: Holy Smite I
+  id: e5c5299b-2898-4580-8d86-0644b94e6e6f
+- name: Holy Smite II
+  id: c926af2d-893e-4b36-842a-45ce0291860f
+- name: Holy Smite III
+  id: cef6d552-fcfb-4c93-a41d-52f3278d719b
+- name: Holy Smite IV
+  id: 5a55f1a7-5935-44b1-80c1-d9059f31627a
+- name: Hydroify
+  id: 67d83f69-56ea-4e5b-b298-e7cf03429461
+- name: Inferno
+  id: ef34cc15-c137-4d75-b21d-0da30f4c1ab6
+- name: Judgment
+  id: e2619b6c-6c34-4bd1-8d9a-be929c69c6e2
+- name: Lady Luck
+  id: afe6578a-2c95-4b6e-aa57-67276c588a2d
+- name: Landslide
+  id: ff5b2a3e-9f70-4b66-b542-a3ab86f07c6f
+- name: Leech I
+  id: 6143d797-5030-40e4-aaf4-a7a870642f10
+- name: Lifesurge I
+  id: 79e2e869-bee9-4b5d-9f57-a7e471fb4e98
+- name: Lifesurge II
+  id: 56713773-8a3d-45fc-8638-78eb8a79d620
+- name: Look for Trouble I
+  id: 16a6e78b-9410-4fdd-a981-abb536a22e36
+- name: Look for Trouble II
+  id: d79b1ccb-0420-462d-918b-938a7d8cba16
+- name: Lucky Charm I
+  id: ff4006fe-ca7c-49e2-aa9f-68ef90ab56fe
+- name: Lucky Charm II
+  id: cfb50c0b-002a-4fe4-8a94-d43a6192a494
+- name: Lucky Charm III
+  id: 3311f7ce-e3e5-412f-abbf-a0022f743ec4
+- name: Nature Lance I
+  id: d6858141-ef99-4252-bbe4-e36824f3e7f9
+- name: Nature Lance II
+  id: 9438a14d-1697-444a-a5c4-5381fd82b5d2
+- name: Nature's Reclaim
+  id: 98826df2-c9d6-4550-8c2d-ff8e83453e09
+- name: Nihil
+  id: ad1e33e1-409b-42b2-a557-bc187af0c633
+- name: Oblivion
+  id: 3d83bdf9-106e-4dad-b388-a8b340cdad56
+- name: Oblivisci Aqua
+  id: 4c04f8fe-ba05-458f-8362-ae67d32797a2
+- name: Oblivisci Ignis
+  id: 2c105eec-2ce5-428c-b5f1-4d1a9015e06a
+- name: Oblivisci Terra
+  id: 7965096c-bbc3-421a-9a0d-8aca72a1e6b9
+- name: Oblivisci Ventus
+  id: d8e79667-1bd6-460c-a46e-3500320a786d
+- name: Octa Strike I
+  id: 37f8f343-c32b-47b0-87c0-d9e8d542c58a
+- name: Phoenix Soul
+  id: 088c76fa-fdb6-439f-a6c1-6cc9c1174344
+- name: Piercing Scream I
+  id: aa028fb4-d643-48ef-820e-1baf3c3928ad
+- name: Piercing Scream II
+  id: d14e8d16-e000-47fd-9da4-95ac36a479ad
+- name: Pocket Sand
+  id: 49f18926-58c0-43ae-9348-a8ed78bd0761
+- name: Prismatic Burst I
+  id: 2347454d-3320-48c3-ae65-f75d22bf64b4
+- name: Prismatic Burst II
+  id: 679ab000-8a76-41b8-9afb-b0b7fff8a916
+- name: Prismatic Burst III
+  id: 14c253a3-ff0b-40ae-aa54-7a521c42cf00
+- name: Prismatic Burst IV
+  id: bf81da64-09eb-4fba-a5d0-d63f84a9d0fb
+- name: Prismatic Burst V
+  id: 8e8b9bbd-7963-4770-98a7-1bbf851cf602
+- name: Purify Evil I
+  id: 9978f2db-d5bd-4e2d-bd41-76db96771488
+- name: Rake I
+  id: 70552b7e-df24-4544-9b76-a1bf21feeeea
+- name: Rapidfire I
+  id: 7a67e039-083a-4e6a-9aea-fffa7bbfdaf4
+- name: Rapidfire II
+  id: fdf36881-1a88-4a70-9d37-ebbd0e9074e4
+- name: Rapidfire III
+  id: 04e05169-56c4-4594-98e0-4cdcef381841
+- name: Recall the Fallen
+  id: a1f66f74-7f56-4383-b110-cfd458c5ea4c
+- name: Recall the Hungry
+  id: 1b0835f2-51ca-43e4-a34a-f62d454460fa
+- name: Recall the Ritualists
+  id: e659fb78-c853-4519-bac5-9b48e0e8ce18
+- name: Red Slash I
+  id: 793628bf-21e5-469d-8d24-6c5684bee122
+- name: Refresh I
+  id: 3f1d08c5-57fa-4043-a2ab-5f3b79eceecb
+- name: Refresh II
+  id: 10c8f8ce-ec38-4815-a6ce-5a658246eb2e
+- name: Regrowth I
+  id: a2b6fd51-642a-4147-aa28-f41da85643e8
+- name: Regrowth II
+  id: a1d5adcd-f7f8-4add-8c78-25f6ab973d83
+- name: Rejuvenating Gust I
+  id: 2c1350e9-cf8b-4c08-9f8c-2dabce269211
+- name: Rejuvenating Gust II
+  id: ebacd4bc-b62f-4d39-a74d-116e9b7fac39
+- name: Safe Passage
+  id: ff693004-9958-418d-b18c-fabf5da27417
+- name: Shadowburn I
+  id: c0c62d38-611b-4367-9ac2-2bd26ee27e5c
+- name: Silk Snare
+  id: b4650253-1b7b-4f3e-b6b0-f425eef09972
+- name: Silken Tomb
+  id: 2a13e858-dad9-4327-a2a3-f625fe13b7a6
+- name: Slime Toss
+  id: 95ceab2d-284b-42b9-8534-817fa6396c02
+- name: Slow Web I
+  id: 4a2103cb-a704-46b2-8168-7f39b184851f
+- name: Slow Web II
+  id: 394a4f06-42de-47d5-8d37-812b9d7b96c6
+- name: Smashing Board I
+  id: 4ea39a92-61f8-41dc-8e08-190e890c3425
+- name: Smashing Board II
+  id: 2f1f280a-1e89-4a84-89d0-c1ac547ba3dd
+- name: Smashing Board III
+  id: 06d268f8-d333-4a35-9ebd-c7243eaaec90
+- name: Snipe I
+  id: 69f42616-552c-48d5-bdf2-c563f56304cb
+- name: Snipe II
+  id: 27939410-0682-4367-983a-d515e282a00f
+- name: Snipe III
+  id: 2f35b6d3-693c-4af9-8c37-0ea34367f785
+- name: Snipe IV
+  id: f73f57d9-a9e5-49c4-aa19-f833ef928122
+- name: Sonic Screech I
+  id: e81fd1bd-05ed-49c9-8208-1547f6ea2c74
+- name: Spellshield I
+  id: ef5b9d77-c3d7-46dc-9e70-6e622a8cbb60
+- name: Spellshield II
+  id: 8a98b78e-a056-4e90-b245-39ac94f350fc
+- name: Spiked Smash I
+  id: acb6692e-c647-4346-9ea7-651ec0c33fc1
+- name: Spiked Smash II
+  id: 5877438e-89c9-44f7-b9b2-d811e4c63640
+- name: Starshine I
+  id: bd410126-602d-4951-9202-a7e49ba98e0e
+- name: Starshine II
+  id: 3e19fc85-32ab-4869-87f2-2aafc274bb69
+- name: Starshine III
+  id: b1e172e0-d4e1-429e-95bd-37194a136023
+- name: Starshine IV
+  id: a7ffa3b6-609f-44fc-9556-3acd7c2fc1ae
+- name: Static Gust I
+  id: 33ee3b90-7f89-40d9-b292-305f0c7862c9
+- name: Stunning Blow
+  id: 97db9b77-576a-4555-b1c5-c8b7c1c9b6ad
+- name: Summon Earth Elemental
+  id: 443581bd-8bee-4d5e-b12c-ec8013b47833
+- name: Sweep I
+  id: 31fc4cfd-27e9-4700-9817-742e5f5bc354
+- name: Sweep II
+  id: 7fe3f97b-a5a9-440c-a92e-97b584a27a67
+- name: Sweep III
+  id: e7ffe0fa-4790-48fa-8257-9d7dbab01dda
+- name: Sweep IV
+  id: 122dd0e9-2574-4e64-b0f7-433faa43033b
+- name: Taunt I
+  id: b8c9f249-69a2-4b0c-b14f-758726b2780b
+- name: Tempest
+  id: 780997a3-20b0-4eb9-880f-7d4c9cb96319
+- name: Thunderbolt I
+  id: 2cd2d441-be84-4c0e-bdd7-5ac6742b4359
+- name: Thunderbolt II
+  id: 072479de-f0e2-4df5-9fe4-b8d5c14d28df
+- name: Thunderbolt III
+  id: 67cd2659-bf26-4fee-9a3d-30c4870c4c79
+- name: Thunderbolt IV
+  id: 7f0002fb-4100-4b66-a302-24dba3a8deda
+- name: Tidal Grace
+  id: 5b913e17-0617-434d-a17d-3abc89d9e378
+- name: Toxic Breath
+  id: 97a5da3d-5784-40cc-a47e-7dd55c28491d
+- name: Vanish
+  id: 6a3542f8-58be-4d42-a4f1-f0777c434938
+- name: Venom Bite I
+  id: cc65aced-a210-42ac-8248-980361ddedad
+- name: Venom Bite II
+  id: a24cef74-932d-4345-bcf9-eadc62e89381
+- name: Venom Spit I
+  id: 7bfb1c25-a60e-41ad-ac46-95a4ea1aaf2e
+- name: Venom Spit II
+  id: 35c5adc6-4565-4d59-92fc-4b81e1a73101
+- name: Verdant Barrage
+  id: d7ac4507-dfef-46c2-9f8b-5bd230c74464
+- name: Zephyr I
+  id: 6a635fa1-76b3-4d5f-8faf-d5c49dc34433
+- name: Zephyr II
+  id: 75e1dc38-0535-4ce2-a033-051f7a5173c2

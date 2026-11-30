@@ -1,0 +1,114 @@
+- name: Auto Mode
+  id: 4cd0702a-9c43-4d03-8c09-7ba7050d70cc
+- name: Champion's Harvest I
+  id: c9b82f94-ba4c-4849-8ce5-4ff0f51277ed
+- name: Champion's Harvest II
+  id: 67f99e60-f542-43e2-a24f-1432fffa5515
+- name: Champion's Harvest III
+  id: ccd3ca2d-e919-4ece-8ba1-8715a4930b5a
+- name: Champion's Harvest IV
+  id: 6f0f0736-0f2a-4655-b3a6-a7fa33d80693
+- name: Champion's Harvest V
+  id: 01a1a9fe-f5b6-485e-9810-731bb443fa98
+- name: Deaths Door
+  id: 86dfce1f-2ef2-4a2c-839f-56e217294892
+- name: Elven Influence
+  id: ac55a556-7443-4f58-9cd6-b227a1548415
+- name: Encumbered
+  id: e3a1c2d4-5b6f-47a8-9c0d-1e2f3a4b5c6d
+- name: Fortitude of the Warden I
+  id: 1a6f4a0e-2c53-4e2c-8e5f-5f2f2e4c8a19
+- name: Fortitude of the Warden II
+  id: 79725552-77cd-4277-81b1-2e0d06af88cc
+- name: Fortitude of the Warden III
+  id: afdcf5f0-bf2b-4f29-a6bb-c4a7fa908b67
+- name: Grovetender's Bounty I
+  id: 089b8072-0195-449f-84e2-6b128b9d57ac
+- name: Grovetender's Bounty II
+  id: 72e55b35-6cab-4862-ba0d-c832fd5deb7f
+- name: Grovetender's Bounty III
+  id: a5df1339-0c22-4fa7-83e6-60ed0455a9a9
+- name: Grovetender's Bounty IV
+  id: 294fc0b5-3bea-41cc-981c-133cee8cbcd5
+- name: Grovetender's Bounty V
+  id: 71c8f5d9-24d0-4441-9f96-fe2857e1e97f
+- name: Healing
+  id: 7c1e9c5a-9f3e-4b7d-8f0d-6b6a4a6d0a11
+- name: Idle
+  id: de91e21b-af6a-4285-872e-3af041fb2f5f
+- name: Ingenuity of the Artificer I
+  id: dbcd5cd3-f20d-41c0-9d2d-90bbf81f4cbc
+- name: Ingenuity of the Artificer II
+  id: 0d32ce20-c228-49ca-8997-6c7240498911
+- name: Ingenuity of the Artificer III
+  id: fc6f23a7-dbed-409c-8980-23fbb0112193
+- name: Ingenuity of the Artificer IV
+  id: 6b8e88f2-58bc-4ab7-a025-ecc5134819d7
+- name: Ingenuity of the Artificer V
+  id: c9a2ef3e-4426-4146-ac19-b34b3df8bcb1
+- name: Invigoration of the Zelks I
+  id: 512154e2-b4f3-4e87-a246-cb6551b79b7d
+- name: Invigoration of the Zelks II
+  id: d57ff2f2-9ec9-40b1-a79f-925d0abdc014
+- name: Invigoration of the Zelks III
+  id: fab474ff-73ac-4703-b5b1-6947ed179feb
+- name: Larsian Influence
+  id: 3c0d0360-6bb8-47c4-b855-b96e60676296
+- name: Luck of the Elvish I
+  id: 5c0e119f-04d8-4daa-8d91-20e91a8e0ae2
+- name: Luck of the Elvish II
+  id: 0f71e6ac-9cb7-480d-a002-28cb5c946d94
+- name: Luck of the Elvish III
+  id: ca3c7d2b-2706-4a3b-8de8-58188f9b1570
+- name: Magic of the Cimmerians I
+  id: c29d0b5f-8fba-42a4-8fb8-0645aa0ce9e5
+- name: Magic of the Cimmerians II
+  id: c1090324-b2cd-4134-a5ce-8a04acc8192a
+- name: Magic of the Cimmerians III
+  id: b6fdd638-cc76-410c-b7e5-85e561356a1e
+- name: Mobility of the Pioneer I
+  id: bfcbe11c-6648-4930-ab36-6494eba08558
+- name: Mobility of the Pioneer II
+  id: 7d42d2d7-7fc3-4745-b5a8-2b1568c58768
+- name: Mobility of the Pioneer III
+  id: 3f9afb41-5cc9-4b9a-8bcc-208b763e9568
+- name: Mobility of the Pioneer IV
+  id: 7c3244b7-6736-4bc8-b255-5bbd3e635f07
+- name: Mobility of the Pioneer V
+  id: 151f4d3e-850a-4478-8f43-cc624bb7e71b
+- name: Over Capacity
+  id: a5c3e4f6-7d8b-49ca-be2f-3a4b5c6d7e8f
+- name: Overburdened
+  id: f4b2d3e5-6c7a-48b9-ad1e-2f3a4b5c6d7e
+- name: Raid Defense Requested
+  id: f3a9d8c2-6e4b-4a1d-9c7f-2b5e8d1a0f36
+- name: Regional Outpost
+  id: 3a2279e0-2327-4c1f-9471-1ac1ff19fb9e
+- name: Strength of the Duchy I
+  id: f80cdc93-31fe-41e3-bb00-b2ba6ec79e5c
+- name: Strength of the Duchy II
+  id: 3ce69c39-7d04-42f3-8ca2-e0842ffebad9
+- name: Strength of the Duchy III
+  id: 20ba9568-7c0c-4104-8f0b-822eaea3bab9
+- name: Trepidation
+  id: 6c71e633-8ef2-4b91-bcab-5ea7cabcae12
+- name: Triumph of the Magnate I
+  id: 952be6e8-a4f4-4386-8630-c0cfe4739833
+- name: Triumph of the Magnate II
+  id: e8fc1557-c0e1-4958-b5c1-6624f7f44ed8
+- name: Triumph of the Magnate III
+  id: a07a143e-d226-4201-972a-65fbb644e3c8
+- name: Triumph of the Magnate IV
+  id: dd672582-0a45-4646-80a0-f4d37ebbfb7d
+- name: Triumph of the Magnate V
+  id: f4341948-bf53-4ca6-bafe-8f5bf156dcd5
+- name: Wisdom of the Founder I
+  id: acbc8890-5252-4691-b98c-20e0ddc7d9d0
+- name: Wisdom of the Founder II
+  id: d596131f-496b-4f40-817c-8386d99f7f90
+- name: Wisdom of the Founder III
+  id: 86e6bc24-024d-4cb8-913e-a34b6a44b116
+- name: Wisdom of the Founder IV
+  id: e49589f9-5052-42ef-8599-225a58d2a255
+- name: Wisdom of the Founder V
+  id: 0d154b25-a247-4ae3-bf68-aeaf12d664c7
