@@ -1,0 +1,114 @@
+Carrina Cave:
+  name: Carrina Cave
+  description: A short passageway back to the Duchy of Carrina.
+  _en:
+    name: Carrina Cave
+    description: A short passageway back to the Duchy of Carrina.
+Carrina Chronoport:
+  name: Carrina Chronoport
+  description: A chronoport leading from the Astral Observatory back to Carrina.
+  _en:
+    name: Carrina Chronoport
+    description: A chronoport leading from the Astral Observatory back to Carrina.
+Carrina Path:
+  name: Carrina Path
+  description: A passageway used by the demons of Fel to invade Carrina.
+  _en:
+    name: Carrina Path
+    description: A passageway used by the demons of Fel to invade Carrina.
+Carrina Support Portal:
+  name: Carrina Support Portal
+  description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+  _en:
+    name: Carrina Support Portal
+    description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+Chronoport:
+  name: Chronoport
+  description: A portal from the compressed timespace of the Astral Observatory back to the Fel Summit.
+  _en:
+    name: Chronoport
+    description: A portal from the compressed timespace of the Astral Observatory back to the Fel Summit.
+Craggled Cave:
+  name: Craggled Cave
+  description: A short passageway towards the Craggled Mire.
+  _en:
+    name: Craggled Cave
+    description: A short passageway towards the Craggled Mire.
+Duchy of Carrina:
+  name: Duchy of Carrina
+  description: The seat of House Carrina, a modest but proud duchy standing watch over the fields and ruins beyond its walls. Come home any time!
+  _en:
+    name: Duchy of Carrina
+    description: The seat of House Carrina, a modest but proud duchy standing watch over the fields and ruins beyond its walls. Come home any time!
+Elfway Entrance:
+  name: Elfway Entrance
+  description: A teleportation circle hidden deep within the elven woods. Without help, it'd be impossible to find.
+  _en:
+    name: Elfway Entrance
+    description: A teleportation circle hidden deep within the elven woods. Without help, it'd be impossible to find.
+Elfway Exit:
+  name: Elfway Exit
+  description: A teleportation circle leading to Carrina from the Erden Woodland.
+  _en:
+    name: Elfway Exit
+    description: A teleportation circle leading to Carrina from the Erden Woodland.
+Felway Path:
+  name: Felway Path
+  description: A passageway used by the demons of Fel to invade Carrina.
+  _en:
+    name: Felway Path
+    description: A passageway used by the demons of Fel to invade Carrina.
+Frostway Entrance:
+  name: Frostway Entrance
+  description: A cave with a powerfully cold breeze flowing through it.
+  _en:
+    name: Frostway Entrance
+    description: A cave with a powerfully cold breeze flowing through it.
+Frostway Exit:
+  name: Frostway Exit
+  description: A frozen cave that slowly melts as you travel through it.
+  _en:
+    name: Frostway Exit
+    description: A frozen cave that slowly melts as you travel through it.
+Larsia Support Portal:
+  name: Larsia Support Portal
+  description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+  _en:
+    name: Larsia Support Portal
+    description: A portal opened up by the Larsian king that allows for quick travel between Carrina and Larsia.
+Larsian Traverse:
+  name: Larsian Traverse
+  description: A caveway that helps travelers get from the Craggled Mire to the Larsian Desert.
+  _en:
+    name: Larsian Traverse
+    description: A caveway that helps travelers get from the Craggled Mire to the Larsian Desert.
+Mire Traverse:
+  name: Mire Traverse
+  description: A caveway that helps travelers get from the Larsian Desert to the Craggled Mire.
+  _en:
+    name: Mire Traverse
+    description: A caveway that helps travelers get from the Larsian Desert to the Craggled Mire.
+Mysterious Boat:
+  name: Mysterious Boat
+  description: An ominous boat moored in an even more ominous lagoon. What could this boat be for?
+  _en:
+    name: Mysterious Boat
+    description: An ominous boat moored in an even more ominous lagoon. What could this boat be for?
+Observatory Chronoport:
+  name: Observatory Chronoport
+  description: A chronoport leading from Carrina to the Astral Observatory. Created by a link between the Founder and the current Heroes.
+  _en:
+    name: Observatory Chronoport
+    description: A chronoport leading from Carrina to the Astral Observatory. Created by a link between the Founder and the current Heroes.
+Templar's Exit:
+  name: Templar's Exit
+  description: A passageway from Templar's Retreat back to Carrina.
+  _en:
+    name: Templar's Exit
+    description: A passageway from Templar's Retreat back to Carrina.
+Templar's Pathway:
+  name: Templar's Pathway
+  description: A hidden passageway to Templar's Retreat.
+  _en:
+    name: Templar's Pathway
+    description: A hidden passageway to Templar's Retreat.

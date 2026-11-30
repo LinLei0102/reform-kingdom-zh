@@ -1,0 +1,348 @@
+Akroki Mage:
+  name: Akroki Mage
+  description: A lizard magician that specializes in burning its victims alive.
+  _en:
+    name: Akroki Mage
+    description: A lizard magician that specializes in burning its victims alive.
+Akroki Swashbuckler:
+  name: Akroki Swashbuckler
+  description: A lizard warrior that strikes its foes with deadly precision and speed.
+  _en:
+    name: Akroki Swashbuckler
+    description: A lizard warrior that strikes its foes with deadly precision and speed.
+Akroki Vanguard:
+  name: Akroki Vanguard
+  description: A lizard warrior that specializes in distracting its victims to allow its allies to have a bigger window of opportunity to strike.
+  _en:
+    name: Akroki Vanguard
+    description: A lizard warrior that specializes in distracting its victims to allow its allies to have a bigger window of opportunity to strike.
+Ancient Mummy:
+  name: Ancient Mummy
+  description: An ancient ruler of their domain. They led with the power of the undead, and paid the price for it. Their end was fitting, yet, they seek vengeance.
+  _en:
+    name: Ancient Mummy
+    description: An ancient ruler of their domain. They led with the power of the undead, and paid the price for it. Their end was fitting, yet, they seek vengeance.
+Angry Spirit:
+  name: Angry Spirit
+  description: An angry spirit that refuses to leave the mortal plane, instead preferring to cause mayhem near where it died.
+  _en:
+    name: Angry Spirit
+    description: An angry spirit that refuses to leave the mortal plane, instead preferring to cause mayhem near where it died.
+Banshee:
+  name: Banshee
+  description: An elder spirit that has refined it's screech to a point of causing terror in a large radius around itself.
+  _en:
+    name: Banshee
+    description: An elder spirit that has refined it's screech to a point of causing terror in a large radius around itself.
+Beholder:
+  name: Beholder
+  description: A magical pet kept by demons to help with magical tasks.
+  _en:
+    name: Beholder
+    description: A magical pet kept by demons to help with magical tasks.
+Bloodmoth:
+  name: Bloodmoth
+  description: A moth bathed in the blood of the desert battlefields. It's intricate patterns attract the ire of its foes.
+  _en:
+    name: Bloodmoth
+    description: A moth bathed in the blood of the desert battlefields. It's intricate patterns attract the ire of its foes.
+Bridge Troll:
+  name: Bridge Troll
+  description: One of the forgotten creatures of the Duchy. He was charged with ensuring bandits never became highwaymen. When they stopped trying, his protection was forgotten.
+  _en:
+    name: Bridge Troll
+    description: One of the forgotten creatures of the Duchy. He was charged with ensuring bandits never became highwaymen. When they stopped trying, his protection was forgotten.
+Brightwisp:
+  name: Brightwisp
+  description: A magical wisp that lights up the night with it's blinding bright glow.
+  _en:
+    name: Brightwisp
+    description: A magical wisp that lights up the night with it's blinding bright glow.
+Cimmerian Ascetic:
+  name: Cimmerian Ascetic
+  description: A forgotten Cimmerian. A decisive and powerful ascetic who gave up much and gained much more.
+  _en:
+    name: Cimmerian Ascetic
+    description: A forgotten Cimmerian. A decisive and powerful ascetic who gave up much and gained much more.
+Conflict:
+  name: Conflict
+  description: One of the two protectors of the Erden Woodland. When the Woodland is safe, he can hide in the shadows and be forgotten. He always arrives when he's needed.
+  _en:
+    name: Conflict
+    description: One of the two protectors of the Erden Woodland. When the Woodland is safe, he can hide in the shadows and be forgotten. He always arrives when he's needed.
+Darkbat:
+  name: Darkbat
+  description: A highly intelligent species of bat often utilized by elves for it's survivability and offensive capabilities.
+  _en:
+    name: Darkbat
+    description: A highly intelligent species of bat often utilized by elves for it's survivability and offensive capabilities.
+Deathchill Akroki Bastion:
+  name: Deathchill Akroki Bastion
+  description: One of the original Akroki tribe, recalled as one who survives the deathchill. They support and protect those who can't do so themselves, making them a valuable member of the tribe.
+  _en:
+    name: Deathchill Akroki Bastion
+    description: One of the original Akroki tribe, recalled as one who survives the deathchill. They support and protect those who can't do so themselves, making them a valuable member of the tribe.
+Deathchill Akroki Shaman:
+  name: Deathchill Akroki Shaman
+  description: One of the original Akroki tribe, recalled as one who survives the deathchill. They manipulate the nature around them to make it habitable for their kind, and are looked highly upon in their tribe.
+  _en:
+    name: Deathchill Akroki Shaman
+    description: One of the original Akroki tribe, recalled as one who survives the deathchill. They manipulate the nature around them to make it habitable for their kind, and are looked highly upon in their tribe.
+Demon Berserker:
+  name: Demon Berserker
+  description: One of the first demons forgotten. They are uncontrollable, unsatisfiable, and bloodthirsty. They will stop at nothing for the thrill of battle, even if it means fighting their own.
+  _en:
+    name: Demon Berserker
+    description: One of the first demons forgotten. They are uncontrollable, unsatisfiable, and bloodthirsty. They will stop at nothing for the thrill of battle, even if it means fighting their own.
+Demon Knight:
+  name: Demon Knight
+  description: A demon equipped with extremely protective armor. They lead the charge.
+  _en:
+    name: Demon Knight
+    description: A demon equipped with extremely protective armor. They lead the charge.
+Earth Elemental:
+  name: Earth Elemental
+  description: A summoned elemental, often used to help with physical labor tasks.
+  _en:
+    name: Earth Elemental
+    description: A summoned elemental, often used to help with physical labor tasks.
+Elf Archer:
+  name: Elf Archer
+  description: A very dextrous elf that's very dangerous with bows.
+  _en:
+    name: Elf Archer
+    description: A very dextrous elf that's very dangerous with bows.
+Elf Captain:
+  name: Elf Captain
+  description: An elven captain, in charge of training scouts, rangers, and druids.
+  _en:
+    name: Elf Captain
+    description: An elven captain, in charge of training scouts, rangers, and druids.
+Elf Druid:
+  name: Elf Druid
+  description: An elf that is highly in tune with nature and the magic of it.
+  _en:
+    name: Elf Druid
+    description: An elf that is highly in tune with nature and the magic of it.
+Elf Ritualist:
+  name: Elf Ritualist
+  description: An elf that has been corrupted by dark, demonic magic. They're beyond saving.
+  _en:
+    name: Elf Ritualist
+    description: An elf that has been corrupted by dark, demonic magic. They're beyond saving.
+Elf Scout:
+  name: Elf Scout
+  description: A stealthy elven scout that excels in ambushes.
+  _en:
+    name: Elf Scout
+    description: A stealthy elven scout that excels in ambushes.
+Fel Demon:
+  name: Fel Demon
+  description: A strong demon, often found serving Fel. When they're not doing that, they're helping demon villagers manage their pets, or moving boulders for fun.
+  _en:
+    name: Fel Demon
+    description: A strong demon, often found serving Fel. When they're not doing that, they're helping demon villagers manage their pets, or moving boulders for fun.
+Fel Fhenor:
+  name: Fel Fhenor
+  description: Not much is known about the Chronovore. By the time you find out about him, it's too late. If you haven't forgotten yourself, you've certainly forgotten him.
+  _en:
+    name: Fel Fhenor
+    description: Not much is known about the Chronovore. By the time you find out about him, it's too late. If you haven't forgotten yourself, you've certainly forgotten him.
+Fel Villager:
+  name: Fel Villager
+  description: A lesser demon that supports the Fel by cultivating land, harvesting food, and building infrastructure.
+  _en:
+    name: Fel Villager
+    description: A lesser demon that supports the Fel by cultivating land, harvesting food, and building infrastructure.
+Fel, the Forgetter:
+  name: Fel, the Forgetter
+  description: The Forgetter himself. His separate fragments united to form the Demon of Forgetting. A powerful demon, made more powerful by his ability to lead an army of those like him.
+  _en:
+    name: Fel, the Forgetter
+    description: The Forgetter himself. His separate fragments united to form the Demon of Forgetting. A powerful demon, made more powerful by his ability to lead an army of those like him.
+Forgetter of the Forest:
+  name: Forgetter of the Forest
+  description: A fragment of Fel, charged with the slow forgetting of the forest of the elves.
+  _en:
+    name: Forgetter of the Forest
+    description: A fragment of Fel, charged with the slow forgetting of the forest of the elves.
+Forgetter of the Frost:
+  name: Forgetter of the Frost
+  description: A fragment of Fel, charged with the slow forgetting of the ancient land of the Zelks.
+  _en:
+    name: Forgetter of the Frost
+    description: A fragment of Fel, charged with the slow forgetting of the ancient land of the Zelks.
+Forgetter of the Mire:
+  name: Forgetter of the Mire
+  description: A fragment of Fel, charged with the slow forgetting of the bog and the orcs that live within.
+  _en:
+    name: Forgetter of the Mire
+    description: A fragment of Fel, charged with the slow forgetting of the bog and the orcs that live within.
+Forgetter of the Peaks:
+  name: Forgetter of the Peaks
+  description: A fragment of Fel, charged with the slow forgetting of the ancient valley where the demons now reside.
+  _en:
+    name: Forgetter of the Peaks
+    description: A fragment of Fel, charged with the slow forgetting of the ancient valley where the demons now reside.
+Forgetter of the Sands:
+  name: Forgetter of the Sands
+  description: A fragment of Fel, charged with the slow forgetting of the desert and the ancient Cimmerians who manage to be remembered still.
+  _en:
+    name: Forgetter of the Sands
+    description: A fragment of Fel, charged with the slow forgetting of the desert and the ancient Cimmerians who manage to be remembered still.
+Fragment of Fel:
+  name: Fragment of Fel
+  description: The sixth fragment, the uniter. An otherwise ethereal entity that sleeps and gives power to the rest. Only by defeating the other five fragments can it be sought out.
+  _en:
+    name: Fragment of Fel
+    description: The sixth fragment, the uniter. An otherwise ethereal entity that sleeps and gives power to the rest. Only by defeating the other five fragments can it be sought out.
+Frost Golem:
+  name: Frost Golem
+  description: A construct of ice and felrock, created by the Fel to guard the summit and gather materials.
+  _en:
+    name: Frost Golem
+    description: A construct of ice and felrock, created by the Fel to guard the summit and gather materials.
+Frost Toad:
+  name: Frost Toad
+  description: A stealthy toad that buries itself in the snow, waiting to chomp anything that wanders too close.
+  _en:
+    name: Frost Toad
+    description: A stealthy toad that buries itself in the snow, waiting to chomp anything that wanders too close.
+Goblin:
+  name: Goblin
+  description: The most common monster. It's mischevious and likes to steal things from adventurers.
+  _en:
+    name: Goblin
+    description: The most common monster. It's mischevious and likes to steal things from adventurers.
+Goblin Asura:
+  name: Goblin Asura
+  description: A demonic goblin. They focus heavily on physical attacks and are often used to help raid strongholds. They itch for a fight.
+  _en:
+    name: Goblin Asura
+    description: A demonic goblin. They focus heavily on physical attacks and are often used to help raid strongholds. They itch for a fight.
+Goblin Magician:
+  name: Goblin Magician
+  description: An improved goblin. It excels at feats of magic. Only small ones, though.
+  _en:
+    name: Goblin Magician
+    description: An improved goblin. It excels at feats of magic. Only small ones, though.
+Goblin Warrior:
+  name: Goblin Warrior
+  description: An improved goblin. It excels at feats of strength. Only small ones, though.
+  _en:
+    name: Goblin Warrior
+    description: An improved goblin. It excels at feats of strength. Only small ones, though.
+Green Slime:
+  name: Green Slime
+  description: A magically-inclined slime, somehow capable of harnessing the power of storms.
+  _en:
+    name: Green Slime
+    description: A magically-inclined slime, somehow capable of harnessing the power of storms.
+Harmony:
+  name: Harmony
+  description: One of the two protectors of the Erden Woodland. She ensures that the Woodland is peaceful, keeping her charges safe.
+  _en:
+    name: Harmony
+    description: One of the two protectors of the Erden Woodland. She ensures that the Woodland is peaceful, keeping her charges safe.
+Hawk:
+  name: Hawk
+  description: A hawk that's often found near an elf it designated as it's companion.
+  _en:
+    name: Hawk
+    description: A hawk that's often found near an elf it designated as it's companion.
+Larsian Citizen:
+  name: Larsian Citizen
+  description: A faithful citizen of Larsia.
+  _en:
+    name: Larsian Citizen
+    description: A faithful citizen of Larsia.
+Larsian Guard:
+  name: Larsian Guard
+  description: A faithful guard of Larsia.
+  _en:
+    name: Larsian Guard
+    description: A faithful guard of Larsia.
+Orc Screamchanter:
+  name: Orc Screamchanter
+  description: An orc that screams loudly to do magic.
+  _en:
+    name: Orc Screamchanter
+    description: An orc that screams loudly to do magic.
+Orc Smasher:
+  name: Orc Smasher
+  description: A very smashy orc.
+  _en:
+    name: Orc Smasher
+    description: A very smashy orc.
+Pixie:
+  name: Pixie
+  description: A magical creature that often aids demons with their support.
+  _en:
+    name: Pixie
+    description: A magical creature that often aids demons with their support.
+Poison Dartfrog:
+  name: Poison Dartfrog
+  description: A small green frog known for it's venomous spit that stings like a dart.
+  _en:
+    name: Poison Dartfrog
+    description: A small green frog known for it's venomous spit that stings like a dart.
+Purple Slime:
+  name: Purple Slime
+  description: A debuff-inclined slime, somehow capable of ruining your day.
+  _en:
+    name: Purple Slime
+    description: A debuff-inclined slime, somehow capable of ruining your day.
+Red Slime:
+  name: Red Slime
+  description: A physically-inclined slime, somehow capable of punching you in the face.
+  _en:
+    name: Red Slime
+    description: A physically-inclined slime, somehow capable of punching you in the face.
+Spider:
+  name: Spider
+  description: An adult spider. While it is tiny in stature, it's predatory instincts make it vicious.
+  _en:
+    name: Spider
+    description: An adult spider. While it is tiny in stature, it's predatory instincts make it vicious.
+Spider Queen:
+  name: Spider Queen
+  description: The queen of spiders (at least, in this area). A vicious and fearsome predator.
+  _en:
+    name: Spider Queen
+    description: The queen of spiders (at least, in this area). A vicious and fearsome predator.
+Spiderling:
+  name: Spiderling
+  description: A baby spider. While it is tiny in stature, it's predatory instincts make it vicious.
+  _en:
+    name: Spiderling
+    description: A baby spider. While it is tiny in stature, it's predatory instincts make it vicious.
+Templar:
+  name: Templar
+  description: A spirit channeler that hides from society to practice dark magic.
+  _en:
+    name: Templar
+    description: A spirit channeler that hides from society to practice dark magic.
+Toxic Toad:
+  name: Toxic Toad
+  description: A large orange toad, known worldwide for its extremely toxic breath.
+  _en:
+    name: Toxic Toad
+    description: A large orange toad, known worldwide for its extremely toxic breath.
+Vengeful Spirit:
+  name: Vengeful Spirit
+  description: The spirit of a traveler who lost their way on the summit. It resents everyone who still walks the path it fell on.
+  _en:
+    name: Vengeful Spirit
+    description: The spirit of a traveler who lost their way on the summit. It resents everyone who still walks the path it fell on.
+Woodspider:
+  name: Woodspider
+  description: An intrepid spider that is usually found hitchhiking with Woodwolves. They cast a wide web and are particularly dangerous when fighting together.
+  _en:
+    name: Woodspider
+    description: An intrepid spider that is usually found hitchhiking with Woodwolves. They cast a wide web and are particularly dangerous when fighting together.
+Woodwolf:
+  name: Woodwolf
+  description: A symbiotic pair with Woodspiders. They're particularly ferocious when they corner their prey.
+  _en:
+    name: Woodwolf
+    description: A symbiotic pair with Woodspiders. They're particularly ferocious when they corner their prey.

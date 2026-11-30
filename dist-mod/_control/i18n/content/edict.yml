@@ -1,0 +1,288 @@
+Edict of Artificial Scarcity:
+  name: Edict of Artificial Scarcity
+  description: Recipes need 100% more of every material. Crafted gear always rolls one extra affix.
+  shortName: Artificial Scarcity
+  _en:
+    name: Edict of Artificial Scarcity
+    description: Recipes need 100% more of every material. Crafted gear always rolls one extra affix.
+    shortName: Artificial Scarcity
+Edict of Astral Abatement:
+  name: Edict of Astral Abatement
+  description: Astral projector spells cost 50% fewer materials.
+  shortName: Astral Abatement
+  _en:
+    name: Edict of Astral Abatement
+    description: Astral projector spells cost 50% fewer materials.
+    shortName: Astral Abatement
+Edict of Calm Nature:
+  name: Edict of Calm Nature
+  description: Monster stats are reduced by 25%.
+  shortName: Calm Nature
+  _en:
+    name: Edict of Calm Nature
+    description: Monster stats are reduced by 25%.
+    shortName: Calm Nature
+Edict of Cold Steel:
+  name: Edict of Cold Steel
+  description: XP gain is increased by 50%.
+  shortName: Cold Steel
+  _en:
+    name: Edict of Cold Steel
+    description: XP gain is increased by 50%.
+    shortName: Cold Steel
+Edict of Craven Frailty:
+  name: Edict of Craven Frailty
+  description: Hero stats are reduced by 25%.
+  shortName: Craven Frailty
+  _en:
+    name: Edict of Craven Frailty
+    description: Hero stats are reduced by 25%.
+    shortName: Craven Frailty
+Edict of Esurient Poverty:
+  name: Edict of Esurient Poverty
+  description: XP and combat gold gains are reduced by 50%.
+  shortName: Esurient Poverty
+  _en:
+    name: Edict of Esurient Poverty
+    description: XP and combat gold gains are reduced by 50%.
+    shortName: Esurient Poverty
+Edict of Eternal Blessings:
+  name: Edict of Eternal Blessings
+  description: Shrine buffs never expire.
+  shortName: Eternal Blessings
+  _en:
+    name: Edict of Eternal Blessings
+    description: Shrine buffs never expire.
+    shortName: Eternal Blessings
+Edict of Exogenous Support:
+  name: Edict of Exogenous Support
+  description: Exchanges are permanently forgotten. Town commissions grant 2x reputation, and towns offer 2 more commission slots.
+  shortName: Exogenous Support
+  _en:
+    name: Edict of Exogenous Support
+    description: Exchanges are permanently forgotten. Town commissions grant 2x reputation, and towns offer 2 more commission slots.
+    shortName: Exogenous Support
+Edict of Fickle Curses:
+  name: Edict of Fickle Curses
+  description: Every dropped piece of equipment rolls a curse affix, and one extra good affix.
+  shortName: Fickle Curses
+  _en:
+    name: Edict of Fickle Curses
+    description: Every dropped piece of equipment rolls a curse affix, and one extra good affix.
+    shortName: Fickle Curses
+Edict of Fleet Feet:
+  name: Edict of Fleet Feet
+  description: Travel speed is increased by 50%, both on and off paths.
+  shortName: Fleet Feet
+  _en:
+    name: Edict of Fleet Feet
+    description: Travel speed is increased by 50%, both on and off paths.
+    shortName: Fleet Feet
+Edict of Golden Monopoly:
+  name: Edict of Golden Monopoly
+  description: Town shop prices are doubled. Caravan prices are reduced by 75%.
+  shortName: Golden Monopoly
+  _en:
+    name: Edict of Golden Monopoly
+    description: Town shop prices are doubled. Caravan prices are reduced by 75%.
+    shortName: Golden Monopoly
+Edict of Hasty Hammers:
+  name: Edict of Hasty Hammers
+  description: Crafting timers are reduced by 50%.
+  shortName: Hasty Hammers
+  _en:
+    name: Edict of Hasty Hammers
+    description: Crafting timers are reduced by 50%.
+    shortName: Hasty Hammers
+Edict of Heroic Might:
+  name: Edict of Heroic Might
+  description: Hero stats are increased by 25%.
+  shortName: Heroic Might
+  _en:
+    name: Edict of Heroic Might
+    description: Hero stats are increased by 25%.
+    shortName: Heroic Might
+Edict of Impeccable Foresight:
+  name: Edict of Impeccable Foresight
+  description: Every game feature is revealed at level 1, rather than over time.
+  shortName: Impeccable Foresight
+  _en:
+    name: Edict of Impeccable Foresight
+    description: Every game feature is revealed at level 1, rather than over time.
+    shortName: Impeccable Foresight
+Edict of Iron Blood:
+  name: Edict of Iron Blood
+  description: A wipe ends the run.
+  shortName: Iron Blood
+  _en:
+    name: Edict of Iron Blood
+    description: A wipe ends the run.
+    shortName: Iron Blood
+Edict of Magic Wilds:
+  name: Edict of Magic Wilds
+  description: Every monster gets one extra skill from its region's pool.
+  shortName: Magic Wilds
+  _en:
+    name: Edict of Magic Wilds
+    description: Every monster gets one extra skill from its region's pool.
+    shortName: Magic Wilds
+Edict of Nature's Wrath:
+  name: Edict of Nature's Wrath
+  description: Monster stats are increased by 25%.
+  shortName: Nature's Wrath
+  _en:
+    name: Edict of Nature's Wrath
+    description: Monster stats are increased by 25%.
+    shortName: Nature's Wrath
+Edict of Nomadic Departure:
+  name: Edict of Nomadic Departure
+  description: Outposts are permanently forgotten. Shrine buffs are 50% stronger.
+  shortName: Nomadic Departure
+  _en:
+    name: Edict of Nomadic Departure
+    description: Outposts are permanently forgotten. Shrine buffs are 50% stronger.
+    shortName: Nomadic Departure
+Edict of Reflective Mirrors:
+  name: Edict of Reflective Mirrors
+  description: Every hero must share one job, and reclassing must change the whole party. Most party job abilities will stack together.
+  shortName: Reflective Mirrors
+  _en:
+    name: Edict of Reflective Mirrors
+    description: Every hero must share one job, and reclassing must change the whole party. Most party job abilities will stack together.
+    shortName: Reflective Mirrors
+Edict of Scavenging Crows:
+  name: Edict of Scavenging Crows
+  description: Falling in combat will cost all of your common currencies, and half of a random half of your materials.
+  shortName: Scavenging Crows
+  _en:
+    name: Edict of Scavenging Crows
+    description: Falling in combat will cost all of your common currencies, and half of a random half of your materials.
+    shortName: Scavenging Crows
+Edict of Sharp Unionization:
+  name: Edict of Sharp Unionization
+  description: Workers get +300% XP.
+  shortName: Sharp Unionization
+  _en:
+    name: Edict of Sharp Unionization
+    description: Workers get +300% XP.
+    shortName: Sharp Unionization
+Edict of Skillful Humility:
+  name: Edict of Skillful Humility
+  description: Heroes gain no stats from leveling, from their class or their specialization.
+  shortName: Skillful Humility
+  _en:
+    name: Edict of Skillful Humility
+    description: Heroes gain no stats from leveling, from their class or their specialization.
+    shortName: Skillful Humility
+Edict of Speed Running:
+  name: Edict of Speed Running
+  description: Race yourself or others to get the best run you can. There is a timer in-game, built-in splits, and personal best tracking. Gotta go fast!
+  shortName: Speed Running
+  _en:
+    name: Edict of Speed Running
+    description: Race yourself or others to get the best run you can. There is a timer in-game, built-in splits, and personal best tracking. Gotta go fast!
+    shortName: Speed Running
+Edict of Spontaneous Memory:
+  name: Edict of Spontaneous Memory
+  description: Crafting and workers are permanently forgotten. Monsters have a 10% chance to drop gear made from their region's materials, near their own level, and a 10% chance to drop the region's crafted materials.
+  shortName: Spontaneous Memory
+  _en:
+    name: Edict of Spontaneous Memory
+    description: Crafting and workers are permanently forgotten. Monsters have a 10% chance to drop gear made from their region's materials, near their own level, and a 10% chance to drop the region's crafted materials.
+    shortName: Spontaneous Memory
+Edict of Storied Development:
+  name: Edict of Storied Development
+  description: Every outpost and gather location starts at +1.
+  shortName: Storied Development
+  _en:
+    name: Edict of Storied Development
+    description: Every outpost and gather location starts at +1.
+    shortName: Storied Development
+Edict of Swift Mending:
+  name: Edict of Swift Mending
+  description: The fallen party revives where it fell.
+  shortName: Swift Mending
+  _en:
+    name: Edict of Swift Mending
+    description: The fallen party revives where it fell.
+    shortName: Swift Mending
+Edict of True Devotion:
+  name: Edict of True Devotion
+  description: Reclassing is gone. Heroes earn 1 extra skill point every 2 levels.
+  shortName: True Devotion
+  _en:
+    name: Edict of True Devotion
+    description: Reclassing is gone. Heroes earn 1 extra skill point every 2 levels.
+    shortName: True Devotion
+Edict of the Blessed Cornucopia:
+  name: Edict of the Blessed Cornucopia
+  description: Item drop chance is increased by 25%, and workers gather 25% faster.
+  shortName: Blessed Cornucopia
+  _en:
+    name: Edict of the Blessed Cornucopia
+    description: Item drop chance is increased by 25%, and workers gather 25% faster.
+    shortName: Blessed Cornucopia
+Edict of the Dynamic Duo:
+  name: Edict of the Dynamic Duo
+  description: Your party has 2 heroes.
+  shortName: Dynamic Duo
+  _en:
+    name: Edict of the Dynamic Duo
+    description: Your party has 2 heroes.
+    shortName: Dynamic Duo
+Edict of the Fretless:
+  name: Edict of the Fretless
+  description: Your party has a single hero.
+  shortName: Fretless
+  _en:
+    name: Edict of the Fretless
+    description: Your party has a single hero.
+    shortName: Fretless
+Edict of the Heated Forge:
+  name: Edict of the Heated Forge
+  description: Town shops no longer sell equipment. Workers craft 50% faster, and every tradeskill queue holds 1 more craft.
+  shortName: Heated Forge
+  _en:
+    name: Edict of the Heated Forge
+    description: Town shops no longer sell equipment. Workers craft 50% faster, and every tradeskill queue holds 1 more craft.
+    shortName: Heated Forge
+Edict of the Mercantile Winds:
+  name: Edict of the Mercantile Winds
+  description: Start with extra gold, and caravan/town shop prices are reduced by 25%.
+  shortName: Mercantile Winds
+  _en:
+    name: Edict of the Mercantile Winds
+    description: Start with extra gold, and caravan/town shop prices are reduced by 25%.
+    shortName: Mercantile Winds
+Edict of the Starry Sky:
+  name: Edict of the Starry Sky
+  description: Shrines are permanently forgotten. Astral projector spells last 2x as long and are 2x as strong.
+  shortName: Starry Sky
+  _en:
+    name: Edict of the Starry Sky
+    description: Shrines are permanently forgotten. Astral projector spells last 2x as long and are 2x as strong.
+    shortName: Starry Sky
+Edict of the Taskmaster's Intervention:
+  name: Edict of the Taskmaster's Intervention
+  description: You control hero actions in combat. The Decree can only send them to locations in regions you've sealed. Heroes gain +300% XP.
+  shortName: Taskmaster's Intervention
+  _en:
+    name: Edict of the Taskmaster's Intervention
+    description: You control hero actions in combat. The Decree can only send them to locations in regions you've sealed. Heroes gain +300% XP.
+    shortName: Taskmaster's Intervention
+Edict of the Triad:
+  name: Edict of the Triad
+  description: Your party has 3 heroes.
+  shortName: Triad
+  _en:
+    name: Edict of the Triad
+    description: Your party has 3 heroes.
+    shortName: Triad
+Edict of the Warren Hunt:
+  name: Edict of the Warren Hunt
+  description: Gathering locations are permanently forgotten. Monsters have a 50% chance to drop regional gathering materials.
+  shortName: Warren Hunt
+  _en:
+    name: Edict of the Warren Hunt
+    description: Gathering locations are permanently forgotten. Monsters have a 50% chance to drop regional gathering materials.
+    shortName: Warren Hunt

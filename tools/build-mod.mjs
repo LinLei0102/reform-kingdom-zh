@@ -43,7 +43,7 @@ function tr(s) {
 function yq(s) {
   if (typeof s !== "string") return String(s);
   if (/^[\s>|*&!%@`{}\[\]#,]|[:#]\s|\s$/.test(s) || s.includes("\n")) {
-    return "'" + s.replace(/'/g, "''") + "'";
+    return JSON.stringify(s);
   }
   return s;
 }
