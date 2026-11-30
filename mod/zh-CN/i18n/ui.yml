@@ -2274,6 +2274,7 @@ skillTreeLayout:
   combatOrdersTurnedOff: 使用已遗忘技能的战斗指令将被关闭。
   willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
 museum:
+  unmetTrader: 一位未遇见的 {{ category }} 商人
   craftingSource: 制作（{{ tradeskill }} Lv. {{ level }}）
   unknownTradeskill: 未知
   unknownSource: 未知
@@ -4370,6 +4371,7 @@ _en:
   skillTreeLayout.thisUses1Memory: This uses 1 Memory Flux (you have {{ fluxOwned }}).
   skillTreeLayout.combatOrdersTurnedOff: Combat Orders that use a forgotten skill will be turned off.
   skillTreeLayout.willForgetEverySkillSpec: '{{ name }} will forget every {{ name2 }} skill, ability and bonus they learned, including their {{ spec }} specialization, and get all {{ refund }} SP back.'
+  museum.unmetTrader: an unmet {{ category }} trader
   museum.craftingSource: Crafting ({{ tradeskill }} Lv. {{ level }})
   museum.unknownTradeskill: Unknown
   museum.unknownSource: Unknown

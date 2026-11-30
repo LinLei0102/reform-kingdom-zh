@@ -790,5 +790,6 @@
  "Warrior: Bull's Vigor": "战士：蛮牛之力",
  "Bull's Vigor": "蛮牛之力",
  "Files ({{ count }})": "文件 ({{ count }})",
- "{{ covered }}/{{ total }}": "{{ covered }} / {{ total }}"
+ "{{ covered }}/{{ total }}": "{{ covered }} / {{ total }}",
+ "an unmet {{ category }} trader": "一位未遇见的 {{ category }} 商人"
 }
