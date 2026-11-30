@@ -63,11 +63,11 @@ mods:
   noModsInstalledYet: 尚未安装任何模组。
   addThisModTo: 将此模组加入你的游戏？
   yourCurrentRunWill: 当前游戏此后将需要此模组。它可以更新，但无法从本轮中移除。
-  yesAddIt: 是，Add It
+  yesAddIt: 是的，添加
   noCancel: 不用了，取消
   removeThisMod: 移除此模组？
   anySavefileThatUses: 使用它的任何存档在重新安装该模组前都无法加载。
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   couldNotInstallThat: 无法安装该模组。{{ errors }}
   modInstalled: 模组已安装。
   couldNotAddThat: 无法添加该模组。{{ failures }}
@@ -137,8 +137,8 @@ skill:
     other: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
 statusEffect:
   turnsRemaining:
-    one: 剩余 turn
-    other: 剩余 turns
+    one: 剩余回合
+    other: 剩余回合
   dataLabel:
     isFrozen: 冰冻（无法行动）
 armory:
@@ -173,10 +173,10 @@ legacy:
     one: "{{ count }} 条敕令"
     other: "{{ count }} 条敕令"
   legacy: 传承
-  noEdicts: 无敕令
+  noEdicts: 没有敕令
   modded: 已装模组
-  noRunsInYour: 你的传承中还没有任何一轮。
-  couldNotSaveThis: 无法将本轮保存到 Legacy，因此未结束。
+  noRunsInYour: 你的传承里还没有任何一次旅程。
+  couldNotSaveThis: 无法将本轮保存到传承，因此未结束。
   runComplete: 本轮完成
   runLost: 本轮失败
   runAbandoned: 本轮已放弃
@@ -527,20 +527,20 @@ buttonQuit:
   quit: 退出
   quitReFormKingdom: 退出「重塑王国」？
   booWillMissYou: 布布会想你的！
-  yesQuitGame: 是，Quit Game
+  yesQuitGame: 是的，退出游戏
   noCancel: 不用了，取消
 buttonRunEnd:
   finishThisRun: 结束本轮
   endRun: 结束本轮
-  noKeepPlaying: 否，继续游戏
+  noKeepPlaying: 不用了，继续游玩
   finishRun: 结束本轮
   abandonRun: 放弃本轮
   finishThisRun2: 结束本轮？
   abandonThisRun: 放弃本轮？
-  thisRunIsAdded: 本轮将作为已完成记入你的 Legacy，你的存档会被重置以便开始新的一轮。
+  thisRunIsAdded: 本轮将作为已完成记入你的传承，你的存档会被重置以便开始新的一轮。
   thisRunIsAdded2: 本轮将作为已放弃记入你的传承，存档会被重置。此操作无法撤销。
-  yesFinishRun: 是，结束本轮
-  yesAbandonRun: 是，放弃本轮
+  yesFinishRun: 是的，结束本轮
+  yesAbandonRun: 是的，放弃本轮
 buttonSavefileExport:
   export: 导出
 buttonSavefileImport:
@@ -584,8 +584,8 @@ cardEquipmentItem:
 cardRunLost:
   theKingdomForgets: 王国遗忘
   yourPartyHasFallen: 你的队伍已倒下。
-  underTheEdictOf: 依创始者所颁的「铁血敕令」，此去无归途。新的英雄将在你的位置上崛起。
-  endTheRunTo: 结束本轮以将其加入传承。
+  underTheEdictOf: 在创始者颁下的铁血敕令之下，没有归途。新的英雄将取代你们。
+  endTheRunTo: 结束本轮以将其记入传承。
 cardStatusCombatant:
   lv: 等级
   miss: 未命中
@@ -612,7 +612,7 @@ cardVictory:
   felIsDefeatedAnd: 费尔已被击败，王国重获新生！
   yourWorkIsnT: 你的工作尚未结束。仍有未了之事要处理，故事结尾之后也许还有惊喜。你可以追求真正的 100%——去王国看看新功能。
   felIsnTDone: 费尔也没跟你完。想再击败他，随时回到遗忘者神殿。不过这个弹窗不会再出现了！
-  whenYouReReady: 准备好后，结束本轮以将其加入传承。
+  whenYouReReady: 准备好后，结束本轮以将其记入传承。
   thankYouForPlaying: 感谢游玩！
   keepPlaying: 继续游戏
 currencyName:
@@ -670,7 +670,7 @@ gamePlayDecree:
   pinnedToTheTop: 在队伍离开前固定置顶。
   returnHomeAndHeal: 返回据点（{{ homeDisplayName }}）并治疗
   removeThisClause: 移除此条款？
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   noKeepIt: 不用了，保留
   theDuchy: 公爵领
   gatherMaterial: 采集材料
@@ -856,8 +856,8 @@ navbar:
   goBackQ: 返回 [Q]
   openMenuEsc: 打开菜单 [ESC]
   goBackToMain: 返回主菜单？
-  yesGoBack: 是，Go Back
-  noStayHere: 否，Stay Here
+  yesGoBack: 是的，返回
+  noStayHere: 不，留在这里
   gamePaused: 游戏已暂停
   resume: 继续
   quitToMainMenu: 退出到主菜单
@@ -875,8 +875,8 @@ overlayCombatOrders:
   previouslyUsedSkillsHave: 先前使用过的技能会以独有的高亮色标出。按回车可再次选择它。若原先选定的目标已不存在，将自动另选一个。
   fleeThisFight: 逃离这场战斗？
   yourHeroesSkipThe: 你的英雄跳过本轮余下时间，之后试图逃离。若在此之前全部倒下，游戏即告结束。
-  yesFlee: 是，撤离
-  noKeepFighting: 否，Keep Fighting
+  yesFlee: 是的，逃跑
+  noKeepFighting: 不，继续战斗
 pagePagedGrid:
   previousPage: 上一页
   page: 页
@@ -933,7 +933,7 @@ panelHeroCombatOrders:
   remove: 移除
   orders: 指令
   removeThisClause: 移除此条款？
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   noKeepIt: 不用了，保留
   always: 始终
   myHealth: 我方生命 %
@@ -972,7 +972,7 @@ panelHeroEquipment:
   regalias: 徽记
   updateThisRegalia: 更新这件徽记？
   itWillBeOverwritten: 它将被该英雄当前的装备、战斗指令与爆发技能覆盖。
-  yesUpdateIt: 是，Update It
+  yesUpdateIt: 是的，更新
   someOfThisRegalia: 这件徽记的部分装备已不可用。
   currentRegalia: 当前徽记。
   promoteAHeroTo: 将一名英雄提升为队伍中更靠前的位置。必须在公爵领进行。
@@ -1065,7 +1065,7 @@ panelKingdomWorkshopInfuse:
   noInfusableMaterialsOwned: 没有可注能的材料。
   thisItemHasNo: 此物品没有注能插槽。
   infuseThisSlot: 为此插槽注能？
-  yesInfuseIt: 是，Infuse It
+  yesInfuseIt: 是的，注能
   thisSlotIsAlready: "{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。"
   equippedGearCannotBe: 战斗中无法为已装备的物品注能。
   selectASlotTo: 选择一个插槽以决定为其注能的内容。
@@ -1080,7 +1080,7 @@ panelKingdomWorkshopReforge:
   reforgingMayDestroyGems: 重铸可能摧毁由词缀添加的插槽中的宝石。
   youCannotAffordThis: 你付不起这次重铸。
   reforgeThisItem: 重铸此物品？
-  yesReforgeIt: 是，Reforge It
+  yesReforgeIt: 是的，重铸
   equippedGearCannotBe: 战斗中无法重铸已装备的物品。
   rerollDestroysGems: 其词缀将重掷，现有词缀会丢失。由词缀添加的插槽中的宝石可能被摧毁；其他注能保留。
   rerollKeepsInfusions: 其词缀将被重掷，现有词缀会丢失。注能保留。
@@ -1128,7 +1128,7 @@ panelMapNodeBadgesCaravan:
   buyable: "{{ buyable }} 可购买"
   sellable: "{{ sellable }} 可出售"
 panelMapNodeBadgesExplore:
-  theMemoryOfHas: The memory of {{ sealRegionValue }}已被封印！耗时 {{ sealTicksTime }} to seal it.
+  theMemoryOfHas: "{{ sealRegionValue }} 的记忆已被封印！封印耗时 {{ sealTicksTime }}。"
   theFirstTimeThis: 首次清剿此地点时，会封印 {{ sealRegionValue }} 的记忆。封印得越快，本轮结束时的评分越高。
   encounters: "{{ encounters }} 处遭遇"
   monsters: "{{ monsterCountValue }} 只怪物"
@@ -1220,7 +1220,7 @@ panelOptionsSavefile:
   savefileManagement: 存档管理
   exportAndImportYour: 导出并导入存档可创建备份，或用于分享以协助提交错误报告。
   endThisRun: 结束本轮
-  addThisRunTo: 将本轮加入你的传承，并重置存档以开始新的一轮。
+  addThisRunTo: 将本轮记入传承并重置存档，以便开始新的一轮。
   autosave: 自动保存
   saveEvery: 保存间隔
   localDirectoriesFiles: 本地目录与文件
@@ -1316,7 +1316,7 @@ panelPlayKingdomTradeskill:
   noRecipesAvailableYet: 还没有可用配方。
   removeFromQueue: 从队列中移除？
   thisWillRemoveThe: 这会将该物品从队列中移除，未使用的材料将退还。
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   noKeepIt: 不用了，保留
   notConsumed: "{{ name }}（不消耗）"
   chanceToGainTradeskill: "{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。"
@@ -1380,7 +1380,7 @@ playHeroesRegalia:
   replaceThisSkillTree: 替换此技能树？
   removeThisRegalia: 移除这件徽记？
   gearTheHeroIs: 英雄已穿戴的装备保持装备状态。仅此徽记使用的存装装备会退回军械库。
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   sCurrentSkillTree: "{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。"
   someOfThisRegalia: 这件徽记的部分装备已不可用。
   setThisRegaliaAs: 将此徽记设为启用。战斗中无法执行。
@@ -1405,7 +1405,7 @@ playHeroesSkillTree:
   saveChanges: 保存更改
   discardChanges: 放弃更改
   keepEditing: 继续编辑
-  yesResetIt: 是，Reset It
+  yesResetIt: 是的，重置
   resetSSkillTree: 重置 {{ name }} 的 {{ name2 }} 技能树？
   thereIsNothingTo: 没有可重置的内容。
   noCancel: 不用了，取消
@@ -1433,7 +1433,7 @@ playKingdomAstralprojector:
   cast: 施放
   noSpellsHaveBeen: 尚未解锁法术。
   overwriteActiveSpell: 覆盖当前法术？
-  yesCastIt: 是，Cast It
+  yesCastIt: 是的，施放
   youVeCast: 你施放了 {{ spell }}！
   castingThisWillEnd: 施放此技能将结束 {{ spell }}。继续？
   theActiveSpell: 当前法术
@@ -1601,7 +1601,7 @@ rowDecreeClause:
   edit: 编辑
   remove: 移除
   removeThisClause: 移除此条款？
-  yesRemoveIt: 是，Remove It
+  yesRemoveIt: 是的，移除
   noKeepIt: 不用了，保留
 rowEquipmentSellValue:
   sellValue: 出售价值：
@@ -1749,11 +1749,11 @@ home:
   analyticsOn: 分析：开
   analyticsOff: 分析：关
   resetYourGame: 重置你的游戏？
-  yesResetGame: 是，Reset Game
+  yesResetGame: 是的，重置游戏
   noCancel: 不用了，取消
   replaceYourSavefile: 替换你的存档？
   yourExistingSavefileCouldn: 现有存档无法加载。开始新游戏会覆盖它——请先试试「恢复存档」。
-  yesStartANew: 是，Start a New Game
+  yesStartANew: 是的，开始新游戏
 icons:
   iconCatalog: 图标目录
   combatStats: 战斗统计
@@ -1957,12 +1957,12 @@ trade:
 astralProjector:
   aNewAstralProjector: 已解锁新的星界投影仪法术：**{{ name }}**。
   hasFaded: "**{{ name }}** 已消退。"
-  hasFadedOverwrittenBy: "**{{ name }}** 已消退。，overwritten by **{{ name2 }}**."
+  hasFadedOverwrittenBy: "**{{ name }}** 已消退，被 **{{ name2 }}** 覆盖。"
   hasBeenCast: "**{{ name }}** 已被施放。"
   newAstralProjectorSpell: 新星界投影仪法术已解锁：{{ name }}
   spellUnlocked: 已解锁法术
 founderWhisper:
-  theFounderWhispers: "*The Founder低语：\\\"{{ text }}\\\"*"
+  theFounderWhispers: "*创始者低语：「{{ text }}」*"
 modNewgame:
   yourEnabledModsCould: 已启用的模组无法应用。本轮将在无模组的情况下开始。{{ errors }}
 savefileLoad:
@@ -2037,7 +2037,7 @@ workerCrafting:
   isWaitingForMaterials: "{{ name }} 正在等待材料以制作 {{ name2 }}"
   isCrafting: "{{ name }} 正在制作{{ name2 }}"
   isWaitingForMaterialsLeft: "{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）"
-  isCraftingLeft: "{{ name }} 正在制作{{ name2 }} ({{ left }} left)"
+  isCraftingLeft: "{{ name }} 正在制作 {{ name2 }}（剩余 {{ left }}）"
 workerTripKingdom:
   returnedWith: "{{ name }} 带回了 {{ icon }}{{ quantity }}。"
   workerResources: 工人资源
