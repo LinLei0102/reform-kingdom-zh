@@ -8,6 +8,15 @@ const OUT = process.argv[3] || "mod/zh-CN";
 const DICT = JSON.parse(fs.readFileSync("zh/dict/dom.zh.json", "utf8"));
 const DATA = JSON.parse(fs.readFileSync("zh/dict/data.zh.json", "utf8"));
 const ALL = JSON.parse(fs.readFileSync("site/json/all.json", "utf8"));
+// 运行时英文包（游戏实际加载的那份）：_en 快照以它为准，避免模板滞后导致误报「英文已变更」
+const EN_JSON = (() => {
+  for (const p of [".cache/en-json-0188.json", ".cache/en.json"]) {
+    if (fs.existsSync(p)) {
+      try { const j = JSON.parse(fs.readFileSync(p, "utf8")); if (j.ui) return j.ui; } catch (e) {}
+    }
+  }
+  return {};
+})();
 const I18N = fs.existsSync("zh/dict/i18n.zh.json") ? JSON.parse(fs.readFileSync("zh/dict/i18n.zh.json", "utf8")) : {};
 
 const D = Object.assign(Object.create(null), DICT);
@@ -42,7 +51,7 @@ function tr(s) {
 }
 function yq(s) {
   if (typeof s !== "string") return String(s);
-  if (/^[\s>|*&!%@`{}\[\]#,]|[:#]\s|\s#|\s$/.test(s) || s.includes("\n")) {
+  if (/^[\s>|*&!%@`{}\[\]#,]|[:#]\s|[:#]$|\s#|\s$/.test(s) || s.includes("\n")) {
     return JSON.stringify(s);
   }
   return s;
@@ -53,16 +62,39 @@ let stat = { ui: 0, uiHit: 0, nodes: 0, nodesHit: 0, content: 0, nameHit: 0, des
 // 1. ui.yml：两空格缩进的 key: value
 const uiLines = fs.readFileSync(path.join(MODKIT, "i18n/ui.yml"), "utf8").split("\n");
 let uiInEn = false;
+// 追踪嵌套路径：v0.18.8 的 en.json 与 modkit 模板在某些键上占位符不一致，
+// 只有拿到完整路径才能按游戏实际英文精确处理。
+const uiStack = [];
 const uiOut = uiLines.map((ln) => {
   // 顶层 _en: 段是英文原文快照，必须原样保留——游戏用它判断「哪些键需要翻译」
   if (/^_en:\s*$/.test(ln)) { uiInEn = true; return ln; }
   if (/^\S/.test(ln)) uiInEn = false;
-  if (uiInEn) return ln;
+  // _en 快照按运行时英文校正（模板可能落后一两个版本，否则会误报「英文已变更」）
+  if (uiInEn) {
+    const em = ln.match(/^(\s+)([A-Za-z0-9_.\- ]+):\s?(.*)$/);
+    if (em) {
+      const ek = em[2], ev = em[3].replace(/^["']|["']$/g, "");
+      if (typeof EN_JSON[ek] === "string" && EN_JSON[ek] !== ev) {
+        return em[1] + ek + ": " + yq(EN_JSON[ek]);
+      }
+    }
+    return ln;
+  }
+  // 顶层键（无缩进）也要进路径栈，否则子键的完整路径拼不出来
+  const top = ln.match(/^([A-Za-z0-9_]+):\s*$/);
+  if (top) { uiStack.length = 0; uiStack[0] = top[1]; return ln; }
   const m = ln.match(/^(\s+)([A-Za-z0-9_.\- ]+):\s?(.*)$/);
   if (!m) return ln;
   const [, ind, key, rawVal] = m;
   const val = rawVal.replace(/^["']|["']$/g, "");
   if (!val) return ln;
+  const uiDepth = Math.floor(ind.length / 2);
+  uiStack[uiDepth] = key;
+  uiStack.length = uiDepth + 1;
+  const uiPath = uiStack.join(".");
+  // 模板滞后于 v0.18.8：这两个键游戏侧已去掉占位符，这里跟随
+  if (uiPath === "detailMonsterSummary.foundIn") return ind + key + ": 出现于：";
+  if (uiPath === "detailMonsterSummary.source") return ind + key + ": 来源：";
   stat.ui++;
   const t = tr(val);
   if (t !== val) stat.uiHit++;
@@ -70,6 +102,28 @@ const uiOut = uiLines.map((ln) => {
 });
 fs.mkdirSync(path.join(OUT, "i18n/content"), { recursive: true });
 fs.writeFileSync(path.join(OUT, "i18n/ui.yml"), uiOut.filter((l) => l !== null).join("\n"));
+
+// v0.18.8 的 json/i18n/en.json 比 modkit 模板多出的键，手动补齐（主段 + _en 快照）
+const EXTRA_UI = [
+  ["worldNodes", "nameInRegion", "{{ name }}（{{ region }}）", "{{ name }} ({{ region }})"],
+];
+{
+  const lines = fs.readFileSync(path.join(OUT, "i18n/ui.yml"), "utf8").split("\n");
+  const enAt = lines.findIndex((l) => /^_en:\s*$/.test(l));
+  const addMain = [], addEn = [];
+  for (const [group, key, zh, en] of EXTRA_UI) {
+    if (lines.some((l) => new RegExp("^\\s+" + key + ":").test(l))) continue;
+    addMain.push("  " + key + ": " + yq(zh));
+    addEn.push("  " + group + "." + key + ": " + yq(en));
+  }
+  if (addMain.length) {
+    const gAt = lines.findIndex((l) => new RegExp("^" + EXTRA_UI[0][0] + ":\\s*$").test(l));
+    if (gAt >= 0) lines.splice(gAt + 1, 0, ...addMain);
+    if (enAt >= 0) lines.splice(lines.findIndex((l) => /^_en:\s*$/.test(l)) + 1, 0, ...addEn);
+    fs.writeFileSync(path.join(OUT, "i18n/ui.yml"), lines.join("\n"));
+    console.log("补充新键: " + addMain.length);
+  }
+}
 
 // 2. nodes.yml：平坦 key: value
 const nodeLines = fs.readFileSync(path.join(MODKIT, "i18n/nodes.yml"), "utf8").split("\n");
@@ -135,11 +189,12 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
   "id: reform-kingdom-zhcn",
   "name: 简体中文 (Simplified Chinese)",
-  "version: 1.0.7",
+  "version: 1.0.8",
   "kind: i18n",
   "author: LinLei0102",
   "description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。",
-  "gameVersion: \"" + (fs.readFileSync(path.join(MODKIT, "mod.yml"), "utf8").match(/gameVersion:\s*['"]?([\d.]+)/) || [, "0.18.6"])[1] + "\"",
+  // modkit 模板常落后一个版本，这里以上游站点版本为准
+  "gameVersion: \"0.18.8\"",
 ].join("\n") + "\n");
 fs.writeFileSync(path.join(OUT, "i18n/language.yml"), "locale: zh-CN\nlanguageName: 简体中文\n");
 

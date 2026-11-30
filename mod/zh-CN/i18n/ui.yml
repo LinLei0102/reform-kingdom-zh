@@ -638,9 +638,9 @@ detailMaterialSources:
   sourceCrafting: 来源：制作
 detailMonsterSummary:
   killed: "{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}"
-  foundIn: 出现于：{{ nodes }}
+  foundIn: 出现于：
   xp: 经验：{{ xp }}
-  source: 来源：{{ sourceNodeNames }}
+  source: 来源：
   locationUnknown: 地点未知
   lv: 等级 {{ level }}
   lvRange: 等级 {{ min }}-{{ max }}
@@ -2051,6 +2051,7 @@ worldNodeOutpost:
 worldNodeShrine:
   thePartyHasPrayed: 队伍在**{{ name }}**祈祷，获得**{{ name2 }}**。
 worldNodes:
+  nameInRegion: "{{ name }}（{{ region }}）"
   youDiscovered: 你发现了**{{ nodeName }}**！
   unvisitedRegion: 未访问区域
   somewhereIn: "{{ mapName }}某处"
@@ -2415,6 +2416,7 @@ panelModsTranslationCheck:
   andMore: ……还有 {{ count }} 项。
   andMoreInPatch: ……还有 {{ count }} 项。下载补丁可查看完整列表。
 _en:
+  worldNodes.nameInRegion: "{{ name }} ({{ region }})"
   loading.data: Loading game data...
   loading.art: Loading game art...
   loading.uiArt: Loading UI art...
@@ -2459,7 +2461,7 @@ _en:
   mods.openModsFolder: Open Mods Folder
   mods.reReadsEveryMod: Re-reads every mod and reloads them into your current run (R).
   mods.reloadMods: Reload Mods
-  mods.yourSavefileCanT: 'Your savefile can''t load until these are fixed:'
+  mods.yourSavefileCanT: "Your savefile can't load until these are fixed:"
   mods.reloadGame: Reload Game
   mods.checkedModsAreUsed: Checked mods are used by new games. Mods are stored with the runs and can have their versions updated, but they cannot be removed mid-run.
   mods.inRun: In Run
@@ -2550,7 +2552,7 @@ _en:
   legacy.edicts.one: '{{ count }} edict'
   legacy.edicts.other: '{{ count }} edicts'
   legacy.legacy: Legacy
-  legacy.noEdicts: No edicts
+  legacy.noEdicts: No Edicts
   legacy.modded: Modded
   legacy.noRunsInYour: No runs in your Legacy yet.
   legacy.couldNotSaveThis: Could not save this run to your Legacy, so it was not ended.
@@ -2575,8 +2577,8 @@ _en:
   skillTree.oath: Oath
   skillTree.pendingDiscarded.one: Your {{ count }} unconfirmed change will be discarded.
   skillTree.pendingDiscarded.other: Your {{ count }} unconfirmed changes will be discarded.
-  skillTree.unconfirmedChanges.one: '{{ hero }} has {{ count }} skill tree change you haven''t confirmed. If you leave now, it will be discarded.'
-  skillTree.unconfirmedChanges.other: '{{ hero }} has {{ count }} skill tree changes you haven''t confirmed. If you leave now, they''ll be discarded.'
+  skillTree.unconfirmedChanges.one: "{{ hero }} has {{ count }} skill tree change you haven't confirmed. If you leave now, it will be discarded."
+  skillTree.unconfirmedChanges.other: "{{ hero }} has {{ count }} skill tree changes you haven't confirmed. If you leave now, they'll be discarded."
   colosseum.lostNodes.one: '{{ count }} skill tree node on {{ hero }}'
   colosseum.lostNodes.other: '{{ count }} skill tree nodes on {{ hero }}'
   log.itemDrop.one: '{{ count }}x {{ item }}'
@@ -2884,7 +2886,7 @@ _en:
   buttonWorldNodeDevelop.fullyDeveloped.location: This location is fully developed
   buttonWorldNodeDevelop.fullyDeveloped.shrine: This shrine is fully developed
   buttonWorldNodeDevelop.fullyDeveloped.outpost: This outpost is fully developed
-  buttonWorldNodeDevelop.currentlyDeveloping: Currently developing ({{ remaining }})
+  buttonWorldNodeDevelop.currentlyDeveloping: Currently Developing ({{ remaining }})
   buttonWorldNodeDevelop.developFor: Develop for
   cardAchievement.achievementsUnlocked: '{{ count }} achievements unlocked'
   cardDemoEnd.theEdgeOfMemory: The Edge of Memory
@@ -2941,9 +2943,9 @@ _en:
   detailMaterialSources.foundIn: 'Found in:'
   detailMaterialSources.sourceCrafting: 'Source: Crafting'
   detailMonsterSummary.killed: '{{ levelLabel }} {{ types }} · {{ kills }} killed'
-  detailMonsterSummary.foundIn: 'Found in: {{ nodes }}'
+  detailMonsterSummary.foundIn: "Found in:"
   detailMonsterSummary.xp: 'XP: {{ xp }}'
-  detailMonsterSummary.source: 'Source: {{ sourceNodeNames }}'
+  detailMonsterSummary.source: "Source:"
   detailMonsterSummary.locationUnknown: Location Unknown
   detailMonsterSummary.lv: Lv. {{ level }}
   detailMonsterSummary.lvRange: Lv. {{ min }}-{{ max }}
@@ -3032,7 +3034,7 @@ _en:
   modalHeroCombatOrders.combatOrders: Combat Orders
   modalHeroCombatOrders.underTaskmasterSIntervention: Under Taskmaster's Intervention, orders only apply when the Decree fights on a sealed map.
   modalHeroCombatOrders.noHeroSelected: No hero selected.
-  modalHeroTeachings.sTeachings: '{{ name }}''s Teachings'
+  modalHeroTeachings.sTeachings: "{{ name }}'s Teachings"
   modalHeroTeachings.teachingsApplyNoMatter: Teachings apply no matter which class this hero is.
   modalHeroTeachings.taughtBy: Taught by {{ trainerDisplayName }}
   modalHeroTeachings.for: for
@@ -3058,7 +3060,7 @@ _en:
   modalPlayKingdomReclass.reclassHeroes: Reclass Heroes
   modalPlayKingdomReclass.job: Job
   modalPlayKingdomReclass.lv: '{{ shorthand }} (Lv. {{ id }})'
-  modalPlayKingdomReclass.sRegaliaHasUnsaved: '{{ name }}''s "{{ regaliaName }}" regalia has unsaved changes.'
+  modalPlayKingdomReclass.sRegaliaHasUnsaved: "{{ name }}'s \"{{ regaliaName }}\" regalia has unsaved changes."
   modalPlayKingdomReclass.everyHeroMustShare: Every hero must share one class.
   modalPlayKingdomReclass.cost: 'Cost:'
   modalPlayKingdomReclass.reclassAll: Reclass All
@@ -3364,9 +3366,9 @@ _en:
   panelMapNodeActionsOutpost.teleport: Teleport
   panelMapNodeActionsOutpost.theNextDevelopmentUnlocks: The next development unlocks teleporting to other +{{ teleportLevel }} outposts.
   panelMapNodeActionsOutpost.setHome: Set Home
-  panelMapNodeActionsOutpost.thisOutpostIsYour: This outpost is your home
+  panelMapNodeActionsOutpost.thisOutpostIsYour: This Outpost Is Your Home
   panelMapNodeActionsOutpost.setAsHome: Set as Home
-  panelMapNodeActionsOutpost.buildToSetHome: Build to set home here
+  panelMapNodeActionsOutpost.buildToSetHome: Build to Set Home Here
   panelMapNodeActionsShrine.pray: Pray
   panelMapNodeActionsShrine.prayFor: Pray for
   panelMapNodeActionsShrine.developToPrayHere: Develop to Pray Here
@@ -3610,7 +3612,7 @@ _en:
   playHeroesRegalia.removeThisRegalia: Remove This Regalia?
   playHeroesRegalia.gearTheHeroIs: Gear the hero is wearing stays equipped. Stored gear only this regalia uses returns to the armory.
   playHeroesRegalia.yesRemoveIt: Yes, Remove It
-  playHeroesRegalia.sCurrentSkillTree: '{{ name }}''s current skill tree isn''t saved in any regalia. Equipping "{{ name2 }}" replaces it, and rebuilding it later would cost a Memory Flux.'
+  playHeroesRegalia.sCurrentSkillTree: "{{ name }}'s current skill tree isn't saved in any regalia. Equipping \"{{ name2 }}\" replaces it, and rebuilding it later would cost a Memory Flux."
   playHeroesRegalia.someOfThisRegalia: Some of this regalia's gear is unavailable.
   playHeroesRegalia.setThisRegaliaAs: Set this regalia as active. This cannot be done in combat.
   playHeroesRegalia.itemGone: This item is no longer available. It may have been sold or otherwise destroyed.
@@ -3622,7 +3624,7 @@ _en:
   playHeroesSkillTree.skillTree: Skill Tree
   playHeroesSkillTree.confirm: Confirm
   playHeroesSkillTree.discard: Discard
-  playHeroesSkillTree.resetTreeFor: Reset Tree for
+  playHeroesSkillTree.resetTreeFor: Reset tree for
   playHeroesSkillTree.spRemaining: '{{ sp }} SP remaining'
   playHeroesSkillTree.eachJobStartsWith: Each job starts with their first skill and a passive that can be improved upon. You can click on skills to read what they do.
   playHeroesSkillTree.pressXOnA: Press X on a skill to mark it to be learned (Y to unmark it) (indicated by orange outlines and arrows). Some skills can be learned multiple times. To confirm your choices, you must press R3 (the Confirm button).
@@ -3999,7 +4001,7 @@ _en:
   colosseumRun.heroesWereNotAble: Heroes were not able to finish the fight.
   combatAnalyze.learnedTheStrengthsAnd: '**{{ caster }}** learned the strengths and weaknesses of **{{ target }}**!'
   combatDamage.criticalHit: '**Critical hit (2x)!**'
-  combatDamage.dodgesS: '**{{ target }}** dodges **{{ combatant }}**''s **{{ name }}**!'
+  combatDamage.dodgesS: "**{{ target }}** dodges **{{ combatant }}**'s **{{ name }}**!"
   combatDamage.tookDamageInRetaliation: '**{{ combatant }}** took {{ damage }} damage in retaliation {{ combatant2 }}!'
   combatDamage.hasBeenDefeated: '**{{ target }}** has been defeated!'
   combatEnd.thePartyGainedXp: The party gained {{ xp }} XP!
@@ -4028,7 +4030,7 @@ _en:
   combatManual.everyone: Everyone
   combatManual.charging: Charging
   combatManual.losesTurnNoOrders: '**{{ combatant }}** has no orders and loses the turn!'
-  combatManual.losesTurnCouldntUse: '**{{ combatant }}** couldn''t use **{{ name }}** and loses the turn!'
+  combatManual.losesTurnCouldntUse: "**{{ combatant }}** couldn't use **{{ name }}** and loses the turn!"
   combatRewards.yourArmoryIsFull: Your armory is full. An item drop was lost.
   combatRewards.youAutomaticallySoldFor: You automatically sold {{ icon }}{{ content }} for {{ goldEarned }}.
   combatRewards.thePartyFound: The party found {{ icon }}{{ content }}!
@@ -4041,7 +4043,7 @@ _en:
   combatSkillElements.beginsChargingConsuming: '{{ name }} begins charging **{{ name2 }}**, consuming {{ spent }}!'
   combatSkillElements.channels: '{{ name }} channels {{ spent }}!'
   combatSkillUse.covers: '**{{ cover }}** covers **{{ intendedTarget }}**!'
-  combatSkillUse.sMisses: '**{{ combatant }}**''s **{{ chosenSkill }}** misses **{{ target }}**!'
+  combatSkillUse.sMisses: "**{{ combatant }}**'s **{{ chosenSkill }}** misses **{{ target }}**!"
   combatSkillUse.strikesAgain: '**{{ appliedSkill }}** strikes again!'
   combatSkillUse.unleashes: '**{{ combatant }}** unleashes **{{ skill }}**!'
   combatStatuseffectsTechnique.isResistedBy: '**{{ name }}** is resisted by **{{ target }}**!'
@@ -4051,8 +4053,8 @@ _en:
   combatStatuseffects.basedOn: Based on {{ parts }}
   combatStatuseffects.statUp: '{{ stat }} up'
   combatStatuseffects.statDown: '{{ stat }} down'
-  combatStatuseffects.percentOfTargetStat: '{{ percent }}% of the target''s {{ stat }}'
-  combatStatuseffects.percentOfCasterStat: '{{ percent }}% of the caster''s {{ stat }}'
+  combatStatuseffects.percentOfTargetStat: "{{ percent }}% of the target's {{ stat }}"
+  combatStatuseffects.percentOfCasterStat: "{{ percent }}% of the caster's {{ stat }}"
   commissionTurnIn.youGotFromTurning: You got {{ html }} from turning in "{{ offerName }}"!
   craftingQueue.failedToCraft: '{{ tradeskill }} failed to craft {{ name }}.'
   craftingQueue.crafted: '{{ tradeskill }} crafted {{ icon }}{{ quantity }}!'
@@ -4085,7 +4087,7 @@ _en:
   travel.pathingErrorRecalled: 'Pathing error: no route to {{ destinationNodeName }} could be found from {{ mapName }} ({{ x }}, {{ y }}). The party was recalled to the kingdom.'
   gathering.thePartyBeginsGathering: The party begins gathering at {{ nodeName }}.
   gathering.thePartyFound: The party found {{ descriptions }}!
-  gathering.sLuckDoubledThe: '**{{ name }}**''s luck doubled the haul!'
+  gathering.sLuckDoubledThe: "**{{ name }}**'s luck doubled the haul!"
   reforge.reforgedInto: Reforged "{{ oldName }}" into "{{ newName }}".
   reforge.error.missing: That item is no longer in your possession.
   reforge.error.unaffordable: You cannot afford to reforge that item.
@@ -4152,7 +4154,7 @@ _en:
   townRaidResolve.lostTheFollowingItems: '{{ townName }} lost the following items: {{ stolenItems }}'
   townRaidResolve.lostTheFollowingIn: '{{ townName }} lost the following in-progress crafts: {{ cancelledCrafts }}'
   townRaidResolve.lostTheFollowingResources: '{{ townName }} lost the following resources: {{ descriptions }}'
-  townRaidResolve.sCraftingIsSlowed: '{{ townName }}''s crafting is slowed for {{ duration }} following the raid.'
+  townRaidResolve.sCraftingIsSlowed: "{{ townName }}'s crafting is slowed for {{ duration }} following the raid."
   townRaidTick.wasRaidedWhileUndefended: '**{{ name }}** was raided while undefended!'
   townRaidTick.raidIncoming: Raid Incoming
   townRaidTick.isAboutToBe: '{{ name }} is about to be raided. Defend it before time runs out.'
@@ -4312,7 +4314,7 @@ _en:
   colosseumSetup.notVisited: '{{ location }} (not visited)'
   colosseumSetup.aLocation: A location
   colosseumSetup.gear: Gear
-  colosseumSetup.heroJob: '{{ hero }}''s job'
+  colosseumSetup.heroJob: "{{ hero }}'s job"
   windowAttention.gameOver: Game Over
   windowAttention.armoryFull: Armory Full
   windowAttention.craftingFinished: Crafting Finished
