@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    width:1280px; height:720px; overflow:hidden;
+    background:#1a1620;
+    font-family:"Microsoft YaHei","Noto Sans SC",sans-serif;
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  /* 低多边形背景 */
+  .bg { position:absolute; inset:0; opacity:.35; }
+  .bg div { position:absolute; width:0; height:0; border-style:solid; }
+  .vignette { position:absolute; inset:0;
+    background:radial-gradient(ellipse at 50% 45%, rgba(26,22,32,0) 0%, rgba(26,22,32,.75) 60%, #1a1620 100%); }
+  .content { position:relative; text-align:center; z-index:2; }
+  .kicker {
+    font-size:19px; letter-spacing:.42em; color:#c48ad6; margin-bottom:26px;
+    text-transform:uppercase; font-weight:600;
+  }
+  .title {
+    font-size:104px; font-weight:900; color:#fff; line-height:1.05;
+    letter-spacing:.04em; text-shadow:0 6px 40px rgba(196,138,214,.45);
+  }
+  .title span { color:#e37ac0; }
+  .sub {
+    margin-top:22px; font-size:31px; color:#d3c6dc; letter-spacing:.14em; font-weight:400;
+  }
+  .rule { width:120px; height:3px; background:linear-gradient(90deg,transparent,#e37ac0,transparent); margin:34px auto; }
+  .meta { font-size:20px; color:#9b8fa8; letter-spacing:.08em; }
+  .meta b { color:#c9bcd4; font-weight:600; }
+  .badge {
+    position:absolute; right:44px; bottom:40px; font-size:17px; color:#7f7488;
+    letter-spacing:.16em; z-index:2;
+  }
+</style></head>
+<body>
+  <div class="bg" id="bg"></div>
+  <div class="vignette"></div>
+  <div class="content">
+    <div class="kicker">re:Form Kingdom</div>
+    <div class="title">简体<span>中文</span></div>
+    <div class="sub">Simplified Chinese Localization</div>
+    <div class="rule"></div>
+    <div class="meta">界面 · 物品 · 技能 · 怪物 · 地图 · <b>全部战斗日志</b></div>
+  </div>
+  <div class="badge">by LinLei0102</div>
+<script>
+  // 生成低多边形三角块
+  const bg = document.getElementById('bg');
+  const palette = ['#4a3a52','#5d4358','#6b4a5a','#3d2f45','#7a5566','#8a6a5c','#5a4256','#472f4a'];
+  let seed = 7;
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 220; i++) {
+    const d = document.createElement('div');
+    const sz = 60 + rnd() * 150;
+    const x = rnd() * 1280, y = rnd() * 720;
+    const c = palette[Math.floor(rnd() * palette.length)];
+    d.style.left = x + 'px'; d.style.top = y + 'px';
+    d.style.borderLeftWidth = sz / 2 + 'px';
+    d.style.borderRightWidth = sz / 2 + 'px';
+    d.style.borderBottomWidth = sz + 'px';
+    d.style.borderColor = 'transparent transparent ' + c + ' transparent';
+    d.style.transform = 'rotate(' + (rnd() * 360) + 'deg)';
+    bg.appendChild(d);
+  }
+</script>
+</body></html>
