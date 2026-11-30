@@ -1,3 +1,0 @@
-import{Fi as qi}from"./chunk-N9KYVtbO.js";import"./chunk-DtF9QpJm.js";function s(r){return r.replace(/[^a-zA-Z0-9:]/g,``).split(`:`).slice(0,5).map(i=>i.slice(0,32)).join(`:`)}var o=`OtherText`;var T=`CleanText`;var a=qi(o);function x(){return a()===`CleanText`?0:1}export{x as a,s as i,a as n,o as r,T as t};
-//# debugId=d4927fc3-d802-5345-801b-a1cba8ff39f1
-//# sourceMappingURL=chunk-IkDfAUeM.js.map

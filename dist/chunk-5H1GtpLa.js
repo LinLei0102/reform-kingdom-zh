@@ -1,3 +1,0 @@
-import{Rt as RC}from"./chunk-N9KYVtbO.js";import{mu as ce,qh as v}from"./chunk-DtF9QpJm.js";import{i as E}from"./chunk-CCpGZfeX.js";function n(){let o=new Map(v(`collectible`).flatMap(e=>{let l=E({collectibleId:e.id});return l.length>0?[[e.id,l]]:[]}));return o.forEach((e,l)=>{e.length>1&&ce(`CollectibleSource:Collision`,`Collectible "${l}" has more than one source:`,e)}),o}var u=RC(()=>n());function f(o){return u().get(o)?.[0]}export{n,u as r,f as t};
-//# debugId=23673be0-3741-5203-b5ce-bf6a59cbedcb
-//# sourceMappingURL=chunk-5H1GtpLa.js.map

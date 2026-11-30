@@ -1,0 +1,3 @@
+import{$ as Bv}from"./chunk-D1ifJfnS.js";function m(e){return e===`Self`||e===`SpecificHero`||e===`MatchingAllies`||e===`MatchingEnemies`}function u(e,n){return e===`MatchingAllies`?n===`AllyCountHealthPercent`:e===`MatchingEnemies`?n===`EnemyCountHealthPercent`:!0}function f(e,n,i){if(!m(i))return!0;let r=n.find(t=>t.family===e);if(!r)return!0;let o=Bv(r);if(i===`Self`)return o.some(t=>t.targetType!==`Enemies`);let l=i===`MatchingEnemies`?`Enemies`:`Allies`;return o.some(t=>t.targetType===l||t.targetType===`All`)}export{m as n,u as r,f as t};
+//# debugId=24257b80-37a7-5f1a-9839-3238d0b8bcb1
+//# sourceMappingURL=chunk-DYvsSs5A2.js.map

@@ -1,0 +1,3 @@
+import{Br as iT,Fr as hg,Rr as iH,Rt as RC,ci as mg}from"./chunk-N9KYVtbO.js";import{Er as t6}from"./chunk-BnUJm9vd.js";import{o as y}from"./chunk-B48YwwL-2.js";var r=class n{name=iH.required();src=RC(()=>y(this.name()));static ɵfac=function(e){return new(e||n)};static ɵcmp=iT({type:n,selectors:[[`app-icon-kingdom`]],inputs:{name:[1,`name`]},decls:1,vars:1,consts:[[`width`,`64`,`height`,`64`,`alt`,``,3,`ngSrc`]],template:function(e,d){e&1&&hg(0,`img`,0),e&2&&mg(`ngSrc`,d.src())},dependencies:[t6],encapsulation:2})};export{r as t};
+//# debugId=30f4b97d-c0de-532a-9d89-5557ddc560c2
+//# sourceMappingURL=chunk-DuI6-mt1.js.map

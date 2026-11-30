@@ -1,0 +1,3 @@
+import{Gi as Ni,a as $N,ah as sn,cg as vy,fa as Oi,gd as gP,xr as JN}from"./chunk-D1ifJfnS.js";import{Xt as b,a as Ao,xt as U}from"./chunk-BsANHobO.js";import{t as E}from"./chunk-BNL1_9LZ.js";function c(o){return!!Oi(o)||!!Ni(o)}function l(){let o=$N();if(o){let e=sn(o);if(e&&c(e))return e}return gP()}function I(){let o=b(),e=l();return!!o&&!!e&&o.nodeName===e.nodeName}function p(o){let e=JN()[o];return!e||e.firstVisitedAtTick===void 0?!1:U(o)>=2}function O(o){let e=Oi(o);return e?p(e.id):Ni(o)?E(o.nodeName)&&Ao(o.nodeName):!1}function W(o){if(!o)return;let e=sn(o);if(!(!e||!c(e)))return o}export{l as i,O as n,W as r,I as t};
+//# debugId=3bf53dbe-12f5-5512-9f2f-93f0180e5191
+//# sourceMappingURL=chunk-DRuEGdr9.js.map

@@ -797,5 +797,11 @@
  "Source:": "来源：",
  "Source: {{ sourceNodeNames }}": "来源：{{ sourceNodeNames }}",
  "{{ name }} ({{ region }})": "{{ name }}（{{ region }}）",
- "Found in: {{ nodes }}": "出现于：{{ nodes }}"
+ "Found in: {{ nodes }}": "出现于：{{ nodes }}",
+ "Currently Developing ({{ remaining }})": "正在发展（{{ remaining }}）",
+ "{{ name }}'s \"{{ regaliaName }}\" regalia has unsaved changes": "{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动",
+ "This Outpost Is Your Home": "此前哨就是你的据点",
+ "Build to Set Home Here": "在此建造以设为据点",
+ "{{ name }}'s current skill tree isn't saved in any regalia. ": "{{ name }} 当前的技能树未保存于任何徽记。",
+ "Reset tree for": "重置技能树："
 }

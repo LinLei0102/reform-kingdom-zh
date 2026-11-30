@@ -1,0 +1,3 @@
+import{n_ as yd,si as Li,tl as _}from"./chunk-D1ifJfnS.js";function l(){return Li(`GatherNode`)}function e(){return Li(`Shrine`)}function n(){return _().shrineBuffsPermanent}function a(){return e()?yd(`ShrineDurationBoost`):0}function s(){return n()?yd(`ShrineDurationBoost`):0}export{s as a,n as i,e as n,l as r,a as t};
+//# debugId=180404fc-5fe9-505b-bc4e-839b238fca29
+//# sourceMappingURL=chunk-D55q88RT2.js.map

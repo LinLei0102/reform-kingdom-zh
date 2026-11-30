@@ -1,0 +1,3 @@
+import{t as r}from"./chunk-DarCEgGK.js";import{Zn as n7}from"./chunk-BnUJm9vd.js";import{i as p,r as n,t as a}from"./chunk-5MZY_d3D2.js";import{c as m,d as y,l as r$1}from"./chunk-tHsCq31u2.js";function L(n,e){return n.some(a=>a.locale===e)}function c(n,e){return n.locale!==`en`&&L(e,n.locale)?n.locale:void 0}function A(n,e){m(n),y(e),n7(e)}function x(n$1,e,a$1,m){let t=a().get(n(e,a$1));if(t)return{url:t.url,x:0,y:0,width:64,height:64};let o=n$1[e]?.[`gameassets/${e}/${a$1}.png`];if(o)return r({url:m(e)},o)}export{x as i,L as n,c as r,A as t};
+//# debugId=a484a9fc-326e-5672-8a25-ef958ce1ea7f
+//# sourceMappingURL=chunk-B00_u7fU2.js.map

@@ -1,0 +1,3 @@
+import{Cc as YE,Vc as ZN,eg as vf,jf as kP,tl as _$1}from"./chunk-D1ifJfnS.js";function r(t){return ZN()?.[t]?.level??0}function E(t){return r(t)>=1}function m(t){let o=Math.min(r(t),4),e=Math.max(0,o-1);return Math.max(0,1-e*.25)}function N(t){let o=t?m(t):1,e=_$1().deathPenaltyMultiplierBonus;return o*Math.max(0,1+e)}function T(t){return r(t)>=5}function f(t){return vf(t)&&kP(t.nodeName)&&E(t.nodeName)}function _(){return YE(`Outpost`).filter(t=>T(t.nodeName)&&f(t))}export{f as a,_ as i,N as n,m as o,T as r,r as s,E as t};
+//# debugId=3f1d1549-4bf6-59f7-92f5-b47f86e6b619
+//# sourceMappingURL=chunk-BNL1_9LZ.js.map

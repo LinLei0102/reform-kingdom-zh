@@ -1,0 +1,3 @@
+import{Fi as qi}from"./chunk-N9KYVtbO.js";import{Zn as n7}from"./chunk-BnUJm9vd.js";import{Et as me,rn as yo}from"./chunk-DLlWNVZS.js";var r=`en`;var u=qi([]);var L=u.asReadonly();var n=qi([]);var c=n.asReadonly();function i(){return{source:`base`,locale:`en`}}function f(){return me(`language`)??i()}function I(a){return a.source===`base`?`base:${a.locale}`:`mod:${a.modId}`}function d(){yo(`language`,i())}function m(a){u.set(a)}function y(a){n.set(a)}function x(){n7(n().slice(0,1))}function D(a){n7([...n(),a])}export{d as a,m as c,y as d,c as i,r as l,I as n,f as o,L as r,i as s,D as t,x as u};
+//# debugId=937c12f4-4abf-5ab0-a12b-3f4474e70e5b
+//# sourceMappingURL=chunk-tHsCq31u2.js.map
