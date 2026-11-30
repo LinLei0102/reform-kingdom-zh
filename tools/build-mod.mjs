@@ -12,7 +12,7 @@ const I18N = fs.existsSync("zh/dict/i18n.zh.json") ? JSON.parse(fs.readFileSync(
 
 const D = Object.assign(Object.create(null), DICT);
 // 加载 layer.js 的规则引擎，使其能处理 {{ }} 插值模板
-const layerSrc = fs.readFileSync("zh/layer.js", "utf8");
+const layerSrc = fs.readFileSync(fs.existsSync("zh/layer.js") ? "zh/layer.js" : "archive/dom-layer/src/runtime/layer.js", "utf8");
 const seg = layerSrc.slice(layerSrc.indexOf("var MON ="), layerSrc.indexOf("function translate"));
 let RULES = [];
 function engine(v, dep) {
@@ -43,7 +43,7 @@ function tr(s) {
 function yq(s) {
   if (typeof s !== "string") return String(s);
   if (/^[\s>|*&!%@`{}\[\]#,]|[:#]\s|\s$/.test(s) || s.includes("\n")) {
-    return JSON.stringify(s);
+    return "'" + s.replace(/'/g, "''") + "'";
   }
   return s;
 }
@@ -130,11 +130,11 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "mod.yml"), [
   "id: reform-kingdom-zh-cn",
   "name: 简体中文 (Simplified Chinese)",
-  "version: 1.0.0",
+  "version: 1.0.1",
   "kind: i18n",
   "author: LinLei0102",
   "description: re:Form Kingdom 简体中文汉化。翻译界面、物品、技能、地图节点等全部文本。",
-  "gameVersion: \"0.18.1\"",
+  "gameVersion: \"" + (fs.readFileSync(path.join(MODKIT, "mod.yml"), "utf8").match(/gameVersion:\s*['"]?([\d.]+)/) || [, "0.18.6"])[1] + "\"",
 ].join("\n") + "\n");
 fs.writeFileSync(path.join(OUT, "i18n/language.yml"), "locale: zh-CN\nlanguageName: 简体中文\n");
 

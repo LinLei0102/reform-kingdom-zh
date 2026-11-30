@@ -13,31 +13,31 @@ loading:
   ready: 就绪
 combat:
   round: _战斗回合 {{ round }}。_
-  ambush: "**{{ ambusher }}** 发动了伏击！"
-  combatantName: "{{ name }} 等级 {{ level }} [{{ index }}]"
-  damage: "{{ amount }} 点伤害"
-  elementalDamage: "{{ amount }} 点{{ elements }}伤害"
-  manualTitle: "{{ location }}（{{ fight }}/{{ fights }}）"
+  ambush: '**{{ ambusher }}** 发动了伏击！'
+  combatantName: '{{ name }} 等级 {{ level }} [{{ index }}]'
+  damage: '{{ amount }} 点伤害'
+  elementalDamage: '{{ amount }} 点{{ elements }}伤害'
+  manualTitle: '{{ location }}（{{ fight }}/{{ fights }}）'
   sealFirst: 请先封印{{ region }}（击败{{ boss }}）。
   status: 生命 {{ hp }}/{{ maxHp }}　能量 {{ ep }}/{{ maxEp }}
   statusShielded: 生命 {{ hp }}/{{ maxHp }}　护盾 {{ shield }}　能量 {{ ep }}/{{ maxEp }}
-  hasBeenDefeated: "**{{ combatant }}** 已被击败！"
-  lostTheirTurn: "**{{ combatant }}** 失去了行动机会！"
-  isStunnedAndLoses: "**{{ combatant }}** 被击晕，失去行动机会！"
-  hasSprungToLife: "**{{ combatant }}** 重新站了起来！"
+  hasBeenDefeated: '**{{ combatant }}** 已被击败！'
+  lostTheirTurn: '**{{ combatant }}** 失去了行动机会！'
+  isStunnedAndLoses: '**{{ combatant }}** 被击晕，失去行动机会！'
+  hasSprungToLife: '**{{ combatant }}** 重新站了起来！'
   thePartyEscaped: 队伍逃走了！
-  wasBlessedByThe: "**{{ combatant }}** 获得元素祝福，可以再行动一次！"
+  wasBlessedByThe: '**{{ combatant }}** 获得元素祝福，可以再行动一次！'
   thePartyTriesTo: 队伍试图逃跑！
   dueToExhaustionDamage: 由于力竭，所有战斗者受到的伤害提高 {{ damageIncreasePercent }}%。
 equipment:
-  affixedName: "{{ prefixes }} {{ base }} {{ suffixes }}"
+  affixedName: '{{ prefixes }} {{ base }} {{ suffixes }}'
 recipe:
-  stylizedName: "{{ tradeskill }}配方：{{ name }}"
+  stylizedName: '{{ tradeskill }}配方：{{ name }}'
 options:
   language:
     title: 语言
     hint: 切换语言会保存游戏并重新加载。
-    fromMod: "{{ name }}（来自模组）"
+    fromMod: '{{ name }}（来自模组）'
     missingMod: 所选语言无法加载，游戏已切回英文。{{ reason }}
 mods:
   useLanguage: 使用该语言
@@ -71,54 +71,54 @@ mods:
   couldNotInstallThat: 无法安装该模组。{{ errors }}
   modInstalled: 模组已安装。
   couldNotAddThat: 无法添加该模组。{{ failures }}
-  wasAddedToYour: "{{ name }} 已加入当前游戏。"
+  wasAddedToYour: '{{ name }} 已加入当前游戏。'
   modsFolder: 模组文件夹
   imported: 已导入
   installed: 已安装
   checkTranslation: 检查翻译
   checkTranslationTip: 选择翻译模组 zip，查看哪些行缺失、仍为英文或英文已变更。
   couldNotCheckThat: 无法检查该翻译：{{ errors }}
-  notATranslation: "该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。"
+  notATranslation: '该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。'
   couldNotReadZip: 无法读取该 zip：{{ error }}
   actions: 操作
   viewOnModIo: 在 mod.io 查看
   noKeepIt: 不用了，保留
 duration:
-  shortHours: "{{ count }} 小时"
-  shortMinutes: "{{ count }} 分"
-  shortSeconds: "{{ count }} 秒"
+  shortHours: '{{ count }} 小时'
+  shortMinutes: '{{ count }} 分'
+  shortSeconds: '{{ count }} 秒'
   day:
-    one: "{{ count }} 天"
-    other: "{{ count }} 天"
+    one: '{{ count }} 天'
+    other: '{{ count }} 天'
   hour:
-    one: "{{ count }} 小时"
-    other: "{{ count }} 小时"
+    one: '{{ count }} 小时'
+    other: '{{ count }} 小时'
   minute:
-    one: "{{ count }} 分"
-    other: "{{ count }} 分"
+    one: '{{ count }} 分'
+    other: '{{ count }} 分'
   second:
-    one: "{{ count }} 秒"
-    other: "{{ count }} 秒"
+    one: '{{ count }} 秒'
+    other: '{{ count }} 秒'
 skill:
   firesIn:
-    one: "{{ count }} 回合后触发"
-    other: "{{ count }} 回合后触发"
+    one: '{{ count }} 回合后触发'
+    other: '{{ count }} 回合后触发'
   takesEffectAfter:
-    one: "{{ count }} 回合后生效"
-    other: "{{ count }} 回合后生效"
+    one: '{{ count }} 回合后生效'
+    other: '{{ count }} 回合后生效'
   cooldown:
     one: 冷却：{{ count }} 回合
     other: 冷却：{{ count }} 回合
   statusFor:
-    one: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
-    other: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
+    one: '{{ verb }}{{ effect }}，持续 {{ count }} 回合'
+    other: '{{ verb }}{{ effect }}，持续 {{ count }} 回合'
   turns:
-    one: "{{ count }} 回合"
-    other: "{{ count }} 回合"
+    one: '{{ count }} 回合'
+    other: '{{ count }} 回合'
   extraTargets:
     one: +{{ count }} 个目标
     other: +{{ count }} 个目标
-  kindWithElements: "{{ elements }} {{ kind }}"
+  kindWithElements: '{{ elements }} {{ kind }}'
   debuffPotency:
     one: +{{ chance }}% 减益几率，+{{ count }} 回合
     other: +{{ chance }}% 减益几率，+{{ count }} 回合
@@ -127,14 +127,14 @@ skill:
     all: 所有战斗者
     allAllies: 所有盟友
     allies:
-      one: "{{ count }} 名盟友"
-      other: "{{ count }} 名盟友"
+      one: '{{ count }} 名盟友'
+      other: '{{ count }} 名盟友'
     enemies:
-      one: "{{ count }} 名敌人"
-      other: "{{ count }} 名敌人"
+      one: '{{ count }} 名敌人'
+      other: '{{ count }} 名敌人'
   skillPointsGained:
-    one: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
-    other: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
+    one: '**{{ hero }}** 获得了 {{ count }} 点技能点！'
+    other: '**{{ hero }}** 获得了 {{ count }} 点技能点！'
 statusEffect:
   turnsRemaining:
     one: 剩余回合
@@ -149,8 +149,8 @@ armory:
     one: 已装备 {{ count }} 件物品。
     other: 已装备 {{ count }} 件物品。
   piecesOfEquipment:
-    one: "{{ count }} 件装备"
-    other: "{{ count }} 件装备"
+    one: '{{ count }} 件装备'
+    other: '{{ count }} 件装备'
 kingdomHome:
   materialsStored:
     one: 已存 {{ count }} 份材料
@@ -159,19 +159,19 @@ kingdomHome:
     one: 已学 {{ count }} 个法术
     other: 已学 {{ count }} 个法术
   workersReady:
-    one: "{{ count }} 名工人可升级"
-    other: "{{ count }} 名工人可升级"
+    one: '{{ count }} 名工人可升级'
+    other: '{{ count }} 名工人可升级'
   queueItems:
-    one: "{{ count }} 件物品"
-    other: "{{ count }} 件物品"
+    one: '{{ count }} 件物品'
+    other: '{{ count }} 件物品'
 workshop:
   affixes:
-    one: "{{ count }} 条词缀"
-    other: "{{ count }} 条词缀"
+    one: '{{ count }} 条词缀'
+    other: '{{ count }} 条词缀'
 legacy:
   edicts:
-    one: "{{ count }} 条敕令"
-    other: "{{ count }} 条敕令"
+    one: '{{ count }} 条敕令'
+    other: '{{ count }} 条敕令'
   legacy: 传承
   noEdicts: 没有敕令
   modded: 已装模组
@@ -203,16 +203,16 @@ skillTree:
     one: 你未确认的 {{ count }} 项改动将被丢弃。
     other: 你未确认的 {{ count }} 项改动将被丢弃。
   unconfirmedChanges:
-    one: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
-    other: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
+    one: '{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。'
+    other: '{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。'
 colosseum:
   lostNodes:
-    one: "{{ hero }} 的 {{ count }} 个技能树节点"
-    other: "{{ hero }} 的 {{ count }} 个技能树节点"
+    one: '{{ hero }} 的 {{ count }} 个技能树节点'
+    other: '{{ hero }} 的 {{ count }} 个技能树节点'
 log:
   itemDrop:
-    one: "{{ count }}x {{ item }}"
-    other: "{{ count }}x {{ item }}"
+    one: '{{ count }}x {{ item }}'
+    other: '{{ count }}x {{ item }}'
 autoMode:
   gathering: 采集中：{{ item }}（库存 {{ current }}/{{ target }}）…
   farmingFor: 刷取 {{ node }} 换取 {{ reward }}（{{ current }}/{{ target }}）…
@@ -226,7 +226,7 @@ autoMode:
   energizing: 下一步行动前先回复能量…
   idle: 空闲
 element:
-  charges: "{{ count }} 点{{ element }}"
+  charges: '{{ count }} 点{{ element }}'
   resistLabel:
     Fire: 火抗
     Water: 水抗
@@ -256,7 +256,7 @@ presence:
 combatOrder:
   randomSkill: 使用随机技能
   castOn: 施放{{ family }}（{{ target }}）
-  withCondition: "{{ action }} {{ condition }}"
+  withCondition: '{{ action }} {{ condition }}'
   target:
     Weakest: 生命最低
     Strongest: 生命最高
@@ -300,9 +300,9 @@ lootFilter:
   summaryExcept:
     one: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
     other: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
-  ruleTypes: "{{ types }}物品"
+  ruleTypes: '{{ types }}物品'
   ruleBelowLevel: 低于 {{ level }} 级的任何物品
-  ruleRarities: "{{ rarities }}的任何物品"
+  ruleRarities: '{{ rarities }}的任何物品'
 globalEffect:
   GainStats: 英雄{{ stat }}：{{ signed }}
   GainStatPercent: 英雄{{ stat }}：{{ percent }}
@@ -339,8 +339,8 @@ globalEffect:
   GlobalSkipRegionIntros: 跳过区域介绍
   GlobalSkipTutorials: 跳过教程
   GlobalSkipStoryCrawls: 跳过剧情动画
-  GlobalWorldNodeTypeRemoved: "{{ nodeType }}已消失"
-  GlobalWorldNodeStartingLevel: "{{ nodeType }}从 +{{ value }} 起"
+  GlobalWorldNodeTypeRemoved: '{{ nodeType }}已消失'
+  GlobalWorldNodeStartingLevel: '{{ nodeType }}从 +{{ value }} 起'
   GlobalCommissionReputationBoost: 委托声望：{{ percent100 }}
   GlobalTownCommissionSlotBoost: 城镇委托槽位：{{ signed }}
   GlobalShrineBuffDuration: 神龛增益时长：{{ percent100 }}
@@ -354,7 +354,7 @@ globalEffect:
   GlobalLevelStatMultiplier: 每级属性：{{ percent100 }}
   GlobalDeathPenaltyMultiplier: 死亡之门与治疗时间：{{ percent100 }}
   DebuffResistance: 全部减益抗性：+{{ value }}%
-  DebuffResistanceTag: "{{ tag }}：+{{ value }}%"
+  DebuffResistanceTag: '{{ tag }}：+{{ value }}%'
   GlobalCombatItemDropRateBoost: 物品掉落几率：{{ percent }}
   GlobalGatheringItemDropRateBoost: 幸运采集物品几率：{{ percent }}
   GlobalGatheringItemDropAmountBoost: 幸运采集成功物品数：{{ signed }}
@@ -367,7 +367,7 @@ globalEffect:
   GainCombatStatFlat: 英雄{{ combatStat }}：+{{ value }}
   GlobalSkillPointsPerLevel: 技能点：每级 {{ signed }}
   GlobalSkillPointsPerLevelSlow: 技能点：每 {{ levels }} 级 {{ signedOne }}
-  GlobalTradeskillQueueSizeBoost: "{{ tradeskill }}队列上限：+{{ value }}"
+  GlobalTradeskillQueueSizeBoost: '{{ tradeskill }}队列上限：+{{ value }}'
   anyStat: 属性
   unknownTradeskill: 未知生产技能
 enum:
@@ -506,7 +506,7 @@ enum:
     Gather Location Development: 采集地点发展
     Tasks: 任务
 badgeSkillPoints:
-  sp: "{{ sp }} 技能点"
+  sp: '{{ sp }} 技能点'
   spAvailable: 可用 {{ sp }} 技能点
 bannerAnalyticsConsent:
   helpUsImproveThe: 选择加入分析以帮助我们改进游戏。分析不与你的邮箱或任何身份信息绑定。所收集的内容：与游戏进度、发现及游戏内操作相关的事件。
@@ -553,7 +553,7 @@ buttonSettings:
 buttonTownHome:
   thisLocationIsYour: 这里是你的据点。死亡后你会在此重生；必要时你的敕令也会带你回来疗伤。
   setAsHome: 设为据点
-  isNowYourHome: "{{ name }} 现已成为你的据点。"
+  isNowYourHome: '{{ name }} 现已成为你的据点。'
 buttonTravelHere:
   travelHere: 前往此处
 buttonUpdate:
@@ -590,7 +590,7 @@ cardStatusCombatant:
   lv: 等级
   miss: 未命中
   block: 格挡
-  ep: "{{ amount }} 能量"
+  ep: '{{ amount }} 能量'
   exp: +{{ amount }} 经验
   weak: 虚弱
   resist: 抵抗
@@ -631,13 +631,13 @@ detailItemPreview:
   item: 物品
   noneOfYourHeroes: 你的英雄都无法装备此物。
   attacksDeal: 攻击造成
-  damage: "{{ elements }}伤害"
+  damage: '{{ elements }}伤害'
   teaches: 教授
 detailMaterialSources:
   foundIn: 出现于：
   sourceCrafting: 来源：制作
 detailMonsterSummary:
-  killed: "{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}"
+  killed: '{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}'
   foundIn: 出现于：{{ nodes }}
   xp: 经验：{{ xp }}
   source: 来源：{{ sourceNodeNames }}
@@ -706,7 +706,7 @@ gamePlayWorld:
     tasks: 任务
     panel: 节点
     map: 地图
-  tileXY: "{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}"
+  tileXY: '{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}'
 labelJob:
   lv: 等级 {{ level }}
 modalAchievements:
@@ -744,7 +744,7 @@ modalHeroCombatOrders:
   underTaskmasterSIntervention: 在「监工的干预」下，指令仅在敕令于已封印地图作战时生效。
   noHeroSelected: 未选择英雄。
 modalHeroTeachings:
-  sTeachings: "{{ name }}'的教导"
+  sTeachings: '{{ name }}''的教导'
   teachingsApplyNoMatter: 无论该英雄是什么职业，教导都会生效。
   taughtBy: 由{{ trainerDisplayName }}传授
   for: ，花费
@@ -773,8 +773,8 @@ modalOutpostTeleport:
 modalPlayKingdomReclass:
   reclassHeroes: 转职英雄
   job: 职业
-  lv: "{{ shorthand }}（等级 {{ id }}）"
-  sRegaliaHasUnsaved: "{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动。"
+  lv: '{{ shorthand }}（等级 {{ id }}）'
+  sRegaliaHasUnsaved: '{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动。'
   everyHeroMustShare: 所有英雄必须共用同一职业。
   cost: 花费：
   reclassAll: 全部转职
@@ -809,21 +809,21 @@ modalTasks:
   locate: 定位
   claimAll: 全部领取
 modalTownMaterialSale:
-  materialSales: "{{ town }} 材料出售"
+  materialSales: '{{ town }} 材料出售'
   thisTownHasNothing: 这座城镇目前没有可出售的东西。
   youBought: 你购买了 {{ name }}{{ qtyLabel }}！
   town: 城镇
 modalTradeQuantity:
   cancel: 取消
   confirm: 确认
-  andTraderScrip: "{{ gold }} 与 {{ scrip }} 商人票据"
+  andTraderScrip: '{{ gold }} 与 {{ scrip }} 商人票据'
   howManyBuy: 你想购买几个 {{ name }}？（每个 {{ price }}）
   howManySell: 你想出售几个 {{ name }}？（每个 {{ price }}）
   buyOneFor: 购买 {{ name }}（{{ price }}）？
   sellOneFor: 出售 {{ name }}（{{ price }}）？
   buyMax: 买满（{{ count }}）
   sellMax: 卖满（{{ count }}）
-  gold: "{{ gold }} 金币"
+  gold: '{{ gold }} 金币'
   yesBuyIt: 是的，购买
   yesSellIt: 是的，出售
   noCancel: 不用了，取消
@@ -888,7 +888,7 @@ panelCombatScene:
   round: 第 {{ rounds }} 轮
   round2: 第 {{ round }} 回合
   self: 自身
-  ep: "{{ epCost }} 能量"
+  ep: '{{ epCost }} 能量'
   youLostTheFight: 你输掉了这场战斗。
   pickATargetFor: 为 {{ name }} 的 {{ name2 }} 选择目标。
   chooseASkillFor: 为 {{ name }} 选择一个技能。
@@ -908,7 +908,7 @@ panelEquipmentPicker:
   equippedItems: 已装备物品
   noMatchingGear: 军械库中没有可用的装备。
 panelHeroBurstSkills:
-  ep: "{{ skill }} 能量"
+  ep: '{{ skill }} 能量'
   chosen: 已选
   thisHeroHasnT: 该英雄尚未学会任何爆发技能。
 panelHeroCombatOrders:
@@ -919,7 +919,7 @@ panelHeroCombatOrders:
   percent: 百分比
   direction: 方向
   healthPercent: 生命百分比
-  hp: "% 生命"
+  hp: '% 生命'
   heroCount: 英雄数量
   selectAHero: 选择一名英雄…
   lv: 等级 {{ level }} {{ job }}
@@ -990,10 +990,10 @@ panelHeroEquipmentEquipment:
 panelHeroEquipmentSkills:
   yourHeroSCombat: 你的英雄的战斗指令不允许其使用此技能。
   burstSkill: 爆发技能
-  ep: "{{ burst }} 能量"
+  ep: '{{ burst }} 能量'
   chooseABurstSkill: 选择爆发技能
   skills: 技能
-  ep2: "{{ skill }} 能量"
+  ep2: '{{ skill }} 能量'
   noSkillsLearnedYet: 尚未学习技能。
   jobAbilities: 职业能力
 panelHeroEquipmentStats:
@@ -1006,7 +1006,7 @@ panelHeroEquipmentStats:
 panelHeroesSkillTreeDetail:
   t1Sp: 1 技能点
   rank: 等级 {{ rank }}/{{ maxRank }}
-  ep: "{{ skill }} 能量"
+  ep: '{{ skill }} 能量'
   learned: 已学
   effect: 效果
   perLevel: 每级
@@ -1020,14 +1020,14 @@ panelHeroesSkillTreeGrid:
 panelKingdomNav:
   kingdomNavigation: 王国导航
   kingdom: 王国
-  lvItemsCraftingRemaining: "{{ label }} 等级 {{ level }}（制作 {{ units }} 件，剩余 {{ remaining }}）"
-  idleWorkers: "{{ label }}（{{ idle }} 名空闲）"
-  lvIdle: "{{ label }} 等级 {{ level }}（空闲）"
+  lvItemsCraftingRemaining: '{{ label }} 等级 {{ level }}（制作 {{ units }} 件，剩余 {{ remaining }}）'
+  idleWorkers: '{{ label }}（{{ idle }} 名空闲）'
+  lvIdle: '{{ label }} 等级 {{ level }}（空闲）'
 panelKingdomWorkersAssignmentCraft:
   crafting: 制作
   onReturn: 返回时
   active: 启用
-  speed: "{{ craftSpeed }} 制作速度"
+  speed: '{{ craftSpeed }} 制作速度'
   selectARecipe: 选择一个配方…
   lv: 等级 {{ levelRangeLabel }}
   stamina: · {{ staminaCost }} 体力
@@ -1038,13 +1038,13 @@ panelKingdomWorkersAssignmentCraft:
   confirm: 确认
 panelKingdomWorkersAssignmentNode:
   active: 启用
-  speed: "{{ combatSpeed }} 速度"
-  capacity: "{{ capacity }} 容量"
-  power: "{{ combatPower }} 战力"
-  speed2: "{{ gatherSpeed }} 采集速度"
+  speed: '{{ combatSpeed }} 速度'
+  capacity: '{{ capacity }} 容量'
+  power: '{{ combatPower }} 战力'
+  speed2: '{{ gatherSpeed }} 采集速度'
   powerLv: 战力 等级 {{ requiredPower }}
   lv: 等级 {{ levelRangeLabel }}
-  stamina: "{{ staminaCost }} 体力"
+  stamina: '{{ staminaCost }} 体力'
   unreachable: 不可达
   noXp: 无经验
   selectAMaterial: 选择一种材料…
@@ -1066,7 +1066,7 @@ panelKingdomWorkshopInfuse:
   thisItemHasNo: 此物品没有注能插槽。
   infuseThisSlot: 为此插槽注能？
   yesInfuseIt: 是的，注能
-  thisSlotIsAlready: "{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。"
+  thisSlotIsAlready: '{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。'
   equippedGearCannotBe: 战斗中无法为已装备的物品注能。
   selectASlotTo: 选择一个插槽以决定为其注能的内容。
   infuseForCost: 用 {{ material }} 注能（{{ cost }} 金币）？
@@ -1095,7 +1095,7 @@ panelMapNode:
   travelS: 前往（{{ travelSeconds }} 秒）
   visit: 拜访
   youPrayAtThe: 你在神龛前祈祷！
-  isNowYourHome: "{{ nodeName }} 现已成为你的据点。"
+  isNowYourHome: '{{ nodeName }} 现已成为你的据点。'
   noInformationAvailableYet: 暂无信息。
 panelMapNodeActionsCaravan:
   trade: 交易
@@ -1125,13 +1125,13 @@ panelMapNodeActionsTrainer:
   visit: 拜访
 panelMapNodeBadgesCaravan:
   traderLv: 商人等级 {{ level }}
-  buyable: "{{ buyable }} 可购买"
-  sellable: "{{ sellable }} 可出售"
+  buyable: '{{ buyable }} 可购买'
+  sellable: '{{ sellable }} 可出售'
 panelMapNodeBadgesExplore:
-  theMemoryOfHas: "{{ sealRegionValue }} 的记忆已被封印！封印耗时 {{ sealTicksTime }}。"
+  theMemoryOfHas: '{{ sealRegionValue }} 的记忆已被封印！封印耗时 {{ sealTicksTime }}。'
   theFirstTimeThis: 首次清剿此地点时，会封印 {{ sealRegionValue }} 的记忆。封印得越快，本轮结束时的评分越高。
-  encounters: "{{ encounters }} 处遭遇"
-  monsters: "{{ monsterCountValue }} 只怪物"
+  encounters: '{{ encounters }} 处遭遇'
+  monsters: '{{ monsterCountValue }} 只怪物'
   rewards: 奖励 {{ obtained }}/{{ total }}
   sealed: 已封印
   seal: 封印
@@ -1170,7 +1170,7 @@ panelModsModio:
   searchModIoTo: 搜索 mod.io 查找模组。
   checkYourEmailFor: 请查收邮箱中的 mod.io 验证码。
   couldNotInstall: 无法安装 {{ name }}。{{ errors }}
-  installed2: "{{ name }} 已安装。"
+  installed2: '{{ name }} 已安装。'
   allSubscribedModsAre: 所有已订阅模组均已安装。
   modIo: mod.io 错误：{{ error }}
   name: 名称
@@ -1272,8 +1272,8 @@ panelOptionsUi:
   skipStrugglingReminder: 跳过挣扎提醒
   stopsTheReminderThat: 停止队伍连续多场战斗失败后出现的提醒。
   adventureLogOverlay: 冒险日志浮层
-  messages: "{{ kind }}消息"
-  fps: "{{ fps }} 帧率"
+  messages: '{{ kind }}消息'
+  fps: '{{ fps }} 帧率'
   display: 显示
   displayMode: 显示模式
   f11OrAltEnter: F11 或 Alt+Enter 也可切换全屏。
@@ -1297,7 +1297,7 @@ panelOptionsUi:
   windowed: 窗口化
   fullscreen: 全屏
 panelPlayKingdomTradeskill:
-  lv: "{{ tradeskill }} 等级 {{ level }}"
+  lv: '{{ tradeskill }} 等级 {{ level }}'
   hideUncraftable: 隐藏无法制作（{{ uncraftableTotal }}）
   searchByItemOr: 按英文物品或材料搜索…
   youWillNotBe: 除非你获得，否则无法将 {{ tradeskill }} 提升至等级 {{ gateNextLevel }}
@@ -1307,7 +1307,7 @@ panelPlayKingdomTradeskill:
   craftable: 可制作：{{ maxCraftable }}
   owned: 拥有：{{ ownedQuantity }}
   thisRecipeDoesNot: 该配方并非 100% 产出物品，但失败时仍可获得经验。
-  successRate: "{{ resultChance }}% 成功率"
+  successRate: '{{ resultChance }}% 成功率'
   quantity: 数量
   max: 最大
   craft: 制作
@@ -1318,15 +1318,15 @@ panelPlayKingdomTradeskill:
   thisWillRemoveThe: 这会将该物品从队列中移除，未使用的材料将退还。
   yesRemoveIt: 是的，移除
   noKeepIt: 不用了，保留
-  notConsumed: "{{ name }}（不消耗）"
-  chanceToGainTradeskill: "{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。"
+  notConsumed: '{{ name }}（不消耗）'
+  chanceToGainTradeskill: '{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。'
   youCanTCraft: 在 {{ tradeskill }} 达到等级 {{ minTradeskillLevel }} 前无法制作。
 panelTownCrafting:
   tradeskillLevels: 生产技能等级
   lv: 等级 {{ level }}
   craftingQueue: 制作队列
-  craftingTimeForMatching: "{{ name }}：匹配配方的制作时间 -{{ reduction }}%"
-  craftingTimeForMatchingSpecialty: "{{ name }}（特产）：匹配配方的制作时间 -{{ reduction }}%"
+  craftingTimeForMatching: '{{ name }}：匹配配方的制作时间 -{{ reduction }}%'
+  craftingTimeForMatchingSpecialty: '{{ name }}（特产）：匹配配方的制作时间 -{{ reduction }}%'
 panelTownQuests:
   commissions: 委托
   noCommissionsAreAvailable: 目前还没有可用的委托。
@@ -1373,7 +1373,7 @@ playHeroesRegalia:
   noBurstSkillChosen: 未选择爆发技能。
   combatOrders: 战斗指令
   skillTree: 技能树
-  sp: "{{ spent }}/{{ earned }} 技能点"
+  sp: '{{ spent }}/{{ earned }} 技能点'
   selectARegaliaOr: 选择一件徽记，或用该英雄当前配装创建一件。
   renameRegalia: 重命名徽记
   cancel: 取消
@@ -1381,7 +1381,7 @@ playHeroesRegalia:
   removeThisRegalia: 移除这件徽记？
   gearTheHeroIs: 英雄已穿戴的装备保持装备状态。仅此徽记使用的存装装备会退回军械库。
   yesRemoveIt: 是的，移除
-  sCurrentSkillTree: "{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。"
+  sCurrentSkillTree: '{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。'
   someOfThisRegalia: 这件徽记的部分装备已不可用。
   setThisRegaliaAs: 将此徽记设为启用。战斗中无法执行。
   itemGone: 该物品已不可获得。它可能已被出售或以其他方式销毁。
@@ -1458,18 +1458,18 @@ playKingdomColosseum:
   cancel: 取消
   simulateFightsToSee: 模拟战斗以在此查看结果。
   lv: 等级 {{ min }}-{{ max }}
-  runs: "{{ runs }} 轮"
-  winRate: "{{ winRate }} 胜率"
+  runs: '{{ runs }} 轮'
+  winRate: '{{ winRate }} 胜率'
   fight: 战斗 {{ index }}
-  losses: "{{ losses }} 场失败"
+  losses: '{{ losses }} 场失败'
   avgDamage: 平均伤害
   avgHealing: 平均治疗
   avgKills: 平均击杀
   avgDeaths: 平均死亡
   location: 地点
   fights:
-    one: "{{ count }} 场战斗"
-    other: "{{ count }} 场战斗"
+    one: '{{ count }} 场战斗'
+    other: '{{ count }} 场战斗'
   visitALocationTo: 前往地点以在那里战斗。
   fights2: 战斗
   allFights: 全部战斗
@@ -1510,23 +1510,23 @@ playKingdomCommissions:
   towns: 城镇
 playKingdomEdicts:
   edicts: 敕令
-  fragmentsScore: "{{ fragmentTotal }} 块碎片 · 得分 ×{{ scoreMultiplier }}"
-  fragments: "{{ fragments }}{{ fragments2 }} 块碎片"
+  fragmentsScore: '{{ fragmentTotal }} 块碎片 · 得分 ×{{ scoreMultiplier }}'
+  fragments: '{{ fragments }}{{ fragments2 }} 块碎片'
   thisRunHasNo: 本轮没有敕令。
 playKingdomHome:
   kingdom: 王国
   reserves: 储备
-  items: "{{ armoryTotal }}/{{ armoryCapValue }} 件物品"
+  items: '{{ armoryTotal }}/{{ armoryCapValue }} 件物品'
   collections: 收藏
-  items2: "{{ foundCollectibles }}/{{ total }} 件物品"
-  recipes: "{{ foundRecipes }}/{{ total }} 个配方"
+  items2: '{{ foundCollectibles }}/{{ total }} 件物品'
+  recipes: '{{ foundRecipes }}/{{ total }} 个配方'
   discovered: 已发现 {{ discovered }}/{{ total }}
   remembrance: 追忆
   remembered: 已记起 {{ percent }}%
   workforce: 劳力
-  workersBusy: "{{ workerBusyCount }}/{{ workerTotalCount }} 名工人忙碌"
+  workersBusy: '{{ workerBusyCount }}/{{ workerTotalCount }} 名工人忙碌'
   crafting: 制作
-  lv: "{{ label }} 等级 {{ level }}"
+  lv: '{{ label }} 等级 {{ level }}'
   notCurrentlyCrafting: 当前未在制作
   kingdomActions: 王国行动
   requestedDefenses: 已请求的防御
@@ -1558,13 +1558,13 @@ playKingdomStorage:
   noMaterialsFound: 未找到材料。
 playKingdomWorkers:
   quartermasterSAnnex: 军需官附属楼
-  busy: "{{ busyCount }}/{{ total }} 忙碌"
+  busy: '{{ busyCount }}/{{ total }} 忙碌'
   thisWorkerIsReady: 这名工人可以升级了！
   lv: 等级 {{ level }}
   left: · 剩余 {{ left }}
   noWorkersRescuedYet: 尚未救出任何工人。
   xp: /{{ maximum }} 经验
-  stamina: "{{ stamina }} 体力"
+  stamina: '{{ stamina }} 体力'
   levelUp: 升级
   cancelThisWorkersCurrent: 取消该工人当前的指令。若正在采集或战斗，他们将返回公爵领；若正在制作，将立即停止。
   cancelOrder: 取消订单
@@ -1606,7 +1606,7 @@ rowDecreeClause:
 rowEquipmentSellValue:
   sellValue: 出售价值：
 rowGatherYieldBonuses:
-  materialGatherYield: "{{ tradeskillName }}材料采集产量 +{{ value }}"
+  materialGatherYield: '{{ tradeskillName }}材料采集产量 +{{ value }}'
 rowInfusedMaterials:
   emptyInfusionSlot: 空置注能插槽
 rowSkillTechnique:
@@ -1728,7 +1728,7 @@ gameSetupWorld:
   noEdictsAreAvailable: 目前还没有可用敕令。
   yourEdicts: 你的敕令
   noEdictsPickedThis: 未选择敕令。这是标准体验。
-  fragments: "{{ fragmentTotal }} 块碎片"
+  fragments: '{{ fragmentTotal }} 块碎片'
   scoreX: 得分 x{{ scoreMultiplier }}
   startGame: 开始游戏
 home:
@@ -1765,7 +1765,7 @@ runSummary:
   modded: 已装模组
   finalTime: 最终用时
   personalBest: 个人最佳
-  vsPreviousBest: "{{ delta }}（对比历史最佳）"
+  vsPreviousBest: '{{ delta }}（对比历史最佳）'
   party: 队伍
   lv: 等级 {{ level }} {{ job }}
   biggestHit: 最大伤害
@@ -1781,7 +1781,7 @@ runSummary:
   notTrackedForThis: 本轮不追踪
   remembrance: 追忆
   edicts: 敕令
-  fragmentsScoreX: "{{ fragments }} 块碎片 · 得分 x{{ multiplier }}"
+  fragmentsScoreX: '{{ fragments }} 块碎片 · 得分 x{{ multiplier }}'
   unknownEdict: 未知敕令
   noEdicts: 没有敕令。
   score: 得分
@@ -1821,15 +1821,15 @@ colosseumRun:
   theHeroesHaveFallen: 英雄们倒下了。
   heroesWereNotAble: 英雄们没能打完这场战斗。
 combatAnalyze:
-  learnedTheStrengthsAnd: "**{{ caster }}** 洞悉了 **{{ target }}** 的强弱！"
+  learnedTheStrengthsAnd: '**{{ caster }}** 洞悉了 **{{ target }}** 的强弱！'
 combatDamage:
-  criticalHit: "**暴击（2 倍）！**"
-  dodgesS: "**{{ target }}** 闪避了 **{{ combatant }}** 的 **{{ name }}**！"
-  tookDamageInRetaliation: "**{{ combatant }}** 在反击中受到 {{ damage }} 点伤害 {{ combatant2 }}！"
-  hasBeenDefeated: "**{{ target }}** 已被击败！"
+  criticalHit: '**暴击（2 倍）！**'
+  dodgesS: '**{{ target }}** 闪避了 **{{ combatant }}** 的 **{{ name }}**！'
+  tookDamageInRetaliation: '**{{ combatant }}** 在反击中受到 {{ damage }} 点伤害 {{ combatant2 }}！'
+  hasBeenDefeated: '**{{ target }}** 已被击败！'
 combatEnd:
   thePartyGainedXp: 队伍获得了 {{ xp }} 点经验！
-  gainedXp: "**{{ hero }}** 获得了 {{ xp }} 点经验！"
+  gainedXp: '**{{ hero }}** 获得了 {{ xp }} 点经验！'
   thePartyHasFought: 队伍已与**{{ name }}**交战足够次数，掌握了它的强弱！
   heroesHaveWonThe: 英雄们赢得了战斗！
   yourHeroesLoseAll: 你的英雄会失去所有金币！
@@ -1837,7 +1837,7 @@ combatEnd:
   heroesHaveLostThe: 英雄们输掉了战斗！
   theRaidersStillThreaten: 掠夺者仍在威胁 {{ locationName }}——在时间耗尽前重整并防守！
   combatIsOver: 战斗结束。
-  theMemoryOfIs: "{{ name }}的记忆已被铭刻。"
+  theMemoryOfIs: '{{ name }}的记忆已被铭刻。'
   regionSealed: 区域已封印
 combatManual:
   allEnemies: 所有敌人
@@ -1849,13 +1849,13 @@ combatManual:
   theirSkill: 其技能
   self: 自身
   pickedWhenItFires: 触发时选取
-  taunting: "{{ name }}（嘲讽中）"
-  auto: "{{ name }}（自动）"
+  taunting: '{{ name }}（嘲讽中）'
+  auto: '{{ name }}（自动）'
   party: 队伍
   everyone: 所有人
   charging: 充能中
-  losesTurnNoOrders: "**{{ combatant }}** 没有指令，失去行动机会！"
-  losesTurnCouldntUse: "**{{ combatant }}** 无法使用 **{{ name }}**，失去行动机会！"
+  losesTurnNoOrders: '**{{ combatant }}** 没有指令，失去行动机会！'
+  losesTurnCouldntUse: '**{{ combatant }}** 无法使用 **{{ name }}**，失去行动机会！'
 combatRewards:
   yourArmoryIsFull: 军械库已满，一件掉落物品已丢失。
   youAutomaticallySoldFor: 你自动出售了 {{ icon }}{{ content }}，获得 {{ goldEarned }}。
@@ -1864,39 +1864,39 @@ combatRewards:
   thePartyFound3: 队伍找到了{{ icon }}{{ recipe }}！
   thePartyRescued: 队伍救出了{{ icon }}{{ name }}！
   thePartyFound4: 队伍找到了{{ icon }}{{ quantity }}！
-  rescueSpeech: "**{{ name }}**：*「{{ text }}」*"
+  rescueSpeech: '**{{ name }}**：*「{{ text }}」*'
 combatSkillElements:
-  beginsCharging: "{{ name }} 开始蓄力 **{{ name2 }}**！"
-  beginsChargingConsuming: "{{ name }} 开始蓄力 **{{ name2 }}**，消耗 {{ spent }}！"
-  channels: "{{ name }} 引导 {{ spent }}！"
+  beginsCharging: '{{ name }} 开始蓄力 **{{ name2 }}**！'
+  beginsChargingConsuming: '{{ name }} 开始蓄力 **{{ name2 }}**，消耗 {{ spent }}！'
+  channels: '{{ name }} 引导 {{ spent }}！'
 combatSkillUse:
-  covers: "**{{ cover }}** 掩护了 **{{ intendedTarget }}**！"
-  sMisses: "**{{ combatant }}** 的 **{{ chosenSkill }}** 未命中 **{{ target }}**！"
-  strikesAgain: "**{{ appliedSkill }}** 再次发动！"
-  unleashes: "**{{ combatant }}** 释放了 **{{ skill }}**！"
+  covers: '**{{ cover }}** 掩护了 **{{ intendedTarget }}**！'
+  sMisses: '**{{ combatant }}** 的 **{{ chosenSkill }}** 未命中 **{{ target }}**！'
+  strikesAgain: '**{{ appliedSkill }}** 再次发动！'
+  unleashes: '**{{ combatant }}** 释放了 **{{ skill }}**！'
 combatStatuseffectsTechnique:
-  isResistedBy: "**{{ target }}** 抵抗了 **{{ name }}**！"
+  isResistedBy: '**{{ target }}** 抵抗了 **{{ name }}**！'
 combatStatuseffects:
-  isShruggedOffBy: "**{{ combatant }}** 摆脱了 **{{ name }}**！"
+  isShruggedOffBy: '**{{ combatant }}** 摆脱了 **{{ name }}**！'
   takesDamage: 受到伤害
   heals: 治疗
   basedOn: 基于{{ parts }}
-  statUp: "{{ stat }} 提升"
-  statDown: "{{ stat }} 下降"
+  statUp: '{{ stat }} 提升'
+  statDown: '{{ stat }} 下降'
   percentOfTargetStat: 目标{{ stat }}的 {{ percent }}%
   percentOfCasterStat: 施法者{{ stat }}的 {{ percent }}%
 commissionTurnIn:
   youGotFromTurning: 你从交付「{{ offerName }}」中获得了 {{ html }}！
 craftingQueue:
-  failedToCraft: "{{ tradeskill }} 制作失败：{{ name }}"
-  crafted: "{{ tradeskill }} 制作了 {{ icon }}{{ quantity }}！"
-  crafted2: "{{ tradeskill }} 制作了 {{ icon }}{{ collectible }}！"
-  craftedEquipment: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}！"
-  craftedEquipmentAutoSold: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。"
+  failedToCraft: '{{ tradeskill }} 制作失败：{{ name }}'
+  crafted: '{{ tradeskill }} 制作了 {{ icon }}{{ quantity }}！'
+  crafted2: '{{ tradeskill }} 制作了 {{ icon }}{{ collectible }}！'
+  craftedEquipment: '{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}！'
+  craftedEquipmentAutoSold: '{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。'
 tradeskill:
-  reachedLevel: "**{{ tradeskill }}** 达到等级 {{ newLevel }}！"
+  reachedLevel: '**{{ tradeskill }}** 达到等级 {{ newLevel }}！'
 encounterAutoWin:
-  intimidatedTheEnemiesAt: "**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！"
+  intimidatedTheEnemiesAt: '**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！'
 encounterRandomCombat:
   encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
 encounter:
@@ -1905,17 +1905,17 @@ discord:
   discordInviteCopiedPaste: 已复制 Discord 邀请！粘贴到新标签页即可加入。
   couldnTCopyThe: 无法复制 Discord 邀请。请访问 {{ url }} 加入。
 exchange:
-  became: "{{ action }}：「{{ oldName }}」变为「{{ newName }}」。"
-  xBecameX: "{{ action }}：{{ required }}x {{ inputName }} 变为 {{ quantity }}x {{ outputName }}。"
-  received: "{{ action }}：获得 {{ name }}。"
+  became: '{{ action }}：「{{ oldName }}」变为「{{ newName }}」。'
+  xBecameX: '{{ action }}：{{ required }}x {{ inputName }} 变为 {{ quantity }}x {{ outputName }}。'
+  received: '{{ action }}：获得 {{ name }}。'
   error:
     missing: 你已不再拥有该兑换所需之物。
     unaffordable: 你付不起这次兑换。
     invalid: 该兑换已不再可用。
 characterProgress:
-  reachedLevel: "**{{ name }}** 达到等级 {{ level }}！"
+  reachedLevel: '**{{ name }}** 达到等级 {{ level }}！'
   levelUp: 升级
-  reachedLevel2: "{{ name }} 达到等级 {{ level }}。"
+  reachedLevel2: '{{ name }} 达到等级 {{ level }}。'
 globalEffects:
   thePartyHasBeen: 队伍已被召回。
   thePartyHasBeen2: 队伍在倒下之处复活。
@@ -1930,7 +1930,7 @@ travel:
 gathering:
   thePartyBeginsGathering: 队伍开始在{{ nodeName }}采集。
   thePartyFound: 队伍找到了{{ descriptions }}！
-  sLuckDoubledThe: "**{{ name }}** 的幸运使收获翻倍！"
+  sLuckDoubledThe: '**{{ name }}** 的幸运使收获翻倍！'
 reforge:
   reforgedInto: 将「{{ oldName }}」重铸为「{{ newName }}」。
   error:
@@ -1956,18 +1956,18 @@ trade:
   promotedFor: 你晋升了 {{ goods }}，花费 {{ price }}。
 astralProjector:
   aNewAstralProjector: 已解锁新的星界投影仪法术：**{{ name }}**。
-  hasFaded: "**{{ name }}** 已消退。"
-  hasFadedOverwrittenBy: "**{{ name }}** 已消退，被 **{{ name2 }}** 覆盖。"
-  hasBeenCast: "**{{ name }}** 已被施放。"
+  hasFaded: '**{{ name }}** 已消退。'
+  hasFadedOverwrittenBy: '**{{ name }}** 已消退，被 **{{ name2 }}** 覆盖。'
+  hasBeenCast: '**{{ name }}** 已被施放。'
   newAstralProjectorSpell: 新星界投影仪法术已解锁：{{ name }}
   spellUnlocked: 已解锁法术
 founderWhisper:
-  theFounderWhispers: "*创始者低语：「{{ text }}」*"
+  theFounderWhispers: '*创始者低语：「{{ text }}」*'
 modNewgame:
   yourEnabledModsCould: 已启用的模组无法应用。本轮将在无模组的情况下开始。{{ errors }}
 savefileLoad:
   demoOnlyImportsDemo: 试玩版只能导入试玩版创建的存档。
-  itHasNotBeen: "{{ reason }} 它未被覆盖——打开「设置 > 存档」可恢复备份。"
+  itHasNotBeen: '{{ reason }} 它未被覆盖——打开「设置 > 存档」可恢复备份。'
   couldNotBackUp: 加载前无法备份存档。若持续发生，请在「设置 > 存档」中重置无法读取的备份。
   couldNotRestoreThe: 无法从 {{ backup }} 恢复备份：{{ failures }}
   restoredTheBackupFrom: 已从 {{ backup }} 恢复备份。
@@ -2009,41 +2009,41 @@ taskComplete:
   taskComplete2: 任务完成：**{{ name }}**
   taskComplete3: 任务完成
 townRaidCombat:
-  theRaidOnBegins: "{{ name }} 的突袭开始了！"
+  theRaidOnBegins: '{{ name }} 的突袭开始了！'
 townRaidResolve:
-  lostTheFollowingItems: "{{ townName }} 失去了以下物品：{{ stolenItems }}"
-  lostTheFollowingIn: "{{ townName }} 失去了以下进行中的制作：{{ cancelledCrafts }}"
-  lostTheFollowingResources: "{{ townName }} 失去了以下资源：{{ descriptions }}"
+  lostTheFollowingItems: '{{ townName }} 失去了以下物品：{{ stolenItems }}'
+  lostTheFollowingIn: '{{ townName }} 失去了以下进行中的制作：{{ cancelledCrafts }}'
+  lostTheFollowingResources: '{{ townName }} 失去了以下资源：{{ descriptions }}'
   sCraftingIsSlowed: 遭到突袭后，{{ townName }} 的制作将在 {{ duration }} 内变慢。
 townRaidTick:
-  wasRaidedWhileUndefended: "**{{ name }}** 在无人防守时遭到突袭！"
+  wasRaidedWhileUndefended: '**{{ name }}** 在无人防守时遭到突袭！'
   raidIncoming: 突袭来袭
-  isAboutToBe: "{{ name }} 即将遭到突袭。请在时间耗尽前防守。"
-  wasRaidedWhileUndefended2: "{{ name }} 在无人防守时遭到突袭！"
+  isAboutToBe: '{{ name }} 即将遭到突袭。请在时间耗尽前防守。'
+  wasRaidedWhileUndefended2: '{{ name }} 在无人防守时遭到突袭！'
   townRaided: 城镇遭袭
 townSpawn:
-  isNowYourHome: "**{{ nodeName }}** 现已成为你的据点。"
-  theDuchyIsYour: "**公爵领**再次成为你的家了。"
+  isNowYourHome: '**{{ nodeName }}** 现已成为你的据点。'
+  theDuchyIsYour: '**公爵领**再次成为你的家了。'
 townVisit:
   youArrivedAtFor: 你首次抵达 **{{ name }}**。
 trainer:
-  learned: "{{ characterName }} 学会了 {{ teaching }}！"
-  learnedFrom: "**{{ characterName }}** 从**{{ trainer }}**处学会了**{{ teaching }}**。"
+  learned: '{{ characterName }} 学会了 {{ teaching }}！'
+  learnedFrom: '**{{ characterName }}** 从**{{ trainer }}**处学会了**{{ teaching }}**。'
 workerCrafting:
-  failedToCraft: "{{ name }} 制作失败：{{ name2 }}"
-  crafted: "{{ name }} 制作了 {{ icon }}{{ delivered }}！"
-  wasAssignedToCraft: "{{ workerName }} 被指派制作 {{ recipeName }}。"
+  failedToCraft: '{{ name }} 制作失败：{{ name2 }}'
+  crafted: '{{ name }} 制作了 {{ icon }}{{ delivered }}！'
+  wasAssignedToCraft: '{{ workerName }} 被指派制作 {{ recipeName }}。'
   workerCrafting: 工人制作
-  isWaitingForMaterials: "{{ name }} 正在等待材料以制作 {{ name2 }}"
-  isCrafting: "{{ name }} 正在制作{{ name2 }}"
-  isWaitingForMaterialsLeft: "{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）"
-  isCraftingLeft: "{{ name }} 正在制作 {{ name2 }}（剩余 {{ left }}）"
+  isWaitingForMaterials: '{{ name }} 正在等待材料以制作 {{ name2 }}'
+  isCrafting: '{{ name }} 正在制作{{ name2 }}'
+  isWaitingForMaterialsLeft: '{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）'
+  isCraftingLeft: '{{ name }} 正在制作 {{ name2 }}（剩余 {{ left }}）'
 workerTripKingdom:
-  returnedWith: "{{ name }} 带回了 {{ icon }}{{ quantity }}。"
+  returnedWith: '{{ name }} 带回了 {{ icon }}{{ quantity }}。'
   workerResources: 工人资源
 worldNodeCollectibleGate:
-  isNowAccessible: "**{{ nodeName }}** 现已可通行。"
-  isNowAccessible2: "{{ nodeName }} 现已可通行。"
+  isNowAccessible: '**{{ nodeName }}** 现已可通行。'
+  isNowAccessible2: '{{ nodeName }} 现已可通行。'
 worldNodeDiscovery:
   youDiscovered: 你发现了{{ nodeName }}！
 worldNodeOutpost:
@@ -2053,7 +2053,7 @@ worldNodeShrine:
 worldNodes:
   youDiscovered: 你发现了**{{ nodeName }}**！
   unvisitedRegion: 未访问区域
-  somewhereIn: "{{ mapName }}某处"
+  somewhereIn: '{{ mapName }}某处'
 gamestateService:
   yourGameCouldNot: 你的游戏无法保存。再次关闭将不保存直接退出。
 modsService:
@@ -2205,18 +2205,18 @@ gamepad:
   inspect: 检视
   browse: 浏览
 colosseumSetup:
-  noLongerOwned: "{{ name }}（已不再拥有）"
-  notVisited: "{{ location }}（未拜访）"
+  noLongerOwned: '{{ name }}（已不再拥有）'
+  notVisited: '{{ location }}（未拜访）'
   aLocation: 一个地点
   gear: 装备
-  heroJob: "{{ hero }} 的职业"
+  heroJob: '{{ hero }} 的职业'
 windowAttention:
   gameOver: 游戏结束
   armoryFull: 军械库已满
   craftingFinished: 制作完成
-  hasNothingLeftTo: "{{ tradeskill }} 已无可制作的内容。"
+  hasNothingLeftTo: '{{ tradeskill }} 已无可制作的内容。'
   workerXpFull: 工人经验已满
-  hasFullXpAnd: "{{ worker }} 经验已满，等待升级。"
+  hasFullXpAnd: '{{ worker }} 经验已满，等待升级。'
   aWorker: 一名工人
   victory: 胜利
   felDefeated: 费尔已被击败。
@@ -2229,7 +2229,7 @@ jobAbility:
   onPathSpeed: +{{ value }} 路径速度
   offPathSpeed: +{{ value }} 离路速度
   enemiesSurrenderWhenLevels: 敌人低于 {{ value }} 级以上时投降
-  xLukChance: "{{ value }}x 幸运几率"
+  xLukChance: '{{ value }}x 幸运几率'
   equipmentDropRate: +{{ value }}% 装备掉落率
   itemDropRate: +{{ value }}% 物品掉落率
   skillRepeatChance: +{{ value }}% 技能重复几率
@@ -2238,22 +2238,22 @@ jobAbility:
   doesNotStack: 不可叠加。
   durationBonus: +{{ value }} 持续时间
   reputationBonus: +{{ value }} 声望
-  chance: "{{ value }}% 几率"
+  chance: '{{ value }}% 几率'
   strengthBonus: +{{ value }} 强度
   gatherLuckOnMonsters: 队伍中的探险家有一定几率（取决于其幸运）使怪物掉落的采集材料翻倍。
   shrineBoostToAstral: 当此治疗者位于队伍中时，星界投影仪的法术持续更久。
   shrineBoostToStrength: 当此治疗者位于队伍中时，神龛增益更强。
-  descriptionWithStacking: "{{ description }} {{ stacking }}"
+  descriptionWithStacking: '{{ description }} {{ stacking }}'
 skillModifier:
   alsoCasts: 同时施放
   epCost: -{{ value }}% 能量消耗
-  chanceToGrant: "{{ chance }}% 几率赋予"
-  chanceToInflict: "{{ chance }}% 几率施加"
+  chanceToGrant: '{{ chance }}% 几率赋予'
+  chanceToInflict: '{{ chance }}% 几率施加'
   bonusChanceToGrant: +{{ chance }}% 赋予几率
   bonusChanceToInflict: +{{ chance }}% 施加几率
   forTurns: 持续 {{ turns }} 回合
   forTurnsOnHits: 持续 {{ turns }} 回合，在{{ element }}命中时
-  turnsOf: "{{ turns }} 回合"
+  turnsOf: '{{ turns }} 回合'
   unknown: 未知
   scaling: +{{ value }}x {{ stat }}加成
   accuracy: +{{ value }}% 命中率
@@ -2268,11 +2268,11 @@ skillPreview:
   onlyIfMissingEp: 仅在能量不足时
   unknownEffect: 未知效果
 skillTreeLayout:
-  willForgetEverySkill: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。"
+  willForgetEverySkill: '{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。'
   theirRegaliaIsReset: 其徽记「{{ name }}」也会被重置；其他徽记保留原有配置。
   thisUses1Memory: 这将消耗 1 个记忆涌动（你有 {{ fluxOwned }}）。
   combatOrdersTurnedOff: 使用已遗忘技能的战斗指令将被关闭。
-  willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
+  willForgetEverySkillSpec: '{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。'
 museum:
   unmetTrader: 一位未遇见的 {{ category }} 商人
   craftingSource: 制作（{{ tradeskill }} Lv. {{ level }}）
@@ -2286,7 +2286,7 @@ rumor:
   wordOfSomethingHiddenNowhere: 有关某件隐藏之物的传闻。
 savefileMods:
   missingMod: 缺少模组：{{ ref }}
-  notInstalledOrIt: "{{ id }}：未安装，或存在错误。"
+  notInstalledOrIt: '{{ id }}：未安装，或存在错误。'
   demoCannotLoadMods: 试玩版无法加载带模组的存档。
 savefileValidate:
   theSavefileIsNot: 该存档不是游戏状态文件。
@@ -2316,10 +2316,10 @@ workerDiscovery:
   youRescued: 你救出了 {{ name }}！
   workerRescued: 已救出工人
 workerProgression:
-  toLevel: "{{ html }} 升至等级 {{ level }}"
+  toLevel: '{{ html }} 升至等级 {{ level }}'
 worldNodeDevelopmentTick:
-  hasBeenBuilt: "{{ name }} 已建成。"
-  hasBeenDevelopedTo: "{{ name }} 已发展至 +{{ level }}。"
+  hasBeenBuilt: '{{ name }} 已建成。'
+  hasBeenDevelopedTo: '{{ name }} 已发展至 +{{ level }}。'
   developmentFinished: 发展完成
 worldNodeDevelopment:
   thePartyHasBegun: 队伍开始建造**{{ name }}**。
@@ -2426,27 +2426,27 @@ _en:
   loading.kingdom: 正在准备你的王国…
   loading.ready: 就绪
   combat.round: _战斗回合 {{ round }}。_
-  combat.ambush: "**{{ ambusher }}** 发动了伏击！"
-  combat.combatantName: "{{ name }} 等级 {{ level }} [{{ index }}]"
-  combat.damage: "{{ amount }} 点伤害"
-  combat.elementalDamage: "{{ amount }} 点{{ elements }}伤害"
-  combat.manualTitle: "{{ location }}（{{ fight }}/{{ fights }}）"
+  combat.ambush: '**{{ ambusher }}** 发动了伏击！'
+  combat.combatantName: '{{ name }} 等级 {{ level }} [{{ index }}]'
+  combat.damage: '{{ amount }} 点伤害'
+  combat.elementalDamage: '{{ amount }} 点{{ elements }}伤害'
+  combat.manualTitle: '{{ location }}（{{ fight }}/{{ fights }}）'
   combat.sealFirst: 请先封印{{ region }}（击败{{ boss }}）。
   combat.status: 生命 {{ hp }}/{{ maxHp }}　能量 {{ ep }}/{{ maxEp }}
   combat.statusShielded: 生命 {{ hp }}/{{ maxHp }}　护盾 {{ shield }}　能量 {{ ep }}/{{ maxEp }}
-  combat.hasBeenDefeated: "**{{ combatant }}** 已被击败！"
-  combat.lostTheirTurn: "**{{ combatant }}** 失去了行动机会！"
-  combat.isStunnedAndLoses: "**{{ combatant }}** 被击晕，失去行动机会！"
-  combat.hasSprungToLife: "**{{ combatant }}** 重新站了起来！"
+  combat.hasBeenDefeated: '**{{ combatant }}** 已被击败！'
+  combat.lostTheirTurn: '**{{ combatant }}** 失去了行动机会！'
+  combat.isStunnedAndLoses: '**{{ combatant }}** 被击晕，失去行动机会！'
+  combat.hasSprungToLife: '**{{ combatant }}** 重新站了起来！'
   combat.thePartyEscaped: 队伍逃走了！
-  combat.wasBlessedByThe: "**{{ combatant }}** 获得元素祝福，可以再行动一次！"
+  combat.wasBlessedByThe: '**{{ combatant }}** 获得元素祝福，可以再行动一次！'
   combat.thePartyTriesTo: 队伍试图逃跑！
   combat.dueToExhaustionDamage: 由于力竭，所有战斗者受到的伤害提高 {{ damageIncreasePercent }}%。
-  equipment.affixedName: "{{ prefixes }} {{ base }} {{ suffixes }}"
-  recipe.stylizedName: "{{ tradeskill }}配方：{{ name }}"
+  equipment.affixedName: '{{ prefixes }} {{ base }} {{ suffixes }}'
+  recipe.stylizedName: '{{ tradeskill }}配方：{{ name }}'
   options.language.title: 语言
   options.language.hint: 切换语言会保存游戏并重新加载。
-  options.language.fromMod: "{{ name }}（来自模组）"
+  options.language.fromMod: '{{ name }}（来自模组）'
   options.language.missingMod: 所选语言无法加载，游戏已切回英文。{{ reason }}
   mods.useLanguage: 使用该语言
   mods.languageInUse: 使用中
@@ -2479,53 +2479,53 @@ _en:
   mods.couldNotInstallThat: 无法安装该模组。{{ errors }}
   mods.modInstalled: 模组已安装。
   mods.couldNotAddThat: 无法添加该模组。{{ failures }}
-  mods.wasAddedToYour: "{{ name }} 已加入当前游戏。"
+  mods.wasAddedToYour: '{{ name }} 已加入当前游戏。'
   mods.modsFolder: 模组文件夹
   mods.imported: 已导入
   mods.installed: 已安装
   mods.checkTranslation: 检查翻译
   mods.checkTranslationTip: 选择翻译模组 zip，查看哪些行缺失、仍为英文或英文已变更。
   mods.couldNotCheckThat: 无法检查该翻译：{{ errors }}
-  mods.notATranslation: "该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。"
+  mods.notATranslation: '该 zip 不是翻译模组（mod.yml 需要 kind: i18n）。'
   mods.couldNotReadZip: 无法读取该 zip：{{ error }}
   mods.actions: 操作
   mods.viewOnModIo: 在 mod.io 查看
   mods.noKeepIt: 不用了，保留
-  duration.shortHours: "{{ count }} 小时"
-  duration.shortMinutes: "{{ count }} 分"
-  duration.shortSeconds: "{{ count }} 秒"
-  duration.day.one: "{{ count }} 天"
-  duration.day.other: "{{ count }} 天"
-  duration.hour.one: "{{ count }} 小时"
-  duration.hour.other: "{{ count }} 小时"
-  duration.minute.one: "{{ count }} 分"
-  duration.minute.other: "{{ count }} 分"
-  duration.second.one: "{{ count }} 秒"
-  duration.second.other: "{{ count }} 秒"
-  skill.firesIn.one: "{{ count }} 回合后触发"
-  skill.firesIn.other: "{{ count }} 回合后触发"
-  skill.takesEffectAfter.one: "{{ count }} 回合后生效"
-  skill.takesEffectAfter.other: "{{ count }} 回合后生效"
+  duration.shortHours: '{{ count }} 小时'
+  duration.shortMinutes: '{{ count }} 分'
+  duration.shortSeconds: '{{ count }} 秒'
+  duration.day.one: '{{ count }} 天'
+  duration.day.other: '{{ count }} 天'
+  duration.hour.one: '{{ count }} 小时'
+  duration.hour.other: '{{ count }} 小时'
+  duration.minute.one: '{{ count }} 分'
+  duration.minute.other: '{{ count }} 分'
+  duration.second.one: '{{ count }} 秒'
+  duration.second.other: '{{ count }} 秒'
+  skill.firesIn.one: '{{ count }} 回合后触发'
+  skill.firesIn.other: '{{ count }} 回合后触发'
+  skill.takesEffectAfter.one: '{{ count }} 回合后生效'
+  skill.takesEffectAfter.other: '{{ count }} 回合后生效'
   skill.cooldown.one: 冷却：{{ count }} 回合
   skill.cooldown.other: 冷却：{{ count }} 回合
-  skill.statusFor.one: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
-  skill.statusFor.other: "{{ verb }}{{ effect }}，持续 {{ count }} 回合"
-  skill.turns.one: "{{ count }} 回合"
-  skill.turns.other: "{{ count }} 回合"
+  skill.statusFor.one: '{{ verb }}{{ effect }}，持续 {{ count }} 回合'
+  skill.statusFor.other: '{{ verb }}{{ effect }}，持续 {{ count }} 回合'
+  skill.turns.one: '{{ count }} 回合'
+  skill.turns.other: '{{ count }} 回合'
   skill.extraTargets.one: +{{ count }} 个目标
   skill.extraTargets.other: +{{ count }} 个目标
-  skill.kindWithElements: "{{ elements }} {{ kind }}"
+  skill.kindWithElements: '{{ elements }} {{ kind }}'
   skill.debuffPotency.one: +{{ chance }}% 减益几率，+{{ count }} 回合
   skill.debuffPotency.other: +{{ chance }}% 减益几率，+{{ count }} 回合
   skill.target.self: 自身
   skill.target.all: 所有战斗者
   skill.target.allAllies: 所有盟友
-  skill.target.allies.one: "{{ count }} 名盟友"
-  skill.target.allies.other: "{{ count }} 名盟友"
-  skill.target.enemies.one: "{{ count }} 名敌人"
-  skill.target.enemies.other: "{{ count }} 名敌人"
-  skill.skillPointsGained.one: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
-  skill.skillPointsGained.other: "**{{ hero }}** 获得了 {{ count }} 点技能点！"
+  skill.target.allies.one: '{{ count }} 名盟友'
+  skill.target.allies.other: '{{ count }} 名盟友'
+  skill.target.enemies.one: '{{ count }} 名敌人'
+  skill.target.enemies.other: '{{ count }} 名敌人'
+  skill.skillPointsGained.one: '**{{ hero }}** 获得了 {{ count }} 点技能点！'
+  skill.skillPointsGained.other: '**{{ hero }}** 获得了 {{ count }} 点技能点！'
   statusEffect.turnsRemaining.one: 剩余回合
   statusEffect.turnsRemaining.other: 剩余回合
   statusEffect.dataLabel.isFrozen: 冰冻（无法行动）
@@ -2533,20 +2533,20 @@ _en:
   armory.sellItems.other: 出售 {{ count }} 件物品
   armory.equippedItems.one: 已装备 {{ count }} 件物品。
   armory.equippedItems.other: 已装备 {{ count }} 件物品。
-  armory.piecesOfEquipment.one: "{{ count }} 件装备"
-  armory.piecesOfEquipment.other: "{{ count }} 件装备"
+  armory.piecesOfEquipment.one: '{{ count }} 件装备'
+  armory.piecesOfEquipment.other: '{{ count }} 件装备'
   kingdomHome.materialsStored.one: 已存 {{ count }} 份材料
   kingdomHome.materialsStored.other: 已存 {{ count }} 份材料
   kingdomHome.spellsLearned.one: 已学 {{ count }} 个法术
   kingdomHome.spellsLearned.other: 已学 {{ count }} 个法术
-  kingdomHome.workersReady.one: "{{ count }} 名工人可升级"
-  kingdomHome.workersReady.other: "{{ count }} 名工人可升级"
-  kingdomHome.queueItems.one: "{{ count }} 件物品"
-  kingdomHome.queueItems.other: "{{ count }} 件物品"
-  workshop.affixes.one: "{{ count }} 条词缀"
-  workshop.affixes.other: "{{ count }} 条词缀"
-  legacy.edicts.one: "{{ count }} 条敕令"
-  legacy.edicts.other: "{{ count }} 条敕令"
+  kingdomHome.workersReady.one: '{{ count }} 名工人可升级'
+  kingdomHome.workersReady.other: '{{ count }} 名工人可升级'
+  kingdomHome.queueItems.one: '{{ count }} 件物品'
+  kingdomHome.queueItems.other: '{{ count }} 件物品'
+  workshop.affixes.one: '{{ count }} 条词缀'
+  workshop.affixes.other: '{{ count }} 条词缀'
+  legacy.edicts.one: '{{ count }} 条敕令'
+  legacy.edicts.other: '{{ count }} 条敕令'
   legacy.legacy: 传承
   legacy.noEdicts: 没有敕令
   legacy.modded: 已装模组
@@ -2573,12 +2573,12 @@ _en:
   skillTree.oath: 誓约
   skillTree.pendingDiscarded.one: 你未确认的 {{ count }} 项改动将被丢弃。
   skillTree.pendingDiscarded.other: 你未确认的 {{ count }} 项改动将被丢弃。
-  skillTree.unconfirmedChanges.one: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
-  skillTree.unconfirmedChanges.other: "{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。"
-  colosseum.lostNodes.one: "{{ hero }} 的 {{ count }} 个技能树节点"
-  colosseum.lostNodes.other: "{{ hero }} 的 {{ count }} 个技能树节点"
-  log.itemDrop.one: "{{ count }}x {{ item }}"
-  log.itemDrop.other: "{{ count }}x {{ item }}"
+  skillTree.unconfirmedChanges.one: '{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。'
+  skillTree.unconfirmedChanges.other: '{{ hero }} 有 {{ count }} 项未确认的技能树改动。若现在离开，将被丢弃。'
+  colosseum.lostNodes.one: '{{ hero }} 的 {{ count }} 个技能树节点'
+  colosseum.lostNodes.other: '{{ hero }} 的 {{ count }} 个技能树节点'
+  log.itemDrop.one: '{{ count }}x {{ item }}'
+  log.itemDrop.other: '{{ count }}x {{ item }}'
   autoMode.gathering: 采集中：{{ item }}（库存 {{ current }}/{{ target }}）…
   autoMode.farmingFor: 刷取 {{ node }} 换取 {{ reward }}（{{ current }}/{{ target }}）…
   autoMode.seekingAreas: 正在寻找未完成区域…
@@ -2590,7 +2590,7 @@ _en:
   autoMode.healing: 下一步行动前先治疗…
   autoMode.energizing: 下一步行动前先回复能量…
   autoMode.idle: 空闲
-  element.charges: "{{ count }} 点{{ element }}"
+  element.charges: '{{ count }} 点{{ element }}'
   element.resistLabel.Fire: 火抗
   element.resistLabel.Water: 水抗
   element.resistLabel.Earth: 土抗
@@ -2616,7 +2616,7 @@ _en:
   presence.Resting: 在 {{ name }} 休息
   combatOrder.randomSkill: 使用随机技能
   combatOrder.castOn: 施放{{ family }}（{{ target }}）
-  combatOrder.withCondition: "{{ action }} {{ condition }}"
+  combatOrder.withCondition: '{{ action }} {{ condition }}'
   combatOrder.target.Weakest: 生命最低
   combatOrder.target.Strongest: 生命最高
   combatOrder.target.Random: 随机
@@ -2654,9 +2654,9 @@ _en:
   lootFilter.summary: 来自{{ sources }}的{{ rules }}将被自动出售。
   lootFilter.summaryExcept.one: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
   lootFilter.summaryExcept.other: 来自{{ sources }}的{{ rules }}将被自动出售，但 {{ count }} 件物品除外。
-  lootFilter.ruleTypes: "{{ types }}物品"
+  lootFilter.ruleTypes: '{{ types }}物品'
   lootFilter.ruleBelowLevel: 低于 {{ level }} 级的任何物品
-  lootFilter.ruleRarities: "{{ rarities }}的任何物品"
+  lootFilter.ruleRarities: '{{ rarities }}的任何物品'
   globalEffect.GainStats: 英雄{{ stat }}：{{ signed }}
   globalEffect.GainStatPercent: 英雄{{ stat }}：{{ percent }}
   globalEffect.EnemyStatPercent: 敌人{{ stat }}：{{ percent }}
@@ -2692,8 +2692,8 @@ _en:
   globalEffect.GlobalSkipRegionIntros: 跳过区域介绍
   globalEffect.GlobalSkipTutorials: 跳过教程
   globalEffect.GlobalSkipStoryCrawls: 跳过剧情动画
-  globalEffect.GlobalWorldNodeTypeRemoved: "{{ nodeType }}已消失"
-  globalEffect.GlobalWorldNodeStartingLevel: "{{ nodeType }}从 +{{ value }} 起"
+  globalEffect.GlobalWorldNodeTypeRemoved: '{{ nodeType }}已消失'
+  globalEffect.GlobalWorldNodeStartingLevel: '{{ nodeType }}从 +{{ value }} 起'
   globalEffect.GlobalCommissionReputationBoost: 委托声望：{{ percent100 }}
   globalEffect.GlobalTownCommissionSlotBoost: 城镇委托槽位：{{ signed }}
   globalEffect.GlobalShrineBuffDuration: 神龛增益时长：{{ percent100 }}
@@ -2707,7 +2707,7 @@ _en:
   globalEffect.GlobalLevelStatMultiplier: 每级属性：{{ percent100 }}
   globalEffect.GlobalDeathPenaltyMultiplier: 死亡之门与治疗时间：{{ percent100 }}
   globalEffect.DebuffResistance: 全部减益抗性：+{{ value }}%
-  globalEffect.DebuffResistanceTag: "{{ tag }}：+{{ value }}%"
+  globalEffect.DebuffResistanceTag: '{{ tag }}：+{{ value }}%'
   globalEffect.GlobalCombatItemDropRateBoost: 物品掉落几率：{{ percent }}
   globalEffect.GlobalGatheringItemDropRateBoost: 幸运采集物品几率：{{ percent }}
   globalEffect.GlobalGatheringItemDropAmountBoost: 幸运采集成功物品数：{{ signed }}
@@ -2720,7 +2720,7 @@ _en:
   globalEffect.GainCombatStatFlat: 英雄{{ combatStat }}：+{{ value }}
   globalEffect.GlobalSkillPointsPerLevel: 技能点：每级 {{ signed }}
   globalEffect.GlobalSkillPointsPerLevelSlow: 技能点：每 {{ levels }} 级 {{ signedOne }}
-  globalEffect.GlobalTradeskillQueueSizeBoost: "{{ tradeskill }}队列上限：+{{ value }}"
+  globalEffect.GlobalTradeskillQueueSizeBoost: '{{ tradeskill }}队列上限：+{{ value }}'
   globalEffect.anyStat: 属性
   globalEffect.unknownTradeskill: 未知生产技能
   enum.rarity.Common: 普通
@@ -2841,7 +2841,7 @@ _en:
   enum.remembranceCategory.Outpost Development: 前哨发展
   enum.remembranceCategory.Gather Location Development: 采集地点发展
   enum.remembranceCategory.Tasks: 任务
-  badgeSkillPoints.sp: "{{ sp }} 技能点"
+  badgeSkillPoints.sp: '{{ sp }} 技能点'
   badgeSkillPoints.spAvailable: 可用 {{ sp }} 技能点
   bannerAnalyticsConsent.helpUsImproveThe: 选择加入分析以帮助我们改进游戏。分析不与你的邮箱或任何身份信息绑定。所收集的内容：与游戏进度、发现及游戏内操作相关的事件。
   bannerAnalyticsConsent.optIn: 加入
@@ -2874,7 +2874,7 @@ _en:
   buttonSettings.settings: 设置
   buttonTownHome.thisLocationIsYour: 这里是你的据点。死亡后你会在此重生；必要时你的敕令也会带你回来疗伤。
   buttonTownHome.setAsHome: 设为据点
-  buttonTownHome.isNowYourHome: "{{ name }} 现已成为你的据点。"
+  buttonTownHome.isNowYourHome: '{{ name }} 现已成为你的据点。'
   buttonTravelHere.travelHere: 前往此处
   buttonUpdate.updateAvailable: 有可用更新（{{ meta }}）
   buttonWishlist.wishlistOnSteam: 在 Steam 上加入愿望单
@@ -2901,7 +2901,7 @@ _en:
   cardStatusCombatant.lv: 等级
   cardStatusCombatant.miss: 未命中
   cardStatusCombatant.block: 格挡
-  cardStatusCombatant.ep: "{{ amount }} 能量"
+  cardStatusCombatant.ep: '{{ amount }} 能量'
   cardStatusCombatant.exp: +{{ amount }} 经验
   cardStatusCombatant.weak: 虚弱
   cardStatusCombatant.resist: 抵抗
@@ -2934,11 +2934,11 @@ _en:
   detailItemPreview.item: 物品
   detailItemPreview.noneOfYourHeroes: 你的英雄都无法装备此物。
   detailItemPreview.attacksDeal: 攻击造成
-  detailItemPreview.damage: "{{ elements }}伤害"
+  detailItemPreview.damage: '{{ elements }}伤害'
   detailItemPreview.teaches: 教授
   detailMaterialSources.foundIn: 出现于：
   detailMaterialSources.sourceCrafting: 来源：制作
-  detailMonsterSummary.killed: "{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}"
+  detailMonsterSummary.killed: '{{ levelLabel }} {{ types }} · 已击杀 {{ kills }}'
   detailMonsterSummary.foundIn: 出现于：{{ nodes }}
   detailMonsterSummary.xp: 经验：{{ xp }}
   detailMonsterSummary.source: 来源：{{ sourceNodeNames }}
@@ -3001,7 +3001,7 @@ _en:
   gamePlayWorld.hudZone.tasks: 任务
   gamePlayWorld.hudZone.panel: 节点
   gamePlayWorld.hudZone.map: 地图
-  gamePlayWorld.tileXY: "{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}"
+  gamePlayWorld.tileXY: '{{ loadedMapLabel }} · 格 {{ tileX }}, {{ tileY }} · x: {{ patchX }} y: {{ patchY }}'
   labelJob.lv: 等级 {{ level }}
   modalAchievements.achievements: 成就
   modalAchievements.unlocked: 解锁于 {{ unlockedAt }}
@@ -3030,7 +3030,7 @@ _en:
   modalHeroCombatOrders.combatOrders: 战斗指令
   modalHeroCombatOrders.underTaskmasterSIntervention: 在「监工的干预」下，指令仅在敕令于已封印地图作战时生效。
   modalHeroCombatOrders.noHeroSelected: 未选择英雄。
-  modalHeroTeachings.sTeachings: "{{ name }}'的教导"
+  modalHeroTeachings.sTeachings: '{{ name }}''的教导'
   modalHeroTeachings.teachingsApplyNoMatter: 无论该英雄是什么职业，教导都会生效。
   modalHeroTeachings.taughtBy: 由{{ trainerDisplayName }}传授
   modalHeroTeachings.for: ，花费
@@ -3055,8 +3055,8 @@ _en:
   modalOutpostTeleport.developToToTeleport: 发展至 +{{ teleportLevel }} 后可从此处传送
   modalPlayKingdomReclass.reclassHeroes: 转职英雄
   modalPlayKingdomReclass.job: 职业
-  modalPlayKingdomReclass.lv: "{{ shorthand }}（等级 {{ id }}）"
-  modalPlayKingdomReclass.sRegaliaHasUnsaved: "{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动。"
+  modalPlayKingdomReclass.lv: '{{ shorthand }}（等级 {{ id }}）'
+  modalPlayKingdomReclass.sRegaliaHasUnsaved: '{{ name }} 的「{{ regaliaName }}」徽记有未保存的改动。'
   modalPlayKingdomReclass.everyHeroMustShare: 所有英雄必须共用同一职业。
   modalPlayKingdomReclass.cost: 花费：
   modalPlayKingdomReclass.reclassAll: 全部转职
@@ -3086,20 +3086,20 @@ _en:
   modalTasks.locateOnMap: 在地图上定位
   modalTasks.locate: 定位
   modalTasks.claimAll: 全部领取
-  modalTownMaterialSale.materialSales: "{{ town }} 材料出售"
+  modalTownMaterialSale.materialSales: '{{ town }} 材料出售'
   modalTownMaterialSale.thisTownHasNothing: 这座城镇目前没有可出售的东西。
   modalTownMaterialSale.youBought: 你购买了 {{ name }}{{ qtyLabel }}！
   modalTownMaterialSale.town: 城镇
   modalTradeQuantity.cancel: 取消
   modalTradeQuantity.confirm: 确认
-  modalTradeQuantity.andTraderScrip: "{{ gold }} 与 {{ scrip }} 商人票据"
+  modalTradeQuantity.andTraderScrip: '{{ gold }} 与 {{ scrip }} 商人票据'
   modalTradeQuantity.howManyBuy: 你想购买几个 {{ name }}？（每个 {{ price }}）
   modalTradeQuantity.howManySell: 你想出售几个 {{ name }}？（每个 {{ price }}）
   modalTradeQuantity.buyOneFor: 购买 {{ name }}（{{ price }}）？
   modalTradeQuantity.sellOneFor: 出售 {{ name }}（{{ price }}）？
   modalTradeQuantity.buyMax: 买满（{{ count }}）
   modalTradeQuantity.sellMax: 卖满（{{ count }}）
-  modalTradeQuantity.gold: "{{ gold }} 金币"
+  modalTradeQuantity.gold: '{{ gold }} 金币'
   modalTradeQuantity.yesBuyIt: 是的，购买
   modalTradeQuantity.yesSellIt: 是的，出售
   modalTradeQuantity.noCancel: 不用了，取消
@@ -3158,7 +3158,7 @@ _en:
   panelCombatScene.round: 第 {{ rounds }} 轮
   panelCombatScene.round2: 第 {{ round }} 回合
   panelCombatScene.self: 自身
-  panelCombatScene.ep: "{{ epCost }} 能量"
+  panelCombatScene.ep: '{{ epCost }} 能量'
   panelCombatScene.youLostTheFight: 你输掉了这场战斗。
   panelCombatScene.pickATargetFor: 为 {{ name }} 的 {{ name2 }} 选择目标。
   panelCombatScene.chooseASkillFor: 为 {{ name }} 选择一个技能。
@@ -3176,7 +3176,7 @@ _en:
   panelEquipmentPicker.armoryItems: 军械库物品
   panelEquipmentPicker.equippedItems: 已装备物品
   panelEquipmentPicker.noMatchingGear: 军械库中没有可用的装备。
-  panelHeroBurstSkills.ep: "{{ skill }} 能量"
+  panelHeroBurstSkills.ep: '{{ skill }} 能量'
   panelHeroBurstSkills.chosen: 已选
   panelHeroBurstSkills.thisHeroHasnT: 该英雄尚未学会任何爆发技能。
   panelHeroCombatOrders.noHeroSelected: 未选择英雄。
@@ -3186,7 +3186,7 @@ _en:
   panelHeroCombatOrders.percent: 百分比
   panelHeroCombatOrders.direction: 方向
   panelHeroCombatOrders.healthPercent: 生命百分比
-  panelHeroCombatOrders.hp: "% 生命"
+  panelHeroCombatOrders.hp: '% 生命'
   panelHeroCombatOrders.heroCount: 英雄数量
   panelHeroCombatOrders.selectAHero: 选择一名英雄…
   panelHeroCombatOrders.lv: 等级 {{ level }} {{ job }}
@@ -3254,10 +3254,10 @@ _en:
   panelHeroEquipmentEquipment.equipThisItemTo: 将此物品装备给该英雄。战斗中无法执行。
   panelHeroEquipmentSkills.yourHeroSCombat: 你的英雄的战斗指令不允许其使用此技能。
   panelHeroEquipmentSkills.burstSkill: 爆发技能
-  panelHeroEquipmentSkills.ep: "{{ burst }} 能量"
+  panelHeroEquipmentSkills.ep: '{{ burst }} 能量'
   panelHeroEquipmentSkills.chooseABurstSkill: 选择爆发技能
   panelHeroEquipmentSkills.skills: 技能
-  panelHeroEquipmentSkills.ep2: "{{ skill }} 能量"
+  panelHeroEquipmentSkills.ep2: '{{ skill }} 能量'
   panelHeroEquipmentSkills.noSkillsLearnedYet: 尚未学习技能。
   panelHeroEquipmentSkills.jobAbilities: 职业能力
   panelHeroEquipmentStats.stats: 属性
@@ -3268,7 +3268,7 @@ _en:
   panelHeroEquipmentStats.monsterDamage: 怪物伤害
   panelHeroesSkillTreeDetail.t1Sp: 1 技能点
   panelHeroesSkillTreeDetail.rank: 等级 {{ rank }}/{{ maxRank }}
-  panelHeroesSkillTreeDetail.ep: "{{ skill }} 能量"
+  panelHeroesSkillTreeDetail.ep: '{{ skill }} 能量'
   panelHeroesSkillTreeDetail.learned: 已学
   panelHeroesSkillTreeDetail.effect: 效果
   panelHeroesSkillTreeDetail.perLevel: 每级
@@ -3280,13 +3280,13 @@ _en:
   panelHeroesSkillTreeGrid.lv: 等级 {{ level }}
   panelKingdomNav.kingdomNavigation: 王国导航
   panelKingdomNav.kingdom: 王国
-  panelKingdomNav.lvItemsCraftingRemaining: "{{ label }} 等级 {{ level }}（制作 {{ units }} 件，剩余 {{ remaining }}）"
-  panelKingdomNav.idleWorkers: "{{ label }}（{{ idle }} 名空闲）"
-  panelKingdomNav.lvIdle: "{{ label }} 等级 {{ level }}（空闲）"
+  panelKingdomNav.lvItemsCraftingRemaining: '{{ label }} 等级 {{ level }}（制作 {{ units }} 件，剩余 {{ remaining }}）'
+  panelKingdomNav.idleWorkers: '{{ label }}（{{ idle }} 名空闲）'
+  panelKingdomNav.lvIdle: '{{ label }} 等级 {{ level }}（空闲）'
   panelKingdomWorkersAssignmentCraft.crafting: 制作
   panelKingdomWorkersAssignmentCraft.onReturn: 返回时
   panelKingdomWorkersAssignmentCraft.active: 启用
-  panelKingdomWorkersAssignmentCraft.speed: "{{ craftSpeed }} 制作速度"
+  panelKingdomWorkersAssignmentCraft.speed: '{{ craftSpeed }} 制作速度'
   panelKingdomWorkersAssignmentCraft.selectARecipe: 选择一个配方…
   panelKingdomWorkersAssignmentCraft.lv: 等级 {{ levelRangeLabel }}
   panelKingdomWorkersAssignmentCraft.stamina: · {{ staminaCost }} 体力
@@ -3296,13 +3296,13 @@ _en:
   panelKingdomWorkersAssignmentCraft.howManyTimesTo: 制作次数。留空或填 0 表示无限重复。
   panelKingdomWorkersAssignmentCraft.confirm: 确认
   panelKingdomWorkersAssignmentNode.active: 启用
-  panelKingdomWorkersAssignmentNode.speed: "{{ combatSpeed }} 速度"
-  panelKingdomWorkersAssignmentNode.capacity: "{{ capacity }} 容量"
-  panelKingdomWorkersAssignmentNode.power: "{{ combatPower }} 战力"
-  panelKingdomWorkersAssignmentNode.speed2: "{{ gatherSpeed }} 采集速度"
+  panelKingdomWorkersAssignmentNode.speed: '{{ combatSpeed }} 速度'
+  panelKingdomWorkersAssignmentNode.capacity: '{{ capacity }} 容量'
+  panelKingdomWorkersAssignmentNode.power: '{{ combatPower }} 战力'
+  panelKingdomWorkersAssignmentNode.speed2: '{{ gatherSpeed }} 采集速度'
   panelKingdomWorkersAssignmentNode.powerLv: 战力 等级 {{ requiredPower }}
   panelKingdomWorkersAssignmentNode.lv: 等级 {{ levelRangeLabel }}
-  panelKingdomWorkersAssignmentNode.stamina: "{{ staminaCost }} 体力"
+  panelKingdomWorkersAssignmentNode.stamina: '{{ staminaCost }} 体力'
   panelKingdomWorkersAssignmentNode.unreachable: 不可达
   panelKingdomWorkersAssignmentNode.noXp: 无经验
   panelKingdomWorkersAssignmentNode.selectAMaterial: 选择一种材料…
@@ -3323,7 +3323,7 @@ _en:
   panelKingdomWorkshopInfuse.thisItemHasNo: 此物品没有注能插槽。
   panelKingdomWorkshopInfuse.infuseThisSlot: 为此插槽注能？
   panelKingdomWorkshopInfuse.yesInfuseIt: 是的，注能
-  panelKingdomWorkshopInfuse.thisSlotIsAlready: "{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。"
+  panelKingdomWorkshopInfuse.thisSlotIsAlready: '{{ base }} 此槽位已注能——继续操作将替换它，现有物品不会退还。'
   panelKingdomWorkshopInfuse.equippedGearCannotBe: 战斗中无法为已装备的物品注能。
   panelKingdomWorkshopInfuse.selectASlotTo: 选择一个插槽以决定为其注能的内容。
   panelKingdomWorkshopInfuse.infuseForCost: 用 {{ material }} 注能（{{ cost }} 金币）？
@@ -3350,7 +3350,7 @@ _en:
   panelMapNode.travelS: 前往（{{ travelSeconds }} 秒）
   panelMapNode.visit: 拜访
   panelMapNode.youPrayAtThe: 你在神龛前祈祷！
-  panelMapNode.isNowYourHome: "{{ nodeName }} 现已成为你的据点。"
+  panelMapNode.isNowYourHome: '{{ nodeName }} 现已成为你的据点。'
   panelMapNode.noInformationAvailableYet: 暂无信息。
   panelMapNodeActionsCaravan.trade: 交易
   panelMapNodeActionsCaravan.openTrade: 开始交易
@@ -3372,12 +3372,12 @@ _en:
   panelMapNodeActionsTrainer.visitTrainer: 拜访导师
   panelMapNodeActionsTrainer.visit: 拜访
   panelMapNodeBadgesCaravan.traderLv: 商人等级 {{ level }}
-  panelMapNodeBadgesCaravan.buyable: "{{ buyable }} 可购买"
-  panelMapNodeBadgesCaravan.sellable: "{{ sellable }} 可出售"
-  panelMapNodeBadgesExplore.theMemoryOfHas: "{{ sealRegionValue }} 的记忆已被封印！封印耗时 {{ sealTicksTime }}。"
+  panelMapNodeBadgesCaravan.buyable: '{{ buyable }} 可购买'
+  panelMapNodeBadgesCaravan.sellable: '{{ sellable }} 可出售'
+  panelMapNodeBadgesExplore.theMemoryOfHas: '{{ sealRegionValue }} 的记忆已被封印！封印耗时 {{ sealTicksTime }}。'
   panelMapNodeBadgesExplore.theFirstTimeThis: 首次清剿此地点时，会封印 {{ sealRegionValue }} 的记忆。封印得越快，本轮结束时的评分越高。
-  panelMapNodeBadgesExplore.encounters: "{{ encounters }} 处遭遇"
-  panelMapNodeBadgesExplore.monsters: "{{ monsterCountValue }} 只怪物"
+  panelMapNodeBadgesExplore.encounters: '{{ encounters }} 处遭遇'
+  panelMapNodeBadgesExplore.monsters: '{{ monsterCountValue }} 只怪物'
   panelMapNodeBadgesExplore.rewards: 奖励 {{ obtained }}/{{ total }}
   panelMapNodeBadgesExplore.sealed: 已封印
   panelMapNodeBadgesExplore.seal: 封印
@@ -3410,7 +3410,7 @@ _en:
   panelModsModio.searchModIoTo: 搜索 mod.io 查找模组。
   panelModsModio.checkYourEmailFor: 请查收邮箱中的 mod.io 验证码。
   panelModsModio.couldNotInstall: 无法安装 {{ name }}。{{ errors }}
-  panelModsModio.installed2: "{{ name }} 已安装。"
+  panelModsModio.installed2: '{{ name }} 已安装。'
   panelModsModio.allSubscribedModsAre: 所有已订阅模组均已安装。
   panelModsModio.modIo: mod.io 错误：{{ error }}
   panelModsModio.name: 名称
@@ -3507,8 +3507,8 @@ _en:
   panelOptionsUi.skipStrugglingReminder: 跳过挣扎提醒
   panelOptionsUi.stopsTheReminderThat: 停止队伍连续多场战斗失败后出现的提醒。
   panelOptionsUi.adventureLogOverlay: 冒险日志浮层
-  panelOptionsUi.messages: "{{ kind }}消息"
-  panelOptionsUi.fps: "{{ fps }} 帧率"
+  panelOptionsUi.messages: '{{ kind }}消息'
+  panelOptionsUi.fps: '{{ fps }} 帧率'
   panelOptionsUi.display: 显示
   panelOptionsUi.displayMode: 显示模式
   panelOptionsUi.f11OrAltEnter: F11 或 Alt+Enter 也可切换全屏。
@@ -3531,7 +3531,7 @@ _en:
   panelOptionsUi.muteWhenUnfocused: 失焦时静音
   panelOptionsUi.windowed: 窗口化
   panelOptionsUi.fullscreen: 全屏
-  panelPlayKingdomTradeskill.lv: "{{ tradeskill }} 等级 {{ level }}"
+  panelPlayKingdomTradeskill.lv: '{{ tradeskill }} 等级 {{ level }}'
   panelPlayKingdomTradeskill.hideUncraftable: 隐藏无法制作（{{ uncraftableTotal }}）
   panelPlayKingdomTradeskill.searchByItemOr: 按英文物品或材料搜索…
   panelPlayKingdomTradeskill.youWillNotBe: 除非你获得，否则无法将 {{ tradeskill }} 提升至等级 {{ gateNextLevel }}
@@ -3541,7 +3541,7 @@ _en:
   panelPlayKingdomTradeskill.craftable: 可制作：{{ maxCraftable }}
   panelPlayKingdomTradeskill.owned: 拥有：{{ ownedQuantity }}
   panelPlayKingdomTradeskill.thisRecipeDoesNot: 该配方并非 100% 产出物品，但失败时仍可获得经验。
-  panelPlayKingdomTradeskill.successRate: "{{ resultChance }}% 成功率"
+  panelPlayKingdomTradeskill.successRate: '{{ resultChance }}% 成功率'
   panelPlayKingdomTradeskill.quantity: 数量
   panelPlayKingdomTradeskill.max: 最大
   panelPlayKingdomTradeskill.craft: 制作
@@ -3552,14 +3552,14 @@ _en:
   panelPlayKingdomTradeskill.thisWillRemoveThe: 这会将该物品从队列中移除，未使用的材料将退还。
   panelPlayKingdomTradeskill.yesRemoveIt: 是的，移除
   panelPlayKingdomTradeskill.noKeepIt: 不用了，保留
-  panelPlayKingdomTradeskill.notConsumed: "{{ name }}（不消耗）"
-  panelPlayKingdomTradeskill.chanceToGainTradeskill: "{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。"
+  panelPlayKingdomTradeskill.notConsumed: '{{ name }}（不消耗）'
+  panelPlayKingdomTradeskill.chanceToGainTradeskill: '{{ xpChanceTier }}——{{ xpChance }}% 几率获得生产技能经验。随着生产技能等级提高，此几率会下降。'
   panelPlayKingdomTradeskill.youCanTCraft: 在 {{ tradeskill }} 达到等级 {{ minTradeskillLevel }} 前无法制作。
   panelTownCrafting.tradeskillLevels: 生产技能等级
   panelTownCrafting.lv: 等级 {{ level }}
   panelTownCrafting.craftingQueue: 制作队列
-  panelTownCrafting.craftingTimeForMatching: "{{ name }}：匹配配方的制作时间 -{{ reduction }}%"
-  panelTownCrafting.craftingTimeForMatchingSpecialty: "{{ name }}（特产）：匹配配方的制作时间 -{{ reduction }}%"
+  panelTownCrafting.craftingTimeForMatching: '{{ name }}：匹配配方的制作时间 -{{ reduction }}%'
+  panelTownCrafting.craftingTimeForMatchingSpecialty: '{{ name }}（特产）：匹配配方的制作时间 -{{ reduction }}%'
   panelTownQuests.commissions: 委托
   panelTownQuests.noCommissionsAreAvailable: 目前还没有可用的委托。
   panelTownRaid.raid: 突袭
@@ -3600,7 +3600,7 @@ _en:
   playHeroesRegalia.noBurstSkillChosen: 未选择爆发技能。
   playHeroesRegalia.combatOrders: 战斗指令
   playHeroesRegalia.skillTree: 技能树
-  playHeroesRegalia.sp: "{{ spent }}/{{ earned }} 技能点"
+  playHeroesRegalia.sp: '{{ spent }}/{{ earned }} 技能点'
   playHeroesRegalia.selectARegaliaOr: 选择一件徽记，或用该英雄当前配装创建一件。
   playHeroesRegalia.renameRegalia: 重命名徽记
   playHeroesRegalia.cancel: 取消
@@ -3608,7 +3608,7 @@ _en:
   playHeroesRegalia.removeThisRegalia: 移除这件徽记？
   playHeroesRegalia.gearTheHeroIs: 英雄已穿戴的装备保持装备状态。仅此徽记使用的存装装备会退回军械库。
   playHeroesRegalia.yesRemoveIt: 是的，移除
-  playHeroesRegalia.sCurrentSkillTree: "{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。"
+  playHeroesRegalia.sCurrentSkillTree: '{{ name }} 当前的技能树未保存于任何徽记。装备「{{ name2 }}」将替换它，日后重建需要消耗 1 个记忆涌动。'
   playHeroesRegalia.someOfThisRegalia: 这件徽记的部分装备已不可用。
   playHeroesRegalia.setThisRegaliaAs: 将此徽记设为启用。战斗中无法执行。
   playHeroesRegalia.itemGone: 该物品已不可获得。它可能已被出售或以其他方式销毁。
@@ -3680,17 +3680,17 @@ _en:
   playKingdomColosseum.cancel: 取消
   playKingdomColosseum.simulateFightsToSee: 模拟战斗以在此查看结果。
   playKingdomColosseum.lv: 等级 {{ min }}-{{ max }}
-  playKingdomColosseum.runs: "{{ runs }} 轮"
-  playKingdomColosseum.winRate: "{{ winRate }} 胜率"
+  playKingdomColosseum.runs: '{{ runs }} 轮'
+  playKingdomColosseum.winRate: '{{ winRate }} 胜率'
   playKingdomColosseum.fight: 战斗 {{ index }}
-  playKingdomColosseum.losses: "{{ losses }} 场失败"
+  playKingdomColosseum.losses: '{{ losses }} 场失败'
   playKingdomColosseum.avgDamage: 平均伤害
   playKingdomColosseum.avgHealing: 平均治疗
   playKingdomColosseum.avgKills: 平均击杀
   playKingdomColosseum.avgDeaths: 平均死亡
   playKingdomColosseum.location: 地点
-  playKingdomColosseum.fights.one: "{{ count }} 场战斗"
-  playKingdomColosseum.fights.other: "{{ count }} 场战斗"
+  playKingdomColosseum.fights.one: '{{ count }} 场战斗'
+  playKingdomColosseum.fights.other: '{{ count }} 场战斗'
   playKingdomColosseum.visitALocationTo: 前往地点以在那里战斗。
   playKingdomColosseum.fights2: 战斗
   playKingdomColosseum.allFights: 全部战斗
@@ -3729,22 +3729,22 @@ _en:
   playKingdomCommissions.youHaveNoActive: 你没有进行中的商队委托。
   playKingdomCommissions.towns: 城镇
   playKingdomEdicts.edicts: 敕令
-  playKingdomEdicts.fragmentsScore: "{{ fragmentTotal }} 块碎片 · 得分 ×{{ scoreMultiplier }}"
-  playKingdomEdicts.fragments: "{{ fragments }}{{ fragments2 }} 块碎片"
+  playKingdomEdicts.fragmentsScore: '{{ fragmentTotal }} 块碎片 · 得分 ×{{ scoreMultiplier }}'
+  playKingdomEdicts.fragments: '{{ fragments }}{{ fragments2 }} 块碎片'
   playKingdomEdicts.thisRunHasNo: 本轮没有敕令。
   playKingdomHome.kingdom: 王国
   playKingdomHome.reserves: 储备
-  playKingdomHome.items: "{{ armoryTotal }}/{{ armoryCapValue }} 件物品"
+  playKingdomHome.items: '{{ armoryTotal }}/{{ armoryCapValue }} 件物品'
   playKingdomHome.collections: 收藏
-  playKingdomHome.items2: "{{ foundCollectibles }}/{{ total }} 件物品"
-  playKingdomHome.recipes: "{{ foundRecipes }}/{{ total }} 个配方"
+  playKingdomHome.items2: '{{ foundCollectibles }}/{{ total }} 件物品'
+  playKingdomHome.recipes: '{{ foundRecipes }}/{{ total }} 个配方'
   playKingdomHome.discovered: 已发现 {{ discovered }}/{{ total }}
   playKingdomHome.remembrance: 追忆
   playKingdomHome.remembered: 已记起 {{ percent }}%
   playKingdomHome.workforce: 劳力
-  playKingdomHome.workersBusy: "{{ workerBusyCount }}/{{ workerTotalCount }} 名工人忙碌"
+  playKingdomHome.workersBusy: '{{ workerBusyCount }}/{{ workerTotalCount }} 名工人忙碌'
   playKingdomHome.crafting: 制作
-  playKingdomHome.lv: "{{ label }} 等级 {{ level }}"
+  playKingdomHome.lv: '{{ label }} 等级 {{ level }}'
   playKingdomHome.notCurrentlyCrafting: 当前未在制作
   playKingdomHome.kingdomActions: 王国行动
   playKingdomHome.requestedDefenses: 已请求的防御
@@ -3773,13 +3773,13 @@ _en:
   playKingdomStorage.searchByNameOr: 按英文名称或描述搜索…
   playKingdomStorage.noMaterialsFound: 未找到材料。
   playKingdomWorkers.quartermasterSAnnex: 军需官附属楼
-  playKingdomWorkers.busy: "{{ busyCount }}/{{ total }} 忙碌"
+  playKingdomWorkers.busy: '{{ busyCount }}/{{ total }} 忙碌'
   playKingdomWorkers.thisWorkerIsReady: 这名工人可以升级了！
   playKingdomWorkers.lv: 等级 {{ level }}
   playKingdomWorkers.left: · 剩余 {{ left }}
   playKingdomWorkers.noWorkersRescuedYet: 尚未救出任何工人。
   playKingdomWorkers.xp: /{{ maximum }} 经验
-  playKingdomWorkers.stamina: "{{ stamina }} 体力"
+  playKingdomWorkers.stamina: '{{ stamina }} 体力'
   playKingdomWorkers.levelUp: 升级
   playKingdomWorkers.cancelThisWorkersCurrent: 取消该工人当前的指令。若正在采集或战斗，他们将返回公爵领；若正在制作，将立即停止。
   playKingdomWorkers.cancelOrder: 取消订单
@@ -3816,7 +3816,7 @@ _en:
   rowDecreeClause.yesRemoveIt: 是的，移除
   rowDecreeClause.noKeepIt: 不用了，保留
   rowEquipmentSellValue.sellValue: 出售价值：
-  rowGatherYieldBonuses.materialGatherYield: "{{ tradeskillName }}材料采集产量 +{{ value }}"
+  rowGatherYieldBonuses.materialGatherYield: '{{ tradeskillName }}材料采集产量 +{{ value }}'
   rowInfusedMaterials.emptyInfusionSlot: 空置注能插槽
   rowSkillTechnique.to: 对 {{ targeting }}
   rowSkillTechnique.chanceToHit: （{{ accuracy }}% 命中率）
@@ -3908,7 +3908,7 @@ _en:
   gameSetupWorld.noEdictsAreAvailable: 目前还没有可用敕令。
   gameSetupWorld.yourEdicts: 你的敕令
   gameSetupWorld.noEdictsPickedThis: 未选择敕令。这是标准体验。
-  gameSetupWorld.fragments: "{{ fragmentTotal }} 块碎片"
+  gameSetupWorld.fragments: '{{ fragmentTotal }} 块碎片'
   gameSetupWorld.scoreX: 得分 x{{ scoreMultiplier }}
   gameSetupWorld.startGame: 开始游戏
   home.reFormKingdom: 重塑王国
@@ -3942,7 +3942,7 @@ _en:
   runSummary.modded: 已装模组
   runSummary.finalTime: 最终用时
   runSummary.personalBest: 个人最佳
-  runSummary.vsPreviousBest: "{{ delta }}（对比历史最佳）"
+  runSummary.vsPreviousBest: '{{ delta }}（对比历史最佳）'
   runSummary.party: 队伍
   runSummary.lv: 等级 {{ level }} {{ job }}
   runSummary.biggestHit: 最大伤害
@@ -3958,7 +3958,7 @@ _en:
   runSummary.notTrackedForThis: 本轮不追踪
   runSummary.remembrance: 追忆
   runSummary.edicts: 敕令
-  runSummary.fragmentsScoreX: "{{ fragments }} 块碎片 · 得分 x{{ multiplier }}"
+  runSummary.fragmentsScoreX: '{{ fragments }} 块碎片 · 得分 x{{ multiplier }}'
   runSummary.unknownEdict: 未知敕令
   runSummary.noEdicts: 没有敕令。
   runSummary.score: 得分
@@ -3995,13 +3995,13 @@ _en:
   colosseumRun.thePartyEscaped: 队伍逃走了！
   colosseumRun.theHeroesHaveFallen: 英雄们倒下了。
   colosseumRun.heroesWereNotAble: 英雄们没能打完这场战斗。
-  combatAnalyze.learnedTheStrengthsAnd: "**{{ caster }}** 洞悉了 **{{ target }}** 的强弱！"
-  combatDamage.criticalHit: "**暴击（2 倍）！**"
-  combatDamage.dodgesS: "**{{ target }}** 闪避了 **{{ combatant }}** 的 **{{ name }}**！"
-  combatDamage.tookDamageInRetaliation: "**{{ combatant }}** 在反击中受到 {{ damage }} 点伤害 {{ combatant2 }}！"
-  combatDamage.hasBeenDefeated: "**{{ target }}** 已被击败！"
+  combatAnalyze.learnedTheStrengthsAnd: '**{{ caster }}** 洞悉了 **{{ target }}** 的强弱！'
+  combatDamage.criticalHit: '**暴击（2 倍）！**'
+  combatDamage.dodgesS: '**{{ target }}** 闪避了 **{{ combatant }}** 的 **{{ name }}**！'
+  combatDamage.tookDamageInRetaliation: '**{{ combatant }}** 在反击中受到 {{ damage }} 点伤害 {{ combatant2 }}！'
+  combatDamage.hasBeenDefeated: '**{{ target }}** 已被击败！'
   combatEnd.thePartyGainedXp: 队伍获得了 {{ xp }} 点经验！
-  combatEnd.gainedXp: "**{{ hero }}** 获得了 {{ xp }} 点经验！"
+  combatEnd.gainedXp: '**{{ hero }}** 获得了 {{ xp }} 点经验！'
   combatEnd.thePartyHasFought: 队伍已与**{{ name }}**交战足够次数，掌握了它的强弱！
   combatEnd.heroesHaveWonThe: 英雄们赢得了战斗！
   combatEnd.yourHeroesLoseAll: 你的英雄会失去所有金币！
@@ -4009,7 +4009,7 @@ _en:
   combatEnd.heroesHaveLostThe: 英雄们输掉了战斗！
   combatEnd.theRaidersStillThreaten: 掠夺者仍在威胁 {{ locationName }}——在时间耗尽前重整并防守！
   combatEnd.combatIsOver: 战斗结束。
-  combatEnd.theMemoryOfIs: "{{ name }}的记忆已被铭刻。"
+  combatEnd.theMemoryOfIs: '{{ name }}的记忆已被铭刻。'
   combatEnd.regionSealed: 区域已封印
   combatManual.allEnemies: 所有敌人
   combatManual.notEnoughEp: EP 不足
@@ -4020,13 +4020,13 @@ _en:
   combatManual.theirSkill: 其技能
   combatManual.self: 自身
   combatManual.pickedWhenItFires: 触发时选取
-  combatManual.taunting: "{{ name }}（嘲讽中）"
-  combatManual.auto: "{{ name }}（自动）"
+  combatManual.taunting: '{{ name }}（嘲讽中）'
+  combatManual.auto: '{{ name }}（自动）'
   combatManual.party: 队伍
   combatManual.everyone: 所有人
   combatManual.charging: 充能中
-  combatManual.losesTurnNoOrders: "**{{ combatant }}** 没有指令，失去行动机会！"
-  combatManual.losesTurnCouldntUse: "**{{ combatant }}** 无法使用 **{{ name }}**，失去行动机会！"
+  combatManual.losesTurnNoOrders: '**{{ combatant }}** 没有指令，失去行动机会！'
+  combatManual.losesTurnCouldntUse: '**{{ combatant }}** 无法使用 **{{ name }}**，失去行动机会！'
   combatRewards.yourArmoryIsFull: 军械库已满，一件掉落物品已丢失。
   combatRewards.youAutomaticallySoldFor: 你自动出售了 {{ icon }}{{ content }}，获得 {{ goldEarned }}。
   combatRewards.thePartyFound: 队伍找到了{{ icon }}{{ content }}！
@@ -4034,44 +4034,44 @@ _en:
   combatRewards.thePartyFound3: 队伍找到了{{ icon }}{{ recipe }}！
   combatRewards.thePartyRescued: 队伍救出了{{ icon }}{{ name }}！
   combatRewards.thePartyFound4: 队伍找到了{{ icon }}{{ quantity }}！
-  combatRewards.rescueSpeech: "**{{ name }}**：*「{{ text }}」*"
-  combatSkillElements.beginsCharging: "{{ name }} 开始蓄力 **{{ name2 }}**！"
-  combatSkillElements.beginsChargingConsuming: "{{ name }} 开始蓄力 **{{ name2 }}**，消耗 {{ spent }}！"
-  combatSkillElements.channels: "{{ name }} 引导 {{ spent }}！"
-  combatSkillUse.covers: "**{{ cover }}** 掩护了 **{{ intendedTarget }}**！"
-  combatSkillUse.sMisses: "**{{ combatant }}** 的 **{{ chosenSkill }}** 未命中 **{{ target }}**！"
-  combatSkillUse.strikesAgain: "**{{ appliedSkill }}** 再次发动！"
-  combatSkillUse.unleashes: "**{{ combatant }}** 释放了 **{{ skill }}**！"
-  combatStatuseffectsTechnique.isResistedBy: "**{{ target }}** 抵抗了 **{{ name }}**！"
-  combatStatuseffects.isShruggedOffBy: "**{{ combatant }}** 摆脱了 **{{ name }}**！"
+  combatRewards.rescueSpeech: '**{{ name }}**：*「{{ text }}」*'
+  combatSkillElements.beginsCharging: '{{ name }} 开始蓄力 **{{ name2 }}**！'
+  combatSkillElements.beginsChargingConsuming: '{{ name }} 开始蓄力 **{{ name2 }}**，消耗 {{ spent }}！'
+  combatSkillElements.channels: '{{ name }} 引导 {{ spent }}！'
+  combatSkillUse.covers: '**{{ cover }}** 掩护了 **{{ intendedTarget }}**！'
+  combatSkillUse.sMisses: '**{{ combatant }}** 的 **{{ chosenSkill }}** 未命中 **{{ target }}**！'
+  combatSkillUse.strikesAgain: '**{{ appliedSkill }}** 再次发动！'
+  combatSkillUse.unleashes: '**{{ combatant }}** 释放了 **{{ skill }}**！'
+  combatStatuseffectsTechnique.isResistedBy: '**{{ target }}** 抵抗了 **{{ name }}**！'
+  combatStatuseffects.isShruggedOffBy: '**{{ combatant }}** 摆脱了 **{{ name }}**！'
   combatStatuseffects.takesDamage: 受到伤害
   combatStatuseffects.heals: 治疗
   combatStatuseffects.basedOn: 基于{{ parts }}
-  combatStatuseffects.statUp: "{{ stat }} 提升"
-  combatStatuseffects.statDown: "{{ stat }} 下降"
+  combatStatuseffects.statUp: '{{ stat }} 提升'
+  combatStatuseffects.statDown: '{{ stat }} 下降'
   combatStatuseffects.percentOfTargetStat: 目标{{ stat }}的 {{ percent }}%
   combatStatuseffects.percentOfCasterStat: 施法者{{ stat }}的 {{ percent }}%
   commissionTurnIn.youGotFromTurning: 你从交付「{{ offerName }}」中获得了 {{ html }}！
-  craftingQueue.failedToCraft: "{{ tradeskill }} 制作失败：{{ name }}"
-  craftingQueue.crafted: "{{ tradeskill }} 制作了 {{ icon }}{{ quantity }}！"
-  craftingQueue.crafted2: "{{ tradeskill }} 制作了 {{ icon }}{{ collectible }}！"
-  craftingQueue.craftedEquipment: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}！"
-  craftingQueue.craftedEquipmentAutoSold: "{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。"
-  tradeskill.reachedLevel: "**{{ tradeskill }}** 达到等级 {{ newLevel }}！"
-  encounterAutoWin.intimidatedTheEnemiesAt: "**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！"
+  craftingQueue.failedToCraft: '{{ tradeskill }} 制作失败：{{ name }}'
+  craftingQueue.crafted: '{{ tradeskill }} 制作了 {{ icon }}{{ quantity }}！'
+  craftingQueue.crafted2: '{{ tradeskill }} 制作了 {{ icon }}{{ collectible }}！'
+  craftingQueue.craftedEquipment: '{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}！'
+  craftingQueue.craftedEquipmentAutoSold: '{{ tradeskill }} 制作了 {{ icon }}{{ equipment }}，并自动出售获得 {{ goldEarned }}。'
+  tradeskill.reachedLevel: '**{{ tradeskill }}** 达到等级 {{ newLevel }}！'
+  encounterAutoWin.intimidatedTheEnemiesAt: '**{{ name }}** 震慑了 {{ nodeName }} 的敌人，使其投降！'
   encounterRandomCombat.encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
   encounter.encounteringMonsterGroup: 遭遇怪物群 #{{ fightIndex }}……
   discord.discordInviteCopiedPaste: 已复制 Discord 邀请！粘贴到新标签页即可加入。
   discord.couldnTCopyThe: 无法复制 Discord 邀请。请访问 {{ url }} 加入。
-  exchange.became: "{{ action }}：「{{ oldName }}」变为「{{ newName }}」。"
-  exchange.xBecameX: "{{ action }}：{{ required }}x {{ inputName }} 变为 {{ quantity }}x {{ outputName }}。"
-  exchange.received: "{{ action }}：获得 {{ name }}。"
+  exchange.became: '{{ action }}：「{{ oldName }}」变为「{{ newName }}」。'
+  exchange.xBecameX: '{{ action }}：{{ required }}x {{ inputName }} 变为 {{ quantity }}x {{ outputName }}。'
+  exchange.received: '{{ action }}：获得 {{ name }}。'
   exchange.error.missing: 你已不再拥有该兑换所需之物。
   exchange.error.unaffordable: 你付不起这次兑换。
   exchange.error.invalid: 该兑换已不再可用。
-  characterProgress.reachedLevel: "**{{ name }}** 达到等级 {{ level }}！"
+  characterProgress.reachedLevel: '**{{ name }}** 达到等级 {{ level }}！'
   characterProgress.levelUp: 升级
-  characterProgress.reachedLevel2: "{{ name }} 达到等级 {{ level }}。"
+  characterProgress.reachedLevel2: '{{ name }} 达到等级 {{ level }}。'
   globalEffects.thePartyHasBeen: 队伍已被召回。
   globalEffects.thePartyHasBeen2: 队伍在倒下之处复活。
   globalEffects.thePartyHasFinished: 队伍已完成治疗。
@@ -4083,7 +4083,7 @@ _en:
   travel.pathingErrorRecalled: 寻路错误：无法从 {{ mapName }}（{{ x }}, {{ y }}）找到通往 {{ destinationNodeName }} 的路线。队伍已被召回王国。
   gathering.thePartyBeginsGathering: 队伍开始在{{ nodeName }}采集。
   gathering.thePartyFound: 队伍找到了{{ descriptions }}！
-  gathering.sLuckDoubledThe: "**{{ name }}** 的幸运使收获翻倍！"
+  gathering.sLuckDoubledThe: '**{{ name }}** 的幸运使收获翻倍！'
   reforge.reforgedInto: 将「{{ oldName }}」重铸为「{{ newName }}」。
   reforge.error.missing: 那件物品已不在你身上。
   reforge.error.unaffordable: 你付不起重铸该物品。
@@ -4104,15 +4104,15 @@ _en:
   trade.promoted: 你晋升了 {{ goods }}。
   trade.promotedFor: 你晋升了 {{ goods }}，花费 {{ price }}。
   astralProjector.aNewAstralProjector: 已解锁新的星界投影仪法术：**{{ name }}**。
-  astralProjector.hasFaded: "**{{ name }}** 已消退。"
-  astralProjector.hasFadedOverwrittenBy: "**{{ name }}** 已消退，被 **{{ name2 }}** 覆盖。"
-  astralProjector.hasBeenCast: "**{{ name }}** 已被施放。"
+  astralProjector.hasFaded: '**{{ name }}** 已消退。'
+  astralProjector.hasFadedOverwrittenBy: '**{{ name }}** 已消退，被 **{{ name2 }}** 覆盖。'
+  astralProjector.hasBeenCast: '**{{ name }}** 已被施放。'
   astralProjector.newAstralProjectorSpell: 新星界投影仪法术已解锁：{{ name }}
   astralProjector.spellUnlocked: 已解锁法术
-  founderWhisper.theFounderWhispers: "*创始者低语：「{{ text }}」*"
+  founderWhisper.theFounderWhispers: '*创始者低语：「{{ text }}」*'
   modNewgame.yourEnabledModsCould: 已启用的模组无法应用。本轮将在无模组的情况下开始。{{ errors }}
   savefileLoad.demoOnlyImportsDemo: 试玩版只能导入试玩版创建的存档。
-  savefileLoad.itHasNotBeen: "{{ reason }} 它未被覆盖——打开「设置 > 存档」可恢复备份。"
+  savefileLoad.itHasNotBeen: '{{ reason }} 它未被覆盖——打开「设置 > 存档」可恢复备份。'
   savefileLoad.couldNotBackUp: 加载前无法备份存档。若持续发生，请在「设置 > 存档」中重置无法读取的备份。
   savefileLoad.couldNotRestoreThe: 无法从 {{ backup }} 恢复备份：{{ failures }}
   savefileLoad.restoredTheBackupFrom: 已从 {{ backup }} 恢复备份。
@@ -4146,39 +4146,39 @@ _en:
   taskComplete.taskComplete: 任务完成：{{ name }}
   taskComplete.taskComplete2: 任务完成：**{{ name }}**
   taskComplete.taskComplete3: 任务完成
-  townRaidCombat.theRaidOnBegins: "{{ name }} 的突袭开始了！"
-  townRaidResolve.lostTheFollowingItems: "{{ townName }} 失去了以下物品：{{ stolenItems }}"
-  townRaidResolve.lostTheFollowingIn: "{{ townName }} 失去了以下进行中的制作：{{ cancelledCrafts }}"
-  townRaidResolve.lostTheFollowingResources: "{{ townName }} 失去了以下资源：{{ descriptions }}"
+  townRaidCombat.theRaidOnBegins: '{{ name }} 的突袭开始了！'
+  townRaidResolve.lostTheFollowingItems: '{{ townName }} 失去了以下物品：{{ stolenItems }}'
+  townRaidResolve.lostTheFollowingIn: '{{ townName }} 失去了以下进行中的制作：{{ cancelledCrafts }}'
+  townRaidResolve.lostTheFollowingResources: '{{ townName }} 失去了以下资源：{{ descriptions }}'
   townRaidResolve.sCraftingIsSlowed: 遭到突袭后，{{ townName }} 的制作将在 {{ duration }} 内变慢。
-  townRaidTick.wasRaidedWhileUndefended: "**{{ name }}** 在无人防守时遭到突袭！"
+  townRaidTick.wasRaidedWhileUndefended: '**{{ name }}** 在无人防守时遭到突袭！'
   townRaidTick.raidIncoming: 突袭来袭
-  townRaidTick.isAboutToBe: "{{ name }} 即将遭到突袭。请在时间耗尽前防守。"
-  townRaidTick.wasRaidedWhileUndefended2: "{{ name }} 在无人防守时遭到突袭！"
+  townRaidTick.isAboutToBe: '{{ name }} 即将遭到突袭。请在时间耗尽前防守。'
+  townRaidTick.wasRaidedWhileUndefended2: '{{ name }} 在无人防守时遭到突袭！'
   townRaidTick.townRaided: 城镇遭袭
-  townSpawn.isNowYourHome: "**{{ nodeName }}** 现已成为你的据点。"
-  townSpawn.theDuchyIsYour: "**公爵领**再次成为你的家了。"
+  townSpawn.isNowYourHome: '**{{ nodeName }}** 现已成为你的据点。'
+  townSpawn.theDuchyIsYour: '**公爵领**再次成为你的家了。'
   townVisit.youArrivedAtFor: 你首次抵达 **{{ name }}**。
-  trainer.learned: "{{ characterName }} 学会了 {{ teaching }}！"
-  trainer.learnedFrom: "**{{ characterName }}** 从**{{ trainer }}**处学会了**{{ teaching }}**。"
-  workerCrafting.failedToCraft: "{{ name }} 制作失败：{{ name2 }}"
-  workerCrafting.crafted: "{{ name }} 制作了 {{ icon }}{{ delivered }}！"
-  workerCrafting.wasAssignedToCraft: "{{ workerName }} 被指派制作 {{ recipeName }}。"
+  trainer.learned: '{{ characterName }} 学会了 {{ teaching }}！'
+  trainer.learnedFrom: '**{{ characterName }}** 从**{{ trainer }}**处学会了**{{ teaching }}**。'
+  workerCrafting.failedToCraft: '{{ name }} 制作失败：{{ name2 }}'
+  workerCrafting.crafted: '{{ name }} 制作了 {{ icon }}{{ delivered }}！'
+  workerCrafting.wasAssignedToCraft: '{{ workerName }} 被指派制作 {{ recipeName }}。'
   workerCrafting.workerCrafting: 工人制作
-  workerCrafting.isWaitingForMaterials: "{{ name }} 正在等待材料以制作 {{ name2 }}"
-  workerCrafting.isCrafting: "{{ name }} 正在制作{{ name2 }}"
-  workerCrafting.isWaitingForMaterialsLeft: "{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）"
-  workerCrafting.isCraftingLeft: "{{ name }} 正在制作 {{ name2 }}（剩余 {{ left }}）"
-  workerTripKingdom.returnedWith: "{{ name }} 带回了 {{ icon }}{{ quantity }}。"
+  workerCrafting.isWaitingForMaterials: '{{ name }} 正在等待材料以制作 {{ name2 }}'
+  workerCrafting.isCrafting: '{{ name }} 正在制作{{ name2 }}'
+  workerCrafting.isWaitingForMaterialsLeft: '{{ name }} 正在等待材料以制作 {{ name2 }}（剩余 {{ left }}）'
+  workerCrafting.isCraftingLeft: '{{ name }} 正在制作 {{ name2 }}（剩余 {{ left }}）'
+  workerTripKingdom.returnedWith: '{{ name }} 带回了 {{ icon }}{{ quantity }}。'
   workerTripKingdom.workerResources: 工人资源
-  worldNodeCollectibleGate.isNowAccessible: "**{{ nodeName }}** 现已可通行。"
-  worldNodeCollectibleGate.isNowAccessible2: "{{ nodeName }} 现已可通行。"
+  worldNodeCollectibleGate.isNowAccessible: '**{{ nodeName }}** 现已可通行。'
+  worldNodeCollectibleGate.isNowAccessible2: '{{ nodeName }} 现已可通行。'
   worldNodeDiscovery.youDiscovered: 你发现了{{ nodeName }}！
   worldNodeOutpost.thePartyTeleportedFrom: 队伍从{{ nodeName }}传送至{{ nodeName2 }}。
   worldNodeShrine.thePartyHasPrayed: 队伍在**{{ name }}**祈祷，获得**{{ name2 }}**。
   worldNodes.youDiscovered: 你发现了**{{ nodeName }}**！
   worldNodes.unvisitedRegion: 未访问区域
-  worldNodes.somewhereIn: "{{ mapName }}某处"
+  worldNodes.somewhereIn: '{{ mapName }}某处'
   gamestateService.yourGameCouldNot: 你的游戏无法保存。再次关闭将不保存直接退出。
   modsService.couldNotUpdateYour: 无法更新本轮游戏的模组。{{ failures }}
   combatStat.label.repeatActionChance: 额外行动几率
@@ -4306,17 +4306,17 @@ _en:
   gamepad.confirm: 确认
   gamepad.inspect: 检视
   gamepad.browse: 浏览
-  colosseumSetup.noLongerOwned: "{{ name }}（已不再拥有）"
-  colosseumSetup.notVisited: "{{ location }}（未拜访）"
+  colosseumSetup.noLongerOwned: '{{ name }}（已不再拥有）'
+  colosseumSetup.notVisited: '{{ location }}（未拜访）'
   colosseumSetup.aLocation: 一个地点
   colosseumSetup.gear: 装备
-  colosseumSetup.heroJob: "{{ hero }} 的职业"
+  colosseumSetup.heroJob: '{{ hero }} 的职业'
   windowAttention.gameOver: 游戏结束
   windowAttention.armoryFull: 军械库已满
   windowAttention.craftingFinished: 制作完成
-  windowAttention.hasNothingLeftTo: "{{ tradeskill }} 已无可制作的内容。"
+  windowAttention.hasNothingLeftTo: '{{ tradeskill }} 已无可制作的内容。'
   windowAttention.workerXpFull: 工人经验已满
-  windowAttention.hasFullXpAnd: "{{ worker }} 经验已满，等待升级。"
+  windowAttention.hasFullXpAnd: '{{ worker }} 经验已满，等待升级。'
   windowAttention.aWorker: 一名工人
   windowAttention.victory: 胜利
   windowAttention.felDefeated: 费尔已被击败。
@@ -4328,7 +4328,7 @@ _en:
   jobAbility.onPathSpeed: +{{ value }} 路径速度
   jobAbility.offPathSpeed: +{{ value }} 离路速度
   jobAbility.enemiesSurrenderWhenLevels: 敌人低于 {{ value }} 级以上时投降
-  jobAbility.xLukChance: "{{ value }}x 幸运几率"
+  jobAbility.xLukChance: '{{ value }}x 幸运几率'
   jobAbility.equipmentDropRate: +{{ value }}% 装备掉落率
   jobAbility.itemDropRate: +{{ value }}% 物品掉落率
   jobAbility.skillRepeatChance: +{{ value }}% 技能重复几率
@@ -4337,21 +4337,21 @@ _en:
   jobAbility.doesNotStack: 不可叠加。
   jobAbility.durationBonus: +{{ value }} 持续时间
   jobAbility.reputationBonus: +{{ value }} 声望
-  jobAbility.chance: "{{ value }}% 几率"
+  jobAbility.chance: '{{ value }}% 几率'
   jobAbility.strengthBonus: +{{ value }} 强度
   jobAbility.gatherLuckOnMonsters: 队伍中的探险家有一定几率（取决于其幸运）使怪物掉落的采集材料翻倍。
   jobAbility.shrineBoostToAstral: 当此治疗者位于队伍中时，星界投影仪的法术持续更久。
   jobAbility.shrineBoostToStrength: 当此治疗者位于队伍中时，神龛增益更强。
-  jobAbility.descriptionWithStacking: "{{ description }} {{ stacking }}"
+  jobAbility.descriptionWithStacking: '{{ description }} {{ stacking }}'
   skillModifier.alsoCasts: 同时施放
   skillModifier.epCost: -{{ value }}% 能量消耗
-  skillModifier.chanceToGrant: "{{ chance }}% 几率赋予"
-  skillModifier.chanceToInflict: "{{ chance }}% 几率施加"
+  skillModifier.chanceToGrant: '{{ chance }}% 几率赋予'
+  skillModifier.chanceToInflict: '{{ chance }}% 几率施加'
   skillModifier.bonusChanceToGrant: +{{ chance }}% 赋予几率
   skillModifier.bonusChanceToInflict: +{{ chance }}% 施加几率
   skillModifier.forTurns: 持续 {{ turns }} 回合
   skillModifier.forTurnsOnHits: 持续 {{ turns }} 回合，在{{ element }}命中时
-  skillModifier.turnsOf: "{{ turns }} 回合"
+  skillModifier.turnsOf: '{{ turns }} 回合'
   skillModifier.unknown: 未知
   skillModifier.scaling: +{{ value }}x {{ stat }}加成
   skillModifier.accuracy: +{{ value }}% 命中率
@@ -4364,11 +4364,11 @@ _en:
   skillPreview.onlyIfWounded: 仅在受伤时
   skillPreview.onlyIfMissingEp: 仅在能量不足时
   skillPreview.unknownEffect: 未知效果
-  skillTreeLayout.willForgetEverySkill: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。"
+  skillTreeLayout.willForgetEverySkill: '{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成，并返还全部 {{ refund }} 技能点。'
   skillTreeLayout.theirRegaliaIsReset: 其徽记「{{ name }}」也会被重置；其他徽记保留原有配置。
   skillTreeLayout.thisUses1Memory: 这将消耗 1 个记忆涌动（你有 {{ fluxOwned }}）。
   skillTreeLayout.combatOrdersTurnedOff: 使用已遗忘技能的战斗指令将被关闭。
-  skillTreeLayout.willForgetEverySkillSpec: "{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。"
+  skillTreeLayout.willForgetEverySkillSpec: '{{ name }} 将遗忘所学的所有 {{ name2 }} 技能、能力与加成（含 {{ spec }} 专精），并返还全部 {{ refund }} 技能点。'
   museum.unmetTrader: 一位未遇见的 {{ category }} 商人
   museum.craftingSource: 制作（{{ tradeskill }} Lv. {{ level }}）
   museum.unknownTradeskill: 未知
@@ -4379,7 +4379,7 @@ _en:
   rumor.fromTraders: 来自：{{ names }}
   rumor.wordOfSomethingHiddenNowhere: 有关某件隐藏之物的传闻。
   savefileMods.missingMod: 缺少模组：{{ ref }}
-  savefileMods.notInstalledOrIt: "{{ id }}：未安装，或存在错误。"
+  savefileMods.notInstalledOrIt: '{{ id }}：未安装，或存在错误。'
   savefileMods.demoCannotLoadMods: 试玩版无法加载带模组的存档。
   savefileValidate.theSavefileIsNot: 该存档不是游戏状态文件。
   savefileValidate.partyDataIsCorrupt: 队伍数据已损坏。
@@ -4401,9 +4401,9 @@ _en:
   townWorkerRoster.resting: 休息中
   workerDiscovery.youRescued: 你救出了 {{ name }}！
   workerDiscovery.workerRescued: 已救出工人
-  workerProgression.toLevel: "{{ html }} 升至等级 {{ level }}"
-  worldNodeDevelopmentTick.hasBeenBuilt: "{{ name }} 已建成。"
-  worldNodeDevelopmentTick.hasBeenDevelopedTo: "{{ name }} 已发展至 +{{ level }}。"
+  workerProgression.toLevel: '{{ html }} 升至等级 {{ level }}'
+  worldNodeDevelopmentTick.hasBeenBuilt: '{{ name }} 已建成。'
+  worldNodeDevelopmentTick.hasBeenDevelopedTo: '{{ name }} 已发展至 +{{ level }}。'
   worldNodeDevelopmentTick.developmentFinished: 发展完成
   worldNodeDevelopment.thePartyHasBegun: 队伍开始建造**{{ name }}**。
   worldNodeDevelopment.thePartyHasBegun2: 队伍已开始将 **{{ name }}** 发展至 +{{ targetLevel }}。
