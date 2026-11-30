@@ -52,7 +52,12 @@ let stat = { ui: 0, uiHit: 0, nodes: 0, nodesHit: 0, content: 0, nameHit: 0, des
 
 // 1. ui.yml：两空格缩进的 key: value
 const uiLines = fs.readFileSync(path.join(MODKIT, "i18n/ui.yml"), "utf8").split("\n");
+let uiInEn = false;
 const uiOut = uiLines.map((ln) => {
+  // 顶层 _en: 段是英文原文快照，必须原样保留——游戏用它判断「哪些键需要翻译」
+  if (/^_en:\s*$/.test(ln)) { uiInEn = true; return ln; }
+  if (/^\S/.test(ln)) uiInEn = false;
+  if (uiInEn) return ln;
   const m = ln.match(/^(\s+)([A-Za-z0-9_. ]+):\s?(.*)$/);
   if (!m) return ln;
   const [, ind, key, rawVal] = m;
